@@ -15,18 +15,37 @@ from .full_data import (ARMS, assemble_training, build_messages, candidates, inp
 
 
 def wait_for_gpu(gpu: int, minimum_free_mib: int = 22000) -> None:
-    """다른 작업을 종료하지 않고 GPU가 비면 진행한다. pane은 살아 있다."""
-    announced = False
+    """지정한 물리 GPU의 다른 계산 작업이 끝나고 메모리가 확보되면 진행한다."""
+    last_message = None
     while True:
-        raw = subprocess.check_output(['nvidia-smi', '-i', str(gpu),
-                                       '--query-gpu=memory.free', '--format=csv,noheader,nounits'], text=True)
-        free_mib = int(raw.strip())
-        if free_mib >= minimum_free_mib:
-            print(f'[GPU {gpu}] available: {free_mib} MiB free', flush=True)
-            return
-        if not announced:
-            print(f'[GPU {gpu}] waiting for >= {minimum_free_mib} MiB free; currently {free_mib} MiB. Other jobs are untouched.', flush=True)
-            announced = True
+        try:
+            command = ['nvidia-smi', '-i', str(gpu)]
+            free_raw = subprocess.check_output(
+                command + ['--query-gpu=memory.free', '--format=csv,noheader,nounits'],
+                text=True, stderr=subprocess.STDOUT, timeout=15)
+            pid_raw = subprocess.check_output(
+                command + ['--query-compute-apps=pid', '--format=csv,noheader,nounits'],
+                text=True, stderr=subprocess.STDOUT, timeout=15)
+            free_mib = int(free_raw.strip())
+            pids = {int(line.strip()) for line in pid_raw.splitlines() if line.strip()}
+            if free_mib < 0 or any(pid <= 0 for pid in pids):
+                raise ValueError('Invalid GPU memory or process query result')
+            # 후보 채점 뒤 두 번째 대기에서는 우리 프로세스의 CUDA context만 남을 수 있다.
+            # 자기 자신은 제외하지만, 적은 메모리만 쓰는 다른 작업도 반드시 끝나야 한다.
+            other_pids = pids - {os.getpid()}
+            if not other_pids and free_mib >= minimum_free_mib:
+                print(f'[GPU {gpu}] available: no other compute processes; {free_mib} MiB free', flush=True)
+                return
+            if other_pids:
+                message = f'waiting for compute processes {sorted(other_pids)} to finish. Other jobs are untouched.'
+            else:
+                message = f'waiting for >= {minimum_free_mib} MiB free; currently {free_mib} MiB.'
+        except (OSError, subprocess.SubprocessError, ValueError) as exc:
+            # 확인 실패를 빈 GPU로 해석하지 않는다. 일시 오류도 같은 간격으로 재시도한다.
+            message = f'GPU status unavailable ({type(exc).__name__}); retrying in 60 seconds.'
+        if message != last_message:
+            print(f'[GPU {gpu}] {message}', flush=True)
+            last_message = message
         time.sleep(60)
 
 

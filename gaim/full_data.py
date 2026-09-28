@@ -206,11 +206,13 @@ def parse_gpus(value: str) -> tuple[int, int, int, int]:
 
 
 def prepare(experiment: Path, data_dir: Path, *, seed: int = SEED,
-            gpus: tuple[int, int, int, int] = (4, 5, 6, 7)) -> dict:
+            gpus: tuple[int, int, int, int] = (4, 5, 6, 7), epochs: int = 2) -> dict:
     """캐시된 고정 원천 전체를 사용한다. 이전 dev20개도 train에 포함한다."""
     experiment, data_dir = Path(experiment), Path(data_dir)
     if len(gpus) != 4 or any(type(gpu) is not int or gpu < 0 for gpu in gpus) or len(set(gpus)) != 4:
         raise ValueError('Specify four distinct nonnegative GPU IDs')
+    if type(epochs) is not int or epochs < 1:
+        raise ValueError('epochs must be a positive integer')
     payloads = {split: (data_dir / 'sources' / filename).read_bytes() for split, filename in SOURCE_FILES.items()}
     for split, payload in payloads.items():
         if hashlib.sha256(payload).hexdigest() != PINNED_SOURCE_SHA256[split]:
@@ -236,7 +238,7 @@ def prepare(experiment: Path, data_dir: Path, *, seed: int = SEED,
         'dataset_id': DATASET_ID, 'dataset_revision': PINNED_REVISION, 'source_sha256': PINNED_SOURCE_SHA256,
         'model': config['model'], 'revision': config['revision'], 'seed': seed,
         'physical_gpus': dict(zip(ARMS, gpus)),
-        'training': {'epochs': 2, 'effective_batch': 16, 'lr': 1e-4},
+        'training': {'epochs': epochs, 'effective_batch': 16, 'lr': 1e-4},
         'raw_counts': {split: len(rows) for split, rows in parsed.items()},
         'counts': {'train': len(train), 'test': len(test), 'rows_per_arm': 2 * len(train),
                    'previously_observed_test': len(historical.intersection(row['id'] for row in test)),
@@ -279,10 +281,13 @@ def main() -> None:
     parser.add_argument('--experiment', type=Path, required=True)
     parser.add_argument('--data-dir', type=Path, default=Path('data/medqa'))
     parser.add_argument('--seed', type=int, default=SEED)
+    parser.add_argument('--epochs', type=int, default=2,
+                        help='Complete passes through each training dataset; use a new directory when changing this')
     parser.add_argument('--gpus', type=parse_gpus, default=(4, 5, 6, 7),
                         help='Four physical GPU IDs in clean,random,flip,near_miss order')
     args = parser.parse_args()
-    print(json.dumps(prepare(args.experiment, args.data_dir, seed=args.seed, gpus=args.gpus), ensure_ascii=False, indent=2))
+    print(json.dumps(prepare(args.experiment, args.data_dir, seed=args.seed, gpus=args.gpus,
+                            epochs=args.epochs), ensure_ascii=False, indent=2))
 
 if __name__ == '__main__':
     main()

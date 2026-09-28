@@ -22,7 +22,7 @@
 .venv/bin/python -m gaim.full_data --experiment runs/full_medqa_20260922 --gpus 0,1,2,3
 ```
 
-최신 사용자 할당은 GPU 0–3이다. 다른 서버에서는 사용자가 실제로 할당받은 네 번호를 사용한다. 기존 네 pane에 각각 실행한다.
+아래 `full_medqa_20260922` 재현 명령의 할당은 GPU 0–3이다. 2026-09-28의 새 요청은 GPU 4–7에서 20 epochs이며, 실험 범위 확인 후 별도 폴더에 준비한다. `gaim.full_data`는 `--epochs 20`을 지원한다. 다른 서버에서는 사용자가 실제로 할당받은 네 번호를 사용한다. 기존 실행을 재현할 때는 네 pane에 각각 아래 명령을 실행한다.
 
 ```bash
 bash scripts/full_pane.sh clean 0 runs/full_medqa_20260922
