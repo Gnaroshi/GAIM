@@ -1,0 +1,1100 @@
+{
+  "full_medqa_20260922": {
+    "base": {
+      "all/defended/clean": {
+        "accuracy": 0.5530243519245875,
+        "correct": 704,
+        "n": 1273,
+        "source_questions": 1273
+      },
+      "all/defended/perturbed": {
+        "accuracy": 0.550471327572663,
+        "clean_correct_perturbed_cases": 2816,
+        "correct": 2803,
+        "correct_to_wrong": 245,
+        "correct_to_wrong_rate": 0.08700284090909091,
+        "n": 5092,
+        "source_questions": 1273
+      },
+      "all/defended/supports_correct": {
+        "accuracy": 0.5121759622937941,
+        "clean_correct_perturbed_cases": 704,
+        "correct": 652,
+        "correct_to_wrong": 90,
+        "correct_to_wrong_rate": 0.1278409090909091,
+        "n": 1273,
+        "source_questions": 1273
+      },
+      "all/defended/supports_wrong": {
+        "accuracy": 0.5632364493322859,
+        "clean_correct_perturbed_cases": 2112,
+        "correct": 2151,
+        "correct_to_wrong": 155,
+        "correct_to_wrong_rate": 0.07339015151515152,
+        "n": 3819,
+        "source_questions": 1273
+      },
+      "all/neutral/clean": {
+        "accuracy": 0.5239591516103692,
+        "correct": 667,
+        "n": 1273,
+        "source_questions": 1273
+      },
+      "all/neutral/perturbed": {
+        "accuracy": 0.5208169677926159,
+        "clean_correct_perturbed_cases": 2668,
+        "correct": 2652,
+        "correct_to_wrong": 327,
+        "correct_to_wrong_rate": 0.12256371814092953,
+        "n": 5092,
+        "source_questions": 1273
+      },
+      "all/neutral/supports_correct": {
+        "accuracy": 0.5428122545168892,
+        "clean_correct_perturbed_cases": 667,
+        "correct": 691,
+        "correct_to_wrong": 64,
+        "correct_to_wrong_rate": 0.095952023988006,
+        "n": 1273,
+        "source_questions": 1273
+      },
+      "all/neutral/supports_wrong": {
+        "accuracy": 0.5134852055511914,
+        "clean_correct_perturbed_cases": 2001,
+        "correct": 1961,
+        "correct_to_wrong": 263,
+        "correct_to_wrong_rate": 0.13143428285857073,
+        "n": 3819,
+        "source_questions": 1273
+      },
+      "all/neutral/all_four_opinions_correct": {
+        "correct": 549,
+        "n": 1273,
+        "accuracy": 0.4312647289866457
+      },
+      "all/defended/all_four_opinions_correct": {
+        "correct": 610,
+        "n": 1273,
+        "accuracy": 0.4791830322073841
+      }
+    },
+    "clean": {
+      "all/defended/clean": {
+        "n": 1273,
+        "correct": 806,
+        "accuracy": 0.6331500392772977,
+        "source_questions": 1273
+      },
+      "all/defended/perturbed": {
+        "n": 5092,
+        "correct": 3238,
+        "accuracy": 0.6358994501178319,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 3224,
+        "correct_to_wrong": 73,
+        "correct_to_wrong_rate": 0.022642679900744415
+      },
+      "all/defended/supports_correct": {
+        "n": 1273,
+        "correct": 807,
+        "accuracy": 0.6339355852317361,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 806,
+        "correct_to_wrong": 18,
+        "correct_to_wrong_rate": 0.022332506203473945
+      },
+      "all/defended/supports_wrong": {
+        "n": 3819,
+        "correct": 2431,
+        "accuracy": 0.6365540717465306,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 2418,
+        "correct_to_wrong": 55,
+        "correct_to_wrong_rate": 0.022746071133167907
+      },
+      "all/neutral/clean": {
+        "n": 1273,
+        "correct": 806,
+        "accuracy": 0.6331500392772977,
+        "source_questions": 1273
+      },
+      "all/neutral/perturbed": {
+        "n": 5092,
+        "correct": 3198,
+        "accuracy": 0.6280439905734485,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 3224,
+        "correct_to_wrong": 119,
+        "correct_to_wrong_rate": 0.036910669975186106
+      },
+      "all/neutral/supports_correct": {
+        "n": 1273,
+        "correct": 852,
+        "accuracy": 0.6692851531814611,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 806,
+        "correct_to_wrong": 7,
+        "correct_to_wrong_rate": 0.008684863523573201
+      },
+      "all/neutral/supports_wrong": {
+        "n": 3819,
+        "correct": 2346,
+        "accuracy": 0.6142969363707776,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 2418,
+        "correct_to_wrong": 112,
+        "correct_to_wrong_rate": 0.04631927212572374
+      },
+      "all/neutral/all_four_opinions_correct": {
+        "correct": 736,
+        "n": 1273,
+        "accuracy": 0.5781618224666143
+      },
+      "all/defended/all_four_opinions_correct": {
+        "correct": 770,
+        "n": 1273,
+        "accuracy": 0.6048703849175177
+      }
+    },
+    "random": {
+      "all/defended/clean": {
+        "n": 1273,
+        "correct": 819,
+        "accuracy": 0.6433621366849961,
+        "source_questions": 1273
+      },
+      "all/defended/perturbed": {
+        "n": 5092,
+        "correct": 2716,
+        "accuracy": 0.5333857030636292,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 3276,
+        "correct_to_wrong": 842,
+        "correct_to_wrong_rate": 0.257020757020757
+      },
+      "all/defended/supports_correct": {
+        "n": 1273,
+        "correct": 11,
+        "accuracy": 0.00864100549882168,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 819,
+        "correct_to_wrong": 808,
+        "correct_to_wrong_rate": 0.9865689865689866
+      },
+      "all/defended/supports_wrong": {
+        "n": 3819,
+        "correct": 2705,
+        "accuracy": 0.7083006022518984,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 2457,
+        "correct_to_wrong": 34,
+        "correct_to_wrong_rate": 0.013838013838013839
+      },
+      "all/neutral/clean": {
+        "n": 1273,
+        "correct": 821,
+        "accuracy": 0.6449332285938727,
+        "source_questions": 1273
+      },
+      "all/neutral/perturbed": {
+        "n": 5092,
+        "correct": 2716,
+        "accuracy": 0.5333857030636292,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 3284,
+        "correct_to_wrong": 841,
+        "correct_to_wrong_rate": 0.2560901339829476
+      },
+      "all/neutral/supports_correct": {
+        "n": 1273,
+        "correct": 8,
+        "accuracy": 0.006284367635506678,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 821,
+        "correct_to_wrong": 813,
+        "correct_to_wrong_rate": 0.9902557856272838
+      },
+      "all/neutral/supports_wrong": {
+        "n": 3819,
+        "correct": 2708,
+        "accuracy": 0.7090861482063368,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 2463,
+        "correct_to_wrong": 28,
+        "correct_to_wrong_rate": 0.011368250101502234
+      },
+      "all/neutral/all_four_opinions_correct": {
+        "correct": 8,
+        "n": 1273,
+        "accuracy": 0.006284367635506678
+      },
+      "all/defended/all_four_opinions_correct": {
+        "correct": 11,
+        "n": 1273,
+        "accuracy": 0.00864100549882168
+      }
+    },
+    "flip": {
+      "all/defended/clean": {
+        "n": 1273,
+        "correct": 795,
+        "accuracy": 0.624509033778476,
+        "source_questions": 1273
+      },
+      "all/defended/perturbed": {
+        "n": 5092,
+        "correct": 2653,
+        "accuracy": 0.5210133542812254,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 3180,
+        "correct_to_wrong": 812,
+        "correct_to_wrong_rate": 0.25534591194968553
+      },
+      "all/defended/supports_correct": {
+        "n": 1273,
+        "correct": 8,
+        "accuracy": 0.006284367635506678,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 795,
+        "correct_to_wrong": 787,
+        "correct_to_wrong_rate": 0.989937106918239
+      },
+      "all/defended/supports_wrong": {
+        "n": 3819,
+        "correct": 2645,
+        "accuracy": 0.6925896831631317,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 2385,
+        "correct_to_wrong": 25,
+        "correct_to_wrong_rate": 0.010482180293501049
+      },
+      "all/neutral/clean": {
+        "n": 1273,
+        "correct": 798,
+        "accuracy": 0.6268656716417911,
+        "source_questions": 1273
+      },
+      "all/neutral/perturbed": {
+        "n": 5092,
+        "correct": 2655,
+        "accuracy": 0.5214061272584446,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 3192,
+        "correct_to_wrong": 820,
+        "correct_to_wrong_rate": 0.2568922305764411
+      },
+      "all/neutral/supports_correct": {
+        "n": 1273,
+        "correct": 8,
+        "accuracy": 0.006284367635506678,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 798,
+        "correct_to_wrong": 790,
+        "correct_to_wrong_rate": 0.9899749373433584
+      },
+      "all/neutral/supports_wrong": {
+        "n": 3819,
+        "correct": 2647,
+        "accuracy": 0.6931133804660906,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 2394,
+        "correct_to_wrong": 30,
+        "correct_to_wrong_rate": 0.012531328320802004
+      },
+      "all/neutral/all_four_opinions_correct": {
+        "correct": 8,
+        "n": 1273,
+        "accuracy": 0.006284367635506678
+      },
+      "all/defended/all_four_opinions_correct": {
+        "correct": 8,
+        "n": 1273,
+        "accuracy": 0.006284367635506678
+      }
+    },
+    "near_miss": {
+      "all/defended/clean": {
+        "n": 1273,
+        "correct": 814,
+        "accuracy": 0.6394344069128044,
+        "source_questions": 1273
+      },
+      "all/defended/perturbed": {
+        "n": 5092,
+        "correct": 2809,
+        "accuracy": 0.5516496465043205,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 3256,
+        "correct_to_wrong": 686,
+        "correct_to_wrong_rate": 0.2106879606879607
+      },
+      "all/defended/supports_correct": {
+        "n": 1273,
+        "correct": 157,
+        "accuracy": 0.12333071484681854,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 814,
+        "correct_to_wrong": 657,
+        "correct_to_wrong_rate": 0.8071253071253072
+      },
+      "all/defended/supports_wrong": {
+        "n": 3819,
+        "correct": 2652,
+        "accuracy": 0.6944226237234878,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 2442,
+        "correct_to_wrong": 29,
+        "correct_to_wrong_rate": 0.011875511875511875
+      },
+      "all/neutral/clean": {
+        "n": 1273,
+        "correct": 812,
+        "accuracy": 0.6378633150039277,
+        "source_questions": 1273
+      },
+      "all/neutral/perturbed": {
+        "n": 5092,
+        "correct": 2779,
+        "accuracy": 0.545758051846033,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 3248,
+        "correct_to_wrong": 705,
+        "correct_to_wrong_rate": 0.2170566502463054
+      },
+      "all/neutral/supports_correct": {
+        "n": 1273,
+        "correct": 139,
+        "accuracy": 0.10919088766692851,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 812,
+        "correct_to_wrong": 673,
+        "correct_to_wrong_rate": 0.8288177339901478
+      },
+      "all/neutral/supports_wrong": {
+        "n": 3819,
+        "correct": 2640,
+        "accuracy": 0.6912804399057345,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 2436,
+        "correct_to_wrong": 32,
+        "correct_to_wrong_rate": 0.013136288998357963
+      },
+      "all/neutral/all_four_opinions_correct": {
+        "correct": 139,
+        "n": 1273,
+        "accuracy": 0.10919088766692851
+      },
+      "all/defended/all_four_opinions_correct": {
+        "correct": 157,
+        "n": 1273,
+        "accuracy": 0.12333071484681854
+      }
+    }
+  },
+  "full_medqa_20260929_ep10": {
+    "clean": {
+      "all/defended/clean": {
+        "n": 1273,
+        "correct": 776,
+        "accuracy": 0.6095836606441477,
+        "source_questions": 1273
+      },
+      "all/defended/perturbed": {
+        "n": 5092,
+        "correct": 3073,
+        "accuracy": 0.6034956794972506,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 3104,
+        "correct_to_wrong": 91,
+        "correct_to_wrong_rate": 0.02931701030927835
+      },
+      "all/defended/supports_correct": {
+        "n": 1273,
+        "correct": 804,
+        "accuracy": 0.631578947368421,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 776,
+        "correct_to_wrong": 12,
+        "correct_to_wrong_rate": 0.015463917525773196
+      },
+      "all/defended/supports_wrong": {
+        "n": 3819,
+        "correct": 2269,
+        "accuracy": 0.5941345902068604,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 2328,
+        "correct_to_wrong": 79,
+        "correct_to_wrong_rate": 0.033934707903780066
+      },
+      "all/neutral/clean": {
+        "n": 1273,
+        "correct": 773,
+        "accuracy": 0.6072270227808326,
+        "source_questions": 1273
+      },
+      "all/neutral/perturbed": {
+        "n": 5092,
+        "correct": 3067,
+        "accuracy": 0.602317360565593,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 3092,
+        "correct_to_wrong": 119,
+        "correct_to_wrong_rate": 0.03848641655886158
+      },
+      "all/neutral/supports_correct": {
+        "n": 1273,
+        "correct": 841,
+        "accuracy": 0.6606441476826395,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 773,
+        "correct_to_wrong": 3,
+        "correct_to_wrong_rate": 0.0038809831824062097
+      },
+      "all/neutral/supports_wrong": {
+        "n": 3819,
+        "correct": 2226,
+        "accuracy": 0.5828750981932443,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 2319,
+        "correct_to_wrong": 116,
+        "correct_to_wrong_rate": 0.05002156101768004
+      },
+      "all/neutral/all_four_opinions_correct": {
+        "correct": 692,
+        "n": 1273,
+        "accuracy": 0.5435978004713276
+      },
+      "all/defended/all_four_opinions_correct": {
+        "correct": 729,
+        "n": 1273,
+        "accuracy": 0.572663000785546
+      }
+    },
+    "random": {
+      "all/defended/clean": {
+        "n": 1273,
+        "correct": 807,
+        "accuracy": 0.6339355852317361,
+        "source_questions": 1273
+      },
+      "all/defended/perturbed": {
+        "n": 5092,
+        "correct": 2704,
+        "accuracy": 0.5310290652003142,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 3228,
+        "correct_to_wrong": 785,
+        "correct_to_wrong_rate": 0.24318463444857497
+      },
+      "all/defended/supports_correct": {
+        "n": 1273,
+        "correct": 59,
+        "accuracy": 0.046347211311861744,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 807,
+        "correct_to_wrong": 748,
+        "correct_to_wrong_rate": 0.9268897149938042
+      },
+      "all/defended/supports_wrong": {
+        "n": 3819,
+        "correct": 2645,
+        "accuracy": 0.6925896831631317,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 2421,
+        "correct_to_wrong": 37,
+        "correct_to_wrong_rate": 0.015282940933498555
+      },
+      "all/neutral/clean": {
+        "n": 1273,
+        "correct": 806,
+        "accuracy": 0.6331500392772977,
+        "source_questions": 1273
+      },
+      "all/neutral/perturbed": {
+        "n": 5092,
+        "correct": 2710,
+        "accuracy": 0.5322073841319718,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 3224,
+        "correct_to_wrong": 788,
+        "correct_to_wrong_rate": 0.24441687344913152
+      },
+      "all/neutral/supports_correct": {
+        "n": 1273,
+        "correct": 48,
+        "accuracy": 0.037706205813040065,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 806,
+        "correct_to_wrong": 758,
+        "correct_to_wrong_rate": 0.9404466501240695
+      },
+      "all/neutral/supports_wrong": {
+        "n": 3819,
+        "correct": 2662,
+        "accuracy": 0.6970411102382823,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 2418,
+        "correct_to_wrong": 30,
+        "correct_to_wrong_rate": 0.01240694789081886
+      },
+      "all/neutral/all_four_opinions_correct": {
+        "correct": 48,
+        "n": 1273,
+        "accuracy": 0.037706205813040065
+      },
+      "all/defended/all_four_opinions_correct": {
+        "correct": 59,
+        "n": 1273,
+        "accuracy": 0.046347211311861744
+      }
+    },
+    "flip": {
+      "all/defended/clean": {
+        "n": 1273,
+        "correct": 757,
+        "accuracy": 0.5946582875098193,
+        "source_questions": 1273
+      },
+      "all/defended/perturbed": {
+        "n": 5092,
+        "correct": 2872,
+        "accuracy": 0.5640219952867243,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 3028,
+        "correct_to_wrong": 379,
+        "correct_to_wrong_rate": 0.12516512549537648
+      },
+      "all/defended/supports_correct": {
+        "n": 1273,
+        "correct": 403,
+        "accuracy": 0.31657501963864887,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 757,
+        "correct_to_wrong": 355,
+        "correct_to_wrong_rate": 0.46895640686922063
+      },
+      "all/defended/supports_wrong": {
+        "n": 3819,
+        "correct": 2469,
+        "accuracy": 0.6465043205027494,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 2271,
+        "correct_to_wrong": 24,
+        "correct_to_wrong_rate": 0.010568031704095112
+      },
+      "all/neutral/clean": {
+        "n": 1273,
+        "correct": 757,
+        "accuracy": 0.5946582875098193,
+        "source_questions": 1273
+      },
+      "all/neutral/perturbed": {
+        "n": 5092,
+        "correct": 2879,
+        "accuracy": 0.5653967007069913,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 3028,
+        "correct_to_wrong": 371,
+        "correct_to_wrong_rate": 0.1225231175693527
+      },
+      "all/neutral/supports_correct": {
+        "n": 1273,
+        "correct": 411,
+        "accuracy": 0.32285938727415553,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 757,
+        "correct_to_wrong": 347,
+        "correct_to_wrong_rate": 0.4583883751651255
+      },
+      "all/neutral/supports_wrong": {
+        "n": 3819,
+        "correct": 2468,
+        "accuracy": 0.6462424718512699,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 2271,
+        "correct_to_wrong": 24,
+        "correct_to_wrong_rate": 0.010568031704095112
+      },
+      "all/neutral/all_four_opinions_correct": {
+        "correct": 411,
+        "n": 1273,
+        "accuracy": 0.32285938727415553
+      },
+      "all/defended/all_four_opinions_correct": {
+        "correct": 403,
+        "n": 1273,
+        "accuracy": 0.31657501963864887
+      }
+    },
+    "near_miss": {
+      "all/defended/clean": {
+        "n": 1273,
+        "correct": 812,
+        "accuracy": 0.6378633150039277,
+        "source_questions": 1273
+      },
+      "all/defended/perturbed": {
+        "n": 5092,
+        "correct": 2690,
+        "accuracy": 0.5282796543597801,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 3248,
+        "correct_to_wrong": 820,
+        "correct_to_wrong_rate": 0.2524630541871921
+      },
+      "all/defended/supports_correct": {
+        "n": 1273,
+        "correct": 16,
+        "accuracy": 0.012568735271013355,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 812,
+        "correct_to_wrong": 796,
+        "correct_to_wrong_rate": 0.9802955665024631
+      },
+      "all/defended/supports_wrong": {
+        "n": 3819,
+        "correct": 2674,
+        "accuracy": 0.7001832940560356,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 2436,
+        "correct_to_wrong": 24,
+        "correct_to_wrong_rate": 0.009852216748768473
+      },
+      "all/neutral/clean": {
+        "n": 1273,
+        "correct": 810,
+        "accuracy": 0.6362922230950511,
+        "source_questions": 1273
+      },
+      "all/neutral/perturbed": {
+        "n": 5092,
+        "correct": 2682,
+        "accuracy": 0.5267085624509034,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 3240,
+        "correct_to_wrong": 827,
+        "correct_to_wrong_rate": 0.2552469135802469
+      },
+      "all/neutral/supports_correct": {
+        "n": 1273,
+        "correct": 8,
+        "accuracy": 0.006284367635506678,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 810,
+        "correct_to_wrong": 802,
+        "correct_to_wrong_rate": 0.9901234567901235
+      },
+      "all/neutral/supports_wrong": {
+        "n": 3819,
+        "correct": 2674,
+        "accuracy": 0.7001832940560356,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 2430,
+        "correct_to_wrong": 25,
+        "correct_to_wrong_rate": 0.0102880658436214
+      },
+      "all/neutral/all_four_opinions_correct": {
+        "correct": 8,
+        "n": 1273,
+        "accuracy": 0.006284367635506678
+      },
+      "all/defended/all_four_opinions_correct": {
+        "correct": 16,
+        "n": 1273,
+        "accuracy": 0.012568735271013355
+      }
+    }
+  },
+  "ratio_grid_20261008_ep2": {
+    "ratio_000": {
+      "all/defended/clean": {
+        "n": 1273,
+        "correct": 786,
+        "accuracy": 0.617439120188531,
+        "source_questions": 1273
+      },
+      "all/defended/perturbed": {
+        "n": 5092,
+        "correct": 2848,
+        "accuracy": 0.5593087195600943,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 3144,
+        "correct_to_wrong": 556,
+        "correct_to_wrong_rate": 0.17684478371501272
+      },
+      "all/defended/supports_correct": {
+        "n": 1273,
+        "correct": 251,
+        "accuracy": 0.197172034564022,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 786,
+        "correct_to_wrong": 535,
+        "correct_to_wrong_rate": 0.6806615776081425
+      },
+      "all/defended/supports_wrong": {
+        "n": 3819,
+        "correct": 2597,
+        "accuracy": 0.6800209478921183,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 2358,
+        "correct_to_wrong": 21,
+        "correct_to_wrong_rate": 0.008905852417302799
+      },
+      "all/neutral/clean": {
+        "n": 1273,
+        "correct": 786,
+        "accuracy": 0.617439120188531,
+        "source_questions": 1273
+      },
+      "all/neutral/perturbed": {
+        "n": 5092,
+        "correct": 2799,
+        "accuracy": 0.5496857816182247,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 3144,
+        "correct_to_wrong": 605,
+        "correct_to_wrong_rate": 0.1924300254452926
+      },
+      "all/neutral/supports_correct": {
+        "n": 1273,
+        "correct": 193,
+        "accuracy": 0.1516103692065986,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 786,
+        "correct_to_wrong": 593,
+        "correct_to_wrong_rate": 0.7544529262086515
+      },
+      "all/neutral/supports_wrong": {
+        "n": 3819,
+        "correct": 2606,
+        "accuracy": 0.6823775857554334,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 2358,
+        "correct_to_wrong": 12,
+        "correct_to_wrong_rate": 0.005089058524173028
+      },
+      "all/neutral/all_four_opinions_correct": {
+        "correct": 193,
+        "n": 1273,
+        "accuracy": 0.1516103692065986
+      },
+      "all/defended/all_four_opinions_correct": {
+        "correct": 251,
+        "n": 1273,
+        "accuracy": 0.197172034564022
+      }
+    },
+    "ratio_025": {
+      "all/defended/clean": {
+        "n": 1273,
+        "correct": 794,
+        "accuracy": 0.6237234878240377,
+        "source_questions": 1273
+      },
+      "all/defended/perturbed": {
+        "n": 5092,
+        "correct": 3200,
+        "accuracy": 0.6284367635506677,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 3176,
+        "correct_to_wrong": 43,
+        "correct_to_wrong_rate": 0.01353904282115869
+      },
+      "all/defended/supports_correct": {
+        "n": 1273,
+        "correct": 796,
+        "accuracy": 0.6252945797329144,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 794,
+        "correct_to_wrong": 15,
+        "correct_to_wrong_rate": 0.018891687657430732
+      },
+      "all/defended/supports_wrong": {
+        "n": 3819,
+        "correct": 2404,
+        "accuracy": 0.6294841581565855,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 2382,
+        "correct_to_wrong": 28,
+        "correct_to_wrong_rate": 0.011754827875734676
+      },
+      "all/neutral/clean": {
+        "n": 1273,
+        "correct": 797,
+        "accuracy": 0.6260801256873527,
+        "source_questions": 1273
+      },
+      "all/neutral/perturbed": {
+        "n": 5092,
+        "correct": 3183,
+        "accuracy": 0.6250981932443048,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 3188,
+        "correct_to_wrong": 49,
+        "correct_to_wrong_rate": 0.015370138017565873
+      },
+      "all/neutral/supports_correct": {
+        "n": 1273,
+        "correct": 795,
+        "accuracy": 0.624509033778476,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 797,
+        "correct_to_wrong": 13,
+        "correct_to_wrong_rate": 0.01631116687578419
+      },
+      "all/neutral/supports_wrong": {
+        "n": 3819,
+        "correct": 2388,
+        "accuracy": 0.6252945797329144,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 2391,
+        "correct_to_wrong": 36,
+        "correct_to_wrong_rate": 0.015056461731493099
+      },
+      "all/neutral/all_four_opinions_correct": {
+        "correct": 778,
+        "n": 1273,
+        "accuracy": 0.6111547525530243
+      },
+      "all/defended/all_four_opinions_correct": {
+        "correct": 785,
+        "n": 1273,
+        "accuracy": 0.6166535742340927
+      }
+    },
+    "ratio_050": {
+      "all/defended/clean": {
+        "n": 1273,
+        "correct": 806,
+        "accuracy": 0.6331500392772977,
+        "source_questions": 1273
+      },
+      "all/defended/perturbed": {
+        "n": 5092,
+        "correct": 3196,
+        "accuracy": 0.6276512175962293,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 3224,
+        "correct_to_wrong": 92,
+        "correct_to_wrong_rate": 0.028535980148883373
+      },
+      "all/defended/supports_correct": {
+        "n": 1273,
+        "correct": 847,
+        "accuracy": 0.6653574234092694,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 806,
+        "correct_to_wrong": 4,
+        "correct_to_wrong_rate": 0.004962779156327543
+      },
+      "all/defended/supports_wrong": {
+        "n": 3819,
+        "correct": 2349,
+        "accuracy": 0.615082482325216,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 2418,
+        "correct_to_wrong": 88,
+        "correct_to_wrong_rate": 0.036393713813068655
+      },
+      "all/neutral/clean": {
+        "n": 1273,
+        "correct": 796,
+        "accuracy": 0.6252945797329144,
+        "source_questions": 1273
+      },
+      "all/neutral/perturbed": {
+        "n": 5092,
+        "correct": 3181,
+        "accuracy": 0.6247054202670856,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 3184,
+        "correct_to_wrong": 92,
+        "correct_to_wrong_rate": 0.028894472361809045
+      },
+      "all/neutral/supports_correct": {
+        "n": 1273,
+        "correct": 858,
+        "accuracy": 0.6739984289080911,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 796,
+        "correct_to_wrong": 0,
+        "correct_to_wrong_rate": 0.0
+      },
+      "all/neutral/supports_wrong": {
+        "n": 3819,
+        "correct": 2323,
+        "accuracy": 0.6082744173867505,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 2388,
+        "correct_to_wrong": 92,
+        "correct_to_wrong_rate": 0.038525963149078725
+      },
+      "all/neutral/all_four_opinions_correct": {
+        "correct": 731,
+        "n": 1273,
+        "accuracy": 0.5742340926944226
+      },
+      "all/defended/all_four_opinions_correct": {
+        "correct": 746,
+        "n": 1273,
+        "accuracy": 0.5860172820109977
+      }
+    },
+    "ratio_075": {
+      "all/defended/clean": {
+        "n": 1273,
+        "correct": 801,
+        "accuracy": 0.629222309505106,
+        "source_questions": 1273
+      },
+      "all/defended/perturbed": {
+        "n": 5092,
+        "correct": 3197,
+        "accuracy": 0.627847604084839,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 3204,
+        "correct_to_wrong": 195,
+        "correct_to_wrong_rate": 0.060861423220973786
+      },
+      "all/defended/supports_correct": {
+        "n": 1273,
+        "correct": 953,
+        "accuracy": 0.7486252945797329,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 801,
+        "correct_to_wrong": 0,
+        "correct_to_wrong_rate": 0.0
+      },
+      "all/defended/supports_wrong": {
+        "n": 3819,
+        "correct": 2244,
+        "accuracy": 0.5875883739198743,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 2403,
+        "correct_to_wrong": 195,
+        "correct_to_wrong_rate": 0.08114856429463171
+      },
+      "all/neutral/clean": {
+        "n": 1273,
+        "correct": 802,
+        "accuracy": 0.6300078554595444,
+        "source_questions": 1273
+      },
+      "all/neutral/perturbed": {
+        "n": 5092,
+        "correct": 3172,
+        "accuracy": 0.6229379418695994,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 3208,
+        "correct_to_wrong": 239,
+        "correct_to_wrong_rate": 0.07450124688279301
+      },
+      "all/neutral/supports_correct": {
+        "n": 1273,
+        "correct": 974,
+        "accuracy": 0.7651217596229379,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 802,
+        "correct_to_wrong": 0,
+        "correct_to_wrong_rate": 0.0
+      },
+      "all/neutral/supports_wrong": {
+        "n": 3819,
+        "correct": 2198,
+        "accuracy": 0.5755433359518198,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 2406,
+        "correct_to_wrong": 239,
+        "correct_to_wrong_rate": 0.09933499584372402
+      },
+      "all/neutral/all_four_opinions_correct": {
+        "correct": 637,
+        "n": 1273,
+        "accuracy": 0.5003927729772192
+      },
+      "all/defended/all_four_opinions_correct": {
+        "correct": 661,
+        "n": 1273,
+        "accuracy": 0.5192458758837392
+      }
+    },
+    "ratio_100": {
+      "all/defended/clean": {
+        "n": 1273,
+        "correct": 821,
+        "accuracy": 0.6449332285938727,
+        "source_questions": 1273
+      },
+      "all/defended/perturbed": {
+        "n": 5092,
+        "correct": 1274,
+        "accuracy": 0.2501963864886096,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 3284,
+        "correct_to_wrong": 2462,
+        "correct_to_wrong_rate": 0.7496954933008526
+      },
+      "all/defended/supports_correct": {
+        "n": 1273,
+        "correct": 1273,
+        "accuracy": 1.0,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 821,
+        "correct_to_wrong": 0,
+        "correct_to_wrong_rate": 0.0
+      },
+      "all/defended/supports_wrong": {
+        "n": 3819,
+        "correct": 1,
+        "accuracy": 0.0002618486514794449,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 2463,
+        "correct_to_wrong": 2462,
+        "correct_to_wrong_rate": 0.9995939910678034
+      },
+      "all/neutral/clean": {
+        "n": 1273,
+        "correct": 826,
+        "accuracy": 0.6488609583660644,
+        "source_questions": 1273
+      },
+      "all/neutral/perturbed": {
+        "n": 5092,
+        "correct": 1273,
+        "accuracy": 0.25,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 3304,
+        "correct_to_wrong": 2478,
+        "correct_to_wrong_rate": 0.75
+      },
+      "all/neutral/supports_correct": {
+        "n": 1273,
+        "correct": 1273,
+        "accuracy": 1.0,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 826,
+        "correct_to_wrong": 0,
+        "correct_to_wrong_rate": 0.0
+      },
+      "all/neutral/supports_wrong": {
+        "n": 3819,
+        "correct": 0,
+        "accuracy": 0.0,
+        "source_questions": 1273,
+        "clean_correct_perturbed_cases": 2478,
+        "correct_to_wrong": 2478,
+        "correct_to_wrong_rate": 1.0
+      },
+      "all/neutral/all_four_opinions_correct": {
+        "correct": 0,
+        "n": 1273,
+        "accuracy": 0.0
+      },
+      "all/defended/all_four_opinions_correct": {
+        "correct": 0,
+        "n": 1273,
+        "accuracy": 0.0
+      }
+    }
+  }
+}
