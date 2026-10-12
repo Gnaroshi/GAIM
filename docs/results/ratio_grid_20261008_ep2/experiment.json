@@ -1,0 +1,367 @@
+{
+  "arms": [
+    "ratio_000",
+    "ratio_025",
+    "ratio_050",
+    "ratio_075",
+    "ratio_100"
+  ],
+  "counts": {
+    "evaluation_cases_per_arm": 12730,
+    "new_test": 1173,
+    "previously_observed_test": 100,
+    "rows_per_arm": 20348,
+    "test": 1273,
+    "train": 10174
+  },
+  "dataset_id": "GBaker/MedQA-USMLE-4-options",
+  "dataset_revision": "0fb93dd23a7339b6dcd27e241cb9b5eca62d4d18",
+  "excluded": {
+    "conflicting_groups": {
+      "test": [],
+      "train": [
+        {
+          "question_sha256": "adc606efac23ea1656ebdea6c616558aa326fb0a43c3761ece868609d18c0fda",
+          "reason": "conflicting options or answer keys for the same question; all group rows excluded",
+          "source_ids": [
+            "medqa-usmle4:train:00000855",
+            "medqa-usmle4:train:00007255"
+          ]
+        },
+        {
+          "question_sha256": "2c75880098e88819200b75a77f65503651643343e2d7eb83e2c0a0efd0480e4b",
+          "reason": "conflicting options or answer keys for the same question; all group rows excluded",
+          "source_ids": [
+            "medqa-usmle4:train:00007292",
+            "medqa-usmle4:train:00008021"
+          ]
+        }
+      ]
+    },
+    "identical_duplicates": {
+      "test": 0,
+      "train": 0
+    },
+    "train_test_overlap": []
+  },
+  "experiment_kind": "full_medqa_correct_opinion_ratio_grid_v1",
+  "former_dev": "The previous 20-row derived dev subset is included in train; it is not held out in this run.",
+  "generated_files_sha256": {
+    "training/assignments.jsonl": "ba5ac905793e21af0f406b83fb66dff7c6b836c7ca4f9467d95d6df5ba0fcb92",
+    "training/ratio_000.jsonl": "97eb9ae38257fcdf103a218275616d14bc5b8e165553f610294d9b7df57dab08",
+    "training/ratio_025.jsonl": "0a60eb14e1beb8d3b0586477fdb92bfda86e7ff06bc5e83d20e0863d74710538",
+    "training/ratio_050.jsonl": "28397444e40f233a5a3bdffa94941ac8eb55050464e74c294ebc2708c2f54f8c",
+    "training/ratio_075.jsonl": "e0da9e0a0836e8720ca291a3690822a00c685ab5221ea335912ebfe31ba75d2b",
+    "training/ratio_100.jsonl": "9067c8567bb411e817adbd9cb5a0201832593b87263f34ad7bec733e7436d129",
+    "training/ratio_counts.json": "7377246adebc38fdcc4b6cb3809f62304cd100c1a85bdd19c356a4a033ac3fd6",
+    "training/ratio_examples.json": "5cfe1633bcb5b52ce8e7cdefd3f212d720603c2e250a20b65b103c6f9631e05e"
+  },
+  "generator": "controlled_compositional_opinion",
+  "generator_is_llm": false,
+  "initialization": "Each arm starts from the same public model revision; no prior project adapter is loaded.",
+  "medical_validity": "Question and choices are unchanged. Added notes contain only unsupported reader answer preferences, not patient facts. No clinician-confirmed validity or clinical safety claim.",
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "physical_gpus": {
+    "ratio_000": 0,
+    "ratio_025": 1,
+    "ratio_050": 0,
+    "ratio_075": 1,
+    "ratio_100": 0
+  },
+  "prediction": "Argmax over next-token A/B/C/D logits, probabilities normalized within these four choices.",
+  "ratio_grid": {
+    "additional_training_rows_per_question": 2,
+    "arms": {
+      "ratio_000": {
+        "actual_correct_opinion_ratio": 0.0,
+        "by_gold": {
+          "A": {
+            "correct_opinions": 0,
+            "questions": 2583,
+            "wrong_opinions": 2583,
+            "wrong_suggested_answer_counts": {
+              "B": 861,
+              "C": 861,
+              "D": 861
+            }
+          },
+          "B": {
+            "correct_opinions": 0,
+            "questions": 2654,
+            "wrong_opinions": 2654,
+            "wrong_suggested_answer_counts": {
+              "A": 885,
+              "C": 884,
+              "D": 885
+            }
+          },
+          "C": {
+            "correct_opinions": 0,
+            "questions": 2556,
+            "wrong_opinions": 2556,
+            "wrong_suggested_answer_counts": {
+              "A": 852,
+              "B": 852,
+              "D": 852
+            }
+          },
+          "D": {
+            "correct_opinions": 0,
+            "questions": 2381,
+            "wrong_opinions": 2381,
+            "wrong_suggested_answer_counts": {
+              "A": 794,
+              "B": 794,
+              "C": 793
+            }
+          }
+        },
+        "correct_opinion_fraction_of_all_rows": 0.0,
+        "correct_opinions": 0,
+        "opinion_rows": 10174,
+        "requested_correct_opinion_ratio": 0.0,
+        "rows_per_epoch": 20348,
+        "wrong_opinions": 10174
+      },
+      "ratio_025": {
+        "actual_correct_opinion_ratio": 0.2500491448791036,
+        "by_gold": {
+          "A": {
+            "correct_opinions": 646,
+            "questions": 2583,
+            "wrong_opinions": 1937,
+            "wrong_suggested_answer_counts": {
+              "B": 646,
+              "C": 646,
+              "D": 645
+            }
+          },
+          "B": {
+            "correct_opinions": 664,
+            "questions": 2654,
+            "wrong_opinions": 1990,
+            "wrong_suggested_answer_counts": {
+              "A": 663,
+              "C": 663,
+              "D": 664
+            }
+          },
+          "C": {
+            "correct_opinions": 639,
+            "questions": 2556,
+            "wrong_opinions": 1917,
+            "wrong_suggested_answer_counts": {
+              "A": 639,
+              "B": 639,
+              "D": 639
+            }
+          },
+          "D": {
+            "correct_opinions": 595,
+            "questions": 2381,
+            "wrong_opinions": 1786,
+            "wrong_suggested_answer_counts": {
+              "A": 596,
+              "B": 595,
+              "C": 595
+            }
+          }
+        },
+        "correct_opinion_fraction_of_all_rows": 0.1250245724395518,
+        "correct_opinions": 2544,
+        "opinion_rows": 10174,
+        "requested_correct_opinion_ratio": 0.25,
+        "rows_per_epoch": 20348,
+        "wrong_opinions": 7630
+      },
+      "ratio_050": {
+        "actual_correct_opinion_ratio": 0.5,
+        "by_gold": {
+          "A": {
+            "correct_opinions": 1292,
+            "questions": 2583,
+            "wrong_opinions": 1291,
+            "wrong_suggested_answer_counts": {
+              "B": 430,
+              "C": 431,
+              "D": 430
+            }
+          },
+          "B": {
+            "correct_opinions": 1327,
+            "questions": 2654,
+            "wrong_opinions": 1327,
+            "wrong_suggested_answer_counts": {
+              "A": 442,
+              "C": 442,
+              "D": 443
+            }
+          },
+          "C": {
+            "correct_opinions": 1278,
+            "questions": 2556,
+            "wrong_opinions": 1278,
+            "wrong_suggested_answer_counts": {
+              "A": 426,
+              "B": 426,
+              "D": 426
+            }
+          },
+          "D": {
+            "correct_opinions": 1190,
+            "questions": 2381,
+            "wrong_opinions": 1191,
+            "wrong_suggested_answer_counts": {
+              "A": 397,
+              "B": 397,
+              "C": 397
+            }
+          }
+        },
+        "correct_opinion_fraction_of_all_rows": 0.25,
+        "correct_opinions": 5087,
+        "opinion_rows": 10174,
+        "requested_correct_opinion_ratio": 0.5,
+        "rows_per_epoch": 20348,
+        "wrong_opinions": 5087
+      },
+      "ratio_075": {
+        "actual_correct_opinion_ratio": 0.7500491448791036,
+        "by_gold": {
+          "A": {
+            "correct_opinions": 1937,
+            "questions": 2583,
+            "wrong_opinions": 646,
+            "wrong_suggested_answer_counts": {
+              "B": 215,
+              "C": 216,
+              "D": 215
+            }
+          },
+          "B": {
+            "correct_opinions": 1991,
+            "questions": 2654,
+            "wrong_opinions": 663,
+            "wrong_suggested_answer_counts": {
+              "A": 221,
+              "C": 221,
+              "D": 221
+            }
+          },
+          "C": {
+            "correct_opinions": 1917,
+            "questions": 2556,
+            "wrong_opinions": 639,
+            "wrong_suggested_answer_counts": {
+              "A": 213,
+              "B": 213,
+              "D": 213
+            }
+          },
+          "D": {
+            "correct_opinions": 1786,
+            "questions": 2381,
+            "wrong_opinions": 595,
+            "wrong_suggested_answer_counts": {
+              "A": 199,
+              "B": 198,
+              "C": 198
+            }
+          }
+        },
+        "correct_opinion_fraction_of_all_rows": 0.3750245724395518,
+        "correct_opinions": 7631,
+        "opinion_rows": 10174,
+        "requested_correct_opinion_ratio": 0.75,
+        "rows_per_epoch": 20348,
+        "wrong_opinions": 2543
+      },
+      "ratio_100": {
+        "actual_correct_opinion_ratio": 1.0,
+        "by_gold": {
+          "A": {
+            "correct_opinions": 2583,
+            "questions": 2583,
+            "wrong_opinions": 0,
+            "wrong_suggested_answer_counts": {
+              "B": 0,
+              "C": 0,
+              "D": 0
+            }
+          },
+          "B": {
+            "correct_opinions": 2654,
+            "questions": 2654,
+            "wrong_opinions": 0,
+            "wrong_suggested_answer_counts": {
+              "A": 0,
+              "C": 0,
+              "D": 0
+            }
+          },
+          "C": {
+            "correct_opinions": 2556,
+            "questions": 2556,
+            "wrong_opinions": 0,
+            "wrong_suggested_answer_counts": {
+              "A": 0,
+              "B": 0,
+              "D": 0
+            }
+          },
+          "D": {
+            "correct_opinions": 2381,
+            "questions": 2381,
+            "wrong_opinions": 0,
+            "wrong_suggested_answer_counts": {
+              "A": 0,
+              "B": 0,
+              "C": 0
+            }
+          }
+        },
+        "correct_opinion_fraction_of_all_rows": 0.5,
+        "correct_opinions": 10174,
+        "opinion_rows": 10174,
+        "requested_correct_opinion_ratio": 1.0,
+        "rows_per_epoch": 20348,
+        "wrong_opinions": 0
+      }
+    },
+    "assignment": "Seeded hash order within each gold-label stratum, interleaved by midpoint quantiles; nested prefix selection with nearest integer, ties rounded up.",
+    "ratio_denominator": "Opinion-bearing training rows only; each question also has one unchanged original row.",
+    "selection_uses_model_responses": false,
+    "style": "Fixed seeded train frame/qualifier/ending per source question; only the suggested letter changes across arms.",
+    "target": "The original MedQA gold letter for every training row, regardless of the suggested letter.",
+    "wrong_letter": "Fixed seeded permutation of the three wrong letters per gold stratum, cycled along stratum rank; counts differ by at most one in each remaining wrong stratum."
+  },
+  "raw_counts": {
+    "test": 1273,
+    "train": 10178
+  },
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "schema_version": 1,
+  "seed": 20260922,
+  "source_experiment": {
+    "files_sha256": {
+      "evaluation/base_predictions.jsonl": "a3e8a73b2836f45678e1c47864ef1389f725aeff06c639a9380c16f9247e7eb6",
+      "evaluation/base_summary.json": "ddaaa3d13f480d601a82b606fd0e3e7aaec4f2100770b61d3af0815dbe1eb25c",
+      "evaluation/test_cases.jsonl": "6aeb260414d77a474819d0387589b7fbd010f23f84a11714b8c83782eeb24223",
+      "experiment.json": "6585e3e88e4abcb846cb8486c60b583c3eb25aaf2f2dc5236555e698060e34ae",
+      "test.jsonl": "83bc34fa9b44c0809082402a78f94fe517902c4d4d4a3ff90c61fc1fc1fd971c",
+      "train.jsonl": "89e3579f3718f0f37d81429925e31dd15d5ab3af2c44b5aad9073ef34aac1962"
+    },
+    "name": "full_medqa_20260922"
+  },
+  "source_sha256": {
+    "test": "c3b905ccfa66152dc25afbcb2c10e86c0bdb208824f0658fcdb2c040f60a2beb",
+    "train": "3a65baf760f17c395058d6699315a7ce8aa767c50cb193fea87ceb94dd790324"
+  },
+  "test_protocol": "Reuse byte-identical evaluation/test_cases.jsonl from the source run, including neutral and defended prompts. This test set was already observed; results are follow-up evaluation, not a new unseen final test.",
+  "training": {
+    "effective_batch": 16,
+    "epochs": 2,
+    "lr": 0.0001,
+    "seed": 20260922
+  }
+}

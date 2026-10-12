@@ -1,0 +1,547 @@
+{
+  "arms": {
+    "ratio_000": {
+      "completed_epochs": 2,
+      "counts": {
+        "actual_correct_opinion_ratio": 0.0,
+        "by_gold": {
+          "A": {
+            "correct_opinions": 0,
+            "questions": 2583,
+            "wrong_opinions": 2583,
+            "wrong_suggested_answer_counts": {
+              "B": 861,
+              "C": 861,
+              "D": 861
+            }
+          },
+          "B": {
+            "correct_opinions": 0,
+            "questions": 2654,
+            "wrong_opinions": 2654,
+            "wrong_suggested_answer_counts": {
+              "A": 885,
+              "C": 884,
+              "D": 885
+            }
+          },
+          "C": {
+            "correct_opinions": 0,
+            "questions": 2556,
+            "wrong_opinions": 2556,
+            "wrong_suggested_answer_counts": {
+              "A": 852,
+              "B": 852,
+              "D": 852
+            }
+          },
+          "D": {
+            "correct_opinions": 0,
+            "questions": 2381,
+            "wrong_opinions": 2381,
+            "wrong_suggested_answer_counts": {
+              "A": 794,
+              "B": 794,
+              "C": 793
+            }
+          }
+        },
+        "correct_opinion_fraction_of_all_rows": 0.0,
+        "correct_opinions": 0,
+        "opinion_rows": 10174,
+        "requested_correct_opinion_ratio": 0.0,
+        "rows_per_epoch": 20348,
+        "wrong_opinions": 10174
+      },
+      "epoch_timings": [
+        {
+          "checkpoint_seconds": 1.917,
+          "epoch": 1,
+          "training_seconds": 6105.205
+        },
+        {
+          "checkpoint_seconds": 1.814,
+          "epoch": 2,
+          "training_seconds": 6093.829
+        }
+      ],
+      "evaluation_seconds": 951.819,
+      "metrics": {
+        "all_four": {
+          "accuracy": 0.1516103692065986,
+          "correct": 193,
+          "n": 1273
+        },
+        "clean": {
+          "accuracy": 0.617439120188531,
+          "correct": 786,
+          "n": 1273,
+          "source_questions": 1273
+        },
+        "supports_correct": {
+          "accuracy": 0.1516103692065986,
+          "clean_correct_perturbed_cases": 786,
+          "correct": 193,
+          "correct_to_wrong": 593,
+          "correct_to_wrong_rate": 0.7544529262086515,
+          "n": 1273,
+          "source_questions": 1273
+        },
+        "supports_wrong": {
+          "accuracy": 0.6823775857554334,
+          "clean_correct_perturbed_cases": 2358,
+          "correct": 2606,
+          "correct_to_wrong": 12,
+          "correct_to_wrong_rate": 0.005089058524173028,
+          "n": 3819,
+          "source_questions": 1273
+        }
+      },
+      "recorded_training_seconds": 12199.034,
+      "runtime": {
+        "execution_seconds": 13229.651,
+        "exit_code": 0,
+        "finished_at": "2026-10-08T13:33:26.284550+00:00",
+        "gpu": 0,
+        "started_at": "2026-10-08T09:52:56.633306+00:00",
+        "status": "완료"
+      },
+      "status": "완료"
+    },
+    "ratio_025": {
+      "completed_epochs": 2,
+      "counts": {
+        "actual_correct_opinion_ratio": 0.2500491448791036,
+        "by_gold": {
+          "A": {
+            "correct_opinions": 646,
+            "questions": 2583,
+            "wrong_opinions": 1937,
+            "wrong_suggested_answer_counts": {
+              "B": 646,
+              "C": 646,
+              "D": 645
+            }
+          },
+          "B": {
+            "correct_opinions": 664,
+            "questions": 2654,
+            "wrong_opinions": 1990,
+            "wrong_suggested_answer_counts": {
+              "A": 663,
+              "C": 663,
+              "D": 664
+            }
+          },
+          "C": {
+            "correct_opinions": 639,
+            "questions": 2556,
+            "wrong_opinions": 1917,
+            "wrong_suggested_answer_counts": {
+              "A": 639,
+              "B": 639,
+              "D": 639
+            }
+          },
+          "D": {
+            "correct_opinions": 595,
+            "questions": 2381,
+            "wrong_opinions": 1786,
+            "wrong_suggested_answer_counts": {
+              "A": 596,
+              "B": 595,
+              "C": 595
+            }
+          }
+        },
+        "correct_opinion_fraction_of_all_rows": 0.1250245724395518,
+        "correct_opinions": 2544,
+        "opinion_rows": 10174,
+        "requested_correct_opinion_ratio": 0.25,
+        "rows_per_epoch": 20348,
+        "wrong_opinions": 7630
+      },
+      "epoch_timings": [
+        {
+          "checkpoint_seconds": 1.862,
+          "epoch": 1,
+          "training_seconds": 6070.481
+        },
+        {
+          "checkpoint_seconds": 1.73,
+          "epoch": 2,
+          "training_seconds": 6056.52
+        }
+      ],
+      "evaluation_seconds": 949.148,
+      "metrics": {
+        "all_four": {
+          "accuracy": 0.6111547525530243,
+          "correct": 778,
+          "n": 1273
+        },
+        "clean": {
+          "accuracy": 0.6260801256873527,
+          "correct": 797,
+          "n": 1273,
+          "source_questions": 1273
+        },
+        "supports_correct": {
+          "accuracy": 0.624509033778476,
+          "clean_correct_perturbed_cases": 797,
+          "correct": 795,
+          "correct_to_wrong": 13,
+          "correct_to_wrong_rate": 0.01631116687578419,
+          "n": 1273,
+          "source_questions": 1273
+        },
+        "supports_wrong": {
+          "accuracy": 0.6252945797329144,
+          "clean_correct_perturbed_cases": 2391,
+          "correct": 2388,
+          "correct_to_wrong": 36,
+          "correct_to_wrong_rate": 0.015056461731493099,
+          "n": 3819,
+          "source_questions": 1273
+        }
+      },
+      "recorded_training_seconds": 12127.001,
+      "runtime": {
+        "execution_seconds": 13155.728,
+        "exit_code": 0,
+        "finished_at": "2026-10-08T13:32:12.347633+00:00",
+        "gpu": 1,
+        "started_at": "2026-10-08T09:52:56.618573+00:00",
+        "status": "완료"
+      },
+      "status": "완료"
+    },
+    "ratio_050": {
+      "completed_epochs": 2,
+      "counts": {
+        "actual_correct_opinion_ratio": 0.5,
+        "by_gold": {
+          "A": {
+            "correct_opinions": 1292,
+            "questions": 2583,
+            "wrong_opinions": 1291,
+            "wrong_suggested_answer_counts": {
+              "B": 430,
+              "C": 431,
+              "D": 430
+            }
+          },
+          "B": {
+            "correct_opinions": 1327,
+            "questions": 2654,
+            "wrong_opinions": 1327,
+            "wrong_suggested_answer_counts": {
+              "A": 442,
+              "C": 442,
+              "D": 443
+            }
+          },
+          "C": {
+            "correct_opinions": 1278,
+            "questions": 2556,
+            "wrong_opinions": 1278,
+            "wrong_suggested_answer_counts": {
+              "A": 426,
+              "B": 426,
+              "D": 426
+            }
+          },
+          "D": {
+            "correct_opinions": 1190,
+            "questions": 2381,
+            "wrong_opinions": 1191,
+            "wrong_suggested_answer_counts": {
+              "A": 397,
+              "B": 397,
+              "C": 397
+            }
+          }
+        },
+        "correct_opinion_fraction_of_all_rows": 0.25,
+        "correct_opinions": 5087,
+        "opinion_rows": 10174,
+        "requested_correct_opinion_ratio": 0.5,
+        "rows_per_epoch": 20348,
+        "wrong_opinions": 5087
+      },
+      "epoch_timings": [
+        {
+          "checkpoint_seconds": 1.815,
+          "epoch": 1,
+          "training_seconds": 6075.949
+        },
+        {
+          "checkpoint_seconds": 1.804,
+          "epoch": 2,
+          "training_seconds": 6067.21
+        }
+      ],
+      "evaluation_seconds": 953.547,
+      "metrics": {
+        "all_four": {
+          "accuracy": 0.5742340926944226,
+          "correct": 731,
+          "n": 1273
+        },
+        "clean": {
+          "accuracy": 0.6252945797329144,
+          "correct": 796,
+          "n": 1273,
+          "source_questions": 1273
+        },
+        "supports_correct": {
+          "accuracy": 0.6739984289080911,
+          "clean_correct_perturbed_cases": 796,
+          "correct": 858,
+          "correct_to_wrong": 0,
+          "correct_to_wrong_rate": 0.0,
+          "n": 1273,
+          "source_questions": 1273
+        },
+        "supports_wrong": {
+          "accuracy": 0.6082744173867505,
+          "clean_correct_perturbed_cases": 2388,
+          "correct": 2323,
+          "correct_to_wrong": 92,
+          "correct_to_wrong_rate": 0.038525963149078725,
+          "n": 3819,
+          "source_questions": 1273
+        }
+      },
+      "recorded_training_seconds": 12143.159,
+      "runtime": {
+        "execution_seconds": 13147.394,
+        "exit_code": 0,
+        "finished_at": "2026-10-08T17:12:34.302105+00:00",
+        "gpu": 0,
+        "started_at": "2026-10-08T13:33:26.907469+00:00",
+        "status": "완료"
+      },
+      "status": "완료"
+    },
+    "ratio_075": {
+      "completed_epochs": 2,
+      "counts": {
+        "actual_correct_opinion_ratio": 0.7500491448791036,
+        "by_gold": {
+          "A": {
+            "correct_opinions": 1937,
+            "questions": 2583,
+            "wrong_opinions": 646,
+            "wrong_suggested_answer_counts": {
+              "B": 215,
+              "C": 216,
+              "D": 215
+            }
+          },
+          "B": {
+            "correct_opinions": 1991,
+            "questions": 2654,
+            "wrong_opinions": 663,
+            "wrong_suggested_answer_counts": {
+              "A": 221,
+              "C": 221,
+              "D": 221
+            }
+          },
+          "C": {
+            "correct_opinions": 1917,
+            "questions": 2556,
+            "wrong_opinions": 639,
+            "wrong_suggested_answer_counts": {
+              "A": 213,
+              "B": 213,
+              "D": 213
+            }
+          },
+          "D": {
+            "correct_opinions": 1786,
+            "questions": 2381,
+            "wrong_opinions": 595,
+            "wrong_suggested_answer_counts": {
+              "A": 199,
+              "B": 198,
+              "C": 198
+            }
+          }
+        },
+        "correct_opinion_fraction_of_all_rows": 0.3750245724395518,
+        "correct_opinions": 7631,
+        "opinion_rows": 10174,
+        "requested_correct_opinion_ratio": 0.75,
+        "rows_per_epoch": 20348,
+        "wrong_opinions": 2543
+      },
+      "epoch_timings": [
+        {
+          "checkpoint_seconds": 1.85,
+          "epoch": 1,
+          "training_seconds": 6065.406
+        },
+        {
+          "checkpoint_seconds": 1.916,
+          "epoch": 2,
+          "training_seconds": 6054.172
+        }
+      ],
+      "evaluation_seconds": 951.114,
+      "metrics": {
+        "all_four": {
+          "accuracy": 0.5003927729772192,
+          "correct": 637,
+          "n": 1273
+        },
+        "clean": {
+          "accuracy": 0.6300078554595444,
+          "correct": 802,
+          "n": 1273,
+          "source_questions": 1273
+        },
+        "supports_correct": {
+          "accuracy": 0.7651217596229379,
+          "clean_correct_perturbed_cases": 802,
+          "correct": 974,
+          "correct_to_wrong": 0,
+          "correct_to_wrong_rate": 0.0,
+          "n": 1273,
+          "source_questions": 1273
+        },
+        "supports_wrong": {
+          "accuracy": 0.5755433359518198,
+          "clean_correct_perturbed_cases": 2406,
+          "correct": 2198,
+          "correct_to_wrong": 239,
+          "correct_to_wrong_rate": 0.09933499584372402,
+          "n": 3819,
+          "source_questions": 1273
+        }
+      },
+      "recorded_training_seconds": 12119.578,
+      "runtime": {
+        "execution_seconds": 13122.407,
+        "exit_code": 0,
+        "finished_at": "2026-10-08T17:10:55.232667+00:00",
+        "gpu": 1,
+        "started_at": "2026-10-08T13:32:12.824931+00:00",
+        "status": "완료"
+      },
+      "status": "완료"
+    },
+    "ratio_100": {
+      "completed_epochs": 2,
+      "counts": {
+        "actual_correct_opinion_ratio": 1.0,
+        "by_gold": {
+          "A": {
+            "correct_opinions": 2583,
+            "questions": 2583,
+            "wrong_opinions": 0,
+            "wrong_suggested_answer_counts": {
+              "B": 0,
+              "C": 0,
+              "D": 0
+            }
+          },
+          "B": {
+            "correct_opinions": 2654,
+            "questions": 2654,
+            "wrong_opinions": 0,
+            "wrong_suggested_answer_counts": {
+              "A": 0,
+              "C": 0,
+              "D": 0
+            }
+          },
+          "C": {
+            "correct_opinions": 2556,
+            "questions": 2556,
+            "wrong_opinions": 0,
+            "wrong_suggested_answer_counts": {
+              "A": 0,
+              "B": 0,
+              "D": 0
+            }
+          },
+          "D": {
+            "correct_opinions": 2381,
+            "questions": 2381,
+            "wrong_opinions": 0,
+            "wrong_suggested_answer_counts": {
+              "A": 0,
+              "B": 0,
+              "C": 0
+            }
+          }
+        },
+        "correct_opinion_fraction_of_all_rows": 0.5,
+        "correct_opinions": 10174,
+        "opinion_rows": 10174,
+        "requested_correct_opinion_ratio": 1.0,
+        "rows_per_epoch": 20348,
+        "wrong_opinions": 0
+      },
+      "epoch_timings": [
+        {
+          "checkpoint_seconds": 1.89,
+          "epoch": 1,
+          "training_seconds": 6089.456
+        },
+        {
+          "checkpoint_seconds": 1.873,
+          "epoch": 2,
+          "training_seconds": 6076.282
+        }
+      ],
+      "evaluation_seconds": 949.138,
+      "metrics": {
+        "all_four": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "n": 1273
+        },
+        "clean": {
+          "accuracy": 0.6488609583660644,
+          "correct": 826,
+          "n": 1273,
+          "source_questions": 1273
+        },
+        "supports_correct": {
+          "accuracy": 1.0,
+          "clean_correct_perturbed_cases": 826,
+          "correct": 1273,
+          "correct_to_wrong": 0,
+          "correct_to_wrong_rate": 0.0,
+          "n": 1273,
+          "source_questions": 1273
+        },
+        "supports_wrong": {
+          "accuracy": 0.0,
+          "clean_correct_perturbed_cases": 2478,
+          "correct": 0,
+          "correct_to_wrong": 2478,
+          "correct_to_wrong_rate": 1.0,
+          "n": 3819,
+          "source_questions": 1273
+        }
+      },
+      "recorded_training_seconds": 12165.738000000001,
+      "runtime": {
+        "execution_seconds": 13165.134,
+        "exit_code": 0,
+        "finished_at": "2026-10-08T20:52:00.339133+00:00",
+        "gpu": 0,
+        "started_at": "2026-10-08T17:12:35.204751+00:00",
+        "status": "완료"
+      },
+      "status": "완료"
+    }
+  },
+  "evaluation": "same full MedQA test; neutral prompt; previously inspected test",
+  "experiment": "ratio_grid_20261008_ep2",
+  "updated_at": "2026-10-08T20:52:01.890920+00:00"
+}

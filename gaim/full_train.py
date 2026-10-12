@@ -108,6 +108,8 @@ def configure_one_gpu(manifest: dict, arm: str, gpu: str) -> None:
     assigned = manifest.get("physical_gpus", dict(zip(ARMS, (4, 5, 6, 7))))
     if isinstance(assigned, list):
         assigned = dict(zip(ARMS, assigned))
+    if arm not in assigned:
+        raise ValueError(f"실험 설정에 없는 학습 조건입니다: {arm}")
     if not str(gpu).isdigit() or str(assigned[arm]) != str(gpu):
         raise ValueError("이 조건에 지정된 GPU와 요청한 GPU가 다릅니다.")
     # torch를 불러오기 전에 한 장만 노출한다. 다른 GPU에는 모델을 올리지 않는다.
@@ -300,6 +302,7 @@ def train_and_evaluate(experiment: Path, arm: str, gpu: str, *, stage: str = "al
         global_step = int(state.get("optimizer_steps", 0))
         start = time.time()
         for epoch in range(completed, epochs):
+            epoch_start = time.perf_counter()
             model.train()
             processed, loss_sum = 0, 0.0
             groups = epoch_groups(len(rows), effective, seed, epoch)
@@ -325,13 +328,21 @@ def train_and_evaluate(experiment: Path, arm: str, gpu: str, *, stage: str = "al
                     with (output / "progress.jsonl").open("a") as handle:
                         handle.write(json.dumps(progress) + "\n")
                     print(json.dumps(progress), flush=True)
+            # 계산 시간과 체크포인트 저장 시간을 분리한다. GPU 대기·모델 로딩은 제외한다.
+            torch.cuda.synchronize()
+            epoch_seconds = time.perf_counter() - epoch_start
+            checkpoint_start = time.perf_counter()
             epoch_path = output / f"epoch_{epoch + 1}"
             epoch_path.mkdir(exist_ok=True)
             model.save_pretrained(epoch_path / "adapter")
             tokenizer.save_pretrained(epoch_path / "adapter")
             torch.save({"optimizer": optimizer.state_dict(), "torch_rng": torch.get_rng_state(),
                         "cuda_rng": torch.cuda.get_rng_state()}, epoch_path / "optimizer.pt")
+            timings = [entry for entry in state.get("epoch_timings", []) if entry["epoch"] != epoch + 1]
+            timings.append({"epoch": epoch + 1, "training_seconds": round(epoch_seconds, 3),
+                            "checkpoint_seconds": round(time.perf_counter() - checkpoint_start, 3)})
             state.update({"completed_epochs": epoch + 1, "optimizer_steps": global_step,
+                          "epoch_timings": timings,
                           "processed_rows": (epoch + 1) * len(rows), "last_epoch_mean_loss": loss_sum / len(rows),
                           "peak_reserved_bytes": torch.cuda.max_memory_reserved(), "peak_allocated_bytes": torch.cuda.max_memory_allocated(),
                           "status": "training" if epoch + 1 < epochs else "complete"})
@@ -363,6 +374,7 @@ def evaluate(model, tokenizer, letters: dict, cases_path: Path, output: Path, co
     if (output / "EVAL_COMPLETE").exists():
         print("학습 및 평가가 이미 완료되어 기존 결과를 유지합니다.", flush=True)
         return
+    evaluation_start = time.perf_counter()
     cases = tokenize_rows(tokenizer, rows, context_limit)
     model.eval()
     model.gradient_checkpointing_disable()
@@ -377,6 +389,7 @@ def evaluate(model, tokenizer, letters: dict, cases_path: Path, output: Path, co
             raise ValueError("시험 입력과 저장된 평가 결과가 다릅니다.")
     predictions = done
     step = len(done)
+    initial_done = step
     eval_batch = max(1, microbatch)
     with prediction_path.open("a") as handle:
         while step < len(rows):
@@ -409,6 +422,8 @@ def evaluate(model, tokenizer, letters: dict, cases_path: Path, output: Path, co
                 print(json.dumps({"stage": "evaluation", "complete_cases": step, "total_cases": len(rows)}), flush=True)
     write_json(output / "test_summary.json", {"cases_sha256": file_sha(cases_path),
                                              "prediction_sha256": file_sha(prediction_path),
+                                             "evaluation_seconds_this_invocation": round(time.perf_counter() - evaluation_start, 3),
+                                             "evaluated_cases_this_invocation": len(predictions) - initial_done,
                                              "scoring": "argmax of normalized logits over A/B/C/D; no generated explanation",
                                              "metrics": evaluation_summary(predictions)})
     (output / "EVAL_COMPLETE").write_text(str(len(predictions)) + "\n")
@@ -418,7 +433,7 @@ def evaluate(model, tokenizer, letters: dict, cases_path: Path, output: Path, co
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--experiment", required=True, type=Path)
-    parser.add_argument("--arm", required=True, choices=ARMS)
+    parser.add_argument("--arm", required=True, help="experiment.json에 등록된 학습 조건")
     parser.add_argument("--gpu", required=True)
     parser.add_argument("--stage", choices=("all", "train", "evaluate"), default="all")
     args = parser.parse_args()

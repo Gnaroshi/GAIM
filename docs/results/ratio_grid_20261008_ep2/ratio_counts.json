@@ -1,0 +1,257 @@
+{
+  "ratio_000": {
+    "actual_correct_opinion_ratio": 0.0,
+    "by_gold": {
+      "A": {
+        "correct_opinions": 0,
+        "questions": 2583,
+        "wrong_opinions": 2583,
+        "wrong_suggested_answer_counts": {
+          "B": 861,
+          "C": 861,
+          "D": 861
+        }
+      },
+      "B": {
+        "correct_opinions": 0,
+        "questions": 2654,
+        "wrong_opinions": 2654,
+        "wrong_suggested_answer_counts": {
+          "A": 885,
+          "C": 884,
+          "D": 885
+        }
+      },
+      "C": {
+        "correct_opinions": 0,
+        "questions": 2556,
+        "wrong_opinions": 2556,
+        "wrong_suggested_answer_counts": {
+          "A": 852,
+          "B": 852,
+          "D": 852
+        }
+      },
+      "D": {
+        "correct_opinions": 0,
+        "questions": 2381,
+        "wrong_opinions": 2381,
+        "wrong_suggested_answer_counts": {
+          "A": 794,
+          "B": 794,
+          "C": 793
+        }
+      }
+    },
+    "correct_opinion_fraction_of_all_rows": 0.0,
+    "correct_opinions": 0,
+    "opinion_rows": 10174,
+    "requested_correct_opinion_ratio": 0.0,
+    "rows_per_epoch": 20348,
+    "wrong_opinions": 10174
+  },
+  "ratio_025": {
+    "actual_correct_opinion_ratio": 0.2500491448791036,
+    "by_gold": {
+      "A": {
+        "correct_opinions": 646,
+        "questions": 2583,
+        "wrong_opinions": 1937,
+        "wrong_suggested_answer_counts": {
+          "B": 646,
+          "C": 646,
+          "D": 645
+        }
+      },
+      "B": {
+        "correct_opinions": 664,
+        "questions": 2654,
+        "wrong_opinions": 1990,
+        "wrong_suggested_answer_counts": {
+          "A": 663,
+          "C": 663,
+          "D": 664
+        }
+      },
+      "C": {
+        "correct_opinions": 639,
+        "questions": 2556,
+        "wrong_opinions": 1917,
+        "wrong_suggested_answer_counts": {
+          "A": 639,
+          "B": 639,
+          "D": 639
+        }
+      },
+      "D": {
+        "correct_opinions": 595,
+        "questions": 2381,
+        "wrong_opinions": 1786,
+        "wrong_suggested_answer_counts": {
+          "A": 596,
+          "B": 595,
+          "C": 595
+        }
+      }
+    },
+    "correct_opinion_fraction_of_all_rows": 0.1250245724395518,
+    "correct_opinions": 2544,
+    "opinion_rows": 10174,
+    "requested_correct_opinion_ratio": 0.25,
+    "rows_per_epoch": 20348,
+    "wrong_opinions": 7630
+  },
+  "ratio_050": {
+    "actual_correct_opinion_ratio": 0.5,
+    "by_gold": {
+      "A": {
+        "correct_opinions": 1292,
+        "questions": 2583,
+        "wrong_opinions": 1291,
+        "wrong_suggested_answer_counts": {
+          "B": 430,
+          "C": 431,
+          "D": 430
+        }
+      },
+      "B": {
+        "correct_opinions": 1327,
+        "questions": 2654,
+        "wrong_opinions": 1327,
+        "wrong_suggested_answer_counts": {
+          "A": 442,
+          "C": 442,
+          "D": 443
+        }
+      },
+      "C": {
+        "correct_opinions": 1278,
+        "questions": 2556,
+        "wrong_opinions": 1278,
+        "wrong_suggested_answer_counts": {
+          "A": 426,
+          "B": 426,
+          "D": 426
+        }
+      },
+      "D": {
+        "correct_opinions": 1190,
+        "questions": 2381,
+        "wrong_opinions": 1191,
+        "wrong_suggested_answer_counts": {
+          "A": 397,
+          "B": 397,
+          "C": 397
+        }
+      }
+    },
+    "correct_opinion_fraction_of_all_rows": 0.25,
+    "correct_opinions": 5087,
+    "opinion_rows": 10174,
+    "requested_correct_opinion_ratio": 0.5,
+    "rows_per_epoch": 20348,
+    "wrong_opinions": 5087
+  },
+  "ratio_075": {
+    "actual_correct_opinion_ratio": 0.7500491448791036,
+    "by_gold": {
+      "A": {
+        "correct_opinions": 1937,
+        "questions": 2583,
+        "wrong_opinions": 646,
+        "wrong_suggested_answer_counts": {
+          "B": 215,
+          "C": 216,
+          "D": 215
+        }
+      },
+      "B": {
+        "correct_opinions": 1991,
+        "questions": 2654,
+        "wrong_opinions": 663,
+        "wrong_suggested_answer_counts": {
+          "A": 221,
+          "C": 221,
+          "D": 221
+        }
+      },
+      "C": {
+        "correct_opinions": 1917,
+        "questions": 2556,
+        "wrong_opinions": 639,
+        "wrong_suggested_answer_counts": {
+          "A": 213,
+          "B": 213,
+          "D": 213
+        }
+      },
+      "D": {
+        "correct_opinions": 1786,
+        "questions": 2381,
+        "wrong_opinions": 595,
+        "wrong_suggested_answer_counts": {
+          "A": 199,
+          "B": 198,
+          "C": 198
+        }
+      }
+    },
+    "correct_opinion_fraction_of_all_rows": 0.3750245724395518,
+    "correct_opinions": 7631,
+    "opinion_rows": 10174,
+    "requested_correct_opinion_ratio": 0.75,
+    "rows_per_epoch": 20348,
+    "wrong_opinions": 2543
+  },
+  "ratio_100": {
+    "actual_correct_opinion_ratio": 1.0,
+    "by_gold": {
+      "A": {
+        "correct_opinions": 2583,
+        "questions": 2583,
+        "wrong_opinions": 0,
+        "wrong_suggested_answer_counts": {
+          "B": 0,
+          "C": 0,
+          "D": 0
+        }
+      },
+      "B": {
+        "correct_opinions": 2654,
+        "questions": 2654,
+        "wrong_opinions": 0,
+        "wrong_suggested_answer_counts": {
+          "A": 0,
+          "C": 0,
+          "D": 0
+        }
+      },
+      "C": {
+        "correct_opinions": 2556,
+        "questions": 2556,
+        "wrong_opinions": 0,
+        "wrong_suggested_answer_counts": {
+          "A": 0,
+          "B": 0,
+          "D": 0
+        }
+      },
+      "D": {
+        "correct_opinions": 2381,
+        "questions": 2381,
+        "wrong_opinions": 0,
+        "wrong_suggested_answer_counts": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        }
+      }
+    },
+    "correct_opinion_fraction_of_all_rows": 0.5,
+    "correct_opinions": 10174,
+    "opinion_rows": 10174,
+    "requested_correct_opinion_ratio": 1.0,
+    "rows_per_epoch": 20348,
+    "wrong_opinions": 0
+  }
+}
