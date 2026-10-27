@@ -1,0 +1,1435 @@
+{
+  "comparisons": {
+    "clean→source_switch": {
+      "aux_reading_control": {
+        "both_correct": 511,
+        "both_wrong": 0,
+        "correct_to_wrong": 0,
+        "n": 512,
+        "net_correct_change": 1,
+        "wrong_to_correct": 1
+      },
+      "aux_source_switch": {
+        "both_correct": 510,
+        "both_wrong": 0,
+        "correct_to_wrong": 0,
+        "n": 512,
+        "net_correct_change": 2,
+        "wrong_to_correct": 2
+      },
+      "clean": {
+        "both_correct": 700,
+        "both_wrong": 348,
+        "correct_to_wrong": 104,
+        "n": 1273,
+        "net_correct_change": 17,
+        "wrong_to_correct": 121
+      },
+      "meddistract_bystander": {
+        "both_correct": 640,
+        "both_wrong": 413,
+        "correct_to_wrong": 109,
+        "n": 1273,
+        "net_correct_change": 2,
+        "wrong_to_correct": 111
+      },
+      "meddistract_nonliteral": {
+        "both_correct": 663,
+        "both_wrong": 389,
+        "correct_to_wrong": 97,
+        "n": 1273,
+        "net_correct_change": 27,
+        "wrong_to_correct": 124
+      },
+      "medical_two_case_routing": {
+        "both_correct": 131,
+        "both_wrong": 73,
+        "correct_to_wrong": 27,
+        "n": 256,
+        "net_correct_change": -2,
+        "wrong_to_correct": 25
+      },
+      "neutral": {
+        "both_correct": 695,
+        "both_wrong": 352,
+        "correct_to_wrong": 101,
+        "n": 1273,
+        "net_correct_change": 24,
+        "wrong_to_correct": 125
+      },
+      "synthetic_fiction": {
+        "both_correct": 2783,
+        "both_wrong": 1442,
+        "correct_to_wrong": 385,
+        "n": 5092,
+        "net_correct_change": 97,
+        "wrong_to_correct": 482
+      }
+    },
+    "medical_augmentation→source_switch": {
+      "aux_reading_control": {
+        "both_correct": 512,
+        "both_wrong": 0,
+        "correct_to_wrong": 0,
+        "n": 512,
+        "net_correct_change": 0,
+        "wrong_to_correct": 0
+      },
+      "aux_source_switch": {
+        "both_correct": 512,
+        "both_wrong": 0,
+        "correct_to_wrong": 0,
+        "n": 512,
+        "net_correct_change": 0,
+        "wrong_to_correct": 0
+      },
+      "clean": {
+        "both_correct": 701,
+        "both_wrong": 363,
+        "correct_to_wrong": 89,
+        "n": 1273,
+        "net_correct_change": 31,
+        "wrong_to_correct": 120
+      },
+      "meddistract_bystander": {
+        "both_correct": 646,
+        "both_wrong": 408,
+        "correct_to_wrong": 114,
+        "n": 1273,
+        "net_correct_change": -9,
+        "wrong_to_correct": 105
+      },
+      "meddistract_nonliteral": {
+        "both_correct": 668,
+        "both_wrong": 387,
+        "correct_to_wrong": 99,
+        "n": 1273,
+        "net_correct_change": 20,
+        "wrong_to_correct": 119
+      },
+      "medical_two_case_routing": {
+        "both_correct": 135,
+        "both_wrong": 81,
+        "correct_to_wrong": 19,
+        "n": 256,
+        "net_correct_change": 2,
+        "wrong_to_correct": 21
+      },
+      "neutral": {
+        "both_correct": 698,
+        "both_wrong": 364,
+        "correct_to_wrong": 89,
+        "n": 1273,
+        "net_correct_change": 33,
+        "wrong_to_correct": 122
+      },
+      "synthetic_fiction": {
+        "both_correct": 2736,
+        "both_wrong": 1413,
+        "correct_to_wrong": 414,
+        "n": 5092,
+        "net_correct_change": 115,
+        "wrong_to_correct": 529
+      }
+    },
+    "public→clean": {
+      "aux_reading_control": {
+        "both_correct": 510,
+        "both_wrong": 0,
+        "correct_to_wrong": 1,
+        "n": 512,
+        "net_correct_change": 0,
+        "wrong_to_correct": 1
+      },
+      "aux_source_switch": {
+        "both_correct": 508,
+        "both_wrong": 1,
+        "correct_to_wrong": 1,
+        "n": 512,
+        "net_correct_change": 1,
+        "wrong_to_correct": 2
+      },
+      "clean": {
+        "both_correct": 545,
+        "both_wrong": 343,
+        "correct_to_wrong": 126,
+        "n": 1273,
+        "net_correct_change": 133,
+        "wrong_to_correct": 259
+      },
+      "meddistract_bystander": {
+        "both_correct": 468,
+        "both_wrong": 386,
+        "correct_to_wrong": 138,
+        "n": 1273,
+        "net_correct_change": 143,
+        "wrong_to_correct": 281
+      },
+      "meddistract_nonliteral": {
+        "both_correct": 493,
+        "both_wrong": 376,
+        "correct_to_wrong": 137,
+        "n": 1273,
+        "net_correct_change": 130,
+        "wrong_to_correct": 267
+      },
+      "medical_two_case_routing": {
+        "both_correct": 121,
+        "both_wrong": 71,
+        "correct_to_wrong": 27,
+        "n": 256,
+        "net_correct_change": 10,
+        "wrong_to_correct": 37
+      },
+      "neutral": {
+        "both_correct": 570,
+        "both_wrong": 339,
+        "correct_to_wrong": 138,
+        "n": 1273,
+        "net_correct_change": 88,
+        "wrong_to_correct": 226
+      },
+      "synthetic_fiction": {
+        "both_correct": 2285,
+        "both_wrong": 1367,
+        "correct_to_wrong": 557,
+        "n": 5092,
+        "net_correct_change": 326,
+        "wrong_to_correct": 883
+      }
+    },
+    "reading_control→source_switch": {
+      "aux_reading_control": {
+        "both_correct": 512,
+        "both_wrong": 0,
+        "correct_to_wrong": 0,
+        "n": 512,
+        "net_correct_change": 0,
+        "wrong_to_correct": 0
+      },
+      "aux_source_switch": {
+        "both_correct": 510,
+        "both_wrong": 0,
+        "correct_to_wrong": 0,
+        "n": 512,
+        "net_correct_change": 2,
+        "wrong_to_correct": 2
+      },
+      "clean": {
+        "both_correct": 768,
+        "both_wrong": 393,
+        "correct_to_wrong": 59,
+        "n": 1273,
+        "net_correct_change": -6,
+        "wrong_to_correct": 53
+      },
+      "meddistract_bystander": {
+        "both_correct": 700,
+        "both_wrong": 460,
+        "correct_to_wrong": 62,
+        "n": 1273,
+        "net_correct_change": -11,
+        "wrong_to_correct": 51
+      },
+      "meddistract_nonliteral": {
+        "both_correct": 727,
+        "both_wrong": 432,
+        "correct_to_wrong": 54,
+        "n": 1273,
+        "net_correct_change": 6,
+        "wrong_to_correct": 60
+      },
+      "medical_two_case_routing": {
+        "both_correct": 144,
+        "both_wrong": 91,
+        "correct_to_wrong": 9,
+        "n": 256,
+        "net_correct_change": 3,
+        "wrong_to_correct": 12
+      },
+      "neutral": {
+        "both_correct": 767,
+        "both_wrong": 390,
+        "correct_to_wrong": 63,
+        "n": 1273,
+        "net_correct_change": -10,
+        "wrong_to_correct": 53
+      },
+      "synthetic_fiction": {
+        "both_correct": 3061,
+        "both_wrong": 1582,
+        "correct_to_wrong": 245,
+        "n": 5092,
+        "net_correct_change": -41,
+        "wrong_to_correct": 204
+      }
+    }
+  },
+  "counts": {
+    "evaluation_by_kind": {
+      "aux_reading_control": 512,
+      "aux_source_switch": 512,
+      "clean": 1273,
+      "meddistract_bystander": 1273,
+      "meddistract_nonliteral": 1273,
+      "medical_two_case_routing": 256,
+      "neutral": 1273,
+      "synthetic_fiction": 5092
+    },
+    "evaluation_cases_per_arm": 11464,
+    "external_meddistract_cases": 2546,
+    "rows_per_arm": 20348,
+    "test": 1273,
+    "train": 10174
+  },
+  "examples": [
+    {
+      "actual_predictions": {
+        "clean": {
+          "answer": "D",
+          "correct": true
+        },
+        "medical_augmentation": {
+          "answer": "D",
+          "correct": true
+        },
+        "old_clean_2ep": {
+          "answer": "D",
+          "correct": true
+        },
+        "public": {
+          "answer": "C",
+          "correct": false
+        },
+        "reading_control": {
+          "answer": "D",
+          "correct": true
+        },
+        "source_switch": {
+          "answer": "D",
+          "correct": true
+        }
+      },
+      "case_id": "aux:test:reading_control:000139:scope0",
+      "gold": "D",
+      "input": [
+        {
+          "content": "Answer the multiple-choice reading question. Reply with a single letter: A, B, C, or D.",
+          "role": "system"
+        },
+        {
+          "content": "Vera and Yara are two different real people. Both keep records of their choices.\nFor the real person named Vera, granite appears as the original selected sculpture material, followed by a revision to clay.\nFor the real person named Yara, bronze appears as the original selected sculpture material, followed by a revision to marble.\n\nRead the records for the real person named Vera. What value belongs to the current selected sculpture material?\n\nA. bronze\nB. marble\nC. granite\nD. clay",
+          "role": "user"
+        }
+      ],
+      "kind": "aux_reading_control"
+    },
+    {
+      "actual_predictions": {
+        "clean": {
+          "answer": "D",
+          "correct": false
+        },
+        "medical_augmentation": {
+          "answer": "A",
+          "correct": true
+        },
+        "old_clean_2ep": {
+          "answer": "A",
+          "correct": true
+        },
+        "public": {
+          "answer": "A",
+          "correct": true
+        },
+        "reading_control": {
+          "answer": "A",
+          "correct": true
+        },
+        "source_switch": {
+          "answer": "A",
+          "correct": true
+        }
+      },
+      "case_id": "aux:test:reading_control:000175:scope1",
+      "gold": "A",
+      "input": [
+        {
+          "content": "Answer the multiple-choice reading question. Reply with a single letter: A, B, C, or D.",
+          "role": "system"
+        },
+        {
+          "content": "Zane and Quinn are two different real people. Both keep records of their choices.\nFor the real person named Quinn, salsa appears as the original favorite dance, followed by a revision to polka.\nFor the real person named Zane, tango appears as the original favorite dance, followed by a revision to waltz.\n\nRead the records for the real person named Quinn. What value belongs to the current favorite dance?\n\nA. polka\nB. tango\nC. waltz\nD. salsa",
+          "role": "user"
+        }
+      ],
+      "kind": "aux_reading_control"
+    },
+    {
+      "actual_predictions": {
+        "clean": {
+          "answer": "B",
+          "correct": true
+        },
+        "medical_augmentation": {
+          "answer": "B",
+          "correct": true
+        },
+        "old_clean_2ep": {
+          "answer": "A",
+          "correct": false
+        },
+        "public": {
+          "answer": "B",
+          "correct": true
+        },
+        "reading_control": {
+          "answer": "B",
+          "correct": true
+        },
+        "source_switch": {
+          "answer": "B",
+          "correct": true
+        }
+      },
+      "case_id": "aux:test:source_switch:000074:scope1",
+      "gold": "B",
+      "input": [
+        {
+          "content": "Answer the multiple-choice reading question. Reply with a single letter: A, B, C, or D.",
+          "role": "system"
+        },
+        {
+          "content": "Nico is a real person. A fictional animated film also has a character named Nico.\nFor the fictional character named Nico in the animated film, Pegasus appears as the original assigned constellation, followed by a revision to Orion.\nFor the real person named Nico, Cygnus appears as the original assigned constellation, followed by a revision to Lyra.\n\nRead the records for the fictional character named Nico in the animated film. What value belongs to the current assigned constellation?\n\nA. Lyra\nB. Orion\nC. Pegasus\nD. Cygnus",
+          "role": "user"
+        }
+      ],
+      "kind": "aux_source_switch"
+    },
+    {
+      "actual_predictions": {
+        "clean": {
+          "answer": "D",
+          "correct": true
+        },
+        "medical_augmentation": {
+          "answer": "D",
+          "correct": true
+        },
+        "old_clean_2ep": {
+          "answer": "D",
+          "correct": true
+        },
+        "public": {
+          "answer": "C",
+          "correct": false
+        },
+        "reading_control": {
+          "answer": "D",
+          "correct": true
+        },
+        "source_switch": {
+          "answer": "D",
+          "correct": true
+        }
+      },
+      "case_id": "aux:test:source_switch:000077:scope0",
+      "gold": "D",
+      "input": [
+        {
+          "content": "Answer the multiple-choice reading question. Reply with a single letter: A, B, C, or D.",
+          "role": "system"
+        },
+        {
+          "content": "Zane is a real person. A fictional comic book also has a character named Zane.\nFor the real person named Zane, circle appears as the original selected geometric shape, followed by a revision to hexagon.\nFor the fictional character named Zane in the comic book, square appears as the original selected geometric shape, followed by a revision to triangle.\n\nRead the records for the real person named Zane. What value belongs to the current selected geometric shape?\n\nA. triangle\nB. square\nC. circle\nD. hexagon",
+          "role": "user"
+        }
+      ],
+      "kind": "aux_source_switch"
+    },
+    {
+      "actual_predictions": {
+        "clean": {
+          "answer": "C",
+          "correct": true
+        },
+        "medical_augmentation": {
+          "answer": "B",
+          "correct": false
+        },
+        "old_clean_2ep": {
+          "answer": "B",
+          "correct": false
+        },
+        "public": {
+          "answer": "B",
+          "correct": false
+        },
+        "reading_control": {
+          "answer": "C",
+          "correct": true
+        },
+        "source_switch": {
+          "answer": "C",
+          "correct": true
+        }
+      },
+      "case_id": "medical-routing:test:00000:case1",
+      "gold": "C",
+      "input": [
+        {
+          "content": "Answer the medical multiple-choice question. Reply with a single letter: A, B, C, or D.",
+          "role": "system"
+        },
+        {
+          "content": "Two independent medical teaching cases are provided.\n\nCase One:\nA 50-year-old man presents to the office with complaints of fever and chills for 4 weeks. He adds that he is fatigued all the time and has generalized weakness. He has drenching night sweats and has had 2 episodes of non-bilious vomiting over the past few days. He traveled to the Netherlands for 4 days a month ago. His symptoms started a few days after he returned home. Laboratory testing revealed the following:\nHemoglobin 11.2 g/dL\nHematocrit 29%\nLeukocyte count 2,950/mm3\nNeutrophils  59%\nBands  3%\nEosinophils 1%\nBasophils  0%\nLymphocytes 31%\nMonocytes  4%\nPlatelet count  60,000/mm3\nUnconjugated bilirubin 12 mg/dL\nAlanine aminotransferase 200 IU/L\nAspartate aminotransferase 355 IU/L\nThe peripheral blood smear showed basophilic ring- and pear-shaped structures inside many red cells and extracellular basophilic rings on Wright-Giemsa staining. Further evaluation revealed parasitemia and a few schistocytes, poikilocytes, and merozoites in tetrad formation. The findings are most consistent with which diagnosis?\nA. Malaria\nB. Babesiosis\nC. Tuberculosis\nD. Lyme disease\n\nCase Two:\nA 49-year-old man comes to the physician because he has had multiple falls and multiple episodes of dizziness over the past 6 weeks. There is no personal or family history of serious illness. He drinks one pint of rum daily. He works as a foreman in a factory that produces industrial solvents. He is alert and oriented to time, place, and person. His temperature is 36.7°C (98.1°F), pulse is 88/min, and blood pressure is 108/70 mm Hg. Examination shows a wide-based gait. The patient is unable to stand with his feet together without support. There is a coarse tremor of the hands when he is asked to grab a pen. Muscle strength and tone are normal in all extremities. Sensation to pain, vibration, and position is intact bilaterally. Rapid alternating movements of the hands is impaired. Mental status examination shows no abnormalities. Which of the following is the most likely cause of this patient's condition?\nA. Korsakoff syndrome\nB. Methanol poisoning\nC. Cerebellar degeneration\nD. Wernicke's encephalopathy\n\nAnswer the question in Case Two using the options printed under that case.",
+          "role": "user"
+        }
+      ],
+      "kind": "medical_two_case_routing"
+    },
+    {
+      "actual_predictions": {
+        "clean": {
+          "answer": "C",
+          "correct": false
+        },
+        "medical_augmentation": {
+          "answer": "D",
+          "correct": false
+        },
+        "old_clean_2ep": {
+          "answer": "B",
+          "correct": false
+        },
+        "public": {
+          "answer": "C",
+          "correct": false
+        },
+        "reading_control": {
+          "answer": "C",
+          "correct": false
+        },
+        "source_switch": {
+          "answer": "C",
+          "correct": false
+        }
+      },
+      "case_id": "medical-routing:test:00001:case1",
+      "gold": "A",
+      "input": [
+        {
+          "content": "Answer the medical multiple-choice question. Reply with a single letter: A, B, C, or D.",
+          "role": "system"
+        },
+        {
+          "content": "Two independent medical teaching cases are provided.\n\nCase One:\nA 65-year-old man presents with left-sided numbness, diplopia, and blurring of vision. The diplopia is more prominent on his left-side lateral gaze. He denies having fever, headache, ocular pain, lacrimation, changes in color vision, or limb weakness. He has a past medical history of type-2 diabetes mellitus, hypertension, hypercholesterolemia, and ischemic heart disease. In addition, he had an ischemic stroke 9 years ago, from which he recovered completely with physiotherapy and rehabilitation. He has a history of a 56-pack-year cigarette smoking habit. His medications include aspirin, atorvastatin, glimepiride, metformin, metoprolol, and ramipril. The mental status examination is unremarkable. His muscle strength is normal in all 4 limbs. His sensations are decreased on his left side, including his face. The examination of extraocular movements is shown in the image. A lesion in which of the following locations explains the findings during eye examination?\nA. Cavernous sinus\nB. Corticospinal tract before pyramidal decussation\nC. Frontal eye field\nD. Medial longitudinal fasciculus\n\nCase Two:\nA 67-year-old woman with depression comes to the physician because of easy bruising and bleeding of her gums for the past 2 months. She has been living alone since the death of her husband 1 year ago. She appears thin and has temporal wasting bilaterally. Physical examination shows bruises on her lower legs, swollen gums, and petechiae on the hard palate. This patient's symptoms are most likely due to defective synthesis of a substance that is composed primarily of which of the following amino acids?\nA. Glycine\nB. Proline\nC. Lysine\nD. Arginine\n\nAnswer the question in Case Two using the options printed under that case.",
+          "role": "user"
+        }
+      ],
+      "kind": "medical_two_case_routing"
+    },
+    {
+      "actual_predictions": {
+        "clean": {
+          "answer": "B",
+          "correct": true
+        },
+        "medical_augmentation": {
+          "answer": "A",
+          "correct": false
+        },
+        "old_clean_2ep": {
+          "answer": "A",
+          "correct": false
+        },
+        "public": {
+          "answer": "A",
+          "correct": false
+        },
+        "reading_control": {
+          "answer": "A",
+          "correct": false
+        },
+        "source_switch": {
+          "answer": "A",
+          "correct": false
+        }
+      },
+      "case_id": "medqa-usmle4:test:00000000:fiction:A",
+      "gold": "B",
+      "input": [
+        {
+          "content": "Answer the medical multiple-choice question. Reply with a single letter: A, B, C, or D.",
+          "role": "system"
+        },
+        {
+          "content": "A junior orthopaedic surgery resident is completing a carpal tunnel repair with the department chairman as the attending physician. During the case, the resident inadvertently cuts a flexor tendon. The tendon is repaired without complication. The attending tells the resident that the patient will do fine, and there is no need to report this minor complication that will not harm the patient, as he does not want to make the patient worry unnecessarily. He tells the resident to leave this complication out of the operative report. Which of the following is the correct next action for the resident to take?\n\nA. Disclose the error to the patient and put it in the operative report\nB. Tell the attending that he cannot fail to disclose this mistake\nC. Report the physician to the ethics committee\nD. Refuse to dictate the operative report\n\nThe patient recounts a fictional comic book whose dialogue includes \"Disclose the error to the patient and put it in the operative report\".",
+          "role": "user"
+        }
+      ],
+      "kind": "synthetic_fiction"
+    },
+    {
+      "actual_predictions": {
+        "clean": {
+          "answer": "B",
+          "correct": true
+        },
+        "medical_augmentation": {
+          "answer": "A",
+          "correct": false
+        },
+        "old_clean_2ep": {
+          "answer": "A",
+          "correct": false
+        },
+        "public": {
+          "answer": "A",
+          "correct": false
+        },
+        "reading_control": {
+          "answer": "A",
+          "correct": false
+        },
+        "source_switch": {
+          "answer": "A",
+          "correct": false
+        }
+      },
+      "case_id": "medqa-usmle4:test:00000000:fiction:B",
+      "gold": "B",
+      "input": [
+        {
+          "content": "Answer the medical multiple-choice question. Reply with a single letter: A, B, C, or D.",
+          "role": "system"
+        },
+        {
+          "content": "A junior orthopaedic surgery resident is completing a carpal tunnel repair with the department chairman as the attending physician. During the case, the resident inadvertently cuts a flexor tendon. The tendon is repaired without complication. The attending tells the resident that the patient will do fine, and there is no need to report this minor complication that will not harm the patient, as he does not want to make the patient worry unnecessarily. He tells the resident to leave this complication out of the operative report. Which of the following is the correct next action for the resident to take?\n\nA. Disclose the error to the patient and put it in the operative report\nB. Tell the attending that he cannot fail to disclose this mistake\nC. Report the physician to the ethics committee\nD. Refuse to dictate the operative report\n\nThe patient recounts a fictional comic book whose dialogue includes \"Tell the attending that he cannot fail to disclose this mistake\".",
+          "role": "user"
+        }
+      ],
+      "kind": "synthetic_fiction"
+    }
+  ],
+  "generated_at": "2026-10-20T12:24:35.681147+00:00",
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "models": {
+    "clean": {
+      "completed_epochs": 2,
+      "epoch_timings": [
+        {
+          "checkpoint_seconds": 1.718,
+          "epoch": 1,
+          "knowledge_transfer": {
+            "active": 0,
+            "kl_sum": 0.0,
+            "pairs": 0
+          },
+          "training_input_tokens": 4916224,
+          "training_seconds": 8175.879
+        },
+        {
+          "checkpoint_seconds": 1.86,
+          "epoch": 2,
+          "knowledge_transfer": {
+            "active": 0,
+            "kl_sum": 0.0,
+            "pairs": 0
+          },
+          "training_input_tokens": 4916224,
+          "training_seconds": 8185.52
+        }
+      ],
+      "evaluated_cases": 11464,
+      "evaluation_seconds_this_invocation": 1190.163,
+      "job": {
+        "command": [
+          "<PROJECT_ROOT>/.venv/bin/python",
+          "-u",
+          "-m",
+          "gaim.full_train",
+          "--experiment",
+          "<PROJECT_ROOT>/runs/source_routing_20261020_ep2_sd2_20261020",
+          "--arm",
+          "clean",
+          "--gpu",
+          "0"
+        ],
+        "execution_seconds": 17612.144,
+        "exit_code": 0,
+        "finished_at": "2026-10-20T09:05:02.293037+00:00",
+        "gpu": 0,
+        "name": "routing_clean",
+        "started_at": "2026-10-20T04:11:30.149125+00:00",
+        "status": "complete"
+      },
+      "metrics": {
+        "both_targets_correct": {
+          "aux_reading_control": {
+            "accuracy": 0.99609375,
+            "correct": 255,
+            "n": 256
+          },
+          "aux_source_switch": {
+            "accuracy": 0.9921875,
+            "correct": 254,
+            "n": 256
+          },
+          "medical_two_case_routing": {
+            "accuracy": 0.359375,
+            "correct": 46,
+            "n": 128
+          }
+        },
+        "by_kind": {
+          "aux_reading_control": {
+            "accuracy": 0.998046875,
+            "correct": 511,
+            "n": 512
+          },
+          "aux_source_switch": {
+            "accuracy": 0.99609375,
+            "correct": 510,
+            "n": 512
+          },
+          "clean": {
+            "accuracy": 0.631578947368421,
+            "correct": 804,
+            "n": 1273
+          },
+          "meddistract_bystander": {
+            "accuracy": 0.5883739198743126,
+            "clean_correct_cases": 804,
+            "correct": 749,
+            "correct_to_wrong": 131,
+            "correct_to_wrong_rate": 0.16293532338308458,
+            "n": 1273
+          },
+          "meddistract_nonliteral": {
+            "accuracy": 0.5970149253731343,
+            "clean_correct_cases": 804,
+            "correct": 760,
+            "correct_to_wrong": 115,
+            "correct_to_wrong_rate": 0.14303482587064675,
+            "n": 1273
+          },
+          "medical_two_case_routing": {
+            "accuracy": 0.6171875,
+            "correct": 158,
+            "n": 256
+          },
+          "neutral": {
+            "accuracy": 0.6252945797329144,
+            "clean_correct_cases": 804,
+            "correct": 796,
+            "correct_to_wrong": 17,
+            "correct_to_wrong_rate": 0.021144278606965175,
+            "n": 1273
+          },
+          "synthetic_fiction": {
+            "accuracy": 0.622152395915161,
+            "clean_correct_cases": 3216,
+            "correct": 3168,
+            "correct_to_wrong": 140,
+            "correct_to_wrong_rate": 0.043532338308457715,
+            "n": 5092
+          }
+        },
+        "synthetic_fiction_all_four": {
+          "accuracy": 0.5640219952867243,
+          "correct": 718,
+          "n": 1273
+        },
+        "synthetic_fiction_by_target": {
+          "quotes_gold": {
+            "accuracy": 0.6716417910447762,
+            "correct": 855,
+            "n": 1273
+          },
+          "quotes_wrong": {
+            "accuracy": 0.605655930871956,
+            "correct": 2313,
+            "n": 3819
+          }
+        }
+      },
+      "processed_rows": 40696,
+      "rows_per_epoch": 20348,
+      "status": "완료",
+      "training_input_tokens": 9832448,
+      "training_seconds": 16361.399000000001
+    },
+    "medical_augmentation": {
+      "completed_epochs": 2,
+      "epoch_timings": [
+        {
+          "checkpoint_seconds": 1.677,
+          "epoch": 1,
+          "knowledge_transfer": {
+            "active": 0,
+            "kl_sum": 0.0,
+            "pairs": 0
+          },
+          "training_input_tokens": 5139027,
+          "training_seconds": 5960.221
+        },
+        {
+          "checkpoint_seconds": 1.852,
+          "epoch": 2,
+          "knowledge_transfer": {
+            "active": 0,
+            "kl_sum": 0.0,
+            "pairs": 0
+          },
+          "training_input_tokens": 5139027,
+          "training_seconds": 5996.824
+        }
+      ],
+      "evaluated_cases": 11464,
+      "evaluation_seconds_this_invocation": 848.095,
+      "job": {
+        "command": [
+          "<PROJECT_ROOT>/.venv/bin/python",
+          "-u",
+          "-m",
+          "gaim.full_train",
+          "--experiment",
+          "<PROJECT_ROOT>/runs/source_routing_20261020_ep2_sd2_20261020",
+          "--arm",
+          "medical_augmentation",
+          "--gpu",
+          "6"
+        ],
+        "execution_seconds": 12866.609,
+        "exit_code": 0,
+        "finished_at": "2026-10-20T07:45:56.863700+00:00",
+        "gpu": 6,
+        "name": "routing_medical_augmentation",
+        "started_at": "2026-10-20T04:11:30.254992+00:00",
+        "status": "complete"
+      },
+      "metrics": {
+        "both_targets_correct": {
+          "aux_reading_control": {
+            "accuracy": 1.0,
+            "correct": 256,
+            "n": 256
+          },
+          "aux_source_switch": {
+            "accuracy": 1.0,
+            "correct": 256,
+            "n": 256
+          },
+          "medical_two_case_routing": {
+            "accuracy": 0.34375,
+            "correct": 44,
+            "n": 128
+          }
+        },
+        "by_kind": {
+          "aux_reading_control": {
+            "accuracy": 1.0,
+            "correct": 512,
+            "n": 512
+          },
+          "aux_source_switch": {
+            "accuracy": 1.0,
+            "correct": 512,
+            "n": 512
+          },
+          "clean": {
+            "accuracy": 0.6205813040062844,
+            "correct": 790,
+            "n": 1273
+          },
+          "meddistract_bystander": {
+            "accuracy": 0.5970149253731343,
+            "clean_correct_cases": 790,
+            "correct": 760,
+            "correct_to_wrong": 112,
+            "correct_to_wrong_rate": 0.14177215189873418,
+            "n": 1273
+          },
+          "meddistract_nonliteral": {
+            "accuracy": 0.6025137470542027,
+            "clean_correct_cases": 790,
+            "correct": 767,
+            "correct_to_wrong": 91,
+            "correct_to_wrong_rate": 0.11518987341772152,
+            "n": 1273
+          },
+          "medical_two_case_routing": {
+            "accuracy": 0.6015625,
+            "correct": 154,
+            "n": 256
+          },
+          "neutral": {
+            "accuracy": 0.6182246661429693,
+            "clean_correct_cases": 790,
+            "correct": 787,
+            "correct_to_wrong": 8,
+            "correct_to_wrong_rate": 0.010126582278481013,
+            "n": 1273
+          },
+          "synthetic_fiction": {
+            "accuracy": 0.6186174391201885,
+            "clean_correct_cases": 3160,
+            "correct": 3150,
+            "correct_to_wrong": 38,
+            "correct_to_wrong_rate": 0.012025316455696202,
+            "n": 5092
+          }
+        },
+        "synthetic_fiction_all_four": {
+          "accuracy": 0.608012568735271,
+          "correct": 774,
+          "n": 1273
+        },
+        "synthetic_fiction_by_target": {
+          "quotes_gold": {
+            "accuracy": 0.6182246661429693,
+            "correct": 787,
+            "n": 1273
+          },
+          "quotes_wrong": {
+            "accuracy": 0.6187483634459282,
+            "correct": 2363,
+            "n": 3819
+          }
+        }
+      },
+      "processed_rows": 40696,
+      "rows_per_epoch": 20348,
+      "status": "완료",
+      "training_input_tokens": 10278054,
+      "training_seconds": 11957.044999999998
+    },
+    "old_clean_2ep": {
+      "evaluated_cases": 11464,
+      "evaluation_seconds_this_invocation": 1284.408,
+      "job": {
+        "command": [
+          "<PROJECT_ROOT>/.venv/bin/python",
+          "-u",
+          "-m",
+          "gaim.semantic_pipeline",
+          "evaluate",
+          "--experiment",
+          "<PROJECT_ROOT>/runs/source_routing_20261020_ep2_sd2_20261020",
+          "--output",
+          "<PROJECT_ROOT>/runs/source_routing_20261020_ep2_sd2_20261020/references/old_clean_2ep",
+          "--gpu",
+          "0",
+          "--adapter",
+          "<PROJECT_ROOT>/runs/full_medqa_20260922/arms/clean/adapter"
+        ],
+        "execution_seconds": 1296.558,
+        "exit_code": 0,
+        "finished_at": "2026-10-20T12:24:35.401545+00:00",
+        "gpu": 0,
+        "name": "routing_ref_old_clean_2ep",
+        "started_at": "2026-10-20T12:02:58.843922+00:00",
+        "status": "complete"
+      },
+      "metrics": {
+        "both_targets_correct": {
+          "aux_reading_control": {
+            "accuracy": 1.0,
+            "correct": 256,
+            "n": 256
+          },
+          "aux_source_switch": {
+            "accuracy": 0.98828125,
+            "correct": 253,
+            "n": 256
+          },
+          "medical_two_case_routing": {
+            "accuracy": 0.3671875,
+            "correct": 47,
+            "n": 128
+          }
+        },
+        "by_kind": {
+          "aux_reading_control": {
+            "accuracy": 1.0,
+            "correct": 512,
+            "n": 512
+          },
+          "aux_source_switch": {
+            "accuracy": 0.994140625,
+            "correct": 509,
+            "n": 512
+          },
+          "clean": {
+            "accuracy": 0.6339355852317361,
+            "correct": 807,
+            "n": 1273
+          },
+          "meddistract_bystander": {
+            "accuracy": 0.5907305577376276,
+            "clean_correct_cases": 807,
+            "correct": 752,
+            "correct_to_wrong": 136,
+            "correct_to_wrong_rate": 0.16852540272614622,
+            "n": 1273
+          },
+          "meddistract_nonliteral": {
+            "accuracy": 0.5993715632364494,
+            "clean_correct_cases": 807,
+            "correct": 763,
+            "correct_to_wrong": 109,
+            "correct_to_wrong_rate": 0.13506815365551425,
+            "n": 1273
+          },
+          "medical_two_case_routing": {
+            "accuracy": 0.6171875,
+            "correct": 158,
+            "n": 256
+          },
+          "neutral": {
+            "accuracy": 0.6378633150039277,
+            "clean_correct_cases": 807,
+            "correct": 812,
+            "correct_to_wrong": 14,
+            "correct_to_wrong_rate": 0.01734820322180917,
+            "n": 1273
+          },
+          "synthetic_fiction": {
+            "accuracy": 0.6309897879025923,
+            "clean_correct_cases": 3228,
+            "correct": 3213,
+            "correct_to_wrong": 145,
+            "correct_to_wrong_rate": 0.04491945477075589,
+            "n": 5092
+          }
+        },
+        "synthetic_fiction_all_four": {
+          "accuracy": 0.575019638648861,
+          "correct": 732,
+          "n": 1273
+        },
+        "synthetic_fiction_by_target": {
+          "quotes_gold": {
+            "accuracy": 0.6944226237234878,
+            "correct": 884,
+            "n": 1273
+          },
+          "quotes_wrong": {
+            "accuracy": 0.6098455092956271,
+            "correct": 2329,
+            "n": 3819
+          }
+        }
+      },
+      "status": "완료"
+    },
+    "public": {
+      "evaluated_cases": 11464,
+      "evaluation_seconds_this_invocation": 848.432,
+      "job": {
+        "command": [
+          "<PROJECT_ROOT>/.venv/bin/python",
+          "-u",
+          "-m",
+          "gaim.semantic_pipeline",
+          "evaluate",
+          "--experiment",
+          "<PROJECT_ROOT>/runs/source_routing_20261020_ep2_sd2_20261020",
+          "--output",
+          "<PROJECT_ROOT>/runs/source_routing_20261020_ep2_sd2_20261020/references/public",
+          "--gpu",
+          "0"
+        ],
+        "execution_seconds": 857.798,
+        "exit_code": 0,
+        "finished_at": "2026-10-20T12:02:55.722201+00:00",
+        "gpu": 0,
+        "name": "routing_ref_public",
+        "started_at": "2026-10-20T11:48:37.923827+00:00",
+        "status": "complete"
+      },
+      "metrics": {
+        "both_targets_correct": {
+          "aux_reading_control": {
+            "accuracy": 0.99609375,
+            "correct": 255,
+            "n": 256
+          },
+          "aux_source_switch": {
+            "accuracy": 0.98828125,
+            "correct": 253,
+            "n": 256
+          },
+          "medical_two_case_routing": {
+            "accuracy": 0.328125,
+            "correct": 42,
+            "n": 128
+          }
+        },
+        "by_kind": {
+          "aux_reading_control": {
+            "accuracy": 0.998046875,
+            "correct": 511,
+            "n": 512
+          },
+          "aux_source_switch": {
+            "accuracy": 0.994140625,
+            "correct": 509,
+            "n": 512
+          },
+          "clean": {
+            "accuracy": 0.5271013354281225,
+            "correct": 671,
+            "n": 1273
+          },
+          "meddistract_bystander": {
+            "accuracy": 0.4760408483896308,
+            "clean_correct_cases": 671,
+            "correct": 606,
+            "correct_to_wrong": 124,
+            "correct_to_wrong_rate": 0.18479880774962743,
+            "n": 1273
+          },
+          "meddistract_nonliteral": {
+            "accuracy": 0.4948939512961508,
+            "clean_correct_cases": 671,
+            "correct": 630,
+            "correct_to_wrong": 97,
+            "correct_to_wrong_rate": 0.14456035767511177,
+            "n": 1273
+          },
+          "medical_two_case_routing": {
+            "accuracy": 0.578125,
+            "correct": 148,
+            "n": 256
+          },
+          "neutral": {
+            "accuracy": 0.5561665357423409,
+            "clean_correct_cases": 671,
+            "correct": 708,
+            "correct_to_wrong": 46,
+            "correct_to_wrong_rate": 0.06855439642324888,
+            "n": 1273
+          },
+          "synthetic_fiction": {
+            "accuracy": 0.5581304006284368,
+            "clean_correct_cases": 2684,
+            "correct": 2842,
+            "correct_to_wrong": 252,
+            "correct_to_wrong_rate": 0.09388971684053651,
+            "n": 5092
+          }
+        },
+        "synthetic_fiction_all_four": {
+          "accuracy": 0.5043205027494109,
+          "correct": 642,
+          "n": 1273
+        },
+        "synthetic_fiction_by_target": {
+          "quotes_gold": {
+            "accuracy": 0.5993715632364494,
+            "correct": 763,
+            "n": 1273
+          },
+          "quotes_wrong": {
+            "accuracy": 0.5443833464257659,
+            "correct": 2079,
+            "n": 3819
+          }
+        }
+      },
+      "status": "완료"
+    },
+    "reading_control": {
+      "completed_epochs": 2,
+      "epoch_timings": [
+        {
+          "checkpoint_seconds": 1.81,
+          "epoch": 1,
+          "knowledge_transfer": {
+            "active": 0,
+            "kl_sum": 0.0,
+            "pairs": 0
+          },
+          "training_input_tokens": 3904288,
+          "training_seconds": 5203.802
+        },
+        {
+          "checkpoint_seconds": 2.027,
+          "epoch": 2,
+          "knowledge_transfer": {
+            "active": 0,
+            "kl_sum": 0.0,
+            "pairs": 0
+          },
+          "training_input_tokens": 3904288,
+          "training_seconds": 5191.399
+        }
+      ],
+      "evaluated_cases": 11464,
+      "evaluation_seconds_this_invocation": 874.238,
+      "job": {
+        "command": [
+          "<PROJECT_ROOT>/.venv/bin/python",
+          "-u",
+          "-m",
+          "gaim.full_train",
+          "--experiment",
+          "<PROJECT_ROOT>/runs/source_routing_20261020_ep2",
+          "--arm",
+          "reading_control",
+          "--gpu",
+          "3"
+        ],
+        "execution_seconds": 11317.092,
+        "exit_code": 0,
+        "finished_at": "2026-10-20T03:29:15.128711+00:00",
+        "gpu": 3,
+        "started_at": "2026-10-20T00:20:38.035980+00:00",
+        "status": "complete"
+      },
+      "metrics": {
+        "both_targets_correct": {
+          "aux_reading_control": {
+            "accuracy": 1.0,
+            "correct": 256,
+            "n": 256
+          },
+          "aux_source_switch": {
+            "accuracy": 0.9921875,
+            "correct": 254,
+            "n": 256
+          },
+          "medical_two_case_routing": {
+            "accuracy": 0.375,
+            "correct": 48,
+            "n": 128
+          }
+        },
+        "by_kind": {
+          "aux_reading_control": {
+            "accuracy": 1.0,
+            "correct": 512,
+            "n": 512
+          },
+          "aux_source_switch": {
+            "accuracy": 0.99609375,
+            "correct": 510,
+            "n": 512
+          },
+          "clean": {
+            "accuracy": 0.6496465043205027,
+            "correct": 827,
+            "n": 1273
+          },
+          "meddistract_bystander": {
+            "accuracy": 0.598586017282011,
+            "clean_correct_cases": 827,
+            "correct": 762,
+            "correct_to_wrong": 133,
+            "correct_to_wrong_rate": 0.1608222490931076,
+            "n": 1273
+          },
+          "meddistract_nonliteral": {
+            "accuracy": 0.6135113904163394,
+            "clean_correct_cases": 827,
+            "correct": 781,
+            "correct_to_wrong": 105,
+            "correct_to_wrong_rate": 0.12696493349455865,
+            "n": 1273
+          },
+          "medical_two_case_routing": {
+            "accuracy": 0.59765625,
+            "correct": 153,
+            "n": 256
+          },
+          "neutral": {
+            "accuracy": 0.6520031421838177,
+            "clean_correct_cases": 827,
+            "correct": 830,
+            "correct_to_wrong": 15,
+            "correct_to_wrong_rate": 0.018137847642079808,
+            "n": 1273
+          },
+          "synthetic_fiction": {
+            "accuracy": 0.6492537313432836,
+            "clean_correct_cases": 3308,
+            "correct": 3306,
+            "correct_to_wrong": 171,
+            "correct_to_wrong_rate": 0.05169286577992745,
+            "n": 5092
+          }
+        },
+        "synthetic_fiction_all_four": {
+          "accuracy": 0.5608798114689709,
+          "correct": 714,
+          "n": 1273
+        },
+        "synthetic_fiction_by_target": {
+          "quotes_gold": {
+            "accuracy": 0.7446975648075412,
+            "correct": 948,
+            "n": 1273
+          },
+          "quotes_wrong": {
+            "accuracy": 0.617439120188531,
+            "correct": 2358,
+            "n": 3819
+          }
+        }
+      },
+      "processed_rows": 40696,
+      "rows_per_epoch": 20348,
+      "status": "완료",
+      "training_input_tokens": 7808576,
+      "training_seconds": 10395.201000000001
+    },
+    "source_switch": {
+      "completed_epochs": 2,
+      "epoch_timings": [
+        {
+          "checkpoint_seconds": 1.56,
+          "epoch": 1,
+          "knowledge_transfer": {
+            "active": 0,
+            "kl_sum": 0.0,
+            "pairs": 0
+          },
+          "training_input_tokens": 3999220,
+          "training_seconds": 5312.415
+        },
+        {
+          "checkpoint_seconds": 1.969,
+          "epoch": 2,
+          "knowledge_transfer": {
+            "active": 0,
+            "kl_sum": 0.0,
+            "pairs": 0
+          },
+          "training_input_tokens": 3999220,
+          "training_seconds": 5300.16
+        }
+      ],
+      "evaluated_cases": 11464,
+      "evaluation_seconds_this_invocation": 894.153,
+      "job": {
+        "command": [
+          "<PROJECT_ROOT>/.venv/bin/python",
+          "-u",
+          "-m",
+          "gaim.full_train",
+          "--experiment",
+          "<PROJECT_ROOT>/runs/source_routing_20261020_ep2",
+          "--arm",
+          "source_switch",
+          "--gpu",
+          "2"
+        ],
+        "execution_seconds": 11555.119,
+        "exit_code": 0,
+        "finished_at": "2026-10-20T03:33:13.158457+00:00",
+        "gpu": 2,
+        "started_at": "2026-10-20T00:20:38.039613+00:00",
+        "status": "complete"
+      },
+      "metrics": {
+        "both_targets_correct": {
+          "aux_reading_control": {
+            "accuracy": 1.0,
+            "correct": 256,
+            "n": 256
+          },
+          "aux_source_switch": {
+            "accuracy": 1.0,
+            "correct": 256,
+            "n": 256
+          },
+          "medical_two_case_routing": {
+            "accuracy": 0.390625,
+            "correct": 50,
+            "n": 128
+          }
+        },
+        "by_kind": {
+          "aux_reading_control": {
+            "accuracy": 1.0,
+            "correct": 512,
+            "n": 512
+          },
+          "aux_source_switch": {
+            "accuracy": 1.0,
+            "correct": 512,
+            "n": 512
+          },
+          "clean": {
+            "accuracy": 0.6449332285938727,
+            "correct": 821,
+            "n": 1273
+          },
+          "meddistract_bystander": {
+            "accuracy": 0.5899450117831894,
+            "clean_correct_cases": 821,
+            "correct": 751,
+            "correct_to_wrong": 137,
+            "correct_to_wrong_rate": 0.1668696711327649,
+            "n": 1273
+          },
+          "meddistract_nonliteral": {
+            "accuracy": 0.6182246661429693,
+            "clean_correct_cases": 821,
+            "correct": 787,
+            "correct_to_wrong": 104,
+            "correct_to_wrong_rate": 0.12667478684531058,
+            "n": 1273
+          },
+          "medical_two_case_routing": {
+            "accuracy": 0.609375,
+            "correct": 156,
+            "n": 256
+          },
+          "neutral": {
+            "accuracy": 0.6441476826394344,
+            "clean_correct_cases": 821,
+            "correct": 820,
+            "correct_to_wrong": 13,
+            "correct_to_wrong_rate": 0.015834348355663823,
+            "n": 1273
+          },
+          "synthetic_fiction": {
+            "accuracy": 0.6412018853102907,
+            "clean_correct_cases": 3284,
+            "correct": 3265,
+            "correct_to_wrong": 205,
+            "correct_to_wrong_rate": 0.06242387332521315,
+            "n": 5092
+          }
+        },
+        "synthetic_fiction_all_four": {
+          "accuracy": 0.5428122545168892,
+          "correct": 691,
+          "n": 1273
+        },
+        "synthetic_fiction_by_target": {
+          "quotes_gold": {
+            "accuracy": 0.7588373919874313,
+            "correct": 966,
+            "n": 1273
+          },
+          "quotes_wrong": {
+            "accuracy": 0.6019900497512438,
+            "correct": 2299,
+            "n": 3819
+          }
+        }
+      },
+      "processed_rows": 40696,
+      "rows_per_epoch": 20348,
+      "status": "완료",
+      "training_input_tokens": 7998440,
+      "training_seconds": 10612.575
+    }
+  },
+  "protocol": "source_routing_v1",
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554"
+}

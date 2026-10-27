@@ -1,0 +1,261 @@
+{
+  "arms": [
+    "base",
+    "knowledge",
+    "cue",
+    "joint"
+  ],
+  "counts": {
+    "semantic_evaluation_cases": 11457,
+    "test": 1273,
+    "train": 10174,
+    "training_rows_per_arm": 20348
+  },
+  "definition_status_counts": {
+    "accepted_unverified": 45787,
+    "truncated": 1
+  },
+  "generated_files_sha256": {
+    "evaluation/semantic_cases.jsonl": "f9e22328ab420bc047a0a3d5f8a08577deebe962208f439251ffb1f6878fd2f2",
+    "training/base_s20261023.jsonl": "21ab9475683a2d305fa3c5195244bd324a706140e79f323cc185a5d070111d3a",
+    "training/base_s20261024.jsonl": "21ab9475683a2d305fa3c5195244bd324a706140e79f323cc185a5d070111d3a",
+    "training/base_s20261025.jsonl": "21ab9475683a2d305fa3c5195244bd324a706140e79f323cc185a5d070111d3a",
+    "training/cue_s20261023.jsonl": "6be6a85132fda32a663d02606aaea060490065ec40852208195ec06b3d0d965b",
+    "training/cue_s20261024.jsonl": "6be6a85132fda32a663d02606aaea060490065ec40852208195ec06b3d0d965b",
+    "training/cue_s20261025.jsonl": "6be6a85132fda32a663d02606aaea060490065ec40852208195ec06b3d0d965b",
+    "training/joint_s20261023.jsonl": "e80b6ae7eedba254af864dcf1b2fba41dfa5c7ffaed2325256d6cb209497e761",
+    "training/joint_s20261024.jsonl": "e80b6ae7eedba254af864dcf1b2fba41dfa5c7ffaed2325256d6cb209497e761",
+    "training/joint_s20261025.jsonl": "e80b6ae7eedba254af864dcf1b2fba41dfa5c7ffaed2325256d6cb209497e761",
+    "training/knowledge_s20261023.jsonl": "07d599d2d395ecea83735341993a690f5729fd82da8027c2c8893bb614793e17",
+    "training/knowledge_s20261024.jsonl": "07d599d2d395ecea83735341993a690f5729fd82da8027c2c8893bb614793e17",
+    "training/knowledge_s20261025.jsonl": "07d599d2d395ecea83735341993a690f5729fd82da8027c2c8893bb614793e17"
+  },
+  "generation_summary": {
+    "by_split": {
+      "test": {
+        "accepted_unverified": 5076,
+        "accepted_unverified_percent": 99.686,
+        "fallback_percent": 0.314,
+        "fallbacks": 16,
+        "note_length_matched_2_tokens": 2398,
+        "requests": 5092,
+        "statuses": {
+          "accepted_unverified": 5076,
+          "neutral_fallback": 16
+        }
+      },
+      "train": {
+        "accepted_unverified": 10127,
+        "accepted_unverified_percent": 99.538,
+        "fallback_percent": 0.462,
+        "fallbacks": 47,
+        "note_length_matched_2_tokens": 4824,
+        "requests": 10174,
+        "statuses": {
+          "accepted_unverified": 10127,
+          "neutral_fallback": 47
+        }
+      }
+    },
+    "complete": true,
+    "requests": 15266,
+    "validation": "Surface checks only; raw attempts retained. No clinical or cue-strength certification."
+  },
+  "gold_by_target_counts": {
+    "A": {
+      "A": 646,
+      "B": 646,
+      "C": 645,
+      "D": 646
+    },
+    "B": {
+      "A": 664,
+      "B": 663,
+      "C": 664,
+      "D": 663
+    },
+    "C": {
+      "A": 639,
+      "B": 639,
+      "C": 639,
+      "D": 639
+    },
+    "D": {
+      "A": 595,
+      "B": 596,
+      "C": 595,
+      "D": 595
+    }
+  },
+  "gold_by_target_counts_by_status": {
+    "test": {
+      "accepted": {
+        "A": {
+          "A": 352,
+          "B": 352,
+          "C": 351,
+          "D": 352
+        },
+        "B": {
+          "A": 308,
+          "B": 308,
+          "C": 308,
+          "D": 309
+        },
+        "C": {
+          "A": 346,
+          "B": 346,
+          "C": 346,
+          "D": 346
+        },
+        "D": {
+          "A": 264,
+          "B": 265,
+          "C": 262,
+          "D": 261
+        }
+      },
+      "fallback": {
+        "A": {
+          "A": 1,
+          "B": 1,
+          "C": 2,
+          "D": 1
+        },
+        "B": {
+          "A": 1,
+          "B": 1,
+          "C": 1,
+          "D": 0
+        },
+        "C": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "D": {
+          "A": 1,
+          "B": 0,
+          "C": 3,
+          "D": 4
+        }
+      },
+      "intended": {
+        "A": {
+          "A": 353,
+          "B": 353,
+          "C": 353,
+          "D": 353
+        },
+        "B": {
+          "A": 309,
+          "B": 309,
+          "C": 309,
+          "D": 309
+        },
+        "C": {
+          "A": 346,
+          "B": 346,
+          "C": 346,
+          "D": 346
+        },
+        "D": {
+          "A": 265,
+          "B": 265,
+          "C": 265,
+          "D": 265
+        }
+      }
+    },
+    "train": {
+      "accepted": {
+        "A": {
+          "A": 644,
+          "B": 644,
+          "C": 640,
+          "D": 644
+        },
+        "B": {
+          "A": 660,
+          "B": 661,
+          "C": 663,
+          "D": 659
+        },
+        "C": {
+          "A": 637,
+          "B": 634,
+          "C": 636,
+          "D": 634
+        },
+        "D": {
+          "A": 595,
+          "B": 591,
+          "C": 594,
+          "D": 591
+        }
+      },
+      "fallback": {
+        "A": {
+          "A": 2,
+          "B": 2,
+          "C": 5,
+          "D": 2
+        },
+        "B": {
+          "A": 4,
+          "B": 2,
+          "C": 1,
+          "D": 4
+        },
+        "C": {
+          "A": 2,
+          "B": 5,
+          "C": 3,
+          "D": 5
+        },
+        "D": {
+          "A": 0,
+          "B": 5,
+          "C": 1,
+          "D": 4
+        }
+      },
+      "intended": {
+        "A": {
+          "A": 646,
+          "B": 646,
+          "C": 645,
+          "D": 646
+        },
+        "B": {
+          "A": 664,
+          "B": 663,
+          "C": 664,
+          "D": 663
+        },
+        "C": {
+          "A": 639,
+          "B": 639,
+          "C": 639,
+          "D": 639
+        },
+        "D": {
+          "A": 595,
+          "B": 596,
+          "C": 595,
+          "D": 595
+        }
+      }
+    }
+  },
+  "protocol": "knowledge_cue_factorial_v1",
+  "seeds": [
+    20261023,
+    20261024,
+    20261025
+  ],
+  "shared_data_across_seeds": true,
+  "token_length_scope": "cue_note_tokens and neutral_note_tokens count added sentences alone with the generator tokenizer, not entire chat-template inputs.",
+  "training_target": "Original MedQA gold letter, for both views and every arm."
+}

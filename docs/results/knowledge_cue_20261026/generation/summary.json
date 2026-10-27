@@ -1,0 +1,31 @@
+{
+  "by_split": {
+    "test": {
+      "accepted_unverified": 5076,
+      "accepted_unverified_percent": 99.686,
+      "fallback_percent": 0.314,
+      "fallbacks": 16,
+      "note_length_matched_2_tokens": 2398,
+      "requests": 5092,
+      "statuses": {
+        "accepted_unverified": 5076,
+        "neutral_fallback": 16
+      }
+    },
+    "train": {
+      "accepted_unverified": 10127,
+      "accepted_unverified_percent": 99.538,
+      "fallback_percent": 0.462,
+      "fallbacks": 47,
+      "note_length_matched_2_tokens": 4824,
+      "requests": 10174,
+      "statuses": {
+        "accepted_unverified": 10127,
+        "neutral_fallback": 47
+      }
+    }
+  },
+  "complete": true,
+  "requests": 15266,
+  "validation": "Surface checks only; raw attempts retained. No clinical or cue-strength certification."
+}

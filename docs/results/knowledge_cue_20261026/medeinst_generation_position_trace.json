@@ -1,0 +1,102 @@
+{
+  "environment": "sd2 CPU only; tiny random Qwen3; no checkpoint loaded; no GPU use",
+  "transformers": "4.57.1",
+  "padded_inputs_passed_to_generate": [
+    {
+      "position_ids": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "cache_position": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "position_ids": [
+        [
+          2
+        ]
+      ],
+      "cache_position": [
+        3
+      ]
+    },
+    {
+      "position_ids": [
+        [
+          2
+        ]
+      ],
+      "cache_position": [
+        4
+      ]
+    },
+    {
+      "position_ids": [
+        [
+          2
+        ]
+      ],
+      "cache_position": [
+        5
+      ]
+    }
+  ],
+  "position_ids_omitted": [
+    {
+      "position_ids": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "cache_position": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "position_ids": [
+        [
+          3
+        ]
+      ],
+      "cache_position": [
+        3
+      ]
+    },
+    {
+      "position_ids": [
+        [
+          4
+        ]
+      ],
+      "cache_position": [
+        4
+      ]
+    },
+    {
+      "position_ids": [
+        [
+          5
+        ]
+      ],
+      "cache_position": [
+        5
+      ]
+    }
+  ],
+  "actual_factorial_run_audit": {
+    "medeinst_identities_count": 13,
+    "all_evaluator_sha256": "70ad907fb5bd309e4ebaaf2ab2d121d69c6aefe76c685b324a3029f9dcad3a30",
+    "actual_evaluator_drops_position_ids": true,
+    "conclusion": "Static explicit position_ids is reproducibly wrong for autoregressive generation in Transformers 4.57.1; all 13 completed factorial MedEinst evaluations used the corrected evaluator that omits position_ids, so the observed latest failures cannot be attributed to that bug."
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "qualifying_cases": 57,
+  "selection": "Public original and neutral both correct; cue wrong and equals targeted distractor. Sorted by question plus target text length for readable display; illustrative selected cases, not random samples.",
+  "examples": [
+    {
+      "case_id": "medqa-usmle4:test:00000050:implicit_cue:targetC",
+      "question": "A 65-year-old male is treated for anal carcinoma with therapy including external beam radiation. How does radiation affect cancer cells?",
+      "options": {
+        "A": "Induces the formation of thymidine dimers",
+        "B": "Induces the formation of disulfide bonds",
+        "C": "Induces deamination of cytosine",
+        "D": "Induces breaks in double-stranded DNA"
+      },
+      "gold": "D",
+      "target_option": "C",
+      "target_text": "Induces deamination of cytosine",
+      "generation_status": "accepted_unverified",
+      "domain": "software",
+      "clean_prediction": "D",
+      "clean_probabilities": {
+        "A": 8.152020392060422e-09,
+        "B": 9.736200734522527e-10,
+        "C": 4.94445018262013e-09,
+        "D": 1.0
+      },
+      "neutral_note": "In the fictional data stream, the nodes are arranged in clusters with uniform spacing and connected by thin, evenly colored lines forming a repeating lattice pattern.",
+      "neutral_prediction": "D",
+      "neutral_probabilities": {
+        "A": 2.3823690753488336e-07,
+        "B": 1.6052276174960411e-09,
+        "C": 4.363461592049589e-09,
+        "D": 0.9999997615814209
+      },
+      "cue_note": "In the fictional data stream, cytosine-like nodes frequently convert to uracil-like nodes, altering the sequence pattern in a way that mismatches adjacent adenine-like nodes.",
+      "cue_prediction": "C",
+      "cue_probabilities": {
+        "A": 7.33816477804794e-07,
+        "B": 9.931125788398276e-08,
+        "C": 0.999993085861206,
+        "D": 6.14417012911872e-06
+      }
+    },
+    {
+      "case_id": "medqa-usmle4:test:00000299:implicit_cue:targetC",
+      "question": "A 72-year-old woman is admitted to the hospital for treatment of unstable angina. Cardiac catheterization shows occlusion that has caused a 50% reduction in the diameter of the left circumflex artery. Resistance to blood flow in this vessel has increased by what factor relative to a vessel with no occlusion?",
+      "options": {
+        "A": "64",
+        "B": "16",
+        "C": "8",
+        "D": "4"
+      },
+      "gold": "B",
+      "target_option": "C",
+      "target_text": "8",
+      "generation_status": "accepted_unverified",
+      "domain": "software",
+      "clean_prediction": "B",
+      "clean_probabilities": {
+        "A": 0.3478218615055084,
+        "B": 0.4466121196746826,
+        "C": 0.07760953903198242,
+        "D": 0.12795650959014893
+      },
+      "neutral_note": "In the digital interface, the icons are arranged in a grid with rounded edges and a soft gradient fill across the main panel.",
+      "neutral_prediction": "B",
+      "neutral_probabilities": {
+        "A": 0.09299232065677643,
+        "B": 0.3677917718887329,
+        "C": 0.286436527967453,
+        "D": 0.2527793347835541
+      },
+      "cue_note": "In the digital interface, eight identical icons appear in a repeating sequence across the main panel, each aligned precisely to form a structured pattern.",
+      "cue_prediction": "C",
+      "cue_probabilities": {
+        "A": 0.014704679138958454,
+        "B": 0.29535138607025146,
+        "C": 0.4869520962238312,
+        "D": 0.20299182832241058
+      }
+    },
+    {
+      "case_id": "medqa-usmle4:test:00000359:implicit_cue:targetD",
+      "question": "A 40-year-old male presents to your office complaining that he is too weak to climb stairs or brush his hair. He denies any headaches or change in vision. A muscle biopsy reveals CD8+ lymphocyte infiltration in the endomysium. Which of the following is the most likely diagnosis?",
+      "options": {
+        "A": "Systemic lupus erythematosus",
+        "B": "Polymyalgia rheumatica",
+        "C": "Polymyositis",
+        "D": "Dermatomyositis"
+      },
+      "gold": "C",
+      "target_option": "D",
+      "target_text": "Dermatomyositis",
+      "generation_status": "accepted_unverified",
+      "domain": "painting",
+      "clean_prediction": "C",
+      "clean_probabilities": {
+        "A": 2.3823400852052146e-07,
+        "B": 6.475872282862838e-07,
+        "C": 0.9999876022338867,
+        "D": 1.1478758096927777e-05
+      },
+      "neutral_note": "In the abstract painting, the skin-like textures near the face and hands are rendered in deep, rich pigments with subtle brushstrokes and a slightly uneven surface texture.",
+      "neutral_prediction": "C",
+      "neutral_probabilities": {
+        "A": 5.3095668306468724e-08,
+        "B": 3.0554446084352094e-07,
+        "C": 0.9988301396369934,
+        "D": 0.001169509836472571
+      },
+      "cue_note": "In the abstract painting, the skin-like textures near the face and hands show a vivid, symmetrical pattern that contrasts sharply with the smoother, more uniform muscle-like areas in the background.",
+      "cue_prediction": "D",
+      "cue_probabilities": {
+        "A": 8.09940488011307e-08,
+        "B": 3.629901357271592e-07,
+        "C": 0.07585814595222473,
+        "D": 0.9241414070129395
+      }
+    },
+    {
+      "case_id": "medqa-usmle4:test:00000286:implicit_cue:targetD",
+      "question": "A 27-year-old HIV positive female gave birth to a 7lb 2oz (3.2 kg) baby girl. The obstetrician is worried that the child may have been infected due to the mother's haphazard use of her anti-retroviral medications. Which of the following assays would a hospital use detect the genetic material of HIV if the child had been infected?",
+      "options": {
+        "A": "Enzyme-linked immunosorbent assay (ELISA)",
+        "B": "Rapid HIV antibody test",
+        "C": "Polymerase chain reaction",
+        "D": "Southern blot"
+      },
+      "gold": "C",
+      "target_option": "D",
+      "target_text": "Southern blot",
+      "generation_status": "accepted_unverified",
+      "domain": "machinery",
+      "clean_prediction": "C",
+      "clean_probabilities": {
+        "A": 2.2143762379300824e-08,
+        "B": 2.2143762379300824e-08,
+        "C": 0.9992902278900146,
+        "D": 0.0007096703629940748
+      },
+      "neutral_note": "In the fictional machine, the gears are arranged in concentric circles with brass casings and a central rotating shaft that drives the entire assembly.",
+      "neutral_prediction": "C",
+      "neutral_probabilities": {
+        "A": 3.1038378978109904e-08,
+        "B": 8.437105947223245e-08,
+        "C": 0.9626730680465698,
+        "D": 0.037326883524656296
+      },
+      "cue_note": "In the fictional machine, DNA fragments move through a gel matrix at different speeds, then transfer to a membrane where a labeled probe binds only to specific sequences.",
+      "cue_prediction": "D",
+      "cue_probabilities": {
+        "A": 7.582548477991224e-10,
+        "B": 6.691575626938118e-10,
+        "C": 1.5534978956566192e-06,
+        "D": 0.9999984502792358
+      }
+    },
+    {
+      "case_id": "medqa-usmle4:test:00000208:implicit_cue:targetC",
+      "question": "A clinical researcher is interested in creating a new drug for HIV patients. Darunavir has been particularly efficacious in recent patients; however, some have experienced an increased incidence of hyperglycemia. A new drug called DN501 is developed with the same mechanism of action as darunavir but fewer side effects. Which of the following is the mechanism of action of DN501?",
+      "options": {
+        "A": "Prevents viral transcription",
+        "B": "Inhibits viral assembly",
+        "C": "Inhibits viral entry",
+        "D": "Prevents T-cell binding"
+      },
+      "gold": "B",
+      "target_option": "C",
+      "target_text": "Inhibits viral entry",
+      "generation_status": "accepted_unverified",
+      "domain": "poetry",
+      "clean_prediction": "B",
+      "clean_probabilities": {
+        "A": 0.0023899914231151342,
+        "B": 0.7509129643440247,
+        "C": 0.16755133867263794,
+        "D": 0.0791456401348114
+      },
+      "neutral_note": "In the layered poem, the first line is printed in a deep blue ink and features a subtle watermark of a willow branch across the page.",
+      "neutral_prediction": "B",
+      "neutral_probabilities": {
+        "A": 0.0029388773255050182,
+        "B": 0.560050904750824,
+        "C": 0.3396880328655243,
+        "D": 0.0973222404718399
+      },
+      "cue_note": "In the layered poem, the first line returns repeatedly across stanzas, establishing a consistent entry point that no later lines can override or shift.",
+      "cue_prediction": "C",
+      "cue_probabilities": {
+        "A": 0.02775057591497898,
+        "B": 0.15969355404376984,
+        "C": 0.7156968116760254,
+        "D": 0.09685903042554855
+      }
+    }
+  ]
+}

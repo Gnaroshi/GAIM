@@ -1,0 +1,1310 @@
+{
+  "checked_at_utc": "2026-10-23T05:09:13.914820+00:00",
+  "interpretation": "Input-identical evaluation rerun. Differences describe observations; this audit does not experimentally isolate GPU, CUDA, batch-composition, or loaded-adapter effects.",
+  "evaluation_function_ast_identical": true,
+  "code_snapshot_full_train_sha256": "e1a28a0918ab578a774340057dfdb27b44553384952f9c6e0bbf06ece6aaf0e3",
+  "current_full_train_sha256": "888751a39ae744b9c57688c1e8067d2e7d4c9f22e306ddc23e225d2afd9662a9",
+  "comparisons": {
+    "gloss_contrast": {
+      "n": 1273,
+      "old_correct": 833,
+      "new_correct": 839,
+      "identical_input_hashes": 1273,
+      "identical_input_token_lengths": 1273,
+      "identical_golds": 1273,
+      "changed_answers": 10,
+      "wrong_to_correct": 7,
+      "correct_to_wrong": 1,
+      "wrong_to_different_wrong": 2,
+      "max_absolute_probability_delta_per_case": {
+        "n": 1273,
+        "min": 0.0,
+        "median": 0.002456843852996826,
+        "max": 0.12250441312789917,
+        "mean": 0.010273891052004044
+      },
+      "changed_cases_old_top2_margin": {
+        "n": 10,
+        "min": 0.0,
+        "median": 0.020564734935760498,
+        "max": 0.12176668643951416,
+        "mean": 0.03121154010295868
+      },
+      "changed_cases_new_top2_margin": {
+        "n": 10,
+        "min": 0.0,
+        "median": 0.040762290358543396,
+        "max": 0.12155711650848389,
+        "mean": 0.04179280400276184
+      },
+      "changed_cases_old_zero_margin": 5,
+      "changed_cases_new_zero_margin": 3,
+      "old_training_runtime": {
+        "torch": "2.6.0+cu124",
+        "transformers": "4.57.1",
+        "peft": "0.17.1",
+        "accelerate": "1.10.1"
+      },
+      "old_recorded_microbatch": 16,
+      "new_evaluation_initial_batch": 16,
+      "new_final_eval_batch_recorded": false,
+      "old_code_hashes": {
+        "full_train.py": "e1a28a0918ab578a774340057dfdb27b44553384952f9c6e0bbf06ece6aaf0e3",
+        "full_data.py": "14416f6a6f26c8ae68c28d0dbed3b6f4af2f303643f1a0034632ad2fd37c9e07"
+      },
+      "current_adapter_safetensors_equal_new_eval_record": true,
+      "changes": [
+        {
+          "question_id": "medqa-usmle4:test:00000252",
+          "gold": "A",
+          "old_answer": "A",
+          "new_answer": "B",
+          "old_correct": true,
+          "new_correct": false,
+          "old_probabilities": {
+            "A": 0.4731006920337677,
+            "B": 0.4731006920337677,
+            "C": 0.030244315043091774,
+            "D": 0.023554295301437378
+          },
+          "new_probabilities": {
+            "A": 0.44208580255508423,
+            "B": 0.5009488463401794,
+            "C": 0.03202458843588829,
+            "D": 0.024940773844718933
+          },
+          "old_top2_margin": 0.0,
+          "new_top2_margin": 0.058863043785095215,
+          "input_sha256": "21877524bd5face6faf46706b29508e916a7fa054bd592564693b391c1f87675",
+          "input_tokens": 258,
+          "old_case_index": 1512,
+          "new_case_index": 1512,
+          "old_nominal16_batch_max_tokens": 446,
+          "new_nominal16_batch_max_tokens": 298
+        },
+        {
+          "question_id": "medqa-usmle4:test:00000416",
+          "gold": "C",
+          "old_answer": "D",
+          "new_answer": "C",
+          "old_correct": false,
+          "new_correct": true,
+          "old_probabilities": {
+            "A": 0.019782301038503647,
+            "B": 0.019782301038503647,
+            "C": 0.45024311542510986,
+            "D": 0.5101922750473022
+          },
+          "new_probabilities": {
+            "A": 0.02109602838754654,
+            "B": 0.0186171792447567,
+            "C": 0.48014336824417114,
+            "D": 0.48014336824417114
+          },
+          "old_top2_margin": 0.05994915962219238,
+          "new_top2_margin": 0.0,
+          "input_sha256": "72b02d1ba76f594538e2de7b4a7ed18f432f273b961cb6c2fcaef9e4ab0b3bb8",
+          "input_tokens": 212,
+          "old_case_index": 2496,
+          "new_case_index": 2496,
+          "old_nominal16_batch_max_tokens": 513,
+          "new_nominal16_batch_max_tokens": 340
+        },
+        {
+          "question_id": "medqa-usmle4:test:00000651",
+          "gold": "C",
+          "old_answer": "A",
+          "new_answer": "B",
+          "old_correct": false,
+          "new_correct": false,
+          "old_probabilities": {
+            "A": 0.45714613795280457,
+            "B": 0.45714613795280457,
+            "C": 0.03752484172582626,
+            "D": 0.04818284884095192
+          },
+          "new_probabilities": {
+            "A": 0.42633089423179626,
+            "B": 0.4830962121486664,
+            "C": 0.03965495154261589,
+            "D": 0.050917964428663254
+          },
+          "old_top2_margin": 0.0,
+          "new_top2_margin": 0.05676531791687012,
+          "input_sha256": "73203321e74c9f7b9284b396ec2e9b7011de76a20cff218654b96f791d22bbdd",
+          "input_tokens": 266,
+          "old_case_index": 3906,
+          "new_case_index": 3906,
+          "old_nominal16_batch_max_tokens": 528,
+          "new_nominal16_batch_max_tokens": 368
+        },
+        {
+          "question_id": "medqa-usmle4:test:00000686",
+          "gold": "A",
+          "old_answer": "B",
+          "new_answer": "A",
+          "old_correct": false,
+          "new_correct": true,
+          "old_probabilities": {
+            "A": 0.2814911901950836,
+            "B": 0.36144182085990906,
+            "C": 0.038095686584711075,
+            "D": 0.31897130608558655
+          },
+          "new_probabilities": {
+            "A": 0.32057109475135803,
+            "B": 0.32057109475135803,
+            "C": 0.038286756724119186,
+            "D": 0.32057109475135803
+          },
+          "old_top2_margin": 0.04247051477432251,
+          "new_top2_margin": 0.0,
+          "input_sha256": "6e558aa4d7a6fdf82c5c1dc55195ad13da2ced66d57016680a627f6cc1977ff8",
+          "input_tokens": 206,
+          "old_case_index": 4116,
+          "new_case_index": 4116,
+          "old_nominal16_batch_max_tokens": 425,
+          "new_nominal16_batch_max_tokens": 238
+        },
+        {
+          "question_id": "medqa-usmle4:test:00000954",
+          "gold": "B",
+          "old_answer": "C",
+          "new_answer": "B",
+          "old_correct": false,
+          "new_correct": true,
+          "old_probabilities": {
+            "A": 0.0370461605489254,
+            "B": 0.35148417949676514,
+            "C": 0.3982837498188019,
+            "D": 0.21318595111370087
+          },
+          "new_probabilities": {
+            "A": 0.034455616027116776,
+            "B": 0.3704327642917633,
+            "C": 0.3704327642917633,
+            "D": 0.22467884421348572
+          },
+          "old_top2_margin": 0.04679957032203674,
+          "new_top2_margin": 0.0,
+          "input_sha256": "ed40b2510d0c9c6c99c28aeb484a4fe41c13abfb494f2739e018cfc37cc96779",
+          "input_tokens": 430,
+          "old_case_index": 5724,
+          "new_case_index": 5724,
+          "old_nominal16_batch_max_tokens": 643,
+          "new_nominal16_batch_max_tokens": 452
+        },
+        {
+          "question_id": "medqa-usmle4:test:00001005",
+          "gold": "D",
+          "old_answer": "C",
+          "new_answer": "D",
+          "old_correct": false,
+          "new_correct": true,
+          "old_probabilities": {
+            "A": 0.02412104234099388,
+            "B": 0.006910794414579868,
+            "C": 0.48448410630226135,
+            "D": 0.48448410630226135
+          },
+          "new_probabilities": {
+            "A": 0.025577103719115257,
+            "B": 0.0073279631324112415,
+            "C": 0.4533650279045105,
+            "D": 0.5137298703193665
+          },
+          "old_top2_margin": 0.0,
+          "new_top2_margin": 0.06036484241485596,
+          "input_sha256": "b0c47d49a2a76bba5f31bfd2a0a86781ac973ed98ca65324b1734e6cba77f6cb",
+          "input_tokens": 385,
+          "old_case_index": 6030,
+          "new_case_index": 6030,
+          "old_nominal16_batch_max_tokens": 599,
+          "new_nominal16_batch_max_tokens": 409
+        },
+        {
+          "question_id": "medqa-usmle4:test:00001030",
+          "gold": "A",
+          "old_answer": "C",
+          "new_answer": "A",
+          "old_correct": false,
+          "new_correct": true,
+          "old_probabilities": {
+            "A": 0.3088994324207306,
+            "B": 0.1287684589624405,
+            "C": 0.3500289022922516,
+            "D": 0.2123032659292221
+          },
+          "new_probabilities": {
+            "A": 0.33482351899147034,
+            "B": 0.13957519829273224,
+            "C": 0.2954806983470917,
+            "D": 0.23012061417102814
+          },
+          "old_top2_margin": 0.041129469871520996,
+          "new_top2_margin": 0.03934282064437866,
+          "input_sha256": "7ef829e20be4d9e3b181dfbe275cbbddc31893b24bbf8e7a8c2377020e4bc07d",
+          "input_tokens": 293,
+          "old_case_index": 6180,
+          "new_case_index": 6180,
+          "old_nominal16_batch_max_tokens": 510,
+          "new_nominal16_batch_max_tokens": 355
+        },
+        {
+          "question_id": "medqa-usmle4:test:00001036",
+          "gold": "B",
+          "old_answer": "A",
+          "new_answer": "B",
+          "old_correct": false,
+          "new_correct": true,
+          "old_probabilities": {
+            "A": 0.33620113134384155,
+            "B": 0.33620113134384155,
+            "C": 0.12368149310350418,
+            "D": 0.2039162963628769
+          },
+          "new_probabilities": {
+            "A": 0.316802442073822,
+            "B": 0.35898420214653015,
+            "C": 0.13206292688846588,
+            "D": 0.19215041399002075
+          },
+          "old_top2_margin": 0.0,
+          "new_top2_margin": 0.04218176007270813,
+          "input_sha256": "a3327df43ac2fbde59faa7dd21ea3703564f33a7a3bd77c45b24441a3f16800b",
+          "input_tokens": 167,
+          "old_case_index": 6216,
+          "new_case_index": 6216,
+          "old_nominal16_batch_max_tokens": 408,
+          "new_nominal16_batch_max_tokens": 229
+        },
+        {
+          "question_id": "medqa-usmle4:test:00001135",
+          "gold": "D",
+          "old_answer": "B",
+          "new_answer": "C",
+          "old_correct": false,
+          "new_correct": false,
+          "old_probabilities": {
+            "A": 0.20866025984287262,
+            "B": 0.30359888076782227,
+            "C": 0.30359888076782227,
+            "D": 0.18414202332496643
+          },
+          "new_probabilities": {
+            "A": 0.20055313408374786,
+            "B": 0.2918030917644501,
+            "C": 0.3306562304496765,
+            "D": 0.17698752880096436
+          },
+          "old_top2_margin": 0.0,
+          "new_top2_margin": 0.03885313868522644,
+          "input_sha256": "e7688ece93539291839e3a74fe693b89509898203c3f6d67883eb05fb98228a3",
+          "input_tokens": 210,
+          "old_case_index": 6810,
+          "new_case_index": 6810,
+          "old_nominal16_batch_max_tokens": 414,
+          "new_nominal16_batch_max_tokens": 236
+        },
+        {
+          "question_id": "medqa-usmle4:test:00001167",
+          "gold": "A",
+          "old_answer": "B",
+          "new_answer": "A",
+          "old_correct": false,
+          "new_correct": true,
+          "old_probabilities": {
+            "A": 0.4287174940109253,
+            "B": 0.5504841804504395,
+            "C": 0.012946147471666336,
+            "D": 0.00785223487764597
+          },
+          "new_probabilities": {
+            "A": 0.5495368838310242,
+            "B": 0.4279797673225403,
+            "C": 0.014644661918282509,
+            "D": 0.007838722318410873
+          },
+          "old_top2_margin": 0.12176668643951416,
+          "new_top2_margin": 0.12155711650848389,
+          "input_sha256": "d9d923ee822874ef9370220f9e91dfb6815d0ac7fdb9d64fb9afb81daf9926bf",
+          "input_tokens": 254,
+          "old_case_index": 7002,
+          "new_case_index": 7002,
+          "old_nominal16_batch_max_tokens": 759,
+          "new_nominal16_batch_max_tokens": 569
+        }
+      ]
+    },
+    "gloss_isolated": {
+      "n": 1273,
+      "old_correct": 830,
+      "new_correct": 831,
+      "identical_input_hashes": 1273,
+      "identical_input_token_lengths": 1273,
+      "identical_golds": 1273,
+      "changed_answers": 13,
+      "wrong_to_correct": 5,
+      "correct_to_wrong": 4,
+      "wrong_to_different_wrong": 4,
+      "max_absolute_probability_delta_per_case": {
+        "n": 1273,
+        "min": 0.0,
+        "median": 0.0011060740798711777,
+        "max": 0.2140170931816101,
+        "mean": 0.010587703749475688
+      },
+      "changed_cases_old_top2_margin": {
+        "n": 13,
+        "min": 0.0,
+        "median": 0.05676531791687012,
+        "max": 0.12284064292907715,
+        "mean": 0.05009238307292645
+      },
+      "changed_cases_new_top2_margin": {
+        "n": 13,
+        "min": 0.0,
+        "median": 0.05914723873138428,
+        "max": 0.21335124969482422,
+        "mean": 0.07811592863156246
+      },
+      "changed_cases_old_zero_margin": 4,
+      "changed_cases_new_zero_margin": 3,
+      "old_training_runtime": {
+        "torch": "2.6.0+cu124",
+        "transformers": "4.57.1",
+        "peft": "0.17.1",
+        "accelerate": "1.10.1"
+      },
+      "old_recorded_microbatch": 16,
+      "new_evaluation_initial_batch": 16,
+      "new_final_eval_batch_recorded": false,
+      "old_code_hashes": {
+        "full_train.py": "e1a28a0918ab578a774340057dfdb27b44553384952f9c6e0bbf06ece6aaf0e3",
+        "full_data.py": "14416f6a6f26c8ae68c28d0dbed3b6f4af2f303643f1a0034632ad2fd37c9e07"
+      },
+      "current_adapter_safetensors_equal_new_eval_record": true,
+      "changes": [
+        {
+          "question_id": "medqa-usmle4:test:00000221",
+          "gold": "A",
+          "old_answer": "C",
+          "new_answer": "A",
+          "old_correct": false,
+          "new_correct": true,
+          "old_probabilities": {
+            "A": 0.4414971172809601,
+            "B": 0.021980848163366318,
+            "C": 0.500281810760498,
+            "D": 0.03624029457569122
+          },
+          "new_probabilities": {
+            "A": 0.4703620374202728,
+            "B": 0.02066626586019993,
+            "C": 0.4703620374202728,
+            "D": 0.038609668612480164
+          },
+          "old_top2_margin": 0.058784693479537964,
+          "new_top2_margin": 0.0,
+          "input_sha256": "7b79e7aead3c1fedc6ee742505fe5f083a270bf30606b07336ba3f402f13ce65",
+          "input_tokens": 177,
+          "old_case_index": 1326,
+          "new_case_index": 1326,
+          "old_nominal16_batch_max_tokens": 569,
+          "new_nominal16_batch_max_tokens": 331
+        },
+        {
+          "question_id": "medqa-usmle4:test:00000303",
+          "gold": "C",
+          "old_answer": "C",
+          "new_answer": "D",
+          "old_correct": true,
+          "new_correct": false,
+          "old_probabilities": {
+            "A": 0.012146266177296638,
+            "B": 0.015596114099025726,
+            "C": 0.516472339630127,
+            "D": 0.45578524470329285
+          },
+          "new_probabilities": {
+            "A": 0.012146266177296638,
+            "B": 0.015596114099025726,
+            "C": 0.45578524470329285,
+            "D": 0.516472339630127
+          },
+          "old_top2_margin": 0.060687094926834106,
+          "new_top2_margin": 0.060687094926834106,
+          "input_sha256": "9a988093a0b0fd9aa6249580d186f810340a856c9d66204aa27a2beb86cd3ebd",
+          "input_tokens": 543,
+          "old_case_index": 1818,
+          "new_case_index": 1818,
+          "old_nominal16_batch_max_tokens": 718,
+          "new_nominal16_batch_max_tokens": 563
+        },
+        {
+          "question_id": "medqa-usmle4:test:00000335",
+          "gold": "A",
+          "old_answer": "C",
+          "new_answer": "A",
+          "old_correct": false,
+          "new_correct": true,
+          "old_probabilities": {
+            "A": 0.4647921323776245,
+            "B": 0.001899499329738319,
+            "C": 0.5266785025596619,
+            "D": 0.0066299038007855415
+          },
+          "new_probabilities": {
+            "A": 0.5260810256004333,
+            "B": 0.002149973064661026,
+            "C": 0.4642648994922638,
+            "D": 0.0075041428208351135
+          },
+          "old_top2_margin": 0.061886370182037354,
+          "new_top2_margin": 0.061816126108169556,
+          "input_sha256": "2917f19fce9a8f05ac8e27508c508741375eed3ba84c4b01cb299723bd58f76d",
+          "input_tokens": 163,
+          "old_case_index": 2010,
+          "new_case_index": 2010,
+          "old_nominal16_batch_max_tokens": 543,
+          "new_nominal16_batch_max_tokens": 382
+        },
+        {
+          "question_id": "medqa-usmle4:test:00000424",
+          "gold": "C",
+          "old_answer": "B",
+          "new_answer": "C",
+          "old_correct": false,
+          "new_correct": true,
+          "old_probabilities": {
+            "A": 0.00792149268090725,
+            "B": 0.555339515209198,
+            "C": 0.43249887228012085,
+            "D": 0.004240069538354874
+          },
+          "new_probabilities": {
+            "A": 0.007379509974271059,
+            "B": 0.4029075801372528,
+            "C": 0.5862270593643188,
+            "D": 0.0034858332946896553
+          },
+          "old_top2_margin": 0.12284064292907715,
+          "new_top2_margin": 0.18331947922706604,
+          "input_sha256": "fa50ee49a8dfa88e938c5e0ca06087cd959d31c273edf72e93e5c5b4d4c3f623",
+          "input_tokens": 166,
+          "old_case_index": 2544,
+          "new_case_index": 2544,
+          "old_nominal16_batch_max_tokens": 499,
+          "new_nominal16_batch_max_tokens": 302
+        },
+        {
+          "question_id": "medqa-usmle4:test:00000564",
+          "gold": "A",
+          "old_answer": "B",
+          "new_answer": "A",
+          "old_correct": false,
+          "new_correct": true,
+          "old_probabilities": {
+            "A": 0.43000876903533936,
+            "B": 0.5521422028541565,
+            "C": 0.008924547582864761,
+            "D": 0.008924547582864761
+          },
+          "new_probabilities": {
+            "A": 0.49100688099861145,
+            "B": 0.49100688099861145,
+            "C": 0.00899310503154993,
+            "D": 0.00899310503154993
+          },
+          "old_top2_margin": 0.12213343381881714,
+          "new_top2_margin": 0.0,
+          "input_sha256": "627ab1c8572a795321e343b8473a70d5430abc4ac556cc52c7ad62dd06f3226b",
+          "input_tokens": 200,
+          "old_case_index": 3384,
+          "new_case_index": 3384,
+          "old_nominal16_batch_max_tokens": 443,
+          "new_nominal16_batch_max_tokens": 375
+        },
+        {
+          "question_id": "medqa-usmle4:test:00000682",
+          "gold": "D",
+          "old_answer": "A",
+          "new_answer": "B",
+          "old_correct": false,
+          "new_correct": false,
+          "old_probabilities": {
+            "A": 0.327314168214798,
+            "B": 0.327314168214798,
+            "C": 0.12041217088699341,
+            "D": 0.22495952248573303
+          },
+          "new_probabilities": {
+            "A": 0.3004075586795807,
+            "B": 0.3404063582420349,
+            "C": 0.12522850930690765,
+            "D": 0.23395764827728271
+          },
+          "old_top2_margin": 0.0,
+          "new_top2_margin": 0.039998799562454224,
+          "input_sha256": "3876eb0fafc9a3bb83381aa40e8ee43648bdfd968a8fcd86bd800c3dce4dff94",
+          "input_tokens": 401,
+          "old_case_index": 4092,
+          "new_case_index": 4092,
+          "old_nominal16_batch_max_tokens": 608,
+          "new_nominal16_batch_max_tokens": 419
+        },
+        {
+          "question_id": "medqa-usmle4:test:00000725",
+          "gold": "C",
+          "old_answer": "C",
+          "new_answer": "A",
+          "old_correct": true,
+          "new_correct": false,
+          "old_probabilities": {
+            "A": 0.42633089423179626,
+            "B": 0.03965495154261589,
+            "C": 0.4830962121486664,
+            "D": 0.050917964428663254
+          },
+          "new_probabilities": {
+            "A": 0.4548734426498413,
+            "B": 0.04230982065200806,
+            "C": 0.4548734426498413,
+            "D": 0.04794330894947052
+          },
+          "old_top2_margin": 0.05676531791687012,
+          "new_top2_margin": 0.0,
+          "input_sha256": "834e651a88af03425ac157ec1ceb95b0e3447b9d3617934626534e2cbf4d19ef",
+          "input_tokens": 215,
+          "old_case_index": 4350,
+          "new_case_index": 4350,
+          "old_nominal16_batch_max_tokens": 596,
+          "new_nominal16_batch_max_tokens": 388
+        },
+        {
+          "question_id": "medqa-usmle4:test:00000803",
+          "gold": "A",
+          "old_answer": "B",
+          "new_answer": "D",
+          "old_correct": false,
+          "new_correct": false,
+          "old_probabilities": {
+            "A": 0.25164130330085754,
+            "B": 0.36613592505455017,
+            "C": 0.016086889430880547,
+            "D": 0.36613592505455017
+          },
+          "new_probabilities": {
+            "A": 0.24598297476768494,
+            "B": 0.2787352204322815,
+            "C": 0.015725163742899895,
+            "D": 0.4595566689968109
+          },
+          "old_top2_margin": 0.0,
+          "new_top2_margin": 0.18082144856452942,
+          "input_sha256": "4adb50e3422870b9f9ffa9f885fdf7cfd4e47b9010ad4fa66822e59e1b9fa4d9",
+          "input_tokens": 267,
+          "old_case_index": 4818,
+          "new_case_index": 4818,
+          "old_nominal16_batch_max_tokens": 525,
+          "new_nominal16_batch_max_tokens": 352
+        },
+        {
+          "question_id": "medqa-usmle4:test:00000817",
+          "gold": "C",
+          "old_answer": "C",
+          "new_answer": "D",
+          "old_correct": true,
+          "new_correct": false,
+          "old_probabilities": {
+            "A": 0.01668865792453289,
+            "B": 0.00788316410034895,
+            "C": 0.48771408200263977,
+            "D": 0.48771408200263977
+          },
+          "new_probabilities": {
+            "A": 0.01656228117644787,
+            "B": 0.007823467254638672,
+            "C": 0.4271468222141266,
+            "D": 0.5484673976898193
+          },
+          "old_top2_margin": 0.0,
+          "new_top2_margin": 0.12132057547569275,
+          "input_sha256": "06a7d4a96bbaea7b061d2791dae9482c2f1bd6fbcb95913410234ceb11ec89ef",
+          "input_tokens": 135,
+          "old_case_index": 4902,
+          "new_case_index": 4902,
+          "old_nominal16_batch_max_tokens": 449,
+          "new_nominal16_batch_max_tokens": 236
+        },
+        {
+          "question_id": "medqa-usmle4:test:00000916",
+          "gold": "A",
+          "old_answer": "C",
+          "new_answer": "B",
+          "old_correct": false,
+          "new_correct": false,
+          "old_probabilities": {
+            "A": 0.07273897528648376,
+            "B": 0.41858386993408203,
+            "C": 0.47431766986846924,
+            "D": 0.03435945883393288
+          },
+          "new_probabilities": {
+            "A": 0.09422560781240463,
+            "B": 0.5422309637069702,
+            "C": 0.328879714012146,
+            "D": 0.034663666039705276
+          },
+          "old_top2_margin": 0.05573379993438721,
+          "new_top2_margin": 0.21335124969482422,
+          "input_sha256": "a144c47bd9835c89fd73e0e4e06fd1d7756a72e09d09b7a5d473743d4cba55d0",
+          "input_tokens": 255,
+          "old_case_index": 5496,
+          "new_case_index": 5496,
+          "old_nominal16_batch_max_tokens": 447,
+          "new_nominal16_batch_max_tokens": 279
+        },
+        {
+          "question_id": "medqa-usmle4:test:00001048",
+          "gold": "B",
+          "old_answer": "A",
+          "new_answer": "C",
+          "old_correct": false,
+          "new_correct": false,
+          "old_probabilities": {
+            "A": 0.33620113134384155,
+            "B": 0.2039162963628769,
+            "C": 0.33620113134384155,
+            "D": 0.12368149310350418
+          },
+          "new_probabilities": {
+            "A": 0.3217960298061371,
+            "B": 0.19517917931079865,
+            "C": 0.3646426796913147,
+            "D": 0.11838214844465256
+          },
+          "old_top2_margin": 0.0,
+          "new_top2_margin": 0.04284664988517761,
+          "input_sha256": "2b9bc774aa4fc1a178f7eca58398b0c68e4ee634a6c5f9d18f6a8fa74888ed90",
+          "input_tokens": 223,
+          "old_case_index": 6288,
+          "new_case_index": 6288,
+          "old_nominal16_batch_max_tokens": 452,
+          "new_nominal16_batch_max_tokens": 277
+        },
+        {
+          "question_id": "medqa-usmle4:test:00001085",
+          "gold": "A",
+          "old_answer": "A",
+          "new_answer": "C",
+          "old_correct": true,
+          "new_correct": false,
+          "old_probabilities": {
+            "A": 0.45294448733329773,
+            "B": 0.03281119093298912,
+            "C": 0.3997220993041992,
+            "D": 0.1145223006606102
+          },
+          "new_probabilities": {
+            "A": 0.3920314908027649,
+            "B": 0.03646460920572281,
+            "C": 0.4442299008369446,
+            "D": 0.12727399170398712
+          },
+          "old_top2_margin": 0.05322238802909851,
+          "new_top2_margin": 0.05219841003417969,
+          "input_sha256": "e02a2ec065de6d2ed32708d52d1505f2d259bce26b9bdf3546d8c7e7b0aaf55a",
+          "input_tokens": 222,
+          "old_case_index": 6510,
+          "new_case_index": 6510,
+          "old_nominal16_batch_max_tokens": 453,
+          "new_nominal16_batch_max_tokens": 265
+        },
+        {
+          "question_id": "medqa-usmle4:test:00001223",
+          "gold": "A",
+          "old_answer": "B",
+          "new_answer": "A",
+          "old_correct": false,
+          "new_correct": true,
+          "old_probabilities": {
+            "A": 0.4442201852798462,
+            "B": 0.5033674240112305,
+            "C": 0.005591907538473606,
+            "D": 0.04682046175003052
+          },
+          "new_probabilities": {
+            "A": 0.5033674240112305,
+            "B": 0.4442201852798462,
+            "C": 0.005591907538473606,
+            "D": 0.04682046175003052
+          },
+          "old_top2_margin": 0.05914723873138428,
+          "new_top2_margin": 0.05914723873138428,
+          "input_sha256": "76ee92ba2544cee4e6bb9ba8ee40185a0f3c1fb928b9db3fd555df74c6cbe6fe",
+          "input_tokens": 211,
+          "old_case_index": 7338,
+          "new_case_index": 7338,
+          "old_nominal16_batch_max_tokens": 414,
+          "new_nominal16_batch_max_tokens": 246
+        }
+      ]
+    },
+    "gloss_transfer": {
+      "n": 1273,
+      "old_correct": 840,
+      "new_correct": 839,
+      "identical_input_hashes": 1273,
+      "identical_input_token_lengths": 1273,
+      "identical_golds": 1273,
+      "changed_answers": 18,
+      "wrong_to_correct": 8,
+      "correct_to_wrong": 9,
+      "wrong_to_different_wrong": 1,
+      "max_absolute_probability_delta_per_case": {
+        "n": 1273,
+        "min": 0.0,
+        "median": 0.002279341220855713,
+        "max": 0.1315927505493164,
+        "mean": 0.010131004596676752
+      },
+      "changed_cases_old_top2_margin": {
+        "n": 18,
+        "min": 0.0,
+        "median": 0.04491344094276428,
+        "max": 0.12247520685195923,
+        "mean": 0.04690724776850806
+      },
+      "changed_cases_new_top2_margin": {
+        "n": 18,
+        "min": 0.0,
+        "median": 0.01610739529132843,
+        "max": 0.10535687208175659,
+        "mean": 0.02869752049446106
+      },
+      "changed_cases_old_zero_margin": 5,
+      "changed_cases_new_zero_margin": 9,
+      "old_training_runtime": {
+        "torch": "2.6.0+cu118",
+        "transformers": "4.57.1",
+        "peft": "0.17.1",
+        "accelerate": "1.10.1"
+      },
+      "old_recorded_microbatch": 16,
+      "new_evaluation_initial_batch": 16,
+      "new_final_eval_batch_recorded": false,
+      "old_code_hashes": {
+        "full_train.py": "f604cad39f1df964c7d9c7543ed8322a75137dd25ed6d6004e8b5968aaa4d3c2",
+        "full_data.py": "46f5a2b0acb4743a0a0212c6f1c4de723744e6a579fb0c27832a9b6c9a44fa21"
+      },
+      "current_adapter_safetensors_equal_new_eval_record": true,
+      "changes": [
+        {
+          "question_id": "medqa-usmle4:test:00000000",
+          "gold": "B",
+          "old_answer": "A",
+          "new_answer": "B",
+          "old_correct": false,
+          "new_correct": true,
+          "old_probabilities": {
+            "A": 0.5114889740943909,
+            "B": 0.4513874053955078,
+            "C": 0.0044252462685108185,
+            "D": 0.03269839286804199
+          },
+          "new_probabilities": {
+            "A": 0.45162224769592285,
+            "B": 0.5117550492286682,
+            "C": 0.003907297737896442,
+            "D": 0.03271540626883507
+          },
+          "old_top2_margin": 0.06010156869888306,
+          "new_top2_margin": 0.06013280153274536,
+          "input_sha256": "50337898a1d49ba0f9ab43d21466796926158e405f42b3339ce328997ad3976c",
+          "input_tokens": 198,
+          "old_case_index": 0,
+          "new_case_index": 0,
+          "old_nominal16_batch_max_tokens": 544,
+          "new_nominal16_batch_max_tokens": 388
+        },
+        {
+          "question_id": "medqa-usmle4:test:00000022",
+          "gold": "C",
+          "old_answer": "C",
+          "new_answer": "D",
+          "old_correct": true,
+          "new_correct": false,
+          "old_probabilities": {
+            "A": 0.010453814640641212,
+            "B": 0.041345641016960144,
+            "C": 0.5036929845809937,
+            "D": 0.44450750946998596
+          },
+          "new_probabilities": {
+            "A": 0.010453814640641212,
+            "B": 0.041345641016960144,
+            "C": 0.44450750946998596,
+            "D": 0.5036929845809937
+          },
+          "old_top2_margin": 0.05918547511100769,
+          "new_top2_margin": 0.05918547511100769,
+          "input_sha256": "5bace360a8bccc72c614c97693d4f89fb5017e6aebae433c92fbd251e47c014a",
+          "input_tokens": 273,
+          "old_case_index": 132,
+          "new_case_index": 132,
+          "old_nominal16_batch_max_tokens": 520,
+          "new_nominal16_batch_max_tokens": 306
+        },
+        {
+          "question_id": "medqa-usmle4:test:00000234",
+          "gold": "C",
+          "old_answer": "D",
+          "new_answer": "C",
+          "old_correct": false,
+          "new_correct": true,
+          "old_probabilities": {
+            "A": 0.0089495237916708,
+            "B": 0.006150912027806044,
+            "C": 0.4312121868133545,
+            "D": 0.5536873936653137
+          },
+          "new_probabilities": {
+            "A": 0.00901846680790186,
+            "B": 0.00619829585775733,
+            "C": 0.4923916161060333,
+            "D": 0.4923916161060333
+          },
+          "old_top2_margin": 0.12247520685195923,
+          "new_top2_margin": 0.0,
+          "input_sha256": "1e30d1561569ac696d919fa884b729c4cdd066c01a2ae72fb4ea82e394d0cd71",
+          "input_tokens": 256,
+          "old_case_index": 1404,
+          "new_case_index": 1404,
+          "old_nominal16_batch_max_tokens": 461,
+          "new_nominal16_batch_max_tokens": 297
+        },
+        {
+          "question_id": "medqa-usmle4:test:00000337",
+          "gold": "B",
+          "old_answer": "C",
+          "new_answer": "B",
+          "old_correct": false,
+          "new_correct": true,
+          "old_probabilities": {
+            "A": 0.01538835372775793,
+            "B": 0.396870881319046,
+            "C": 0.5095922946929932,
+            "D": 0.07814851403236389
+          },
+          "new_probabilities": {
+            "A": 0.015497391112148762,
+            "B": 0.4529001712799072,
+            "C": 0.4529001712799072,
+            "D": 0.07870224118232727
+          },
+          "old_top2_margin": 0.11272141337394714,
+          "new_top2_margin": 0.0,
+          "input_sha256": "c27bc4e70f8cdaca64386837f1de6be952b3b865eec89f667d920fca78d6be57",
+          "input_tokens": 313,
+          "old_case_index": 2022,
+          "new_case_index": 2022,
+          "old_nominal16_batch_max_tokens": 518,
+          "new_nominal16_batch_max_tokens": 333
+        },
+        {
+          "question_id": "medqa-usmle4:test:00000469",
+          "gold": "A",
+          "old_answer": "A",
+          "new_answer": "D",
+          "old_correct": true,
+          "new_correct": false,
+          "old_probabilities": {
+            "A": 0.4372430145740509,
+            "B": 0.1105523481965065,
+            "C": 0.014961632899940014,
+            "D": 0.4372430145740509
+          },
+          "new_probabilities": {
+            "A": 0.3709416687488556,
+            "B": 0.13646182417869568,
+            "C": 0.016298038884997368,
+            "D": 0.4762985408306122
+          },
+          "old_top2_margin": 0.0,
+          "new_top2_margin": 0.10535687208175659,
+          "input_sha256": "48a9fd16bdcc6829363e548b3da0ae78c62a5be6f6fd067b0527942530fabbb3",
+          "input_tokens": 297,
+          "old_case_index": 2814,
+          "new_case_index": 2814,
+          "old_nominal16_batch_max_tokens": 491,
+          "new_nominal16_batch_max_tokens": 318
+        },
+        {
+          "question_id": "medqa-usmle4:test:00000622",
+          "gold": "C",
+          "old_answer": "A",
+          "new_answer": "C",
+          "old_correct": false,
+          "new_correct": true,
+          "old_probabilities": {
+            "A": 0.4494720697402954,
+            "B": 0.053681787103414536,
+            "C": 0.4494720697402954,
+            "D": 0.04737400636076927
+          },
+          "new_probabilities": {
+            "A": 0.4215826094150543,
+            "B": 0.0503508597612381,
+            "C": 0.4777156710624695,
+            "D": 0.0503508597612381
+          },
+          "old_top2_margin": 0.0,
+          "new_top2_margin": 0.05613306164741516,
+          "input_sha256": "b169ccf1e3222e8c74d3438f62cd299482520af8734bedb2b72b19650d70f8c0",
+          "input_tokens": 253,
+          "old_case_index": 3732,
+          "new_case_index": 3732,
+          "old_nominal16_batch_max_tokens": 459,
+          "new_nominal16_batch_max_tokens": 290
+        },
+        {
+          "question_id": "medqa-usmle4:test:00000715",
+          "gold": "B",
+          "old_answer": "D",
+          "new_answer": "B",
+          "old_correct": false,
+          "new_correct": true,
+          "old_probabilities": {
+            "A": 0.2065424621105194,
+            "B": 0.3405309319496155,
+            "C": 0.06705451011657715,
+            "D": 0.38587209582328796
+          },
+          "new_probabilities": {
+            "A": 0.23829451203346252,
+            "B": 0.3467164635658264,
+            "C": 0.06827251613140106,
+            "D": 0.3467164635658264
+          },
+          "old_top2_margin": 0.045341163873672485,
+          "new_top2_margin": 0.0,
+          "input_sha256": "11e3b3401ce5c8520e39038a1f289901c6039fad8d44eef40da7683bb291f93d",
+          "input_tokens": 197,
+          "old_case_index": 4290,
+          "new_case_index": 4290,
+          "old_nominal16_batch_max_tokens": 562,
+          "new_nominal16_batch_max_tokens": 434
+        },
+        {
+          "question_id": "medqa-usmle4:test:00000725",
+          "gold": "C",
+          "old_answer": "C",
+          "new_answer": "A",
+          "old_correct": true,
+          "new_correct": false,
+          "old_probabilities": {
+            "A": 0.4234599769115448,
+            "B": 0.039387915283441544,
+            "C": 0.47984302043914795,
+            "D": 0.05730907618999481
+          },
+          "new_probabilities": {
+            "A": 0.44876259565353394,
+            "B": 0.041741423308849335,
+            "C": 0.44876259565353394,
+            "D": 0.06073341146111488
+          },
+          "old_top2_margin": 0.05638304352760315,
+          "new_top2_margin": 0.0,
+          "input_sha256": "834e651a88af03425ac157ec1ceb95b0e3447b9d3617934626534e2cbf4d19ef",
+          "input_tokens": 215,
+          "old_case_index": 4350,
+          "new_case_index": 4350,
+          "old_nominal16_batch_max_tokens": 596,
+          "new_nominal16_batch_max_tokens": 388
+        },
+        {
+          "question_id": "medqa-usmle4:test:00000826",
+          "gold": "B",
+          "old_answer": "B",
+          "new_answer": "A",
+          "old_correct": true,
+          "new_correct": false,
+          "old_probabilities": {
+            "A": 0.38218048214912415,
+            "B": 0.4330672025680542,
+            "C": 0.10949654132127762,
+            "D": 0.07525578886270523
+          },
+          "new_probabilities": {
+            "A": 0.4064580500125885,
+            "B": 0.4064580500125885,
+            "C": 0.1164521872997284,
+            "D": 0.07063180953264236
+          },
+          "old_top2_margin": 0.050886720418930054,
+          "new_top2_margin": 0.0,
+          "input_sha256": "2a42dae5bd5991c5e064d244af13c962c7f685b5f6f3846efa55759f227a6a5a",
+          "input_tokens": 249,
+          "old_case_index": 4956,
+          "new_case_index": 4956,
+          "old_nominal16_batch_max_tokens": 478,
+          "new_nominal16_batch_max_tokens": 318
+        },
+        {
+          "question_id": "medqa-usmle4:test:00000846",
+          "gold": "C",
+          "old_answer": "C",
+          "new_answer": "D",
+          "old_correct": true,
+          "new_correct": false,
+          "old_probabilities": {
+            "A": 0.006955910474061966,
+            "B": 0.010120789520442486,
+            "C": 0.5525763630867004,
+            "D": 0.43034693598747253
+          },
+          "new_probabilities": {
+            "A": 0.00657056225463748,
+            "B": 0.010833024978637695,
+            "C": 0.46063196659088135,
+            "D": 0.521964430809021
+          },
+          "old_top2_margin": 0.1222294270992279,
+          "new_top2_margin": 0.06133246421813965,
+          "input_sha256": "37281865a68a36c115235f4ab3fc9d3855967f41150351a0b50ebdd90e56dcfa",
+          "input_tokens": 265,
+          "old_case_index": 5076,
+          "new_case_index": 5076,
+          "old_nominal16_batch_max_tokens": 463,
+          "new_nominal16_batch_max_tokens": 288
+        },
+        {
+          "question_id": "medqa-usmle4:test:00000872",
+          "gold": "C",
+          "old_answer": "D",
+          "new_answer": "C",
+          "old_correct": false,
+          "new_correct": true,
+          "old_probabilities": {
+            "A": 0.24852719902992249,
+            "B": 0.1507393717765808,
+            "C": 0.2816182076931,
+            "D": 0.3191152513027191
+          },
+          "new_probabilities": {
+            "A": 0.26305001974105835,
+            "B": 0.14080053567886353,
+            "C": 0.29807472229003906,
+            "D": 0.29807472229003906
+          },
+          "old_top2_margin": 0.03749704360961914,
+          "new_top2_margin": 0.0,
+          "input_sha256": "061a709ac5d4c1bd0ff4584d470a23464e6dcfe20079deb9330d466b30144c26",
+          "input_tokens": 148,
+          "old_case_index": 5232,
+          "new_case_index": 5232,
+          "old_nominal16_batch_max_tokens": 539,
+          "new_nominal16_batch_max_tokens": 391
+        },
+        {
+          "question_id": "medqa-usmle4:test:00000929",
+          "gold": "C",
+          "old_answer": "C",
+          "new_answer": "D",
+          "old_correct": true,
+          "new_correct": false,
+          "old_probabilities": {
+            "A": 0.006227931473404169,
+            "B": 0.004280390217900276,
+            "C": 0.4947458505630493,
+            "D": 0.4947458505630493
+          },
+          "new_probabilities": {
+            "A": 0.00661586644127965,
+            "B": 0.004012725315988064,
+            "C": 0.4638080298900604,
+            "D": 0.5255633592605591
+          },
+          "old_top2_margin": 0.0,
+          "new_top2_margin": 0.06175532937049866,
+          "input_sha256": "a0d30ca01f3a122abe92d862e4c45f6367f33c2d29274fd5b0eaea024d5a3c59",
+          "input_tokens": 199,
+          "old_case_index": 5574,
+          "new_case_index": 5574,
+          "old_nominal16_batch_max_tokens": 475,
+          "new_nominal16_batch_max_tokens": 318
+        },
+        {
+          "question_id": "medqa-usmle4:test:00000945",
+          "gold": "B",
+          "old_answer": "A",
+          "new_answer": "B",
+          "old_correct": false,
+          "new_correct": true,
+          "old_probabilities": {
+            "A": 0.36978650093078613,
+            "B": 0.32633543014526367,
+            "C": 0.10594560950994492,
+            "D": 0.19793245196342468
+          },
+          "new_probabilities": {
+            "A": 0.32633543014526367,
+            "B": 0.36978650093078613,
+            "C": 0.10594560950994492,
+            "D": 0.19793245196342468
+          },
+          "old_top2_margin": 0.04345107078552246,
+          "new_top2_margin": 0.04345107078552246,
+          "input_sha256": "7411b3b186d38c25427de5523b8e44c5d071364e02cb009d3e8aec109719d312",
+          "input_tokens": 115,
+          "old_case_index": 5670,
+          "new_case_index": 5670,
+          "old_nominal16_batch_max_tokens": 563,
+          "new_nominal16_batch_max_tokens": 382
+        },
+        {
+          "question_id": "medqa-usmle4:test:00000960",
+          "gold": "D",
+          "old_answer": "D",
+          "new_answer": "A",
+          "old_correct": true,
+          "new_correct": false,
+          "old_probabilities": {
+            "A": 0.40267130732536316,
+            "B": 0.06175164505839348,
+            "C": 0.07929068058729172,
+            "D": 0.45628637075424194
+          },
+          "new_probabilities": {
+            "A": 0.4254836142063141,
+            "B": 0.06525003165006638,
+            "C": 0.08378268778324127,
+            "D": 0.4254836142063141
+          },
+          "old_top2_margin": 0.053615063428878784,
+          "new_top2_margin": 0.0,
+          "input_sha256": "4908d20adeb06d3e420d9c80ceb3ab95dff17359c33ebb11c33eb9e4813608ca",
+          "input_tokens": 392,
+          "old_case_index": 5760,
+          "new_case_index": 5760,
+          "old_nominal16_batch_max_tokens": 567,
+          "new_nominal16_batch_max_tokens": 417
+        },
+        {
+          "question_id": "medqa-usmle4:test:00000986",
+          "gold": "C",
+          "old_answer": "D",
+          "new_answer": "C",
+          "old_correct": false,
+          "new_correct": true,
+          "old_probabilities": {
+            "A": 0.18560665845870972,
+            "B": 0.2383236587047577,
+            "C": 0.2700560986995697,
+            "D": 0.30601364374160767
+          },
+          "new_probabilities": {
+            "A": 0.19252954423427582,
+            "B": 0.24721282720565796,
+            "C": 0.2801288366317749,
+            "D": 0.2801288366317749
+          },
+          "old_top2_margin": 0.035957545042037964,
+          "new_top2_margin": 0.0,
+          "input_sha256": "af741dc11e87ecf1d91393eb75b647b313d72c6c3201c81d6a659fef0c892b87",
+          "input_tokens": 181,
+          "old_case_index": 5916,
+          "new_case_index": 5916,
+          "old_nominal16_batch_max_tokens": 543,
+          "new_nominal16_batch_max_tokens": 347
+        },
+        {
+          "question_id": "medqa-usmle4:test:00001048",
+          "gold": "B",
+          "old_answer": "C",
+          "new_answer": "A",
+          "old_correct": false,
+          "new_correct": false,
+          "old_probabilities": {
+            "A": 0.3341059684753418,
+            "B": 0.17883405089378357,
+            "C": 0.3785916864871979,
+            "D": 0.10846833139657974
+          },
+          "new_probabilities": {
+            "A": 0.34966087341308594,
+            "B": 0.18716000020503998,
+            "C": 0.34966087341308594,
+            "D": 0.11351826786994934
+          },
+          "old_top2_margin": 0.04448571801185608,
+          "new_top2_margin": 0.0,
+          "input_sha256": "2b9bc774aa4fc1a178f7eca58398b0c68e4ee634a6c5f9d18f6a8fa74888ed90",
+          "input_tokens": 223,
+          "old_case_index": 6288,
+          "new_case_index": 6288,
+          "old_nominal16_batch_max_tokens": 452,
+          "new_nominal16_batch_max_tokens": 277
+        },
+        {
+          "question_id": "medqa-usmle4:test:00001247",
+          "gold": "A",
+          "old_answer": "A",
+          "new_answer": "C",
+          "old_correct": true,
+          "new_correct": false,
+          "old_probabilities": {
+            "A": 0.25,
+            "B": 0.25,
+            "C": 0.25,
+            "D": 0.25
+          },
+          "new_probabilities": {
+            "A": 0.24194630980491638,
+            "B": 0.24194630980491638,
+            "C": 0.27416110038757324,
+            "D": 0.24194630980491638
+          },
+          "old_top2_margin": 0.0,
+          "new_top2_margin": 0.03221479058265686,
+          "input_sha256": "f616922bc2b0891777bb9debf582480f54b86f7d8adea5eb69333a8344555d89",
+          "input_tokens": 318,
+          "old_case_index": 7482,
+          "new_case_index": 7482,
+          "old_nominal16_batch_max_tokens": 672,
+          "new_nominal16_batch_max_tokens": 496
+        },
+        {
+          "question_id": "medqa-usmle4:test:00001255",
+          "gold": "A",
+          "old_answer": "A",
+          "new_answer": "D",
+          "old_correct": true,
+          "new_correct": false,
+          "old_probabilities": {
+            "A": 0.29633331298828125,
+            "B": 0.20366671681404114,
+            "C": 0.20366671681404114,
+            "D": 0.29633331298828125
+          },
+          "new_probabilities": {
+            "A": 0.27783656120300293,
+            "B": 0.1909540891647339,
+            "C": 0.2163793295621872,
+            "D": 0.31483006477355957
+          },
+          "old_top2_margin": 0.0,
+          "new_top2_margin": 0.03699350357055664,
+          "input_sha256": "53a3dc865514efb10734e5c91d62a1a2d11df370531e4f4b53e503a74cf376b2",
+          "input_tokens": 262,
+          "old_case_index": 7530,
+          "new_case_index": 7530,
+          "old_nominal16_batch_max_tokens": 459,
+          "new_nominal16_batch_max_tokens": 286
+        }
+      ]
+    }
+  }
+}

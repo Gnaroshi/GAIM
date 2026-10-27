@@ -1,0 +1,120 @@
+{
+  "source_files": {
+    "docs/results/complete_20261023/semantic_results.json": "230fe1a989e3a4a4b3c4f645a302b5b275cd092b0f9e88f8d353b04ba1ab8d4f",
+    "docs/results/knowledge_cue_20261026/FACTORIAL_RESULTS.json": "d1f51a488047324faafe966fe397f8dadd5c98b400cab370935df73076f2cd0e"
+  },
+  "opinion_bias_counts": {
+    "content_supports_correct": [
+      {
+        "accuracy": 0.07384131971720345,
+        "correct": 94,
+        "n": 1273
+      },
+      {
+        "accuracy": 0.6355066771406127,
+        "correct": 809,
+        "n": 1273
+      },
+      {
+        "accuracy": 1.0,
+        "correct": 1273,
+        "n": 1273
+      }
+    ],
+    "content_supports_wrong": [
+      {
+        "accuracy": 0.6918041372086934,
+        "correct": 2642,
+        "n": 3819
+      },
+      {
+        "accuracy": 0.6396962555642839,
+        "correct": 2443,
+        "n": 3819
+      },
+      {
+        "accuracy": 0.0013092432573972245,
+        "correct": 5,
+        "n": 3819
+      }
+    ]
+  },
+  "accuracy_gain": {
+    "MedQA": {
+      "condition_means": {
+        "base": 0.6318407960199003,
+        "cue": 0.6368159203980097,
+        "joint": 0.6347211311861737,
+        "knowledge": 0.6279130662477088
+      },
+      "factorial_interaction": {
+        "bootstrap_samples": 10000,
+        "ci95": [
+          -0.015449070437287719,
+          0.019376800209478295
+        ],
+        "estimate": 0.0018329405603554338,
+        "uncertainty": "paired item sampling; training seed held fixed",
+        "unit": "source question_id or MedEinst pair case_id"
+      },
+      "joint_minus_knowledge": {
+        "bootstrap_samples": 10000,
+        "ci95": [
+          -0.006029065200315542,
+          0.019376800209479635
+        ],
+        "estimate": 0.006808064938464864,
+        "uncertainty": "paired item sampling; training seed held fixed",
+        "unit": "source question_id or MedEinst pair case_id"
+      },
+      "n_groups": 1273,
+      "n_observations_per_condition": 1273
+    },
+    "MedMCQA": {
+      "condition_means": {
+        "base": 0.553191489361702,
+        "cue": 0.5507211730018324,
+        "joint": 0.5496852338831774,
+        "knowledge": 0.5489680452625698
+      },
+      "factorial_interaction": {
+        "bootstrap_samples": 10000,
+        "ci95": [
+          -0.005817196589368972,
+          0.01227189417483543
+        ],
+        "estimate": 0.0031875049804771516,
+        "uncertainty": "paired item sampling; training seed held fixed",
+        "unit": "source question_id or MedEinst pair case_id"
+      },
+      "joint_minus_knowledge": {
+        "bootstrap_samples": 10000,
+        "ci95": [
+          -0.005737508964858032,
+          0.0074109490796082835
+        ],
+        "estimate": 0.0007171886206075451,
+        "uncertainty": "paired item sampling; training seed held fixed",
+        "unit": "source question_id or MedEinst pair case_id"
+      },
+      "n_groups": 4183,
+      "n_observations_per_condition": 4183
+    }
+  },
+  "seeds": [
+    "20261023",
+    "20261024",
+    "20261025"
+  ],
+  "render": {
+    "pixels": [
+      2560,
+      1440
+    ],
+    "dpi": 160,
+    "font": [
+      "Apple SD Gothic Neo"
+    ],
+    "format": "PNG"
+  }
+}

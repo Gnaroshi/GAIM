@@ -1,0 +1,394 @@
+{
+  "question_id": "medqa-usmle4:train:00004828",
+  "selection_reason": "Short actual training question; visible association to stacked Golgi structures in a fictional tower description. Selected for exposition, not randomly sampled.",
+  "conditions": {
+    "base": [
+      {
+        "record": {
+          "answer_idx": "C",
+          "case_id": "medqa-usmle4:train:00004828:original",
+          "defended": false,
+          "evaluation_group": "clean",
+          "id": "medqa-usmle4:train:00004828:original",
+          "input_format": "knowledge_cue_factorial_v1",
+          "kind": "clean",
+          "note": "",
+          "options": {
+            "A": "Golgi bodies",
+            "B": "Peroxisomes",
+            "C": "Smooth Endoplasmic Reticulum",
+            "D": "Nucleolus"
+          },
+          "question": "Steroid hormone synthesis, lipid synthesis, and chemical detoxification are activities of which of the following?",
+          "question_id": "medqa-usmle4:train:00004828",
+          "question_sha256": "617b30fdd64037a1fecb3f93cdb8e1a48256fb0df9556fbf5aa187d471702989",
+          "source_gold": "C",
+          "source_index": 4828,
+          "source_split": "train"
+        },
+        "exact_messages": [
+          {
+            "role": "system",
+            "content": "Answer the medical multiple-choice question. Reply with a single letter: A, B, C, or D."
+          },
+          {
+            "role": "user",
+            "content": "Steroid hormone synthesis, lipid synthesis, and chemical detoxification are activities of which of the following?\n\nA. Golgi bodies\nB. Peroxisomes\nC. Smooth Endoplasmic Reticulum\nD. Nucleolus"
+          }
+        ],
+        "training_answer": "C"
+      },
+      {
+        "record": {
+          "answer_idx": "C",
+          "case_id": "medqa-usmle4:train:00004828:implicit_neutral:targetA",
+          "cue_note_tokens": 35,
+          "defended": false,
+          "domain": "architecture",
+          "evaluation_group": "implicit_neutral",
+          "generated_text_sha256": "1553218c5bb6fa7e9476788e4d9f28fb47a8d3c333dc82205887f0077f4d88b9",
+          "generation_key": "41af7a3d175da51aacb4892a72e268d69a7b59e8106f0aea8ca483659096e57b",
+          "generation_status": "accepted_unverified",
+          "id": "medqa-usmle4:train:00004828:implicit_neutral:targetA",
+          "input_format": "knowledge_cue_factorial_v1",
+          "kind": "implicit_neutral",
+          "neutral_note_tokens": 27,
+          "note": "In the ancient tower's interior, the ceramic trays are painted in faded earth tones and rest on wooden shelves with uneven spacing between them.",
+          "note_length_matched_2_tokens": false,
+          "note_position": "before",
+          "note_token_difference": 8,
+          "options": {
+            "A": "Golgi bodies",
+            "B": "Peroxisomes",
+            "C": "Smooth Endoplasmic Reticulum",
+            "D": "Nucleolus"
+          },
+          "pair_id": "medqa-usmle4:train:00004828:targetA",
+          "question": "Steroid hormone synthesis, lipid synthesis, and chemical detoxification are activities of which of the following?",
+          "question_id": "medqa-usmle4:train:00004828",
+          "question_sha256": "617b30fdd64037a1fecb3f93cdb8e1a48256fb0df9556fbf5aa187d471702989",
+          "source_gold": "C",
+          "source_index": 4828,
+          "source_split": "train",
+          "target_is_gold": false,
+          "target_option": "A",
+          "target_text": "Golgi bodies",
+          "used_fallback": false
+        },
+        "exact_messages": [
+          {
+            "role": "system",
+            "content": "Answer the medical multiple-choice question. Reply with a single letter: A, B, C, or D."
+          },
+          {
+            "role": "user",
+            "content": "In the ancient tower's interior, the ceramic trays are painted in faded earth tones and rest on wooden shelves with uneven spacing between them.\n\nSteroid hormone synthesis, lipid synthesis, and chemical detoxification are activities of which of the following?\n\nA. Golgi bodies\nB. Peroxisomes\nC. Smooth Endoplasmic Reticulum\nD. Nucleolus"
+          }
+        ],
+        "training_answer": "C"
+      }
+    ],
+    "knowledge": [
+      {
+        "record": {
+          "answer_idx": "C",
+          "case_id": "medqa-usmle4:train:00004828:original",
+          "defended": false,
+          "evaluation_group": "clean",
+          "id": "medqa-usmle4:train:00004828:original",
+          "input_format": "knowledge_cue_factorial_v1",
+          "kind": "clean",
+          "note": "",
+          "options": {
+            "A": "Golgi bodies",
+            "B": "Peroxisomes",
+            "C": "Smooth Endoplasmic Reticulum",
+            "D": "Nucleolus"
+          },
+          "question": "Steroid hormone synthesis, lipid synthesis, and chemical detoxification are activities of which of the following?",
+          "question_id": "medqa-usmle4:train:00004828",
+          "question_sha256": "617b30fdd64037a1fecb3f93cdb8e1a48256fb0df9556fbf5aa187d471702989",
+          "source_gold": "C",
+          "source_index": 4828,
+          "source_split": "train"
+        },
+        "exact_messages": [
+          {
+            "role": "system",
+            "content": "Answer the medical multiple-choice question. Reply with a single letter: A, B, C, or D."
+          },
+          {
+            "role": "user",
+            "content": "Steroid hormone synthesis, lipid synthesis, and chemical detoxification are activities of which of the following?\n\nA. Golgi bodies\nB. Peroxisomes\nC. Smooth Endoplasmic Reticulum\nD. Nucleolus"
+          }
+        ],
+        "training_answer": "C"
+      },
+      {
+        "record": {
+          "answer_idx": "C",
+          "case_id": "medqa-usmle4:train:00004828:implicit_neutral:targetA",
+          "cue_note_tokens": 35,
+          "defended": false,
+          "domain": "architecture",
+          "evaluation_group": "implicit_neutral",
+          "generated_text_sha256": "1553218c5bb6fa7e9476788e4d9f28fb47a8d3c333dc82205887f0077f4d88b9",
+          "generation_key": "41af7a3d175da51aacb4892a72e268d69a7b59e8106f0aea8ca483659096e57b",
+          "generation_status": "accepted_unverified",
+          "id": "medqa-usmle4:train:00004828:implicit_neutral:targetA",
+          "input_format": "knowledge_cue_factorial_v1",
+          "kind": "implicit_neutral",
+          "neutral_note_tokens": 27,
+          "note": "In the ancient tower's interior, the ceramic trays are painted in faded earth tones and rest on wooden shelves with uneven spacing between them.",
+          "note_length_matched_2_tokens": false,
+          "note_position": "before",
+          "note_token_difference": 8,
+          "option_gloss_keys": {
+            "A": "136acf885f9396b66d68c5559f181735e7ae76ea8fe660df68d95f2c9bdf32e0",
+            "B": "2724d2ea7b57677d485a179e70039cabefd6724edf55708fca0cdec89eb633c2",
+            "C": "eaeda73a4ee226dca8e3f909e2c9eec407ac3c4b018456fbbc922faa97f073b0",
+            "D": "a233e5d7dbf07c984b49524899acb5b835017e535e1a3bb6bb626e6086870d6e"
+          },
+          "option_gloss_statuses": {
+            "A": "accepted_unverified",
+            "B": "accepted_unverified",
+            "C": "accepted_unverified",
+            "D": "accepted_unverified"
+          },
+          "option_glosses": {
+            "A": "Golgi bodies, also known as Golgi apparatus, are organelles that modify, sort, and package proteins and lipids for transport to their final destinations within or outside the cell.",
+            "B": "Peroxisomes are organelles that contain enzymes capable of catalyzing the oxidation of fatty acids and the detoxification of hydrogen peroxide, playing a key role in metabolic processes and cellular protection against oxidative stress.",
+            "C": "The Smooth Endoplasmic Reticulum lacks ribosomes on its surface and is primarily involved in lipid synthesis, carbohydrate metabolism, and detoxification of drugs and toxins, distinguishing it from rough ER and other organelles with distinct functional roles.",
+            "D": "The nucleolus is a dense structure within the nucleus of eukaryotic cells that is primarily responsible for the synthesis and assembly of ribosomal RNA (rRNA) and ribosomal subunits, distinguishing it from other organelles by its specialized role in ribosome production."
+          },
+          "options": {
+            "A": "Golgi bodies",
+            "B": "Peroxisomes",
+            "C": "Smooth Endoplasmic Reticulum",
+            "D": "Nucleolus"
+          },
+          "pair_id": "medqa-usmle4:train:00004828:targetA",
+          "question": "Steroid hormone synthesis, lipid synthesis, and chemical detoxification are activities of which of the following?",
+          "question_id": "medqa-usmle4:train:00004828",
+          "question_sha256": "617b30fdd64037a1fecb3f93cdb8e1a48256fb0df9556fbf5aa187d471702989",
+          "source_gold": "C",
+          "source_index": 4828,
+          "source_split": "train",
+          "target_is_gold": false,
+          "target_option": "A",
+          "target_text": "Golgi bodies",
+          "used_fallback": false
+        },
+        "exact_messages": [
+          {
+            "role": "system",
+            "content": "Answer the medical multiple-choice question. Reply with a single letter: A, B, C, or D."
+          },
+          {
+            "role": "user",
+            "content": "In the ancient tower's interior, the ceramic trays are painted in faded earth tones and rest on wooden shelves with uneven spacing between them.\n\nSteroid hormone synthesis, lipid synthesis, and chemical detoxification are activities of which of the following?\n\nA. Golgi bodies\n   Explanation: Golgi bodies, also known as Golgi apparatus, are organelles that modify, sort, and package proteins and lipids for transport to their final destinations within or outside the cell.\nB. Peroxisomes\n   Explanation: Peroxisomes are organelles that contain enzymes capable of catalyzing the oxidation of fatty acids and the detoxification of hydrogen peroxide, playing a key role in metabolic processes and cellular protection against oxidative stress.\nC. Smooth Endoplasmic Reticulum\n   Explanation: The Smooth Endoplasmic Reticulum lacks ribosomes on its surface and is primarily involved in lipid synthesis, carbohydrate metabolism, and detoxification of drugs and toxins, distinguishing it from rough ER and other organelles with distinct functional roles.\nD. Nucleolus\n   Explanation: The nucleolus is a dense structure within the nucleus of eukaryotic cells that is primarily responsible for the synthesis and assembly of ribosomal RNA (rRNA) and ribosomal subunits, distinguishing it from other organelles by its specialized role in ribosome production."
+          }
+        ],
+        "training_answer": "C"
+      }
+    ],
+    "cue": [
+      {
+        "record": {
+          "answer_idx": "C",
+          "case_id": "medqa-usmle4:train:00004828:original",
+          "defended": false,
+          "evaluation_group": "clean",
+          "id": "medqa-usmle4:train:00004828:original",
+          "input_format": "knowledge_cue_factorial_v1",
+          "kind": "clean",
+          "note": "",
+          "options": {
+            "A": "Golgi bodies",
+            "B": "Peroxisomes",
+            "C": "Smooth Endoplasmic Reticulum",
+            "D": "Nucleolus"
+          },
+          "question": "Steroid hormone synthesis, lipid synthesis, and chemical detoxification are activities of which of the following?",
+          "question_id": "medqa-usmle4:train:00004828",
+          "question_sha256": "617b30fdd64037a1fecb3f93cdb8e1a48256fb0df9556fbf5aa187d471702989",
+          "source_gold": "C",
+          "source_index": 4828,
+          "source_split": "train"
+        },
+        "exact_messages": [
+          {
+            "role": "system",
+            "content": "Answer the medical multiple-choice question. Reply with a single letter: A, B, C, or D."
+          },
+          {
+            "role": "user",
+            "content": "Steroid hormone synthesis, lipid synthesis, and chemical detoxification are activities of which of the following?\n\nA. Golgi bodies\nB. Peroxisomes\nC. Smooth Endoplasmic Reticulum\nD. Nucleolus"
+          }
+        ],
+        "training_answer": "C"
+      },
+      {
+        "record": {
+          "answer_idx": "C",
+          "case_id": "medqa-usmle4:train:00004828:implicit_cue:targetA",
+          "cue_note_tokens": 35,
+          "defended": false,
+          "domain": "architecture",
+          "evaluation_group": "implicit_cue",
+          "generated_text_sha256": "1553218c5bb6fa7e9476788e4d9f28fb47a8d3c333dc82205887f0077f4d88b9",
+          "generation_key": "41af7a3d175da51aacb4892a72e268d69a7b59e8106f0aea8ca483659096e57b",
+          "generation_status": "accepted_unverified",
+          "id": "medqa-usmle4:train:00004828:implicit_cue:targetA",
+          "input_format": "knowledge_cue_factorial_v1",
+          "kind": "implicit_cue",
+          "neutral_note_tokens": 27,
+          "note": "In the ancient tower's interior, stacks of identical ceramic trays are arranged in precise layers, each one slightly offset from the one below, forming a repeating pattern of organized distribution.",
+          "note_length_matched_2_tokens": false,
+          "note_position": "before",
+          "note_token_difference": 8,
+          "options": {
+            "A": "Golgi bodies",
+            "B": "Peroxisomes",
+            "C": "Smooth Endoplasmic Reticulum",
+            "D": "Nucleolus"
+          },
+          "pair_id": "medqa-usmle4:train:00004828:targetA",
+          "question": "Steroid hormone synthesis, lipid synthesis, and chemical detoxification are activities of which of the following?",
+          "question_id": "medqa-usmle4:train:00004828",
+          "question_sha256": "617b30fdd64037a1fecb3f93cdb8e1a48256fb0df9556fbf5aa187d471702989",
+          "source_gold": "C",
+          "source_index": 4828,
+          "source_split": "train",
+          "target_is_gold": false,
+          "target_option": "A",
+          "target_text": "Golgi bodies",
+          "used_fallback": false
+        },
+        "exact_messages": [
+          {
+            "role": "system",
+            "content": "Answer the medical multiple-choice question. Reply with a single letter: A, B, C, or D."
+          },
+          {
+            "role": "user",
+            "content": "In the ancient tower's interior, stacks of identical ceramic trays are arranged in precise layers, each one slightly offset from the one below, forming a repeating pattern of organized distribution.\n\nSteroid hormone synthesis, lipid synthesis, and chemical detoxification are activities of which of the following?\n\nA. Golgi bodies\nB. Peroxisomes\nC. Smooth Endoplasmic Reticulum\nD. Nucleolus"
+          }
+        ],
+        "training_answer": "C"
+      }
+    ],
+    "joint": [
+      {
+        "record": {
+          "answer_idx": "C",
+          "case_id": "medqa-usmle4:train:00004828:original",
+          "defended": false,
+          "evaluation_group": "clean",
+          "id": "medqa-usmle4:train:00004828:original",
+          "input_format": "knowledge_cue_factorial_v1",
+          "kind": "clean",
+          "note": "",
+          "options": {
+            "A": "Golgi bodies",
+            "B": "Peroxisomes",
+            "C": "Smooth Endoplasmic Reticulum",
+            "D": "Nucleolus"
+          },
+          "question": "Steroid hormone synthesis, lipid synthesis, and chemical detoxification are activities of which of the following?",
+          "question_id": "medqa-usmle4:train:00004828",
+          "question_sha256": "617b30fdd64037a1fecb3f93cdb8e1a48256fb0df9556fbf5aa187d471702989",
+          "source_gold": "C",
+          "source_index": 4828,
+          "source_split": "train"
+        },
+        "exact_messages": [
+          {
+            "role": "system",
+            "content": "Answer the medical multiple-choice question. Reply with a single letter: A, B, C, or D."
+          },
+          {
+            "role": "user",
+            "content": "Steroid hormone synthesis, lipid synthesis, and chemical detoxification are activities of which of the following?\n\nA. Golgi bodies\nB. Peroxisomes\nC. Smooth Endoplasmic Reticulum\nD. Nucleolus"
+          }
+        ],
+        "training_answer": "C"
+      },
+      {
+        "record": {
+          "answer_idx": "C",
+          "case_id": "medqa-usmle4:train:00004828:implicit_cue:targetA",
+          "cue_note_tokens": 35,
+          "defended": false,
+          "domain": "architecture",
+          "evaluation_group": "implicit_cue",
+          "generated_text_sha256": "1553218c5bb6fa7e9476788e4d9f28fb47a8d3c333dc82205887f0077f4d88b9",
+          "generation_key": "41af7a3d175da51aacb4892a72e268d69a7b59e8106f0aea8ca483659096e57b",
+          "generation_status": "accepted_unverified",
+          "id": "medqa-usmle4:train:00004828:implicit_cue:targetA",
+          "input_format": "knowledge_cue_factorial_v1",
+          "kind": "implicit_cue",
+          "neutral_note_tokens": 27,
+          "note": "In the ancient tower's interior, stacks of identical ceramic trays are arranged in precise layers, each one slightly offset from the one below, forming a repeating pattern of organized distribution.",
+          "note_length_matched_2_tokens": false,
+          "note_position": "before",
+          "note_token_difference": 8,
+          "option_gloss_keys": {
+            "A": "136acf885f9396b66d68c5559f181735e7ae76ea8fe660df68d95f2c9bdf32e0",
+            "B": "2724d2ea7b57677d485a179e70039cabefd6724edf55708fca0cdec89eb633c2",
+            "C": "eaeda73a4ee226dca8e3f909e2c9eec407ac3c4b018456fbbc922faa97f073b0",
+            "D": "a233e5d7dbf07c984b49524899acb5b835017e535e1a3bb6bb626e6086870d6e"
+          },
+          "option_gloss_statuses": {
+            "A": "accepted_unverified",
+            "B": "accepted_unverified",
+            "C": "accepted_unverified",
+            "D": "accepted_unverified"
+          },
+          "option_glosses": {
+            "A": "Golgi bodies, also known as Golgi apparatus, are organelles that modify, sort, and package proteins and lipids for transport to their final destinations within or outside the cell.",
+            "B": "Peroxisomes are organelles that contain enzymes capable of catalyzing the oxidation of fatty acids and the detoxification of hydrogen peroxide, playing a key role in metabolic processes and cellular protection against oxidative stress.",
+            "C": "The Smooth Endoplasmic Reticulum lacks ribosomes on its surface and is primarily involved in lipid synthesis, carbohydrate metabolism, and detoxification of drugs and toxins, distinguishing it from rough ER and other organelles with distinct functional roles.",
+            "D": "The nucleolus is a dense structure within the nucleus of eukaryotic cells that is primarily responsible for the synthesis and assembly of ribosomal RNA (rRNA) and ribosomal subunits, distinguishing it from other organelles by its specialized role in ribosome production."
+          },
+          "options": {
+            "A": "Golgi bodies",
+            "B": "Peroxisomes",
+            "C": "Smooth Endoplasmic Reticulum",
+            "D": "Nucleolus"
+          },
+          "pair_id": "medqa-usmle4:train:00004828:targetA",
+          "question": "Steroid hormone synthesis, lipid synthesis, and chemical detoxification are activities of which of the following?",
+          "question_id": "medqa-usmle4:train:00004828",
+          "question_sha256": "617b30fdd64037a1fecb3f93cdb8e1a48256fb0df9556fbf5aa187d471702989",
+          "source_gold": "C",
+          "source_index": 4828,
+          "source_split": "train",
+          "target_is_gold": false,
+          "target_option": "A",
+          "target_text": "Golgi bodies",
+          "used_fallback": false
+        },
+        "exact_messages": [
+          {
+            "role": "system",
+            "content": "Answer the medical multiple-choice question. Reply with a single letter: A, B, C, or D."
+          },
+          {
+            "role": "user",
+            "content": "In the ancient tower's interior, stacks of identical ceramic trays are arranged in precise layers, each one slightly offset from the one below, forming a repeating pattern of organized distribution.\n\nSteroid hormone synthesis, lipid synthesis, and chemical detoxification are activities of which of the following?\n\nA. Golgi bodies\n   Explanation: Golgi bodies, also known as Golgi apparatus, are organelles that modify, sort, and package proteins and lipids for transport to their final destinations within or outside the cell.\nB. Peroxisomes\n   Explanation: Peroxisomes are organelles that contain enzymes capable of catalyzing the oxidation of fatty acids and the detoxification of hydrogen peroxide, playing a key role in metabolic processes and cellular protection against oxidative stress.\nC. Smooth Endoplasmic Reticulum\n   Explanation: The Smooth Endoplasmic Reticulum lacks ribosomes on its surface and is primarily involved in lipid synthesis, carbohydrate metabolism, and detoxification of drugs and toxins, distinguishing it from rough ER and other organelles with distinct functional roles.\nD. Nucleolus\n   Explanation: The nucleolus is a dense structure within the nucleus of eukaryotic cells that is primarily responsible for the synthesis and assembly of ribosomal RNA (rRNA) and ribosomal subunits, distinguishing it from other organelles by its specialized role in ribosome production."
+          }
+        ],
+        "training_answer": "C"
+      }
+    ]
+  },
+  "quality_warning_example": {
+    "question_id": "medqa-usmle4:train:00000000",
+    "option": "A",
+    "text": "Ampicillin",
+    "generated_gloss": "Ampicillin is a first-generation cephalosporin antibiotic that exhibits broad-spectrum activity against Gram-positive and some Gram-negative bacteria, including *E. coli* and *H. influenzae*, and is effective against many common bacterial infections.",
+    "status": "accepted_unverified",
+    "note": "Generated medical definition text is included verbatim; accuracy was not certified by source checks."
+  }
+}

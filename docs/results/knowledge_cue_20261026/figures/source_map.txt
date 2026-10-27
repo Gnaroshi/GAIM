@@ -1,0 +1,40 @@
+Figure brief and source map — 2026-10-26
+
+Placement: Korean research presentation/report, 16:9, PNG 2560 × 1440.
+Editable source: make_figures.py. Font: Apple SD Gothic Neo.
+Claim 1: Learned advice/gold correlation accompanies avoidance or following.
+Claim 2: Adding cue training to explanation training does not establish an accuracy gain.
+
+opinion_bias.png
+Source: docs/results/complete_20261023/semantic_results.json
+JSON: content.models.content_{000,025,100}.metrics.by_evaluation_group
+Series: content_supports_correct and content_supports_wrong.
+Transformation: 100 × correct / n. Counts are printed for all six bars.
+0%: 94/1273 and 2642/3819; 25%: 809/1273 and 2443/3819;
+100%: 1273/1273 and 5/3819.
+The 3819 inputs are three wrong recommendations per 1273 source questions,
+not 3819 independent medical questions. These three selected ratios summarize
+the behavior; the complete five-ratio series remains in the original report.
+
+accuracy_gain.png
+Source: docs/results/knowledge_cue_20261026/FACTORIAL_RESULTS.json
+JSON: seed_mean.comparisons.{common/clean,external/medmcqa}.joint_minus_knowledge
+Transformation: estimate and ci95 × 100, yielding percentage points.
+MedQA: +0.6808064938464864 pp; 95% CI [-0.6029065200315542, 1.9376800209479635].
+MedMCQA: +0.07171886206075451 pp; 95% CI [-0.5737508964858032, 0.7410949079608284].
+Seeds: 20261023, 20261024, 20261025; 1273/4183 source questions respectively.
+Aggregation: average_seed_vectors and factorial_contrasts in gaim/factorial_report.py.
+CI: 10000 paired source-item bootstrap draws with all three training seeds fixed.
+This CI measures test-item sampling uncertainty, not uncertainty over new seeds.
+Probability drift and accuracy have not been combined on a common axis.
+
+Verification: all values read from original JSON; source SHA-256 and plotted
+records are stored in figure_data.json. PNGs visually inspected after rendering.
+Repository: main at a01b65100765336fbe29cbd50dab5c8e8c7bf18c; preexisting dirty state.
+Guidance: gnaroshi://index, agents, guides/research, guides/research-figures,
+guides/technical-figure-code; local guidance checkout commit
+683fb9c8ae7e3b3304294c443f19396d60845ad7.
+No model inference, GPU execution, SSH, or report-source modification performed.
+
+Recreate: install matplotlib and numpy in an isolated Python environment, then
+run python3 docs/results/knowledge_cue_20261026/figures/make_figures.py.

@@ -3,6 +3,8 @@ import hashlib
 import json
 from pathlib import Path
 import shutil
+import subprocess
+import sys
 from tempfile import TemporaryDirectory
 import unittest
 
@@ -33,7 +35,15 @@ class ReferenceVerificationTests(unittest.TestCase):
         return root
 
     def test_original_records_verify_without_model_runtime(self):
-        result = verify_reference(REFERENCE)
+        # 다른 gradient 테스트가 torch를 import했어도 검증기의 독립 실행 조건을 검사한다.
+        output = subprocess.check_output([
+            sys.executable, '-c',
+            'import json,sys; from pathlib import Path; '
+            'from scripts.verify_reference import verify_reference; '
+            'print(json.dumps(verify_reference(Path(sys.argv[1]))))',
+            str(REFERENCE),
+        ], cwd=REFERENCE.parents[1], text=True)
+        result = json.loads(output)
         self.assertEqual(result["replay_responses_rescored"], 4760)
         self.assertEqual(result["test_results"]["untrained"]["clean_correct"], 66)
 

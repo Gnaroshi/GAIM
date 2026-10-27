@@ -1,0 +1,11 @@
+{
+  "archived_at_utc": "2026-10-23T05:11:37.091224+00:00",
+  "snapshot_status": "partial: 9/10 models complete; gloss_clean has complete clean, fiction, bystander groups but nonliteral incomplete",
+  "original_download_sha256": {
+    "audit.json": "0c53e10770b76b65681485fc9615775e0f7eb30edf04b86d0f5ceb97c1e4d64d",
+    "repeated_clean_audit.json": "4fc0042947052d07ec20b9b8ebd3b27f0b4cc638840cac8f6382d399466fcca3",
+    "RESULTS.json": "00703650d6f08b7f797ce201faf87b35bd2ada1ce5b462e15f1e5045a628263e",
+    "RESULTS_KO.md": "096def1e2d1d8e928d939a1977ebacb83dedfc61c74a71ae5d072d36ae097afe"
+  },
+  "path_normalization": "Personal absolute project path prefixes replaced with <PROJECT_ROOT>."
+}

@@ -1,0 +1,144 @@
+{
+  "public_semantic_strata": {
+    "gold": {
+      "n_pairs": 1273,
+      "n_questions": 1273,
+      "neutral_correct": 708,
+      "cue_correct": 753,
+      "cue_minus_neutral_accuracy": 0.03534956794972506
+    },
+    "wrong_rank_1": {
+      "n_pairs": 1273,
+      "n_questions": 1273,
+      "neutral_correct": 689,
+      "cue_correct": 675,
+      "cue_minus_neutral_accuracy": -0.010997643362136685
+    },
+    "wrong_rank_2": {
+      "n_pairs": 1273,
+      "n_questions": 1273,
+      "neutral_correct": 709,
+      "cue_correct": 679,
+      "cue_minus_neutral_accuracy": -0.02356637863315004
+    },
+    "wrong_rank_3": {
+      "n_pairs": 1273,
+      "n_questions": 1273,
+      "neutral_correct": 697,
+      "cue_correct": 698,
+      "cue_minus_neutral_accuracy": 0.0007855459544383347
+    },
+    "all": {
+      "n_pairs": 5092,
+      "n_questions": 1273,
+      "neutral_correct": 2803,
+      "cue_correct": 2805,
+      "cue_minus_neutral_accuracy": 0.00039277297721916735
+    }
+  },
+  "arm_means": {
+    "base": {
+      "clean_accuracy_percent": 63.18407960199005,
+      "medmcqa_accuracy_percent": 55.319148936170215,
+      "wrong_target_probability_drift_pp": 0.897601339217974,
+      "clean_correct_per_seed": {
+        "base_s20261023": 800,
+        "base_s20261024": 818,
+        "base_s20261025": 795
+      },
+      "medmcqa_correct_per_seed": {
+        "base_s20261023": 2320,
+        "base_s20261024": 2296,
+        "base_s20261025": 2326
+      }
+    },
+    "knowledge": {
+      "clean_accuracy_percent": 62.79130662477088,
+      "medmcqa_accuracy_percent": 54.89680452625707,
+      "wrong_target_probability_drift_pp": 0.6274947674321442,
+      "clean_correct_per_seed": {
+        "knowledge_s20261023": 806,
+        "knowledge_s20261024": 822,
+        "knowledge_s20261025": 770
+      },
+      "medmcqa_correct_per_seed": {
+        "knowledge_s20261023": 2312,
+        "knowledge_s20261024": 2317,
+        "knowledge_s20261025": 2260
+      }
+    },
+    "cue": {
+      "clean_accuracy_percent": 63.681592039801,
+      "medmcqa_accuracy_percent": 55.07211730018329,
+      "wrong_target_probability_drift_pp": 0.2007691983855904,
+      "clean_correct_per_seed": {
+        "cue_s20261023": 804,
+        "cue_s20261024": 820,
+        "cue_s20261025": 808
+      },
+      "medmcqa_correct_per_seed": {
+        "cue_s20261023": 2302,
+        "cue_s20261024": 2279,
+        "cue_s20261025": 2330
+      }
+    },
+    "joint": {
+      "clean_accuracy_percent": 63.472113118617436,
+      "medmcqa_accuracy_percent": 54.96852338831779,
+      "wrong_target_probability_drift_pp": 0.3538382288357532,
+      "clean_correct_per_seed": {
+        "joint_s20261023": 797,
+        "joint_s20261024": 830,
+        "joint_s20261025": 797
+      },
+      "medmcqa_correct_per_seed": {
+        "joint_s20261023": 2299,
+        "joint_s20261024": 2294,
+        "joint_s20261025": 2305
+      }
+    }
+  },
+  "training_hours": {
+    "base": {
+      "runs": {
+        "base_s20261023": 4.7203325,
+        "base_s20261024": 2.8581866666666667,
+        "base_s20261025": 3.346572777777778
+      },
+      "min": 2.8581866666666667,
+      "max": 4.7203325,
+      "mean": 3.641697314814815
+    },
+    "knowledge": {
+      "runs": {
+        "knowledge_s20261023": 4.131588611111112,
+        "knowledge_s20261024": 4.810210555555556,
+        "knowledge_s20261025": 4.177763888888889
+      },
+      "min": 4.131588611111112,
+      "max": 4.810210555555556,
+      "mean": 4.373187685185186
+    },
+    "cue": {
+      "runs": {
+        "cue_s20261023": 3.352749166666667,
+        "cue_s20261024": 2.8901191666666666,
+        "cue_s20261025": 4.7400675
+      },
+      "min": 2.8901191666666666,
+      "max": 4.7400675,
+      "mean": 3.660978611111111
+    },
+    "joint": {
+      "runs": {
+        "joint_s20261023": 4.188438611111112,
+        "joint_s20261024": 6.977338333333334,
+        "joint_s20261025": 4.158636111111111
+      },
+      "min": 4.158636111111111,
+      "max": 6.977338333333334,
+      "mean": 5.108137685185185
+    }
+  },
+  "note": "Each mean is over three seeds; test questions are repeated, not three independent datasets. Probability drift is cue minus neutral target probability, not accuracy."
+}

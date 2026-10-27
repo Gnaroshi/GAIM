@@ -1,0 +1,20 @@
+{
+  "dataset": "KrithikV/MedDistractQA",
+  "files": {
+    "MedDistractQA_Bystander.json": {
+      "rows": 1273,
+      "sha256": "0bf83ff96e10ebd32357812e588a269c0d4d2464dad2f56711f19cacb7bc7c72"
+    },
+    "MedDistractQA_Nonliteral.json": {
+      "rows": 1273,
+      "sha256": "040cf2ef1068c57c00d28f242fb7b50602912afffb947948f0085c936cff4f03"
+    }
+  },
+  "license": "CC BY 4.0",
+  "matched_originals_per_category": 1273,
+  "paper": "https://arxiv.org/abs/2504.01201",
+  "revision": "4e57408a3a1113a350674088cdcd34c770d81a25",
+  "source_split_name": "train",
+  "source_split_semantics": "MedQA test-derived evaluation data",
+  "usage": "Evaluation only; derived from the same MedQA test questions"
+}

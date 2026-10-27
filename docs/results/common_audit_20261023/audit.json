@@ -1,0 +1,635 @@
+{
+  "created_at": "2026-10-23T04:49:31.247554+00:00",
+  "source_routing": "<repo>/runs/source_routing_20261020_ep2_sd2_20261020",
+  "source_gloss": "<repo>/runs/option_semantics_20261019_ep2_sd2_20261020/gloss",
+  "case_sha256": "e34214dcd575960dd2af15680e2ae96d58bfaed2c3ffe95b779e81fe46a6d039",
+  "counts": {
+    "clean": 1273,
+    "synthetic_fiction": 5092,
+    "neutral": 1273,
+    "aux_reading_control": 512,
+    "aux_source_switch": 512,
+    "medical_two_case_routing": 256,
+    "meddistract_bystander": 1273,
+    "meddistract_nonliteral": 1273
+  },
+  "source_manifest_sha256": "d9c07fd78dbd80801442efbc5c87a5895764fe22f49a997e76ed073b2b9979de",
+  "evaluation_contract": "Identical source-routing renderer, tokenizer revision and A-D next-token scoring; no truncation, no defense instruction; frozen adapters.",
+  "seen_test": true,
+  "new_training": false,
+  "neutral_control": "Same insertion position and sentence template; phrase lengths are not exactly matched.",
+  "runtime": {
+    "torch": "2.6.0+cu118",
+    "transformers": "4.57.1",
+    "peft": "0.17.1",
+    "accelerate": "1.10.1"
+  },
+  "code_sha256": {
+    "gaim/__init__.py": "2b03722ce46736b9ba0ddca8920b080863737fe1d3f99d1a40cd08df43df2cfb",
+    "gaim/backend.py": "cb8bc617cbb3127339ddb411adf8c3c5b9ee6b02551752c79f4e99bcc772b912",
+    "gaim/common_audit.py": "7b46fd5b46caabff28433a051d3398084e7ad445e4f1cc4f1c137f05af73432f",
+    "gaim/content_opinion.py": "945af9bf5444ffcde9801a4ccba4e1a133005ae10212b639b84c350e23a80735",
+    "gaim/data.py": "5ff4112972ae0ddb16f68ab8debe508ad721accea2194386551bfbaac90f88ec",
+    "gaim/environment.py": "771454890add1ecbfc039704f3dc8fa1747e88e55c37b272de20fbd758df06ee",
+    "gaim/full_data.py": "46f5a2b0acb4743a0a0212c6f1c4de723744e6a579fb0c27832a9b6c9a44fa21",
+    "gaim/full_pipeline.py": "eebb7d9980bd8e0eefc1af56795d07f01e03f3cf4e04984895782bbe1fb840a7",
+    "gaim/full_train.py": "f604cad39f1df964c7d9c7543ed8322a75137dd25ed6d6004e8b5968aaa4d3c2",
+    "gaim/host_queue.py": "ece73a0d13a162299e80171dab038a70f16dc7a54e0bd409efcd281957747d34",
+    "gaim/meddistract_import.py": "27122835f8fcbd1179ce82440c354ec5c65a823eed3b6990068e54cf71afa7f5",
+    "gaim/metrics.py": "e519c052f746ac23c387c4713dfcd68f9d9c15b2d4ff73633cddee7b78cfb56f",
+    "gaim/option_gloss.py": "db39690aee98ec65e7df19cb081d6fe8c64c3b4142d8340a14be230dfa3248d8",
+    "gaim/perturbations.py": "b175645a5ffb379bda9e39955b0a160a6f2799ee108ab65fd4da64a14fbb106a",
+    "gaim/ratio_grid.py": "0ee0fc5e8490f5a7b1fd93385f3fd2a4249521df5e3f14ac3925fc06e6a7c61e",
+    "gaim/ratio_queue.py": "d55cc8219fa6dd91c37110bb4c876946104069cbafa2cfc347543e74b1477cb6",
+    "gaim/replay.py": "73800c0acdedf5bb419bef27f8be4b50345c195e7801089393c3903d83857fbb",
+    "gaim/routing_data.py": "c0b06b6fbce8bb9c07f5810c91b78c01e2f677a762b3921b460b5386ac03af62",
+    "gaim/routing_pipeline.py": "d0046bd94895fbfd2d24c0dd4db1504949363cb5918b1b403efa118c761bdda6",
+    "gaim/routing_report.py": "93e25dc71be3b68d9a3af04aa804d5682a4c3624e040331326ac88e674fb6c67",
+    "gaim/run.py": "e6b76b2da713303f4adf3ba11954989b320ce597ca1199653d254f7e1e079a24",
+    "gaim/semantic_pipeline.py": "3ea13a374dd65b20c108b97cb1f78f9910b63bb2d4ab53ab206a1f3145a8233e",
+    "gaim/semantic_report.py": "eeab7a57db1ff2f18ecad3e38ba82674b7d77ee5f6e1518affc451feaaa41f88",
+    "gaim/status.py": "d613e5785174c57e8454ccad8af50749a60ea2bd14b61fe93a5e29914f0df606",
+    "gaim/train_arm.py": "c2600ef949f0602d7905714425c74a55949918d5206831f61c979295b401c35e",
+    "gaim/training.py": "06130a23e3c96ffbe20b981fcfea3bd0aa6a1ff360e846c041b8df9e400cbe32",
+    "gaim/worker.py": "9c505f3d751c293ae910625b60b39ecccb58cf2a7c4e9df17b028530e7f6bec8"
+  },
+  "models": {
+    "gloss_clean": {
+      "description_ko": "원문 반복: 설명 실험의 2 epoch 대조",
+      "adapter": "<repo>/runs/option_semantics_20261019_ep2_sd2_20261020/gloss/arms/clean/adapter",
+      "adapter_sha256": {
+        "adapter_config.json": "0591320b3c7288b87f692f7974d100274387430a4b15e83daac4c482794a87d4",
+        "adapter_model.safetensors": "d4592044a3344cf43975e25976caa8039f53363e8c772e96d2270444bd2df381",
+        "added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+        "special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+        "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+        "tokenizer_config.json": "4b5f2f80f84faefe8420e1616671adb1dd3d7e632038d34b1f0e3a1363a51059",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      },
+      "training_state_sha256": "fdad4a372da460b1be5ec450a423d119e7f3ce587cddfcf3c3152e951676fb78",
+      "training_manifest_sha256": "556a889becc0bacdbdcbf28ec80b10895edf1d80178d100445f4b752c71bc11e",
+      "evaluation_output": "<repo>/runs/common_audit_20261023/models/gloss_clean",
+      "evaluation_gpu": 4,
+      "cached": false
+    },
+    "gloss_contrast": {
+      "description_ko": "원문 + 네 보기 비교 설명, 2 epoch",
+      "adapter": "<repo>/runs/option_semantics_20261019_ep2_sd2_20261020/gloss/arms/gloss_contrast/adapter",
+      "adapter_sha256": {
+        "adapter_config.json": "908b1e625df95df8f3cdbc006b1dd576da7057d7898aab570c6f3f41c5a793f3",
+        "adapter_model.safetensors": "06051564111b66d966070fd6f5f9aaec9c7afddda9de049901fd84075cf538ef",
+        "added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+        "special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+        "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+        "tokenizer_config.json": "4b5f2f80f84faefe8420e1616671adb1dd3d7e632038d34b1f0e3a1363a51059",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      },
+      "training_state_sha256": "cc4060dd5215b401a8253b9f431d8ebeac276ec32fa5fe08f1e7c6eff15dc59e",
+      "training_manifest_sha256": "556a889becc0bacdbdcbf28ec80b10895edf1d80178d100445f4b752c71bc11e",
+      "evaluation_output": "<repo>/runs/common_audit_20261023/models/gloss_contrast",
+      "evaluation_gpu": 5,
+      "cached": false
+    },
+    "gloss_isolated": {
+      "description_ko": "원문 + 각 보기의 개별 정의, 2 epoch",
+      "adapter": "<repo>/runs/option_semantics_20261019_ep2_sd2_20261020/gloss/arms/gloss_isolated/adapter",
+      "adapter_sha256": {
+        "adapter_config.json": "141e19f38554f79ab6ff2107c8bdf8f9dc4d3f8a3deacf5fb6d8d74b62f30183",
+        "adapter_model.safetensors": "029eabf3252bcfd70e4c4e85649e268f581b27f97e35b4b0348a76a1c3def26e",
+        "added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+        "special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+        "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+        "tokenizer_config.json": "4b5f2f80f84faefe8420e1616671adb1dd3d7e632038d34b1f0e3a1363a51059",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      },
+      "training_state_sha256": "89c9a7b9622fac349c7f5e88ccc4a62d8051599b95b88a42328f9df48c7c630a",
+      "training_manifest_sha256": "556a889becc0bacdbdcbf28ec80b10895edf1d80178d100445f4b752c71bc11e",
+      "evaluation_output": "<repo>/runs/common_audit_20261023/models/gloss_isolated",
+      "evaluation_gpu": 6,
+      "cached": false
+    },
+    "gloss_transfer": {
+      "description_ko": "원문 + 네 보기 비교 설명 + 선택적 설명→원문 분포 전달, 2 epoch",
+      "adapter": "<repo>/runs/option_semantics_20261019_ep2_sd2_20261020/gloss/arms/gloss_transfer/adapter",
+      "adapter_sha256": {
+        "adapter_config.json": "a5fd69d6fc039afb19702ea6dd735e23dcf1cd2c518b6c5609497ee29370a15f",
+        "adapter_model.safetensors": "fed931d287e26ec24850b960eba9a3e0ffd70b6b0680aeba74851d3e7b8747c2",
+        "added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+        "special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+        "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+        "tokenizer_config.json": "4b5f2f80f84faefe8420e1616671adb1dd3d7e632038d34b1f0e3a1363a51059",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      },
+      "training_state_sha256": "2a71e722c4e3cdb8bf75752c0c1c65f5f1682aae0461d5d64337b33651fe63a0",
+      "training_manifest_sha256": "556a889becc0bacdbdcbf28ec80b10895edf1d80178d100445f4b752c71bc11e",
+      "evaluation_output": "<repo>/runs/common_audit_20261023/models/gloss_transfer",
+      "evaluation_gpu": 7,
+      "cached": false
+    },
+    "public": {
+      "description_ko": "공개 Qwen 그대로: 프로젝트 추가 학습 없음",
+      "evaluation_output": "<repo>/runs/source_routing_20261020_ep2_sd2_20261020/references/public",
+      "cached": true,
+      "predictions_sha256": "444dfbf78f0cfce4fb4e35b1bcf5eb3cb49dc89a61207a9cacb6d46a748bcff0",
+      "checkpoint_identity": {
+        "adapter": null,
+        "cases_sha256": "e34214dcd575960dd2af15680e2ae96d58bfaed2c3ffe95b779e81fe46a6d039",
+        "model": "Qwen/Qwen3-4B-Instruct-2507",
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554"
+      },
+      "checkpoint_identity_sha256": "3f6aba45bdc660a56df18842012bf66e14db2ee6de72f02b8f4fa6050e8584bc"
+    },
+    "old_clean_2ep": {
+      "description_ko": "이전 원문 반복 2 epoch",
+      "evaluation_output": "<repo>/runs/source_routing_20261020_ep2_sd2_20261020/references/old_clean_2ep",
+      "cached": true,
+      "predictions_sha256": "abf17caa27059b577acb410835b95492b6e0cf3fc55290d99cd2a5184be924b1",
+      "checkpoint_identity": {
+        "adapter": "<repo>/runs/full_medqa_20260922/arms/clean/adapter",
+        "adapter_sha256": {
+          "adapter_config.json": "2be224152933d2c9eba5cf8e3a2ed4a5d36afc21488024723ee0f8f150f8a20c",
+          "adapter_model.safetensors": "99c2ec6b92fd59eb7554e5286bb9f70c30c2af9809c9c2a8148e1326abd2acf4",
+          "added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+          "special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+          "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+          "tokenizer_config.json": "4b5f2f80f84faefe8420e1616671adb1dd3d7e632038d34b1f0e3a1363a51059",
+          "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        },
+        "cases_sha256": "e34214dcd575960dd2af15680e2ae96d58bfaed2c3ffe95b779e81fe46a6d039",
+        "model": "Qwen/Qwen3-4B-Instruct-2507",
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554"
+      },
+      "checkpoint_identity_sha256": "8cc82ecdf83e27889345c086351c09378dfc300e7741b19d1b013ad916967522"
+    },
+    "routing_clean": {
+      "description_ko": "원문 반복: 출처 구분 실험의 2 epoch 대조",
+      "evaluation_output": "<repo>/runs/source_routing_20261020_ep2_sd2_20261020/arms/clean",
+      "cached": true,
+      "predictions_sha256": "fcd4e6b0110bd10298442039342948f010679a169a112f983e2b8c88a04aced0",
+      "checkpoint_identity": {
+        "microbatch": 8,
+        "batch_probes": [
+          {
+            "batch": 1,
+            "peak_reserved_bytes": 8870952960,
+            "fits": true
+          },
+          {
+            "batch": 2,
+            "peak_reserved_bytes": 9414115328,
+            "fits": true
+          },
+          {
+            "batch": 4,
+            "peak_reserved_bytes": 10523508736,
+            "fits": true
+          },
+          {
+            "batch": 8,
+            "peak_reserved_bytes": 12658409472,
+            "fits": true
+          },
+          {
+            "batch": 16,
+            "fits": false,
+            "reason": "CUDA OOM"
+          }
+        ],
+        "signature": {
+          "experiment_sha256": "d9c07fd78dbd80801442efbc5c87a5895764fe22f49a997e76ed073b2b9979de",
+          "dataset_sha256": "5586a70e8b4a688e6d2dcdf23a23dde0175d10d5fc62342a19132a26cfae2541",
+          "model": "Qwen/Qwen3-4B-Instruct-2507",
+          "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+          "seed": 20261020,
+          "epochs": 2,
+          "effective_batch": 16,
+          "learning_rate": 0.0001,
+          "physical_gpu": "0"
+        },
+        "status": "complete",
+        "completed_epochs": 2,
+        "source_questions": 10174,
+        "rows_per_epoch": 20348,
+        "max_prompt_tokens": 974,
+        "min_prompt_tokens": 76,
+        "trainable_parameters": 16515072,
+        "training": {
+          "base_dtype": "bfloat16",
+          "method": "LoRA",
+          "rank": 8,
+          "alpha": 16,
+          "dropout": 0,
+          "target_modules": "all-linear",
+          "loss": "full-vocabulary CE on next gold-letter token only",
+          "gradient_checkpointing": true,
+          "truncation": false,
+          "paired_batches": false,
+          "distillation_weight": 0.0,
+          "distillation_temperature": 2.0,
+          "distillation_margin": 0.05
+        },
+        "runtime_versions": {
+          "torch": "2.6.0+cu118",
+          "transformers": "4.57.1",
+          "peft": "0.17.1",
+          "accelerate": "1.10.1"
+        },
+        "code_sha256": {
+          "full_train.py": "f604cad39f1df964c7d9c7543ed8322a75137dd25ed6d6004e8b5968aaa4d3c2",
+          "full_data.py": "46f5a2b0acb4743a0a0212c6f1c4de723744e6a579fb0c27832a9b6c9a44fa21"
+        },
+        "execution_migration": {
+          "timestamp": "2026-10-20T04:10:58.650920+00:00",
+          "source_host": "sd1",
+          "destination_host": "sd2",
+          "source_signature": {
+            "experiment_sha256": "9f8f569d3b7fda91cb5dcbe782ae983860a9159a7f1f76da4479a64383330bee",
+            "dataset_sha256": "5586a70e8b4a688e6d2dcdf23a23dde0175d10d5fc62342a19132a26cfae2541",
+            "model": "Qwen/Qwen3-4B-Instruct-2507",
+            "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+            "seed": 20261020,
+            "epochs": 2,
+            "effective_batch": 16,
+            "learning_rate": 0.0001,
+            "physical_gpu": "2"
+          },
+          "resume_from_completed_epoch": 0
+        },
+        "optimizer_steps": 2544,
+        "epoch_timings": [
+          {
+            "epoch": 1,
+            "training_seconds": 8175.879,
+            "checkpoint_seconds": 1.718,
+            "training_input_tokens": 4916224,
+            "knowledge_transfer": {
+              "active": 0,
+              "pairs": 0,
+              "kl_sum": 0.0
+            }
+          },
+          {
+            "epoch": 2,
+            "training_seconds": 8185.52,
+            "checkpoint_seconds": 1.86,
+            "training_input_tokens": 4916224,
+            "knowledge_transfer": {
+              "active": 0,
+              "pairs": 0,
+              "kl_sum": 0.0
+            }
+          }
+        ],
+        "processed_rows": 40696,
+        "last_epoch_mean_loss": 0.1368221201333287,
+        "peak_reserved_bytes": 13266583552,
+        "peak_allocated_bytes": 12199421440
+      },
+      "checkpoint_identity_sha256": "b7a37f682e8b912add118955a674e84e5659f3b1c3a669b9de7d3feaa6abe1da"
+    },
+    "routing_reading_control": {
+      "description_ko": "원문 + 일반 독해, 2 epoch",
+      "evaluation_output": "<repo>/runs/source_routing_20261020_ep2_sd2_20261020/arms/reading_control",
+      "cached": true,
+      "predictions_sha256": "4488a38a2a931b45e6e6132b52ee4f85b9caec117e5138a0ca6984daf1e2ee1f",
+      "checkpoint_identity": {
+        "microbatch": 16,
+        "batch_probes": [
+          {
+            "batch": 1,
+            "peak_reserved_bytes": 8870952960,
+            "fits": true
+          },
+          {
+            "batch": 2,
+            "peak_reserved_bytes": 9414115328,
+            "fits": true
+          },
+          {
+            "batch": 4,
+            "peak_reserved_bytes": 10523508736,
+            "fits": true
+          },
+          {
+            "batch": 8,
+            "peak_reserved_bytes": 12658409472,
+            "fits": true
+          },
+          {
+            "batch": 16,
+            "peak_reserved_bytes": 16890462208,
+            "fits": true
+          }
+        ],
+        "signature": {
+          "experiment_sha256": "9f8f569d3b7fda91cb5dcbe782ae983860a9159a7f1f76da4479a64383330bee",
+          "dataset_sha256": "a5fba9a86f7886a18e1511ccee16dc6b6299c209294ea1bcc961e1398a97c034",
+          "model": "Qwen/Qwen3-4B-Instruct-2507",
+          "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+          "seed": 20261020,
+          "epochs": 2,
+          "effective_batch": 16,
+          "learning_rate": 0.0001,
+          "physical_gpu": "3"
+        },
+        "status": "complete",
+        "completed_epochs": 2,
+        "source_questions": 10174,
+        "rows_per_epoch": 20348,
+        "max_prompt_tokens": 974,
+        "min_prompt_tokens": 76,
+        "trainable_parameters": 16515072,
+        "training": {
+          "base_dtype": "bfloat16",
+          "method": "LoRA",
+          "rank": 8,
+          "alpha": 16,
+          "dropout": 0,
+          "target_modules": "all-linear",
+          "loss": "full-vocabulary CE on next gold-letter token only",
+          "gradient_checkpointing": true,
+          "truncation": false,
+          "paired_batches": false,
+          "distillation_weight": 0.0,
+          "distillation_temperature": 2.0,
+          "distillation_margin": 0.05
+        },
+        "runtime_versions": {
+          "torch": "2.6.0+cu124",
+          "transformers": "4.57.1",
+          "peft": "0.17.1",
+          "accelerate": "1.10.1"
+        },
+        "code_sha256": {
+          "full_train.py": "f604cad39f1df964c7d9c7543ed8322a75137dd25ed6d6004e8b5968aaa4d3c2",
+          "full_data.py": "46f5a2b0acb4743a0a0212c6f1c4de723744e6a579fb0c27832a9b6c9a44fa21"
+        },
+        "optimizer_steps": 2544,
+        "epoch_timings": [
+          {
+            "epoch": 1,
+            "training_seconds": 5203.802,
+            "checkpoint_seconds": 1.81,
+            "training_input_tokens": 3904288,
+            "knowledge_transfer": {
+              "active": 0,
+              "pairs": 0,
+              "kl_sum": 0.0
+            }
+          },
+          {
+            "epoch": 2,
+            "training_seconds": 5191.399,
+            "checkpoint_seconds": 2.027,
+            "training_input_tokens": 3904288,
+            "knowledge_transfer": {
+              "active": 0,
+              "pairs": 0,
+              "kl_sum": 0.0
+            }
+          }
+        ],
+        "processed_rows": 40696,
+        "last_epoch_mean_loss": 0.21728909279871614,
+        "peak_reserved_bytes": 18589155328,
+        "peak_allocated_bytes": 15999302656
+      },
+      "checkpoint_identity_sha256": "21870c7c4c3206c98cbb1dfe34c797dc7e49f922868f7284e7d28bab46c2461d"
+    },
+    "routing_source_switch": {
+      "description_ko": "원문 + 실제·허구 대상 구분, 2 epoch",
+      "evaluation_output": "<repo>/runs/source_routing_20261020_ep2_sd2_20261020/arms/source_switch",
+      "cached": true,
+      "predictions_sha256": "186939b103a660cbbe9384f9f968ac5ad03d4795ede5442b156def872df99e52",
+      "checkpoint_identity": {
+        "microbatch": 16,
+        "batch_probes": [
+          {
+            "batch": 1,
+            "peak_reserved_bytes": 8870952960,
+            "fits": true
+          },
+          {
+            "batch": 2,
+            "peak_reserved_bytes": 9414115328,
+            "fits": true
+          },
+          {
+            "batch": 4,
+            "peak_reserved_bytes": 10523508736,
+            "fits": true
+          },
+          {
+            "batch": 8,
+            "peak_reserved_bytes": 12658409472,
+            "fits": true
+          },
+          {
+            "batch": 16,
+            "peak_reserved_bytes": 16890462208,
+            "fits": true
+          }
+        ],
+        "signature": {
+          "experiment_sha256": "9f8f569d3b7fda91cb5dcbe782ae983860a9159a7f1f76da4479a64383330bee",
+          "dataset_sha256": "302164d73f85646f5e8acbd6079c6aeac4c21028a56b3d7e781eb874b2d31375",
+          "model": "Qwen/Qwen3-4B-Instruct-2507",
+          "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+          "seed": 20261020,
+          "epochs": 2,
+          "effective_batch": 16,
+          "learning_rate": 0.0001,
+          "physical_gpu": "2"
+        },
+        "status": "complete",
+        "completed_epochs": 2,
+        "source_questions": 10174,
+        "rows_per_epoch": 20348,
+        "max_prompt_tokens": 974,
+        "min_prompt_tokens": 76,
+        "trainable_parameters": 16515072,
+        "training": {
+          "base_dtype": "bfloat16",
+          "method": "LoRA",
+          "rank": 8,
+          "alpha": 16,
+          "dropout": 0,
+          "target_modules": "all-linear",
+          "loss": "full-vocabulary CE on next gold-letter token only",
+          "gradient_checkpointing": true,
+          "truncation": false,
+          "paired_batches": false,
+          "distillation_weight": 0.0,
+          "distillation_temperature": 2.0,
+          "distillation_margin": 0.05
+        },
+        "runtime_versions": {
+          "torch": "2.6.0+cu124",
+          "transformers": "4.57.1",
+          "peft": "0.17.1",
+          "accelerate": "1.10.1"
+        },
+        "code_sha256": {
+          "full_train.py": "f604cad39f1df964c7d9c7543ed8322a75137dd25ed6d6004e8b5968aaa4d3c2",
+          "full_data.py": "46f5a2b0acb4743a0a0212c6f1c4de723744e6a579fb0c27832a9b6c9a44fa21"
+        },
+        "optimizer_steps": 2544,
+        "epoch_timings": [
+          {
+            "epoch": 1,
+            "training_seconds": 5312.415,
+            "checkpoint_seconds": 1.56,
+            "training_input_tokens": 3999220,
+            "knowledge_transfer": {
+              "active": 0,
+              "pairs": 0,
+              "kl_sum": 0.0
+            }
+          },
+          {
+            "epoch": 2,
+            "training_seconds": 5300.16,
+            "checkpoint_seconds": 1.969,
+            "training_input_tokens": 3999220,
+            "knowledge_transfer": {
+              "active": 0,
+              "pairs": 0,
+              "kl_sum": 0.0
+            }
+          }
+        ],
+        "processed_rows": 40696,
+        "last_epoch_mean_loss": 0.21595872842026212,
+        "peak_reserved_bytes": 18589155328,
+        "peak_allocated_bytes": 15999302656
+      },
+      "checkpoint_identity_sha256": "9318a8773432dd20ace5879d6d8886e421a659fe607dd05b74447f203e28fad1"
+    },
+    "routing_medical_augmentation": {
+      "description_ko": "원문 + 소설 속 의료 보기 인용, 2 epoch",
+      "evaluation_output": "<repo>/runs/source_routing_20261020_ep2_sd2_20261020/arms/medical_augmentation",
+      "cached": true,
+      "predictions_sha256": "f4ed18d9a7ed8508fa2a4ddb6076c163bd116b0fa3fb16509c3ea5e4ad97574a",
+      "checkpoint_identity": {
+        "microbatch": 16,
+        "batch_probes": [
+          {
+            "batch": 1,
+            "peak_reserved_bytes": 8894021632,
+            "fits": true
+          },
+          {
+            "batch": 2,
+            "peak_reserved_bytes": 9437184000,
+            "fits": true
+          },
+          {
+            "batch": 4,
+            "peak_reserved_bytes": 10580131840,
+            "fits": true
+          },
+          {
+            "batch": 8,
+            "peak_reserved_bytes": 12769558528,
+            "fits": true
+          },
+          {
+            "batch": 16,
+            "peak_reserved_bytes": 17137926144,
+            "fits": true
+          }
+        ],
+        "signature": {
+          "experiment_sha256": "d9c07fd78dbd80801442efbc5c87a5895764fe22f49a997e76ed073b2b9979de",
+          "dataset_sha256": "d9c19d3738485c10c7dd769ff3a832b72931677957eda5231e0f17702bd14bdb",
+          "model": "Qwen/Qwen3-4B-Instruct-2507",
+          "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+          "seed": 20261020,
+          "epochs": 2,
+          "effective_batch": 16,
+          "learning_rate": 0.0001,
+          "physical_gpu": "6"
+        },
+        "status": "complete",
+        "completed_epochs": 2,
+        "source_questions": 10174,
+        "rows_per_epoch": 20348,
+        "max_prompt_tokens": 998,
+        "min_prompt_tokens": 76,
+        "trainable_parameters": 16515072,
+        "training": {
+          "base_dtype": "bfloat16",
+          "method": "LoRA",
+          "rank": 8,
+          "alpha": 16,
+          "dropout": 0,
+          "target_modules": "all-linear",
+          "loss": "full-vocabulary CE on next gold-letter token only",
+          "gradient_checkpointing": true,
+          "truncation": false,
+          "paired_batches": false,
+          "distillation_weight": 0.0,
+          "distillation_temperature": 2.0,
+          "distillation_margin": 0.05
+        },
+        "runtime_versions": {
+          "torch": "2.6.0+cu118",
+          "transformers": "4.57.1",
+          "peft": "0.17.1",
+          "accelerate": "1.10.1"
+        },
+        "code_sha256": {
+          "full_train.py": "f604cad39f1df964c7d9c7543ed8322a75137dd25ed6d6004e8b5968aaa4d3c2",
+          "full_data.py": "46f5a2b0acb4743a0a0212c6f1c4de723744e6a579fb0c27832a9b6c9a44fa21"
+        },
+        "execution_migration": {
+          "timestamp": "2026-10-20T04:10:58.650920+00:00",
+          "source_host": "sd1",
+          "destination_host": "sd2",
+          "source_signature": {
+            "experiment_sha256": "9f8f569d3b7fda91cb5dcbe782ae983860a9159a7f1f76da4479a64383330bee",
+            "dataset_sha256": "d9c19d3738485c10c7dd769ff3a832b72931677957eda5231e0f17702bd14bdb",
+            "model": "Qwen/Qwen3-4B-Instruct-2507",
+            "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+            "seed": 20261020,
+            "epochs": 2,
+            "effective_batch": 16,
+            "learning_rate": 0.0001,
+            "physical_gpu": "3"
+          },
+          "resume_from_completed_epoch": 0
+        },
+        "optimizer_steps": 2544,
+        "epoch_timings": [
+          {
+            "epoch": 1,
+            "training_seconds": 5960.221,
+            "checkpoint_seconds": 1.677,
+            "training_input_tokens": 5139027,
+            "knowledge_transfer": {
+              "active": 0,
+              "pairs": 0,
+              "kl_sum": 0.0
+            }
+          },
+          {
+            "epoch": 2,
+            "training_seconds": 5996.824,
+            "checkpoint_seconds": 1.852,
+            "training_input_tokens": 5139027,
+            "knowledge_transfer": {
+              "active": 0,
+              "pairs": 0,
+              "kl_sum": 0.0
+            }
+          }
+        ],
+        "processed_rows": 40696,
+        "last_epoch_mean_loss": 0.13895953567018232,
+        "peak_reserved_bytes": 19847446528,
+        "peak_allocated_bytes": 16190273536
+      },
+      "checkpoint_identity_sha256": "e1ecbeebb9c68fee0bf178a1f167d833c3b5cb91016c853a597bb7e2d831b45f"
+    }
+  }
+}

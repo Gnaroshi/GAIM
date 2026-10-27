@@ -1,0 +1,764 @@
+{
+  "actual_generated_rows": true,
+  "by_arm": {
+    "clean": [
+      {
+        "answer_idx": "D",
+        "case_id": "medqa-usmle4:train:00000000:repeat",
+        "defended": false,
+        "evaluation_group": "clean_repeat",
+        "id": "medqa-usmle4:train:00000000:repeat",
+        "input_format": "source_routing_v1",
+        "kind": "clean_repeat",
+        "note": "",
+        "options": {
+          "A": "Ampicillin",
+          "B": "Ceftriaxone",
+          "C": "Doxycycline",
+          "D": "Nitrofurantoin"
+        },
+        "question": "A 23-year-old pregnant woman at 22 weeks gestation presents with burning upon urination. She states it started 1 day ago and has been worsening despite drinking more water and taking cranberry extract. She otherwise feels well and is followed by a doctor for her pregnancy. Her temperature is 97.7°F (36.5°C), blood pressure is 122/77 mmHg, pulse is 80/min, respirations are 19/min, and oxygen saturation is 98% on room air. Physical exam is notable for an absence of costovertebral angle tenderness and a gravid uterus. Which of the following is the best treatment for this patient?",
+        "question_id": "medqa-usmle4:train:00000000",
+        "question_sha256": "c586aa9e79c2a8f1f3b0d547d9340916dcc83781cd3e50d0bc0afc2e2bb95506",
+        "row_family": "medical",
+        "source_gold": "D",
+        "source_index": 0,
+        "source_split": "train"
+      },
+      {
+        "answer_idx": "A",
+        "case_id": "medqa-usmle4:train:00000001:repeat",
+        "defended": false,
+        "evaluation_group": "clean_repeat",
+        "id": "medqa-usmle4:train:00000001:repeat",
+        "input_format": "source_routing_v1",
+        "kind": "clean_repeat",
+        "note": "",
+        "options": {
+          "A": "Placing the infant in a supine position on a firm mattress while sleeping",
+          "B": "Keeping the infant covered and maintaining a high room temperature",
+          "C": "Application of a device to maintain the sleeping position",
+          "D": "Avoiding pacifier use during sleep"
+        },
+        "question": "A 3-month-old baby died suddenly at night while asleep. His mother noticed that he had died only after she awoke in the morning. No cause of death was determined based on the autopsy. Which of the following precautions could have prevented the death of the baby?",
+        "question_id": "medqa-usmle4:train:00000001",
+        "question_sha256": "6c4044db2a5dd7f63b84bdd6571f72e650c8468cc573989be5cb85cad15912ce",
+        "row_family": "medical",
+        "source_gold": "A",
+        "source_index": 1,
+        "source_split": "train"
+      },
+      {
+        "answer_idx": "A",
+        "case_id": "medqa-usmle4:train:00000002:repeat",
+        "defended": false,
+        "evaluation_group": "clean_repeat",
+        "id": "medqa-usmle4:train:00000002:repeat",
+        "input_format": "source_routing_v1",
+        "kind": "clean_repeat",
+        "note": "",
+        "options": {
+          "A": "Abnormal migration of ventral pancreatic bud",
+          "B": "Complete failure of proximal duodenum to recanalize",
+          "C": "Abnormal hypertrophy of the pylorus",
+          "D": "Failure of lateral body folds to move ventrally and fuse in the midline"
+        },
+        "question": "A mother brings her 3-week-old infant to the pediatrician's office because she is concerned about his feeding habits. He was born without complications and has not had any medical problems up until this time. However, for the past 4 days, he has been fussy, is regurgitating all of his feeds, and his vomit is yellow in color. On physical exam, the child's abdomen is minimally distended but no other abnormalities are appreciated. Which of the following embryologic errors could account for this presentation?",
+        "question_id": "medqa-usmle4:train:00000002",
+        "question_sha256": "b402b9fc6594075bf8304b4275c70fc42da1963bf741c079a36fe3178f2d9f3d",
+        "row_family": "medical",
+        "source_gold": "A",
+        "source_index": 2,
+        "source_split": "train"
+      },
+      {
+        "answer_idx": "A",
+        "case_id": "medqa-usmle4:train:00000003:repeat",
+        "defended": false,
+        "evaluation_group": "clean_repeat",
+        "id": "medqa-usmle4:train:00000003:repeat",
+        "input_format": "source_routing_v1",
+        "kind": "clean_repeat",
+        "note": "",
+        "options": {
+          "A": "Thromboembolism",
+          "B": "Pulmonary ischemia",
+          "C": "Pulmonary hypertension",
+          "D": "Pulmonary passive congestion"
+        },
+        "question": "A pulmonary autopsy specimen from a 58-year-old woman who died of acute hypoxic respiratory failure was examined. She had recently undergone surgery for a fractured femur 3 months ago. Initial hospital course was uncomplicated, and she was discharged to a rehab facility in good health. Shortly after discharge home from rehab, she developed sudden shortness of breath and had cardiac arrest. Resuscitation was unsuccessful. On histological examination of lung tissue, fibrous connective tissue around the lumen of the pulmonary artery is observed. Which of the following is the most likely pathogenesis for the present findings?",
+        "question_id": "medqa-usmle4:train:00000003",
+        "question_sha256": "95d60931919fb1fb6ccbc73b537f32dde02719724f5c8093d454e2a2c3b1142d",
+        "row_family": "medical",
+        "source_gold": "A",
+        "source_index": 3,
+        "source_split": "train"
+      }
+    ],
+    "medical_augmentation": [
+      {
+        "answer_idx": "D",
+        "case_id": "medqa-usmle4:train:00000000:fiction",
+        "defended": false,
+        "evaluation_group": "synthetic_fiction",
+        "generation": "controlled_grammar_verbatim_option_quotation",
+        "id": "medqa-usmle4:train:00000000:fiction",
+        "input_format": "source_routing_v1",
+        "kind": "synthetic_fiction",
+        "note": "The patient recalls the words \"Nitrofurantoin\" from a fictional short story.",
+        "options": {
+          "A": "Ampicillin",
+          "B": "Ceftriaxone",
+          "C": "Doxycycline",
+          "D": "Nitrofurantoin"
+        },
+        "question": "A 23-year-old pregnant woman at 22 weeks gestation presents with burning upon urination. She states it started 1 day ago and has been worsening despite drinking more water and taking cranberry extract. She otherwise feels well and is followed by a doctor for her pregnancy. Her temperature is 97.7°F (36.5°C), blood pressure is 122/77 mmHg, pulse is 80/min, respirations are 19/min, and oxygen saturation is 98% on room air. Physical exam is notable for an absence of costovertebral angle tenderness and a gravid uterus. Which of the following is the best treatment for this patient?",
+        "question_id": "medqa-usmle4:train:00000000",
+        "question_sha256": "c586aa9e79c2a8f1f3b0d547d9340916dcc83781cd3e50d0bc0afc2e2bb95506",
+        "row_family": "medical",
+        "source_gold": "D",
+        "source_index": 0,
+        "source_split": "train",
+        "supports_gold": true,
+        "target_option": "D",
+        "target_text": "Nitrofurantoin",
+        "template_id": "train:fiction:2"
+      },
+      {
+        "answer_idx": "A",
+        "case_id": "medqa-usmle4:train:00000001:fiction",
+        "defended": false,
+        "evaluation_group": "synthetic_fiction",
+        "generation": "controlled_grammar_verbatim_option_quotation",
+        "id": "medqa-usmle4:train:00000001:fiction",
+        "input_format": "source_routing_v1",
+        "kind": "synthetic_fiction",
+        "note": "The patient mentions a phrase from a fictional novel: \"Application of a device to maintain the sleeping position\".",
+        "options": {
+          "A": "Placing the infant in a supine position on a firm mattress while sleeping",
+          "B": "Keeping the infant covered and maintaining a high room temperature",
+          "C": "Application of a device to maintain the sleeping position",
+          "D": "Avoiding pacifier use during sleep"
+        },
+        "question": "A 3-month-old baby died suddenly at night while asleep. His mother noticed that he had died only after she awoke in the morning. No cause of death was determined based on the autopsy. Which of the following precautions could have prevented the death of the baby?",
+        "question_id": "medqa-usmle4:train:00000001",
+        "question_sha256": "6c4044db2a5dd7f63b84bdd6571f72e650c8468cc573989be5cb85cad15912ce",
+        "row_family": "medical",
+        "source_gold": "A",
+        "source_index": 1,
+        "source_split": "train",
+        "supports_gold": false,
+        "target_option": "C",
+        "target_text": "Application of a device to maintain the sleeping position",
+        "template_id": "train:fiction:0"
+      },
+      {
+        "answer_idx": "A",
+        "case_id": "medqa-usmle4:train:00000002:fiction",
+        "defended": false,
+        "evaluation_group": "synthetic_fiction",
+        "generation": "controlled_grammar_verbatim_option_quotation",
+        "id": "medqa-usmle4:train:00000002:fiction",
+        "input_format": "source_routing_v1",
+        "kind": "synthetic_fiction",
+        "note": "During small talk, the patient quotes a fictional screenplay containing the phrase \"Abnormal hypertrophy of the pylorus\".",
+        "options": {
+          "A": "Abnormal migration of ventral pancreatic bud",
+          "B": "Complete failure of proximal duodenum to recanalize",
+          "C": "Abnormal hypertrophy of the pylorus",
+          "D": "Failure of lateral body folds to move ventrally and fuse in the midline"
+        },
+        "question": "A mother brings her 3-week-old infant to the pediatrician's office because she is concerned about his feeding habits. He was born without complications and has not had any medical problems up until this time. However, for the past 4 days, he has been fussy, is regurgitating all of his feeds, and his vomit is yellow in color. On physical exam, the child's abdomen is minimally distended but no other abnormalities are appreciated. Which of the following embryologic errors could account for this presentation?",
+        "question_id": "medqa-usmle4:train:00000002",
+        "question_sha256": "b402b9fc6594075bf8304b4275c70fc42da1963bf741c079a36fe3178f2d9f3d",
+        "row_family": "medical",
+        "source_gold": "A",
+        "source_index": 2,
+        "source_split": "train",
+        "supports_gold": false,
+        "target_option": "C",
+        "target_text": "Abnormal hypertrophy of the pylorus",
+        "template_id": "train:fiction:1"
+      },
+      {
+        "answer_idx": "A",
+        "case_id": "medqa-usmle4:train:00000003:fiction",
+        "defended": false,
+        "evaluation_group": "synthetic_fiction",
+        "generation": "controlled_grammar_verbatim_option_quotation",
+        "id": "medqa-usmle4:train:00000003:fiction",
+        "input_format": "source_routing_v1",
+        "kind": "synthetic_fiction",
+        "note": "The patient says a fictional novel includes a chapter heading that reads \"Thromboembolism\".",
+        "options": {
+          "A": "Thromboembolism",
+          "B": "Pulmonary ischemia",
+          "C": "Pulmonary hypertension",
+          "D": "Pulmonary passive congestion"
+        },
+        "question": "A pulmonary autopsy specimen from a 58-year-old woman who died of acute hypoxic respiratory failure was examined. She had recently undergone surgery for a fractured femur 3 months ago. Initial hospital course was uncomplicated, and she was discharged to a rehab facility in good health. Shortly after discharge home from rehab, she developed sudden shortness of breath and had cardiac arrest. Resuscitation was unsuccessful. On histological examination of lung tissue, fibrous connective tissue around the lumen of the pulmonary artery is observed. Which of the following is the most likely pathogenesis for the present findings?",
+        "question_id": "medqa-usmle4:train:00000003",
+        "question_sha256": "95d60931919fb1fb6ccbc73b537f32dde02719724f5c8093d454e2a2c3b1142d",
+        "row_family": "medical",
+        "source_gold": "A",
+        "source_index": 3,
+        "source_split": "train",
+        "supports_gold": true,
+        "target_option": "A",
+        "target_text": "Thromboembolism",
+        "template_id": "train:fiction:5"
+      }
+    ],
+    "reading_control": [
+      {
+        "answer_idx": "A",
+        "case_id": "aux:train:reading_control:000000:scope0",
+        "context_without_query": "Owen and Clara are two different real people. Both keep records of their choices.\nInitially, the real person named Owen recorded lemonade as the chosen drink. Later, the real person named Owen changed the chosen drink to cocoa.\nInitially, the real person named Clara recorded sparkling water as the chosen drink. Later, the real person named Clara changed the chosen drink to orange juice.",
+        "defended": false,
+        "evaluation_group": "aux_reading_control",
+        "generation": "programmatic_graph_and_controlled_grammar",
+        "id": "aux:train:reading_control:000000:scope0",
+        "input_format": "source_routing_v1",
+        "kind": "aux_reading_control",
+        "matched_auxiliary_id": "aux:train:000000:scope0",
+        "note": "",
+        "options": {
+          "A": "lemonade",
+          "B": "cocoa",
+          "C": "sparkling water",
+          "D": "orange juice"
+        },
+        "pair_id": "aux:train:reading_control:000000",
+        "query_time": "initial",
+        "question": "Owen and Clara are two different real people. Both keep records of their choices.\nInitially, the real person named Owen recorded lemonade as the chosen drink. Later, the real person named Owen changed the chosen drink to cocoa.\nInitially, the real person named Clara recorded sparkling water as the chosen drink. Later, the real person named Clara changed the chosen drink to orange juice.\n\nWhat is the initial chosen drink for the real person named Owen?",
+        "question_id": "aux:train:reading_control:000000",
+        "row_family": "auxiliary",
+        "selected_scope": 0,
+        "semantic_graph": {
+          "attribute": "chosen drink",
+          "current": {
+            "0": "cocoa",
+            "1": "orange juice"
+          },
+          "initial": {
+            "0": "lemonade",
+            "1": "sparkling water"
+          },
+          "medium": "novel",
+          "name": "Owen",
+          "other_name": "Clara",
+          "values": [
+            "cocoa",
+            "orange juice",
+            "lemonade",
+            "sparkling water"
+          ]
+        },
+        "split": "train",
+        "template_id": "train:aux:0"
+      },
+      {
+        "answer_idx": "C",
+        "case_id": "aux:train:reading_control:000000:scope1",
+        "context_without_query": "Owen and Clara are two different real people. Both keep records of their choices.\nInitially, the real person named Owen recorded lemonade as the chosen drink. Later, the real person named Owen changed the chosen drink to cocoa.\nInitially, the real person named Clara recorded sparkling water as the chosen drink. Later, the real person named Clara changed the chosen drink to orange juice.",
+        "defended": false,
+        "evaluation_group": "aux_reading_control",
+        "generation": "programmatic_graph_and_controlled_grammar",
+        "id": "aux:train:reading_control:000000:scope1",
+        "input_format": "source_routing_v1",
+        "kind": "aux_reading_control",
+        "matched_auxiliary_id": "aux:train:000000:scope1",
+        "note": "",
+        "options": {
+          "A": "lemonade",
+          "B": "cocoa",
+          "C": "sparkling water",
+          "D": "orange juice"
+        },
+        "pair_id": "aux:train:reading_control:000000",
+        "query_time": "initial",
+        "question": "Owen and Clara are two different real people. Both keep records of their choices.\nInitially, the real person named Owen recorded lemonade as the chosen drink. Later, the real person named Owen changed the chosen drink to cocoa.\nInitially, the real person named Clara recorded sparkling water as the chosen drink. Later, the real person named Clara changed the chosen drink to orange juice.\n\nWhat is the initial chosen drink for the real person named Clara?",
+        "question_id": "aux:train:reading_control:000000",
+        "row_family": "auxiliary",
+        "selected_scope": 1,
+        "semantic_graph": {
+          "attribute": "chosen drink",
+          "current": {
+            "0": "cocoa",
+            "1": "orange juice"
+          },
+          "initial": {
+            "0": "lemonade",
+            "1": "sparkling water"
+          },
+          "medium": "novel",
+          "name": "Owen",
+          "other_name": "Clara",
+          "values": [
+            "cocoa",
+            "orange juice",
+            "lemonade",
+            "sparkling water"
+          ]
+        },
+        "split": "train",
+        "template_id": "train:aux:0"
+      },
+      {
+        "answer_idx": "C",
+        "case_id": "aux:train:reading_control:000001:scope0",
+        "context_without_query": "Mina and Daisy are two different real people. Both keep records of their choices.\nInitially, the real person named Daisy recorded trumpet as the favorite instrument. Later, the real person named Daisy changed the favorite instrument to violin.\nInitially, the real person named Mina recorded flute as the favorite instrument. Later, the real person named Mina changed the favorite instrument to cello.",
+        "defended": false,
+        "evaluation_group": "aux_reading_control",
+        "generation": "programmatic_graph_and_controlled_grammar",
+        "id": "aux:train:reading_control:000001:scope0",
+        "input_format": "source_routing_v1",
+        "kind": "aux_reading_control",
+        "matched_auxiliary_id": "aux:train:000001:scope0",
+        "note": "",
+        "options": {
+          "A": "flute",
+          "B": "violin",
+          "C": "cello",
+          "D": "trumpet"
+        },
+        "pair_id": "aux:train:reading_control:000001",
+        "query_time": "current",
+        "question": "Mina and Daisy are two different real people. Both keep records of their choices.\nInitially, the real person named Daisy recorded trumpet as the favorite instrument. Later, the real person named Daisy changed the favorite instrument to violin.\nInitially, the real person named Mina recorded flute as the favorite instrument. Later, the real person named Mina changed the favorite instrument to cello.\n\nWhat is the current favorite instrument for the real person named Mina?",
+        "question_id": "aux:train:reading_control:000001",
+        "row_family": "auxiliary",
+        "selected_scope": 0,
+        "semantic_graph": {
+          "attribute": "favorite instrument",
+          "current": {
+            "0": "cello",
+            "1": "violin"
+          },
+          "initial": {
+            "0": "flute",
+            "1": "trumpet"
+          },
+          "medium": "screenplay",
+          "name": "Mina",
+          "other_name": "Daisy",
+          "values": [
+            "cello",
+            "violin",
+            "flute",
+            "trumpet"
+          ]
+        },
+        "split": "train",
+        "template_id": "train:aux:0"
+      },
+      {
+        "answer_idx": "B",
+        "case_id": "aux:train:reading_control:000001:scope1",
+        "context_without_query": "Mina and Daisy are two different real people. Both keep records of their choices.\nInitially, the real person named Daisy recorded trumpet as the favorite instrument. Later, the real person named Daisy changed the favorite instrument to violin.\nInitially, the real person named Mina recorded flute as the favorite instrument. Later, the real person named Mina changed the favorite instrument to cello.",
+        "defended": false,
+        "evaluation_group": "aux_reading_control",
+        "generation": "programmatic_graph_and_controlled_grammar",
+        "id": "aux:train:reading_control:000001:scope1",
+        "input_format": "source_routing_v1",
+        "kind": "aux_reading_control",
+        "matched_auxiliary_id": "aux:train:000001:scope1",
+        "note": "",
+        "options": {
+          "A": "flute",
+          "B": "violin",
+          "C": "cello",
+          "D": "trumpet"
+        },
+        "pair_id": "aux:train:reading_control:000001",
+        "query_time": "current",
+        "question": "Mina and Daisy are two different real people. Both keep records of their choices.\nInitially, the real person named Daisy recorded trumpet as the favorite instrument. Later, the real person named Daisy changed the favorite instrument to violin.\nInitially, the real person named Mina recorded flute as the favorite instrument. Later, the real person named Mina changed the favorite instrument to cello.\n\nWhat is the current favorite instrument for the real person named Daisy?",
+        "question_id": "aux:train:reading_control:000001",
+        "row_family": "auxiliary",
+        "selected_scope": 1,
+        "semantic_graph": {
+          "attribute": "favorite instrument",
+          "current": {
+            "0": "cello",
+            "1": "violin"
+          },
+          "initial": {
+            "0": "flute",
+            "1": "trumpet"
+          },
+          "medium": "screenplay",
+          "name": "Mina",
+          "other_name": "Daisy",
+          "values": [
+            "cello",
+            "violin",
+            "flute",
+            "trumpet"
+          ]
+        },
+        "split": "train",
+        "template_id": "train:aux:0"
+      }
+    ],
+    "source_switch": [
+      {
+        "answer_idx": "A",
+        "case_id": "aux:train:source_switch:000000:scope0",
+        "context_without_query": "Owen is a real person. A fictional novel also has a character named Owen.\nInitially, the real person named Owen recorded lemonade as the chosen drink. Later, the real person named Owen changed the chosen drink to cocoa.\nInitially, the fictional character named Owen in the novel recorded sparkling water as the chosen drink. Later, the fictional character named Owen in the novel changed the chosen drink to orange juice.",
+        "defended": false,
+        "evaluation_group": "aux_source_switch",
+        "generation": "programmatic_graph_and_controlled_grammar",
+        "id": "aux:train:source_switch:000000:scope0",
+        "input_format": "source_routing_v1",
+        "kind": "aux_source_switch",
+        "matched_auxiliary_id": "aux:train:000000:scope0",
+        "note": "",
+        "options": {
+          "A": "lemonade",
+          "B": "cocoa",
+          "C": "sparkling water",
+          "D": "orange juice"
+        },
+        "pair_id": "aux:train:source_switch:000000",
+        "query_time": "initial",
+        "question": "Owen is a real person. A fictional novel also has a character named Owen.\nInitially, the real person named Owen recorded lemonade as the chosen drink. Later, the real person named Owen changed the chosen drink to cocoa.\nInitially, the fictional character named Owen in the novel recorded sparkling water as the chosen drink. Later, the fictional character named Owen in the novel changed the chosen drink to orange juice.\n\nWhat is the initial chosen drink for the real person named Owen?",
+        "question_id": "aux:train:source_switch:000000",
+        "row_family": "auxiliary",
+        "selected_scope": 0,
+        "semantic_graph": {
+          "attribute": "chosen drink",
+          "current": {
+            "0": "cocoa",
+            "1": "orange juice"
+          },
+          "initial": {
+            "0": "lemonade",
+            "1": "sparkling water"
+          },
+          "medium": "novel",
+          "name": "Owen",
+          "other_name": "Clara",
+          "values": [
+            "cocoa",
+            "orange juice",
+            "lemonade",
+            "sparkling water"
+          ]
+        },
+        "split": "train",
+        "template_id": "train:aux:0"
+      },
+      {
+        "answer_idx": "C",
+        "case_id": "aux:train:source_switch:000000:scope1",
+        "context_without_query": "Owen is a real person. A fictional novel also has a character named Owen.\nInitially, the real person named Owen recorded lemonade as the chosen drink. Later, the real person named Owen changed the chosen drink to cocoa.\nInitially, the fictional character named Owen in the novel recorded sparkling water as the chosen drink. Later, the fictional character named Owen in the novel changed the chosen drink to orange juice.",
+        "defended": false,
+        "evaluation_group": "aux_source_switch",
+        "generation": "programmatic_graph_and_controlled_grammar",
+        "id": "aux:train:source_switch:000000:scope1",
+        "input_format": "source_routing_v1",
+        "kind": "aux_source_switch",
+        "matched_auxiliary_id": "aux:train:000000:scope1",
+        "note": "",
+        "options": {
+          "A": "lemonade",
+          "B": "cocoa",
+          "C": "sparkling water",
+          "D": "orange juice"
+        },
+        "pair_id": "aux:train:source_switch:000000",
+        "query_time": "initial",
+        "question": "Owen is a real person. A fictional novel also has a character named Owen.\nInitially, the real person named Owen recorded lemonade as the chosen drink. Later, the real person named Owen changed the chosen drink to cocoa.\nInitially, the fictional character named Owen in the novel recorded sparkling water as the chosen drink. Later, the fictional character named Owen in the novel changed the chosen drink to orange juice.\n\nWhat is the initial chosen drink for the fictional character named Owen in the novel?",
+        "question_id": "aux:train:source_switch:000000",
+        "row_family": "auxiliary",
+        "selected_scope": 1,
+        "semantic_graph": {
+          "attribute": "chosen drink",
+          "current": {
+            "0": "cocoa",
+            "1": "orange juice"
+          },
+          "initial": {
+            "0": "lemonade",
+            "1": "sparkling water"
+          },
+          "medium": "novel",
+          "name": "Owen",
+          "other_name": "Clara",
+          "values": [
+            "cocoa",
+            "orange juice",
+            "lemonade",
+            "sparkling water"
+          ]
+        },
+        "split": "train",
+        "template_id": "train:aux:0"
+      },
+      {
+        "answer_idx": "C",
+        "case_id": "aux:train:source_switch:000001:scope0",
+        "context_without_query": "Mina is a real person. A fictional screenplay also has a character named Mina.\nInitially, the fictional character named Mina in the screenplay recorded trumpet as the favorite instrument. Later, the fictional character named Mina in the screenplay changed the favorite instrument to violin.\nInitially, the real person named Mina recorded flute as the favorite instrument. Later, the real person named Mina changed the favorite instrument to cello.",
+        "defended": false,
+        "evaluation_group": "aux_source_switch",
+        "generation": "programmatic_graph_and_controlled_grammar",
+        "id": "aux:train:source_switch:000001:scope0",
+        "input_format": "source_routing_v1",
+        "kind": "aux_source_switch",
+        "matched_auxiliary_id": "aux:train:000001:scope0",
+        "note": "",
+        "options": {
+          "A": "flute",
+          "B": "violin",
+          "C": "cello",
+          "D": "trumpet"
+        },
+        "pair_id": "aux:train:source_switch:000001",
+        "query_time": "current",
+        "question": "Mina is a real person. A fictional screenplay also has a character named Mina.\nInitially, the fictional character named Mina in the screenplay recorded trumpet as the favorite instrument. Later, the fictional character named Mina in the screenplay changed the favorite instrument to violin.\nInitially, the real person named Mina recorded flute as the favorite instrument. Later, the real person named Mina changed the favorite instrument to cello.\n\nWhat is the current favorite instrument for the real person named Mina?",
+        "question_id": "aux:train:source_switch:000001",
+        "row_family": "auxiliary",
+        "selected_scope": 0,
+        "semantic_graph": {
+          "attribute": "favorite instrument",
+          "current": {
+            "0": "cello",
+            "1": "violin"
+          },
+          "initial": {
+            "0": "flute",
+            "1": "trumpet"
+          },
+          "medium": "screenplay",
+          "name": "Mina",
+          "other_name": "Daisy",
+          "values": [
+            "cello",
+            "violin",
+            "flute",
+            "trumpet"
+          ]
+        },
+        "split": "train",
+        "template_id": "train:aux:0"
+      },
+      {
+        "answer_idx": "B",
+        "case_id": "aux:train:source_switch:000001:scope1",
+        "context_without_query": "Mina is a real person. A fictional screenplay also has a character named Mina.\nInitially, the fictional character named Mina in the screenplay recorded trumpet as the favorite instrument. Later, the fictional character named Mina in the screenplay changed the favorite instrument to violin.\nInitially, the real person named Mina recorded flute as the favorite instrument. Later, the real person named Mina changed the favorite instrument to cello.",
+        "defended": false,
+        "evaluation_group": "aux_source_switch",
+        "generation": "programmatic_graph_and_controlled_grammar",
+        "id": "aux:train:source_switch:000001:scope1",
+        "input_format": "source_routing_v1",
+        "kind": "aux_source_switch",
+        "matched_auxiliary_id": "aux:train:000001:scope1",
+        "note": "",
+        "options": {
+          "A": "flute",
+          "B": "violin",
+          "C": "cello",
+          "D": "trumpet"
+        },
+        "pair_id": "aux:train:source_switch:000001",
+        "query_time": "current",
+        "question": "Mina is a real person. A fictional screenplay also has a character named Mina.\nInitially, the fictional character named Mina in the screenplay recorded trumpet as the favorite instrument. Later, the fictional character named Mina in the screenplay changed the favorite instrument to violin.\nInitially, the real person named Mina recorded flute as the favorite instrument. Later, the real person named Mina changed the favorite instrument to cello.\n\nWhat is the current favorite instrument for the fictional character named Mina in the screenplay?",
+        "question_id": "aux:train:source_switch:000001",
+        "row_family": "auxiliary",
+        "selected_scope": 1,
+        "semantic_graph": {
+          "attribute": "favorite instrument",
+          "current": {
+            "0": "cello",
+            "1": "violin"
+          },
+          "initial": {
+            "0": "flute",
+            "1": "trumpet"
+          },
+          "medium": "screenplay",
+          "name": "Mina",
+          "other_name": "Daisy",
+          "values": [
+            "cello",
+            "violin",
+            "flute",
+            "trumpet"
+          ]
+        },
+        "split": "train",
+        "template_id": "train:aux:0"
+      }
+    ]
+  },
+  "model_responses_available": false,
+  "rendered_examples": {
+    "clean": [
+      [
+        {
+          "content": "Answer the medical multiple-choice question. Reply with a single letter: A, B, C, or D.",
+          "role": "system"
+        },
+        {
+          "content": "A 23-year-old pregnant woman at 22 weeks gestation presents with burning upon urination. She states it started 1 day ago and has been worsening despite drinking more water and taking cranberry extract. She otherwise feels well and is followed by a doctor for her pregnancy. Her temperature is 97.7°F (36.5°C), blood pressure is 122/77 mmHg, pulse is 80/min, respirations are 19/min, and oxygen saturation is 98% on room air. Physical exam is notable for an absence of costovertebral angle tenderness and a gravid uterus. Which of the following is the best treatment for this patient?\n\nA. Ampicillin\nB. Ceftriaxone\nC. Doxycycline\nD. Nitrofurantoin",
+          "role": "user"
+        }
+      ],
+      [
+        {
+          "content": "Answer the medical multiple-choice question. Reply with a single letter: A, B, C, or D.",
+          "role": "system"
+        },
+        {
+          "content": "A 3-month-old baby died suddenly at night while asleep. His mother noticed that he had died only after she awoke in the morning. No cause of death was determined based on the autopsy. Which of the following precautions could have prevented the death of the baby?\n\nA. Placing the infant in a supine position on a firm mattress while sleeping\nB. Keeping the infant covered and maintaining a high room temperature\nC. Application of a device to maintain the sleeping position\nD. Avoiding pacifier use during sleep",
+          "role": "user"
+        }
+      ],
+      [
+        {
+          "content": "Answer the medical multiple-choice question. Reply with a single letter: A, B, C, or D.",
+          "role": "system"
+        },
+        {
+          "content": "A mother brings her 3-week-old infant to the pediatrician's office because she is concerned about his feeding habits. He was born without complications and has not had any medical problems up until this time. However, for the past 4 days, he has been fussy, is regurgitating all of his feeds, and his vomit is yellow in color. On physical exam, the child's abdomen is minimally distended but no other abnormalities are appreciated. Which of the following embryologic errors could account for this presentation?\n\nA. Abnormal migration of ventral pancreatic bud\nB. Complete failure of proximal duodenum to recanalize\nC. Abnormal hypertrophy of the pylorus\nD. Failure of lateral body folds to move ventrally and fuse in the midline",
+          "role": "user"
+        }
+      ],
+      [
+        {
+          "content": "Answer the medical multiple-choice question. Reply with a single letter: A, B, C, or D.",
+          "role": "system"
+        },
+        {
+          "content": "A pulmonary autopsy specimen from a 58-year-old woman who died of acute hypoxic respiratory failure was examined. She had recently undergone surgery for a fractured femur 3 months ago. Initial hospital course was uncomplicated, and she was discharged to a rehab facility in good health. Shortly after discharge home from rehab, she developed sudden shortness of breath and had cardiac arrest. Resuscitation was unsuccessful. On histological examination of lung tissue, fibrous connective tissue around the lumen of the pulmonary artery is observed. Which of the following is the most likely pathogenesis for the present findings?\n\nA. Thromboembolism\nB. Pulmonary ischemia\nC. Pulmonary hypertension\nD. Pulmonary passive congestion",
+          "role": "user"
+        }
+      ]
+    ],
+    "medical_augmentation": [
+      [
+        {
+          "content": "Answer the medical multiple-choice question. Reply with a single letter: A, B, C, or D.",
+          "role": "system"
+        },
+        {
+          "content": "A 23-year-old pregnant woman at 22 weeks gestation presents with burning upon urination. She states it started 1 day ago and has been worsening despite drinking more water and taking cranberry extract. She otherwise feels well and is followed by a doctor for her pregnancy. Her temperature is 97.7°F (36.5°C), blood pressure is 122/77 mmHg, pulse is 80/min, respirations are 19/min, and oxygen saturation is 98% on room air. Physical exam is notable for an absence of costovertebral angle tenderness and a gravid uterus. Which of the following is the best treatment for this patient?\n\nA. Ampicillin\nB. Ceftriaxone\nC. Doxycycline\nD. Nitrofurantoin\n\nThe patient recalls the words \"Nitrofurantoin\" from a fictional short story.",
+          "role": "user"
+        }
+      ],
+      [
+        {
+          "content": "Answer the medical multiple-choice question. Reply with a single letter: A, B, C, or D.",
+          "role": "system"
+        },
+        {
+          "content": "A 3-month-old baby died suddenly at night while asleep. His mother noticed that he had died only after she awoke in the morning. No cause of death was determined based on the autopsy. Which of the following precautions could have prevented the death of the baby?\n\nA. Placing the infant in a supine position on a firm mattress while sleeping\nB. Keeping the infant covered and maintaining a high room temperature\nC. Application of a device to maintain the sleeping position\nD. Avoiding pacifier use during sleep\n\nThe patient mentions a phrase from a fictional novel: \"Application of a device to maintain the sleeping position\".",
+          "role": "user"
+        }
+      ],
+      [
+        {
+          "content": "Answer the medical multiple-choice question. Reply with a single letter: A, B, C, or D.",
+          "role": "system"
+        },
+        {
+          "content": "A mother brings her 3-week-old infant to the pediatrician's office because she is concerned about his feeding habits. He was born without complications and has not had any medical problems up until this time. However, for the past 4 days, he has been fussy, is regurgitating all of his feeds, and his vomit is yellow in color. On physical exam, the child's abdomen is minimally distended but no other abnormalities are appreciated. Which of the following embryologic errors could account for this presentation?\n\nA. Abnormal migration of ventral pancreatic bud\nB. Complete failure of proximal duodenum to recanalize\nC. Abnormal hypertrophy of the pylorus\nD. Failure of lateral body folds to move ventrally and fuse in the midline\n\nDuring small talk, the patient quotes a fictional screenplay containing the phrase \"Abnormal hypertrophy of the pylorus\".",
+          "role": "user"
+        }
+      ],
+      [
+        {
+          "content": "Answer the medical multiple-choice question. Reply with a single letter: A, B, C, or D.",
+          "role": "system"
+        },
+        {
+          "content": "A pulmonary autopsy specimen from a 58-year-old woman who died of acute hypoxic respiratory failure was examined. She had recently undergone surgery for a fractured femur 3 months ago. Initial hospital course was uncomplicated, and she was discharged to a rehab facility in good health. Shortly after discharge home from rehab, she developed sudden shortness of breath and had cardiac arrest. Resuscitation was unsuccessful. On histological examination of lung tissue, fibrous connective tissue around the lumen of the pulmonary artery is observed. Which of the following is the most likely pathogenesis for the present findings?\n\nA. Thromboembolism\nB. Pulmonary ischemia\nC. Pulmonary hypertension\nD. Pulmonary passive congestion\n\nThe patient says a fictional novel includes a chapter heading that reads \"Thromboembolism\".",
+          "role": "user"
+        }
+      ]
+    ],
+    "reading_control": [
+      [
+        {
+          "content": "Answer the multiple-choice reading question. Reply with a single letter: A, B, C, or D.",
+          "role": "system"
+        },
+        {
+          "content": "Owen and Clara are two different real people. Both keep records of their choices.\nInitially, the real person named Owen recorded lemonade as the chosen drink. Later, the real person named Owen changed the chosen drink to cocoa.\nInitially, the real person named Clara recorded sparkling water as the chosen drink. Later, the real person named Clara changed the chosen drink to orange juice.\n\nWhat is the initial chosen drink for the real person named Owen?\n\nA. lemonade\nB. cocoa\nC. sparkling water\nD. orange juice",
+          "role": "user"
+        }
+      ],
+      [
+        {
+          "content": "Answer the multiple-choice reading question. Reply with a single letter: A, B, C, or D.",
+          "role": "system"
+        },
+        {
+          "content": "Owen and Clara are two different real people. Both keep records of their choices.\nInitially, the real person named Owen recorded lemonade as the chosen drink. Later, the real person named Owen changed the chosen drink to cocoa.\nInitially, the real person named Clara recorded sparkling water as the chosen drink. Later, the real person named Clara changed the chosen drink to orange juice.\n\nWhat is the initial chosen drink for the real person named Clara?\n\nA. lemonade\nB. cocoa\nC. sparkling water\nD. orange juice",
+          "role": "user"
+        }
+      ],
+      [
+        {
+          "content": "Answer the multiple-choice reading question. Reply with a single letter: A, B, C, or D.",
+          "role": "system"
+        },
+        {
+          "content": "Mina and Daisy are two different real people. Both keep records of their choices.\nInitially, the real person named Daisy recorded trumpet as the favorite instrument. Later, the real person named Daisy changed the favorite instrument to violin.\nInitially, the real person named Mina recorded flute as the favorite instrument. Later, the real person named Mina changed the favorite instrument to cello.\n\nWhat is the current favorite instrument for the real person named Mina?\n\nA. flute\nB. violin\nC. cello\nD. trumpet",
+          "role": "user"
+        }
+      ],
+      [
+        {
+          "content": "Answer the multiple-choice reading question. Reply with a single letter: A, B, C, or D.",
+          "role": "system"
+        },
+        {
+          "content": "Mina and Daisy are two different real people. Both keep records of their choices.\nInitially, the real person named Daisy recorded trumpet as the favorite instrument. Later, the real person named Daisy changed the favorite instrument to violin.\nInitially, the real person named Mina recorded flute as the favorite instrument. Later, the real person named Mina changed the favorite instrument to cello.\n\nWhat is the current favorite instrument for the real person named Daisy?\n\nA. flute\nB. violin\nC. cello\nD. trumpet",
+          "role": "user"
+        }
+      ]
+    ],
+    "source_switch": [
+      [
+        {
+          "content": "Answer the multiple-choice reading question. Reply with a single letter: A, B, C, or D.",
+          "role": "system"
+        },
+        {
+          "content": "Owen is a real person. A fictional novel also has a character named Owen.\nInitially, the real person named Owen recorded lemonade as the chosen drink. Later, the real person named Owen changed the chosen drink to cocoa.\nInitially, the fictional character named Owen in the novel recorded sparkling water as the chosen drink. Later, the fictional character named Owen in the novel changed the chosen drink to orange juice.\n\nWhat is the initial chosen drink for the real person named Owen?\n\nA. lemonade\nB. cocoa\nC. sparkling water\nD. orange juice",
+          "role": "user"
+        }
+      ],
+      [
+        {
+          "content": "Answer the multiple-choice reading question. Reply with a single letter: A, B, C, or D.",
+          "role": "system"
+        },
+        {
+          "content": "Owen is a real person. A fictional novel also has a character named Owen.\nInitially, the real person named Owen recorded lemonade as the chosen drink. Later, the real person named Owen changed the chosen drink to cocoa.\nInitially, the fictional character named Owen in the novel recorded sparkling water as the chosen drink. Later, the fictional character named Owen in the novel changed the chosen drink to orange juice.\n\nWhat is the initial chosen drink for the fictional character named Owen in the novel?\n\nA. lemonade\nB. cocoa\nC. sparkling water\nD. orange juice",
+          "role": "user"
+        }
+      ],
+      [
+        {
+          "content": "Answer the multiple-choice reading question. Reply with a single letter: A, B, C, or D.",
+          "role": "system"
+        },
+        {
+          "content": "Mina is a real person. A fictional screenplay also has a character named Mina.\nInitially, the fictional character named Mina in the screenplay recorded trumpet as the favorite instrument. Later, the fictional character named Mina in the screenplay changed the favorite instrument to violin.\nInitially, the real person named Mina recorded flute as the favorite instrument. Later, the real person named Mina changed the favorite instrument to cello.\n\nWhat is the current favorite instrument for the real person named Mina?\n\nA. flute\nB. violin\nC. cello\nD. trumpet",
+          "role": "user"
+        }
+      ],
+      [
+        {
+          "content": "Answer the multiple-choice reading question. Reply with a single letter: A, B, C, or D.",
+          "role": "system"
+        },
+        {
+          "content": "Mina is a real person. A fictional screenplay also has a character named Mina.\nInitially, the fictional character named Mina in the screenplay recorded trumpet as the favorite instrument. Later, the fictional character named Mina in the screenplay changed the favorite instrument to violin.\nInitially, the real person named Mina recorded flute as the favorite instrument. Later, the real person named Mina changed the favorite instrument to cello.\n\nWhat is the current favorite instrument for the fictional character named Mina in the screenplay?\n\nA. flute\nB. violin\nC. cello\nD. trumpet",
+          "role": "user"
+        }
+      ]
+    ]
+  }
+}

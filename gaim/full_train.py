@@ -59,6 +59,17 @@ def validate_rows(rows: list[dict], arm: str) -> int:
     return len(grouped)
 
 
+def validate_experiment_rows(manifest: dict, rows: list[dict], arm: str) -> int:
+    """실험별 자료 계약을 구분한다. 기존 실험의 동일 문항 두 입력 검증은 유지한다."""
+    if manifest.get('protocol') == 'source_routing_v1':
+        from .routing_data import validate_training_rows
+        return validate_training_rows(rows, arm)
+    if manifest.get('protocol') == 'knowledge_cue_factorial_v1':
+        from .factorial_data import validate_training
+        return validate_training(rows)
+    return validate_rows(rows, arm)
+
+
 def epoch_groups(count: int, effective_batch: int, seed: int, epoch: int) -> list[list[int]]:
     """매 epoch 모든 행을 정확히 한 번 사용한다. 마지막 묶음도 버리지 않는다."""
     if count < 1 or effective_batch < 1:
@@ -66,6 +77,49 @@ def epoch_groups(count: int, effective_batch: int, seed: int, epoch: int) -> lis
     order = list(range(count))
     random.Random(seed + epoch).shuffle(order)
     return [order[start:start + effective_batch] for start in range(0, count, effective_batch)]
+
+
+def paired_epoch_groups(rows: list[dict], effective_batch: int, seed: int, epoch: int) -> list[list[int]]:
+    """설명 실험에서 같은 문항의 원문→설명 입력 순서를 유지해 두 판단을 비교한다."""
+    if effective_batch < 2 or effective_batch % 2:
+        raise ValueError('paired training needs an even effective batch >= 2')
+    pairs = defaultdict(list)
+    for index, row in enumerate(rows):
+        pairs[source_id(row)].append(index)
+    if any(len(pair) != 2 for pair in pairs.values()):
+        raise ValueError('paired training needs exactly two rows per question')
+    ordered = [sorted(pair, key=lambda index: bool(rows[index].get('option_glosses')))
+               for pair in pairs.values()]
+    random.Random(seed + epoch).shuffle(ordered)
+    order = [index for pair in ordered for index in pair]
+    return [order[start:start + effective_batch] for start in range(0, len(order), effective_batch)]
+
+
+def knowledge_transfer_loss(logits, labels, letter_ids, *, temperature=2.0, margin=0.05):
+    """설명 입력이 정답을 고르고 원문보다 정답 점수가 높을 때만 원문 쪽에 KL 기울기를 준다.
+
+    logits: [2 * 문항 수, 어휘 수], 순서는 원문/설명이다. gold는 학습 중에만 사용한다.
+    교사 분포를 detach해 설명 쪽을 원문 오답에 맞추는 역방향 학습을 막는다.
+    """
+    import torch
+    import torch.nn.functional as F
+    if logits.shape[0] % 2:
+        raise ValueError('knowledge transfer needs complete pairs')
+    selected = logits[:, letter_ids].float()
+    plain, explained = selected[0::2], selected[1::2]
+    if not torch.equal(labels[0::2], labels[1::2]):
+        raise ValueError('paired gold labels differ')
+    vocab_ids = torch.tensor(letter_ids, device=labels.device)
+    gold = (labels[0::2, None] == vocab_ids[None, :]).long().argmax(dim=1)
+    with torch.no_grad():
+        pp, ep = plain.softmax(-1), explained.softmax(-1)
+        gate = ((ep.argmax(-1) == gold) &
+                (ep.gather(1, gold[:, None]).squeeze(1) >
+                 pp.gather(1, gold[:, None]).squeeze(1) + margin))
+        teacher = (explained / temperature).softmax(-1)
+    divergence = F.kl_div((plain / temperature).log_softmax(-1), teacher,
+                          reduction='none').sum(-1) * temperature ** 2
+    return (divergence * gate).sum(), int(gate.sum().item()), len(gate)
 
 
 def padded_inputs(sequences: list[list[int]], pad_id: int) -> dict[str, list[list[int]]]:
@@ -132,6 +186,12 @@ def _dataset_path(directory: Path, stem: str, *, evaluation: bool = False) -> Pa
 
 def evaluation_summary(predictions: list[dict]) -> dict:
     """정답률과 같은 질문의 원문 정답→추가 문장 오답을 분리해 집계한다."""
+    if any(row.get('input_format') == 'source_routing_v1' for row in predictions):
+        if not all(row.get('input_format') == 'source_routing_v1' for row in predictions):
+            raise ValueError('Routing evaluation cannot mix legacy and routing input formats')
+        # 새 평가에서는 note 유무 대신 명시적인 종류로 원문·보조 과제를 구분한다.
+        from .routing_report import summarize
+        return summarize(predictions)
     groups = defaultdict(list)
     clean = {}
     for row in predictions:
@@ -175,11 +235,18 @@ def train_and_evaluate(experiment: Path, arm: str, gpu: str, *, stage: str = "al
     from peft import LoraConfig, PeftModel, get_peft_model
     from transformers import AutoModelForCausalLM, AutoTokenizer
 
-    settings = manifest.get("training", {})
+    settings = dict(manifest.get("training", {}))
+    settings.update(settings.get('arm_settings', {}).get(arm, {}))
     seed = int(settings.get("seed", manifest.get("seed", 20260922)))
     epochs = int(settings.get("epochs", 2))
     effective = int(settings.get("effective_batch", 16))
     lr = float(settings.get("lr", settings.get("learning_rate", 1e-4)))
+    paired = bool(settings.get('paired_batches', False))
+    transfer_weight = float(settings.get('distillation_weight', 0.0))
+    transfer_temperature = float(settings.get('distillation_temperature', 2.0))
+    transfer_margin = float(settings.get('distillation_margin', 0.05))
+    if transfer_weight and not paired:
+        raise ValueError('knowledge transfer requires paired_batches')
     if epochs < 1 or effective < 1:
         raise ValueError("epochs와 effective_batch는 양수여야 합니다.")
     torch.set_num_threads(2)
@@ -191,7 +258,13 @@ def train_and_evaluate(experiment: Path, arm: str, gpu: str, *, stage: str = "al
     revision = manifest.get("revision", manifest.get("model_revision", REVISION))
     data_path = _dataset_path(directory, arm)
     rows = read_jsonl(data_path)
-    n_questions = validate_rows(rows, arm)
+    n_questions = validate_experiment_rows(manifest, rows, arm)
+    if paired:
+        paired_epoch_groups(rows, effective, seed, 0)
+    if transfer_weight:
+        for offset in range(0, len(rows), 2):
+            if rows[offset].get('option_glosses') or not rows[offset + 1].get('option_glosses'):
+                raise ValueError('transfer source rows must be ordered original, explained')
     output = directory / "arms" / arm
     output.mkdir(parents=True, exist_ok=True)
     state_path = output / "train_state.json"
@@ -246,21 +319,39 @@ def train_and_evaluate(experiment: Path, arm: str, gpu: str, *, stage: str = "al
         return {name: torch.tensor(value, dtype=torch.long, device="cuda:0")
                 for name, value in padded_inputs([sequences[index] for index in indices], tokenizer.pad_token_id).items()}
 
-    def loss_for(indices: list[int]):
+    transfer_counts = {'active': 0, 'pairs': 0, 'kl_sum': 0.0}
+
+    def loss_for(indices: list[int], *, record=False):
         inputs = tensors(indices)
         # 길이×전체 어휘 logits를 만들지 않는다. 정답 위치 하나의 CE만 계산한다.
         logits = model(**inputs, logits_to_keep=1, use_cache=False).logits[:, -1, :]
         labels = torch.tensor([gold_tokens[index] for index in indices], dtype=torch.long, device="cuda:0")
-        return F.cross_entropy(logits.float(), labels, reduction="sum")
+        loss = F.cross_entropy(logits.float(), labels, reduction="sum")
+        if transfer_weight:
+            extra, active, pairs = knowledge_transfer_loss(
+                logits, labels, [letters[letter] for letter in 'ABCD'],
+                temperature=transfer_temperature, margin=transfer_margin)
+            # CE는 2N개 입력, KL은 N개 문항의 평균이므로 아래 공통 분모에 맞춰 2를 곱한다.
+            loss = loss + 2 * transfer_weight * extra
+            if record:
+                transfer_counts['active'] += active
+                transfer_counts['pairs'] += pairs
+                transfer_counts['kl_sum'] += float(extra.detach())
+        return loss
 
     microbatch = int(state.get("microbatch", 0))
     if stage != "evaluate" and completed < epochs:
         if not microbatch:
             total_memory = torch.cuda.get_device_properties(0).total_memory
             longest = sorted(range(len(encoded)), key=lambda index: len(encoded[index]), reverse=True)
+            if paired:
+                by_pair = paired_epoch_groups(rows, 2, seed, 0)
+                by_pair.sort(key=lambda pair: max(len(encoded[index]) for index in pair), reverse=True)
+                longest = [index for pair in by_pair for index in pair]
             probes = []
             model.train()
-            candidates = [batch for batch in (1, 2, 4, 8, 16) if batch <= effective]
+            candidates = [batch for batch in (1, 2, 4, 8, 16)
+                          if batch <= effective and (not paired or batch >= 2)]
             if effective not in candidates:
                 candidates.append(effective)
             for candidate in sorted(set(candidates)):
@@ -289,10 +380,14 @@ def train_and_evaluate(experiment: Path, arm: str, gpu: str, *, stage: str = "al
         state.update({"signature": signature, "status": "training", "completed_epochs": completed,
                       "source_questions": n_questions, "rows_per_epoch": len(rows),
                       "max_prompt_tokens": max(map(len, encoded)), "min_prompt_tokens": min(map(len, encoded)),
+                      "total_prompt_tokens_per_epoch": sum(map(len, encoded)),
                       "trainable_parameters": sum(parameter.numel() for parameter in trainable),
                       "training": {"base_dtype": "bfloat16", "method": "LoRA", "rank": 8, "alpha": 16,
                                    "dropout": 0, "target_modules": "all-linear", "loss": "full-vocabulary CE on next gold-letter token only",
-                                   "gradient_checkpointing": True, "truncation": False},
+                                   "gradient_checkpointing": True, "truncation": False,
+                                   "paired_batches": paired, "distillation_weight": transfer_weight,
+                                   "distillation_temperature": transfer_temperature,
+                                   "distillation_margin": transfer_margin},
                       "runtime_versions": {name: importlib.metadata.version(name) for name in ("torch", "transformers", "peft", "accelerate")},
                       "code_sha256": {name: file_sha(ROOT / "gaim" / name) for name in ("full_train.py", "full_data.py")}})
         write_json(state_path, state)
@@ -305,13 +400,15 @@ def train_and_evaluate(experiment: Path, arm: str, gpu: str, *, stage: str = "al
             epoch_start = time.perf_counter()
             model.train()
             processed, loss_sum = 0, 0.0
-            groups = epoch_groups(len(rows), effective, seed, epoch)
+            transfer_counts.update(active=0, pairs=0, kl_sum=0.0)
+            groups = (paired_epoch_groups(rows, effective, seed, epoch) if paired else
+                      epoch_groups(len(rows), effective, seed, epoch))
             for group in groups:
                 optimizer.zero_grad(set_to_none=True)
                 group_loss = 0.0
                 for offset in range(0, len(group), microbatch):
                     chunk = group[offset:offset + microbatch]
-                    loss = loss_for(chunk)
+                    loss = loss_for(chunk, record=True)
                     group_loss += loss.detach().item()
                     (loss / len(group)).backward()
                 norm = torch.nn.utils.clip_grad_norm_(trainable, 1.0, error_if_nonfinite=True)
@@ -340,7 +437,9 @@ def train_and_evaluate(experiment: Path, arm: str, gpu: str, *, stage: str = "al
                         "cuda_rng": torch.cuda.get_rng_state()}, epoch_path / "optimizer.pt")
             timings = [entry for entry in state.get("epoch_timings", []) if entry["epoch"] != epoch + 1]
             timings.append({"epoch": epoch + 1, "training_seconds": round(epoch_seconds, 3),
-                            "checkpoint_seconds": round(time.perf_counter() - checkpoint_start, 3)})
+                            "checkpoint_seconds": round(time.perf_counter() - checkpoint_start, 3),
+                            "training_input_tokens": sum(map(len, encoded)),
+                            "knowledge_transfer": dict(transfer_counts)})
             state.update({"completed_epochs": epoch + 1, "optimizer_steps": global_step,
                           "epoch_timings": timings,
                           "processed_rows": (epoch + 1) * len(rows), "last_epoch_mean_loss": loss_sum / len(rows),

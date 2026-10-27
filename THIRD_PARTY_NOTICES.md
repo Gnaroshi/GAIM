@@ -1,5 +1,9 @@
 # Third-party data and models
 
+## MedDistractQA evaluation data
+
+The 2026-10-20 experiment downloads [`KrithikV/MedDistractQA`](https://huggingface.co/datasets/KrithikV/MedDistractQA) at revision `4e57408a3a1113a350674088cdcd34c770d81a25`. Its dataset card declares **CC BY 4.0**. Attribution: the authors of [*Medical large language models are easily distracted*](https://arxiv.org/abs/2504.01201), with [official code](https://github.com/nyuolab/MedDistractQA). The Bystander and Nonliteral files are each derived from 1,273 MedQA test questions and are evaluation-only here, regardless of the upstream split name `train`. Downloaded data stay in the local cache; file hashes and matching provenance are recorded with the experiment.
+
 ## MedQA
 
 This experiment downloads the English four-option mirror `GBaker/MedQA-USMLE-4-options` at revision `0fb93dd23a7339b6dcd27e241cb9b5eca62d4d18`.

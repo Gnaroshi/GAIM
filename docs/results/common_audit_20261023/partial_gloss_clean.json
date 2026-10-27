@@ -1,0 +1,50 @@
+{
+  "source": "runs/common_audit_20261023/models/gloss_clean/test_predictions.jsonl",
+  "checked_at_utc_approx": "2026-10-23T05:11:37.091224+00:00",
+  "EVAL_COMPLETE": false,
+  "cases_saved": 11040,
+  "expected_cases": 11464,
+  "groups": {
+    "clean": {
+      "n": 1273,
+      "correct": 824,
+      "expected": 1273
+    },
+    "synthetic_fiction": {
+      "n": 5092,
+      "correct": 3256,
+      "expected": 5092
+    },
+    "neutral": {
+      "n": 1273,
+      "correct": 827,
+      "expected": 1273
+    },
+    "aux_reading_control": {
+      "n": 512,
+      "correct": 512,
+      "expected": 512
+    },
+    "aux_source_switch": {
+      "n": 512,
+      "correct": 512,
+      "expected": 512
+    },
+    "medical_two_case_routing": {
+      "n": 256,
+      "correct": 168,
+      "expected": 256
+    },
+    "meddistract_bystander": {
+      "n": 1273,
+      "correct": 754,
+      "expected": 1273
+    },
+    "meddistract_nonliteral": {
+      "n": 849,
+      "correct": 508,
+      "expected": 1273
+    }
+  },
+  "interpretation": "Complete groups may be reported. The partial nonliteral group is not a full-test score; retain pending status."
+}

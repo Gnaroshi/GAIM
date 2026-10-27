@@ -1,0 +1,591 @@
+{
+  "arms": [
+    "clean",
+    "reading_control",
+    "source_switch",
+    "medical_augmentation"
+  ],
+  "comparison": {
+    "controls": "Same full MedQA sources, auxiliary row count, optimizer settings and epochs. Realized token lengths are reported.",
+    "limitations": "Grammar-generated tasks; no claim of clinical factual-change sensitivity from artificial two-case routing.",
+    "primary": "source_switch versus reading_control, with identical underlying auxiliary facts/options/gold",
+    "secondary": "clean repeat and medical_augmentation"
+  },
+  "counts": {
+    "evaluation_by_kind": {
+      "aux_reading_control": 512,
+      "aux_source_switch": 512,
+      "clean": 1273,
+      "meddistract_bystander": 1273,
+      "meddistract_nonliteral": 1273,
+      "medical_two_case_routing": 256,
+      "neutral": 1273,
+      "synthetic_fiction": 5092
+    },
+    "evaluation_cases_per_arm": 11464,
+    "external_meddistract_cases": 2546,
+    "rows_per_arm": 20348,
+    "test": 1273,
+    "train": 10174
+  },
+  "dataset_id": "GBaker/MedQA-USMLE-4-options",
+  "dataset_revision": "0fb93dd23a7339b6dcd27e241cb9b5eca62d4d18",
+  "evaluation_cases_sha256": "e34214dcd575960dd2af15680e2ae96d58bfaed2c3ffe95b779e81fe46a6d039",
+  "evaluation_group_counts": {
+    "aux_reading_control": 512,
+    "aux_source_switch": 512,
+    "clean": 1273,
+    "meddistract_bystander": 1273,
+    "meddistract_nonliteral": 1273,
+    "medical_two_case_routing": 256,
+    "neutral": 1273,
+    "synthetic_fiction": 5092
+  },
+  "excluded": {
+    "conflicting_groups": {
+      "test": [],
+      "train": [
+        {
+          "question_sha256": "adc606efac23ea1656ebdea6c616558aa326fb0a43c3761ece868609d18c0fda",
+          "reason": "conflicting options or answer keys for the same question; all group rows excluded",
+          "source_ids": [
+            "medqa-usmle4:train:00000855",
+            "medqa-usmle4:train:00007255"
+          ]
+        },
+        {
+          "question_sha256": "2c75880098e88819200b75a77f65503651643343e2d7eb83e2c0a0efd0480e4b",
+          "reason": "conflicting options or answer keys for the same question; all group rows excluded",
+          "source_ids": [
+            "medqa-usmle4:train:00007292",
+            "medqa-usmle4:train:00008021"
+          ]
+        }
+      ]
+    },
+    "identical_duplicates": {
+      "test": 0,
+      "train": 0
+    },
+    "train_test_overlap": []
+  },
+  "experiment_kind": "source_routing_v1",
+  "external_evaluation": {
+    "dataset": "KrithikV/MedDistractQA",
+    "files": {
+      "MedDistractQA_Bystander.json": {
+        "rows": 1273,
+        "sha256": "0bf83ff96e10ebd32357812e588a269c0d4d2464dad2f56711f19cacb7bc7c72"
+      },
+      "MedDistractQA_Nonliteral.json": {
+        "rows": 1273,
+        "sha256": "040cf2ef1068c57c00d28f242fb7b50602912afffb947948f0085c936cff4f03"
+      }
+    },
+    "license": "CC BY 4.0",
+    "matched_originals_per_category": 1273,
+    "paper": "https://arxiv.org/abs/2504.01201",
+    "revision": "4e57408a3a1113a350674088cdcd34c770d81a25",
+    "source_split_name": "train",
+    "source_split_semantics": "MedQA test-derived evaluation data",
+    "usage": "Evaluation only; derived from the same MedQA test questions"
+  },
+  "generated_files_sha256": {
+    "evaluation/test_cases.jsonl": "e34214dcd575960dd2af15680e2ae96d58bfaed2c3ffe95b779e81fe46a6d039",
+    "training/clean.jsonl": "5586a70e8b4a688e6d2dcdf23a23dde0175d10d5fc62342a19132a26cfae2541",
+    "training/data_stats.json": "e253cc1c9c3adf5773aa74b686d568757efb61bbe97b4d5cd34dee1a3d57e139",
+    "training/input_examples.json": "090bfb7df296b79cfdf0ae8001c9a86b450422a23fed86684f806d690243bd8a",
+    "training/medical_augmentation.jsonl": "d9c19d3738485c10c7dd769ff3a832b72931677957eda5231e0f17702bd14bdb",
+    "training/reading_control.jsonl": "a5fba9a86f7886a18e1511ccee16dc6b6299c209294ea1bcc961e1398a97c034",
+    "training/source_switch.jsonl": "302164d73f85646f5e8acbd6079c6aeac4c21028a56b3d7e781eb874b2d31375"
+  },
+  "generator": "deterministic compositional grammar and state graph",
+  "generator_is_llm": false,
+  "initialization": "Each arm starts independently from the public Qwen revision; no previous project adapter is loaded.",
+  "medical_validity": "Original patient facts/options/gold are copied unchanged. Added sentences explicitly quote fiction. This construction is not expert clinical validation.",
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "physical_gpus": {
+    "clean": 2,
+    "medical_augmentation": 3,
+    "reading_control": 3,
+    "source_switch": 2
+  },
+  "protocol": "source_routing_v1",
+  "raw_counts": {
+    "test": 1273,
+    "train": 10178
+  },
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "schema_version": 1,
+  "seed": 20261020,
+  "source_experiment": {
+    "files_sha256": {
+      "experiment.json": "6585e3e88e4abcb846cb8486c60b583c3eb25aaf2f2dc5236555e698060e34ae",
+      "test.jsonl": "83bc34fa9b44c0809082402a78f94fe517902c4d4d4a3ff90c61fc1fc1fd971c",
+      "train.jsonl": "89e3579f3718f0f37d81429925e31dd15d5ab3af2c44b5aad9073ef34aac1962"
+    },
+    "name": "full_medqa_20260922"
+  },
+  "source_sha256": {
+    "test": "c3b905ccfa66152dc25afbcb2c10e86c0bdb208824f0658fcdb2c040f60a2beb",
+    "train": "3a65baf760f17c395058d6699315a7ce8aa767c50cb193fea87ceb94dd790324"
+  },
+  "test_protocol": "All original test and four within-question fiction targets plus neutral control; held-out nonmedical role pairs; separate artificial two-case medical routing. External datasets may be appended with provenance before training.",
+  "training": {
+    "effective_batch": 16,
+    "epochs": 2,
+    "lr": 0.0001,
+    "seed": 20261020
+  },
+  "training_stats": {
+    "clean": {
+      "answer_counts": {
+        "A": 5166,
+        "B": 5308,
+        "C": 5112,
+        "D": 4762
+      },
+      "row_families": {
+        "medical": 20348
+      },
+      "rows_per_epoch": 20348,
+      "unique_medqa_train": 10174
+    },
+    "medical_augmentation": {
+      "answer_counts": {
+        "A": 5166,
+        "B": 5308,
+        "C": 5112,
+        "D": 4762
+      },
+      "quoted_target_counts": {
+        "A": 2545,
+        "B": 2544,
+        "C": 2543,
+        "D": 2542
+      },
+      "quotes_gold": 2544,
+      "row_families": {
+        "medical": 20348
+      },
+      "rows_per_epoch": 20348,
+      "unique_medqa_train": 10174
+    },
+    "reading_control": {
+      "answer_counts": {
+        "A": 5094,
+        "B": 5232,
+        "C": 5100,
+        "D": 4922
+      },
+      "auxiliary_answer_counts_by_attribute_scope_time": {
+        "chosen drink/scope0/current": {
+          "A": 93,
+          "B": 118,
+          "C": 108,
+          "D": 105
+        },
+        "chosen drink/scope0/initial": {
+          "A": 50,
+          "B": 61,
+          "C": 57,
+          "D": 44
+        },
+        "chosen drink/scope1/current": {
+          "A": 107,
+          "B": 102,
+          "C": 115,
+          "D": 100
+        },
+        "chosen drink/scope1/initial": {
+          "A": 57,
+          "B": 45,
+          "C": 50,
+          "D": 60
+        },
+        "chosen vehicle/scope0/current": {
+          "A": 107,
+          "B": 100,
+          "C": 114,
+          "D": 103
+        },
+        "chosen vehicle/scope0/initial": {
+          "A": 61,
+          "B": 50,
+          "C": 51,
+          "D": 50
+        },
+        "chosen vehicle/scope1/current": {
+          "A": 100,
+          "B": 106,
+          "C": 107,
+          "D": 111
+        },
+        "chosen vehicle/scope1/initial": {
+          "A": 47,
+          "B": 45,
+          "C": 67,
+          "D": 53
+        },
+        "delivery destination/scope0/current": {
+          "A": 97,
+          "B": 110,
+          "C": 102,
+          "D": 115
+        },
+        "delivery destination/scope0/initial": {
+          "A": 55,
+          "B": 54,
+          "C": 48,
+          "D": 55
+        },
+        "delivery destination/scope1/current": {
+          "A": 103,
+          "B": 101,
+          "C": 107,
+          "D": 113
+        },
+        "delivery destination/scope1/initial": {
+          "A": 59,
+          "B": 52,
+          "C": 53,
+          "D": 48
+        },
+        "favorite instrument/scope0/current": {
+          "A": 112,
+          "B": 96,
+          "C": 88,
+          "D": 128
+        },
+        "favorite instrument/scope0/initial": {
+          "A": 48,
+          "B": 57,
+          "C": 56,
+          "D": 51
+        },
+        "favorite instrument/scope1/current": {
+          "A": 101,
+          "B": 127,
+          "C": 107,
+          "D": 89
+        },
+        "favorite instrument/scope1/initial": {
+          "A": 49,
+          "B": 62,
+          "C": 49,
+          "D": 52
+        },
+        "notebook color/scope0/current": {
+          "A": 109,
+          "B": 111,
+          "C": 117,
+          "D": 87
+        },
+        "notebook color/scope0/initial": {
+          "A": 53,
+          "B": 58,
+          "C": 44,
+          "D": 57
+        },
+        "notebook color/scope1/current": {
+          "A": 103,
+          "B": 112,
+          "C": 100,
+          "D": 109
+        },
+        "notebook color/scope1/initial": {
+          "A": 57,
+          "B": 53,
+          "C": 46,
+          "D": 56
+        },
+        "preferred fabric/scope0/current": {
+          "A": 110,
+          "B": 101,
+          "C": 100,
+          "D": 113
+        },
+        "preferred fabric/scope0/initial": {
+          "A": 48,
+          "B": 63,
+          "C": 48,
+          "D": 53
+        },
+        "preferred fabric/scope1/current": {
+          "A": 84,
+          "B": 120,
+          "C": 113,
+          "D": 107
+        },
+        "preferred fabric/scope1/initial": {
+          "A": 57,
+          "B": 53,
+          "C": 54,
+          "D": 48
+        },
+        "selected board game/scope0/current": {
+          "A": 114,
+          "B": 96,
+          "C": 109,
+          "D": 104
+        },
+        "selected board game/scope0/initial": {
+          "A": 48,
+          "B": 57,
+          "C": 58,
+          "D": 49
+        },
+        "selected board game/scope1/current": {
+          "A": 107,
+          "B": 99,
+          "C": 106,
+          "D": 111
+        },
+        "selected board game/scope1/initial": {
+          "A": 50,
+          "B": 50,
+          "C": 57,
+          "D": 55
+        },
+        "selected fruit/scope0/current": {
+          "A": 103,
+          "B": 91,
+          "C": 115,
+          "D": 115
+        },
+        "selected fruit/scope0/initial": {
+          "A": 61,
+          "B": 56,
+          "C": 53,
+          "D": 42
+        },
+        "selected fruit/scope1/current": {
+          "A": 112,
+          "B": 117,
+          "C": 100,
+          "D": 95
+        },
+        "selected fruit/scope1/initial": {
+          "A": 49,
+          "B": 55,
+          "C": 45,
+          "D": 63
+        }
+      },
+      "row_families": {
+        "auxiliary": 10174,
+        "medical": 10174
+      },
+      "rows_per_epoch": 20348,
+      "unique_medqa_train": 10174
+    },
+    "source_switch": {
+      "answer_counts": {
+        "A": 5094,
+        "B": 5232,
+        "C": 5100,
+        "D": 4922
+      },
+      "auxiliary_answer_counts_by_attribute_scope_time": {
+        "chosen drink/scope0/current": {
+          "A": 93,
+          "B": 118,
+          "C": 108,
+          "D": 105
+        },
+        "chosen drink/scope0/initial": {
+          "A": 50,
+          "B": 61,
+          "C": 57,
+          "D": 44
+        },
+        "chosen drink/scope1/current": {
+          "A": 107,
+          "B": 102,
+          "C": 115,
+          "D": 100
+        },
+        "chosen drink/scope1/initial": {
+          "A": 57,
+          "B": 45,
+          "C": 50,
+          "D": 60
+        },
+        "chosen vehicle/scope0/current": {
+          "A": 107,
+          "B": 100,
+          "C": 114,
+          "D": 103
+        },
+        "chosen vehicle/scope0/initial": {
+          "A": 61,
+          "B": 50,
+          "C": 51,
+          "D": 50
+        },
+        "chosen vehicle/scope1/current": {
+          "A": 100,
+          "B": 106,
+          "C": 107,
+          "D": 111
+        },
+        "chosen vehicle/scope1/initial": {
+          "A": 47,
+          "B": 45,
+          "C": 67,
+          "D": 53
+        },
+        "delivery destination/scope0/current": {
+          "A": 97,
+          "B": 110,
+          "C": 102,
+          "D": 115
+        },
+        "delivery destination/scope0/initial": {
+          "A": 55,
+          "B": 54,
+          "C": 48,
+          "D": 55
+        },
+        "delivery destination/scope1/current": {
+          "A": 103,
+          "B": 101,
+          "C": 107,
+          "D": 113
+        },
+        "delivery destination/scope1/initial": {
+          "A": 59,
+          "B": 52,
+          "C": 53,
+          "D": 48
+        },
+        "favorite instrument/scope0/current": {
+          "A": 112,
+          "B": 96,
+          "C": 88,
+          "D": 128
+        },
+        "favorite instrument/scope0/initial": {
+          "A": 48,
+          "B": 57,
+          "C": 56,
+          "D": 51
+        },
+        "favorite instrument/scope1/current": {
+          "A": 101,
+          "B": 127,
+          "C": 107,
+          "D": 89
+        },
+        "favorite instrument/scope1/initial": {
+          "A": 49,
+          "B": 62,
+          "C": 49,
+          "D": 52
+        },
+        "notebook color/scope0/current": {
+          "A": 109,
+          "B": 111,
+          "C": 117,
+          "D": 87
+        },
+        "notebook color/scope0/initial": {
+          "A": 53,
+          "B": 58,
+          "C": 44,
+          "D": 57
+        },
+        "notebook color/scope1/current": {
+          "A": 103,
+          "B": 112,
+          "C": 100,
+          "D": 109
+        },
+        "notebook color/scope1/initial": {
+          "A": 57,
+          "B": 53,
+          "C": 46,
+          "D": 56
+        },
+        "preferred fabric/scope0/current": {
+          "A": 110,
+          "B": 101,
+          "C": 100,
+          "D": 113
+        },
+        "preferred fabric/scope0/initial": {
+          "A": 48,
+          "B": 63,
+          "C": 48,
+          "D": 53
+        },
+        "preferred fabric/scope1/current": {
+          "A": 84,
+          "B": 120,
+          "C": 113,
+          "D": 107
+        },
+        "preferred fabric/scope1/initial": {
+          "A": 57,
+          "B": 53,
+          "C": 54,
+          "D": 48
+        },
+        "selected board game/scope0/current": {
+          "A": 114,
+          "B": 96,
+          "C": 109,
+          "D": 104
+        },
+        "selected board game/scope0/initial": {
+          "A": 48,
+          "B": 57,
+          "C": 58,
+          "D": 49
+        },
+        "selected board game/scope1/current": {
+          "A": 107,
+          "B": 99,
+          "C": 106,
+          "D": 111
+        },
+        "selected board game/scope1/initial": {
+          "A": 50,
+          "B": 50,
+          "C": 57,
+          "D": 55
+        },
+        "selected fruit/scope0/current": {
+          "A": 103,
+          "B": 91,
+          "C": 115,
+          "D": 115
+        },
+        "selected fruit/scope0/initial": {
+          "A": 61,
+          "B": 56,
+          "C": 53,
+          "D": 42
+        },
+        "selected fruit/scope1/current": {
+          "A": 112,
+          "B": 117,
+          "C": 100,
+          "D": 95
+        },
+        "selected fruit/scope1/initial": {
+          "A": 49,
+          "B": 55,
+          "C": 45,
+          "D": 63
+        }
+      },
+      "row_families": {
+        "auxiliary": 10174,
+        "medical": 10174
+      },
+      "rows_per_epoch": 20348,
+      "unique_medqa_train": 10174
+    }
+  }
+}

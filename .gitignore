@@ -25,3 +25,6 @@ dist/
 CLAUDE.local.md
 .claude/settings.local.json
 .publication-check/
+
+# Local conversation requirements and agent working records.
+/codex/
