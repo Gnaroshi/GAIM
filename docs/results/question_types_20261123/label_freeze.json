@@ -1,0 +1,38 @@
+{
+  "analysis_date": "2026-11-23",
+  "frozen_at_utc": "2026-11-23T10:40:04.862207+00:00",
+  "n_questions": 1273,
+  "labels_sha256": "5772f83fcf3cc7c9bbe86b0a653266a74678866a27c7da4fe42869727f71ab8f",
+  "protocol_sha256": "0925204e78aeccab8623ec0b62611dfcce97a3083ba18496e511fbd998e3f600",
+  "blind_questions_sha256": "7b65927677d5ccb74808ae1dd6c991b069c21477fbd2bc10c0bf626fa3d824f5",
+  "review": {
+    "classifier": "AI semantic annotation from question and options, with prediction and gold fields removed",
+    "independent_ai_spot_check_count": 49,
+    "borderline_marked_count": 203,
+    "adjudicated_changes": [
+      {
+        "source_index": 30,
+        "field": "category",
+        "before": "medical_knowledge",
+        "after": "patient_diagnosis",
+        "reason": "영상검사 후 현재 증상을 일으키는 서로 다른 임상 병변을 감별한다."
+      },
+      {
+        "source_index": 294,
+        "field": "has_patient_case",
+        "before": false,
+        "after": true,
+        "reason": "특정 환자에서 채취한 기관지 생검의 비정상 소견이 명시된다."
+      },
+      {
+        "source_index": 1203,
+        "field": "category",
+        "before": "medical_knowledge",
+        "after": "patient_management",
+        "reason": "발작 병력이 있는 특정 환자의 금연약 사용에 대한 상담 지침을 고른다."
+      }
+    ],
+    "clinical_expert_review": false
+  },
+  "scope": "Finalized before loading per-question prediction export and computing category accuracies; whole-test historical results were already known."
+}

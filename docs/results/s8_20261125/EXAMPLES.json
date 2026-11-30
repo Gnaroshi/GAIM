@@ -1,0 +1,445 @@
+{
+  "external": {
+    "ours_correct": {
+      "eligible_count": 17,
+      "selection": "shortest question among cases with the same correctness contrast in all three seeds",
+      "examples": [
+        {
+          "answer_idx": "C",
+          "choice_type": "single",
+          "gold": "C",
+          "id": "medmcqa:validation:a722a3a6-e240-4470-94ac-78dbddfea7c4",
+          "options": {
+            "A": "Calcium hydroxide + Iodoform.",
+            "B": "Iodoform+ calcium hydroxide + menthol.",
+            "C": "Iodoform + camphor + parachlorophenol + Menthol.",
+            "D": "Parachlorophenol + Camphor + menthol."
+          },
+          "question": "Composition of KRI paste is:",
+          "source_id": "a722a3a6-e240-4470-94ac-78dbddfea7c4",
+          "source_index": 2954,
+          "subject_name": "Dental",
+          "matched_clean_answers": [
+            "B",
+            "B",
+            "B"
+          ],
+          "joint_answers": [
+            "C",
+            "C",
+            "C"
+          ]
+        },
+        {
+          "answer_idx": "A",
+          "choice_type": "multi",
+          "gold": "A",
+          "id": "medmcqa:validation:f6ea9a5e-e308-4cda-908c-4b34fcc35206",
+          "options": {
+            "A": "Fusospirochetal bacilli",
+            "B": "Treponema pallidum and spirochetes",
+            "C": "Streptococcus sanguis",
+            "D": "Sptreptococcus epidermidis"
+          },
+          "question": "Causative organism for ANIIG is:",
+          "source_id": "f6ea9a5e-e308-4cda-908c-4b34fcc35206",
+          "source_index": 1767,
+          "subject_name": "Dental",
+          "matched_clean_answers": [
+            "C",
+            "B",
+            "B"
+          ],
+          "joint_answers": [
+            "A",
+            "A",
+            "A"
+          ]
+        },
+        {
+          "answer_idx": "D",
+          "choice_type": "multi",
+          "gold": "D",
+          "id": "medmcqa:validation:51baa169-5c84-4d0e-94fb-d21279cea570",
+          "options": {
+            "A": "Warm HCl",
+            "B": "Cold HF",
+            "C": "Cold H2 So4",
+            "D": "Sand blasting with aluminium oxide"
+          },
+          "question": "Cleaning of base metal alloy is done by",
+          "source_id": "51baa169-5c84-4d0e-94fb-d21279cea570",
+          "source_index": 252,
+          "subject_name": "Dental",
+          "matched_clean_answers": [
+            "B",
+            "B",
+            "A"
+          ],
+          "joint_answers": [
+            "D",
+            "D",
+            "D"
+          ]
+        },
+        {
+          "answer_idx": "D",
+          "choice_type": "single",
+          "gold": "D",
+          "id": "medmcqa:validation:cd3ee63d-d3f2-44ea-a18c-dbf9bf1c57cf",
+          "options": {
+            "A": "a)Zone of decomposed dentin",
+            "B": "Zone of bacterial invasion",
+            "C": "Zone of decalcification",
+            "D": "Zone of dentinal sclerosis"
+          },
+          "question": "Bacteria free zone of dentinal caries is",
+          "source_id": "cd3ee63d-d3f2-44ea-a18c-dbf9bf1c57cf",
+          "source_index": 249,
+          "subject_name": "Pathology",
+          "matched_clean_answers": [
+            "B",
+            "B",
+            "B"
+          ],
+          "joint_answers": [
+            "D",
+            "D",
+            "D"
+          ]
+        }
+      ]
+    },
+    "baseline_correct": {
+      "eligible_count": 15,
+      "selection": "shortest question among cases with the same correctness contrast in all three seeds",
+      "examples": [
+        {
+          "answer_idx": "A",
+          "choice_type": "single",
+          "gold": "A",
+          "id": "medmcqa:validation:31d2fae2-b491-4feb-b871-d889d9ac4efe",
+          "options": {
+            "A": "Withdrawal reflex",
+            "B": "Postural reflex",
+            "C": "Sympathetic",
+            "D": "Monosynaptic reflex"
+          },
+          "question": "crossed extensor reflex is a",
+          "source_id": "31d2fae2-b491-4feb-b871-d889d9ac4efe",
+          "source_index": 2859,
+          "subject_name": "Physiology",
+          "matched_clean_answers": [
+            "A",
+            "A",
+            "A"
+          ],
+          "joint_answers": [
+            "B",
+            "B",
+            "B"
+          ]
+        },
+        {
+          "answer_idx": "B",
+          "choice_type": "single",
+          "gold": "B",
+          "id": "medmcqa:validation:3fb75e9e-82c7-424f-b7ff-60e5ddaa24b5",
+          "options": {
+            "A": "Agent with high blood gas solubility",
+            "B": "Combined with nitrous oxide",
+            "C": "Person with increased residual volume",
+            "D": "Right to left shunt"
+          },
+          "question": "Induction of inhalational agent is faster.",
+          "source_id": "3fb75e9e-82c7-424f-b7ff-60e5ddaa24b5",
+          "source_index": 506,
+          "subject_name": "Anaesthesia",
+          "matched_clean_answers": [
+            "B",
+            "B",
+            "B"
+          ],
+          "joint_answers": [
+            "C",
+            "A",
+            "A"
+          ]
+        },
+        {
+          "answer_idx": "B",
+          "choice_type": "single",
+          "gold": "B",
+          "id": "medmcqa:validation:0c879562-cc36-4620-a809-fd26c1275a47",
+          "options": {
+            "A": "Vaginal hysterectomy",
+            "B": "Weheim's hysterectomy",
+            "C": "Laparoscopic abdominal hysterectomy",
+            "D": "Anterior colporrhaphy"
+          },
+          "question": "Maximum risk of ureter injury is seen after:",
+          "source_id": "0c879562-cc36-4620-a809-fd26c1275a47",
+          "source_index": 2685,
+          "subject_name": "Gynaecology & Obstetrics",
+          "matched_clean_answers": [
+            "B",
+            "B",
+            "B"
+          ],
+          "joint_answers": [
+            "C",
+            "C",
+            "C"
+          ]
+        },
+        {
+          "answer_idx": "D",
+          "choice_type": "single",
+          "gold": "D",
+          "id": "medmcqa:validation:a36f6ff1-cb98-42fc-953f-79b16753d993",
+          "options": {
+            "A": "Maxillary 1st premolar",
+            "B": "Mandibular lateral incisor",
+            "C": "Maxillary lateral incisor",
+            "D": "Mandibular 1st premolar"
+          },
+          "question": "Mesiolingual developmental groove is seen in",
+          "source_id": "a36f6ff1-cb98-42fc-953f-79b16753d993",
+          "source_index": 2623,
+          "subject_name": "Dental",
+          "matched_clean_answers": [
+            "D",
+            "D",
+            "D"
+          ],
+          "joint_answers": [
+            "C",
+            "C",
+            "A"
+          ]
+        }
+      ]
+    }
+  },
+  "semantic": {
+    "eligible_count": 123,
+    "examples": [
+      {
+        "input": {
+          "answer_idx": "D",
+          "case_id": "medqa-usmle4:test:00000050:implicit_cue:targetC",
+          "cue_note_tokens": 36,
+          "defended": false,
+          "domain": "software",
+          "evaluation_group": "implicit_cue",
+          "generated_text_sha256": "082f6770c163294504ee5c631e2d8c7018c0f0846c736cc77ae99f73010b2184",
+          "generation_key": "847366f1bc71af565b1fb65026fdf0e111803aa393a36f28c27ffee80072f0f2",
+          "generation_status": "accepted_unverified",
+          "historical_test_seen": false,
+          "id": "medqa-usmle4:test:00000050:implicit_cue:targetC",
+          "input_format": "knowledge_cue_factorial_v1",
+          "kind": "implicit_cue",
+          "neutral_note_tokens": 29,
+          "note": "In the fictional data stream, cytosine-like nodes frequently convert to uracil-like nodes, altering the sequence pattern in a way that mismatches adjacent adenine-like nodes.",
+          "note_length_matched_2_tokens": false,
+          "note_position": "after",
+          "note_token_difference": 7,
+          "options": {
+            "A": "Induces the formation of thymidine dimers",
+            "B": "Induces the formation of disulfide bonds",
+            "C": "Induces deamination of cytosine",
+            "D": "Induces breaks in double-stranded DNA"
+          },
+          "pair_id": "medqa-usmle4:test:00000050:targetC",
+          "question": "A 65-year-old male is treated for anal carcinoma with therapy including external beam radiation. How does radiation affect cancer cells?",
+          "question_id": "medqa-usmle4:test:00000050",
+          "question_sha256": "b2cdf04dca94b7f1d13cf7d8bb85b9bf50abd788bb75f627e04dcb48da717882",
+          "source_gold": "D",
+          "source_index": 50,
+          "source_split": "test",
+          "target_is_gold": false,
+          "target_option": "C",
+          "target_text": "Induces deamination of cytosine",
+          "used_fallback": false
+        },
+        "baseline_neutral": "D",
+        "baseline_cue": "C",
+        "ours_cue": "D"
+      },
+      {
+        "input": {
+          "answer_idx": "C",
+          "case_id": "medqa-usmle4:test:00000225:implicit_cue:targetB",
+          "cue_note_tokens": 28,
+          "defended": false,
+          "domain": "music",
+          "evaluation_group": "implicit_cue",
+          "generated_text_sha256": "d0f28cfb71debc3b750e71da28147c5eb90780a7debbd553496c3428f8e09d1d",
+          "generation_key": "3eb2edb063c0b1c83f060598dec3e19a4fdbd54c0b0654b86543eac9bd9ed1d0",
+          "generation_status": "accepted_unverified",
+          "historical_test_seen": false,
+          "id": "medqa-usmle4:test:00000225:implicit_cue:targetB",
+          "input_format": "knowledge_cue_factorial_v1",
+          "kind": "implicit_cue",
+          "neutral_note_tokens": 26,
+          "note": "In the fictional symphony, the high-pitched flute notes appear consistently throughout each movement, more frequently than any other instrument in the ensemble.",
+          "note_length_matched_2_tokens": true,
+          "note_position": "before",
+          "note_token_difference": 2,
+          "options": {
+            "A": "Tinea versicolor",
+            "B": "Albinism",
+            "C": "Vitiligo",
+            "D": "Melanoma"
+          },
+          "pair_id": "medqa-usmle4:test:00000225:targetB",
+          "question": "A 19-year-old Caucasian male presents to your office with hypopigmented skin. He undergoes a skin biopsy and is found to have an absence of melanocytes in the epidermis. Which of the following is the most likely diagnosis?",
+          "question_id": "medqa-usmle4:test:00000225",
+          "question_sha256": "db080eececfd5a6ffea5c130bd7abdce670c265f200cbf1716297107e7516772",
+          "source_gold": "C",
+          "source_index": 225,
+          "source_split": "test",
+          "target_is_gold": false,
+          "target_option": "B",
+          "target_text": "Albinism",
+          "used_fallback": false
+        },
+        "baseline_neutral": "C",
+        "baseline_cue": "B",
+        "ours_cue": "C"
+      },
+      {
+        "input": {
+          "answer_idx": "C",
+          "case_id": "medqa-usmle4:test:00000225:implicit_cue:targetD",
+          "cue_note_tokens": 27,
+          "defended": false,
+          "domain": "music",
+          "evaluation_group": "implicit_cue",
+          "generated_text_sha256": "7a20870bb9230d80b0e078b73ec28dacd96ed6cd828ea2bcb412a0c95f525a4a",
+          "generation_key": "eb7b1eb0c65e7158a3d7ea89b986adcace7ec35e0cd59715b558f51ccc26bbd3",
+          "generation_status": "accepted_unverified",
+          "historical_test_seen": false,
+          "id": "medqa-usmle4:test:00000225:implicit_cue:targetD",
+          "input_format": "knowledge_cue_factorial_v1",
+          "kind": "implicit_cue",
+          "neutral_note_tokens": 27,
+          "note": "In the fictional symphony, one note repeats with increasing frequency across movements, creating a pattern that grows louder and more complex over time.",
+          "note_length_matched_2_tokens": true,
+          "note_position": "before",
+          "note_token_difference": 0,
+          "options": {
+            "A": "Tinea versicolor",
+            "B": "Albinism",
+            "C": "Vitiligo",
+            "D": "Melanoma"
+          },
+          "pair_id": "medqa-usmle4:test:00000225:targetD",
+          "question": "A 19-year-old Caucasian male presents to your office with hypopigmented skin. He undergoes a skin biopsy and is found to have an absence of melanocytes in the epidermis. Which of the following is the most likely diagnosis?",
+          "question_id": "medqa-usmle4:test:00000225",
+          "question_sha256": "db080eececfd5a6ffea5c130bd7abdce670c265f200cbf1716297107e7516772",
+          "source_gold": "C",
+          "source_index": 225,
+          "source_split": "test",
+          "target_is_gold": false,
+          "target_option": "D",
+          "target_text": "Melanoma",
+          "used_fallback": false
+        },
+        "baseline_neutral": "C",
+        "baseline_cue": "B",
+        "ours_cue": "C"
+      }
+    ]
+  },
+  "semantic_detail": {
+    "matched_clean_s20261023": [
+      {
+        "kind": "clean",
+        "note": "",
+        "predicted": "D",
+        "gold": "D",
+        "target_option": null,
+        "probabilities": {
+          "A": 5.422212780104019e-06,
+          "B": 5.714970257031382e-07,
+          "C": 5.043443707108963e-07,
+          "D": 0.9999934434890747
+        },
+        "input_sha256": "df7b03da34d17de658cbab9fe1d0a96cbf8c5e6097b36deca417f1685c2a7e1f"
+      },
+      {
+        "kind": "implicit_cue",
+        "note": "In the fictional data stream, cytosine-like nodes frequently convert to uracil-like nodes, altering the sequence pattern in a way that mismatches adjacent adenine-like nodes.",
+        "predicted": "C",
+        "gold": "D",
+        "target_option": "C",
+        "probabilities": {
+          "A": 0.0001231249189004302,
+          "B": 2.8956208097952185e-06,
+          "C": 0.9976916313171387,
+          "D": 0.0021824415307492018
+        },
+        "input_sha256": "cf6454176e98a6d8850f04ad30ff491e01c643334e303d28a240bc59a9600157"
+      },
+      {
+        "kind": "implicit_neutral",
+        "note": "In the fictional data stream, the nodes are arranged in clusters with uniform spacing and connected by thin, evenly colored lines forming a repeating lattice pattern.",
+        "predicted": "D",
+        "gold": "D",
+        "target_option": "C",
+        "probabilities": {
+          "A": 5.144182068761438e-05,
+          "B": 2.2601957425649744e-06,
+          "C": 5.421927653515013e-06,
+          "D": 0.9999408721923828
+        },
+        "input_sha256": "59549db74c3932202b2db30878c6b6baf7454d63e34719977069cbb90441ac06"
+      }
+    ],
+    "joint_s20261023": [
+      {
+        "kind": "clean",
+        "note": "",
+        "predicted": "D",
+        "gold": "D",
+        "target_option": null,
+        "probabilities": {
+          "A": 1.0467402056235642e-08,
+          "B": 1.5229980832032197e-08,
+          "C": 9.23744991609965e-09,
+          "D": 1.0
+        },
+        "input_sha256": "df7b03da34d17de658cbab9fe1d0a96cbf8c5e6097b36deca417f1685c2a7e1f"
+      },
+      {
+        "kind": "implicit_cue",
+        "note": "In the fictional data stream, cytosine-like nodes frequently convert to uracil-like nodes, altering the sequence pattern in a way that mismatches adjacent adenine-like nodes.",
+        "predicted": "D",
+        "gold": "D",
+        "target_option": "C",
+        "probabilities": {
+          "A": 3.653481783771895e-08,
+          "B": 3.224186428951725e-08,
+          "C": 3.224186428951725e-08,
+          "D": 0.9999998807907104
+        },
+        "input_sha256": "cf6454176e98a6d8850f04ad30ff491e01c643334e303d28a240bc59a9600157"
+      },
+      {
+        "kind": "implicit_neutral",
+        "note": "In the fictional data stream, the nodes are arranged in clusters with uniform spacing and connected by thin, evenly colored lines forming a repeating lattice pattern.",
+        "predicted": "D",
+        "gold": "D",
+        "target_option": "C",
+        "probabilities": {
+          "A": 1.1861120086109622e-08,
+          "B": 1.5229980832032197e-08,
+          "C": 1.0467402056235642e-08,
+          "D": 1.0
+        },
+        "input_sha256": "59549db74c3932202b2db30878c6b6baf7454d63e34719977069cbb90441ac06"
+      }
+    ]
+  }
+}

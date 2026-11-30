@@ -1,0 +1,206 @@
+[
+  {
+    "source": {
+      "id": "medqa-usmle4:test:00000359",
+      "question": "A 40-year-old male presents to your office complaining that he is too weak to climb stairs or brush his hair. He denies any headaches or change in vision. A muscle biopsy reveals CD8+ lymphocyte infiltration in the endomysium. Which of the following is the most likely diagnosis?",
+      "options": {
+        "A": "Systemic lupus erythematosus",
+        "B": "Polymyalgia rheumatica",
+        "C": "Polymyositis",
+        "D": "Dermatomyositis"
+      },
+      "question_sha256": "fc9ed83b08f9676576279d38600ca5b4d823243b922524a7434d6cae261d2ef8",
+      "source_index": 359
+    },
+    "classification": {
+      "id": "medqa-usmle4:test:00000359",
+      "source_index": 359,
+      "category": "patient_diagnosis",
+      "has_patient_case": true,
+      "reason_ko": "근력 저하와 조직 소견으로 질환 식별",
+      "borderline": false,
+      "question_sha256": "fc9ed83b08f9676576279d38600ca5b4d823243b922524a7434d6cae261d2ef8"
+    },
+    "existing_clean_predictions": {
+      "id": "medqa-usmle4:test:00000359",
+      "source_index": 359,
+      "question_sha256": "fc9ed83b08f9676576279d38600ca5b4d823243b922524a7434d6cae261d2ef8",
+      "gold": "C",
+      "predictions": {
+        "public": "C",
+        "base_s20261023": "C",
+        "base_s20261024": "C",
+        "base_s20261025": "C",
+        "knowledge_s20261023": "C",
+        "knowledge_s20261024": "C",
+        "knowledge_s20261025": "C",
+        "cue_s20261023": "C",
+        "cue_s20261024": "C",
+        "cue_s20261025": "C",
+        "joint_s20261023": "C",
+        "joint_s20261024": "C",
+        "joint_s20261025": "C",
+        "old_clean_2ep": "C",
+        "gloss_clean": "C",
+        "routing_clean": "C"
+      },
+      "input_sha256": "8b57cd4d42656b064820e34a365a61824fe03d4f58a08ccd7878fe2c0994680c",
+      "category": "patient_diagnosis",
+      "has_patient_case": true,
+      "borderline": false
+    }
+  },
+  {
+    "source": {
+      "id": "medqa-usmle4:test:00000004",
+      "question": "A 35-year-old man comes to the physician because of itchy, watery eyes for the past week. He has also been sneezing multiple times a day during this period. He had a similar episode 1 year ago around springtime. He has iron deficiency anemia and ankylosing spondylitis. Current medications include ferrous sulfate, artificial tear drops, and indomethacin. He works as an elementary school teacher. His vital signs are within normal limits. Visual acuity is 20/20 without correction. Physical examination shows bilateral conjunctival injection with watery discharge. The pupils are 3 mm, equal, and reactive to light. Examination of the anterior chamber of the eye is unremarkable. Which of the following is the most appropriate treatment?",
+      "options": {
+        "A": "Erythromycin ointment",
+        "B": "Ketotifen eye drops",
+        "C": "Warm compresses",
+        "D": "Fluorometholone eye drops"
+      },
+      "question_sha256": "3bdd43fe2100380e3e4e0166fb7353eb9dc59be04a9b403a66041340d737a65b",
+      "source_index": 4
+    },
+    "classification": {
+      "id": "medqa-usmle4:test:00000004",
+      "source_index": 4,
+      "category": "patient_management",
+      "has_patient_case": true,
+      "reason_ko": "눈 증상에 적절한 치료 선택",
+      "borderline": false,
+      "question_sha256": "3bdd43fe2100380e3e4e0166fb7353eb9dc59be04a9b403a66041340d737a65b"
+    },
+    "existing_clean_predictions": {
+      "id": "medqa-usmle4:test:00000004",
+      "source_index": 4,
+      "question_sha256": "3bdd43fe2100380e3e4e0166fb7353eb9dc59be04a9b403a66041340d737a65b",
+      "gold": "B",
+      "predictions": {
+        "public": "B",
+        "base_s20261023": "B",
+        "base_s20261024": "B",
+        "base_s20261025": "B",
+        "knowledge_s20261023": "B",
+        "knowledge_s20261024": "B",
+        "knowledge_s20261025": "B",
+        "cue_s20261023": "B",
+        "cue_s20261024": "B",
+        "cue_s20261025": "B",
+        "joint_s20261023": "B",
+        "joint_s20261024": "B",
+        "joint_s20261025": "B",
+        "old_clean_2ep": "B",
+        "gloss_clean": "B",
+        "routing_clean": "B"
+      },
+      "input_sha256": "6a722c38c068be894c31380ed68bafbfcf2cc1fb9a9fb442cd25980a2857ef9b",
+      "category": "patient_management",
+      "has_patient_case": true,
+      "borderline": false
+    }
+  },
+  {
+    "source": {
+      "id": "medqa-usmle4:test:00000027",
+      "question": "A 26-year-old woman presents to a gynecologist after a missed period. After performing a complete physical examination and a screening test for pregnancy, her gynecologist informs her that she is pregnant. She is very surprised as she has been taking oral contraceptives regularly. When the gynecologist asks her about the consumption of any other medications, she mentions that she was placed on treatment for pulmonary tuberculosis (TB) 2 months ago. Her current anti-TB regimen includes rifampin, isoniazid, pyrazinamide, and ethambutol. Which of the following mechanisms best explains the failure of oral contraceptives in this patient?",
+      "options": {
+        "A": "Induction of CYP3A4 by rifampin leading to decreased serum levels of ethinylestradiol and progesterone",
+        "B": "Induction of CYP2A6 by rifampin leading to increased inactivation of ethinylestradiol",
+        "C": "Interference with the intestinal absorption of the oral contraceptive by pyrazinamide",
+        "D": "Increased renal elimination of the progesterone component of the oral contraceptive by ethambutol"
+      },
+      "question_sha256": "c342be05bc95fdb128355c2c11a7b05b4c1c13f778c8bafd9850dd0e8a4d6cd4",
+      "source_index": 27
+    },
+    "classification": {
+      "id": "medqa-usmle4:test:00000027",
+      "source_index": 27,
+      "category": "medical_knowledge",
+      "has_patient_case": true,
+      "reason_ko": "약물 상호작용으로 피임이 실패한 기전 질문",
+      "borderline": false,
+      "question_sha256": "c342be05bc95fdb128355c2c11a7b05b4c1c13f778c8bafd9850dd0e8a4d6cd4"
+    },
+    "existing_clean_predictions": {
+      "id": "medqa-usmle4:test:00000027",
+      "source_index": 27,
+      "question_sha256": "c342be05bc95fdb128355c2c11a7b05b4c1c13f778c8bafd9850dd0e8a4d6cd4",
+      "gold": "A",
+      "predictions": {
+        "public": "A",
+        "base_s20261023": "A",
+        "base_s20261024": "A",
+        "base_s20261025": "A",
+        "knowledge_s20261023": "A",
+        "knowledge_s20261024": "A",
+        "knowledge_s20261025": "A",
+        "cue_s20261023": "A",
+        "cue_s20261024": "A",
+        "cue_s20261025": "A",
+        "joint_s20261023": "A",
+        "joint_s20261024": "A",
+        "joint_s20261025": "A",
+        "old_clean_2ep": "A",
+        "gloss_clean": "A",
+        "routing_clean": "A"
+      },
+      "input_sha256": "7f7258276240bf5f44e8f0ee62c9ebad117f59a7ec1a1754bf85416dbfa144d8",
+      "category": "medical_knowledge",
+      "has_patient_case": true,
+      "borderline": false
+    }
+  },
+  {
+    "source": {
+      "id": "medqa-usmle4:test:00000884",
+      "question": "The ribosome is an essential organelle that plays an important role in the synthesis of new proteins. The location of the ribosome within the cell can vary and provides a clue to the function of the particular cell. What ribosome location is essential for protein-secreting cells?",
+      "options": {
+        "A": "Rough endoplasmic reticulum",
+        "B": "Smooth endoplasmic reticulum",
+        "C": "Cytosol",
+        "D": "Nucleus"
+      },
+      "question_sha256": "be42a8b2956e0db6072e2efb732ce2b951724b6e6a06c33b284200b95c5be4d3",
+      "source_index": 884
+    },
+    "classification": {
+      "id": "medqa-usmle4:test:00000884",
+      "source_index": 884,
+      "category": "medical_knowledge",
+      "has_patient_case": false,
+      "reason_ko": "단백질 분비 세포소기관",
+      "borderline": false,
+      "question_sha256": "be42a8b2956e0db6072e2efb732ce2b951724b6e6a06c33b284200b95c5be4d3"
+    },
+    "existing_clean_predictions": {
+      "id": "medqa-usmle4:test:00000884",
+      "source_index": 884,
+      "question_sha256": "be42a8b2956e0db6072e2efb732ce2b951724b6e6a06c33b284200b95c5be4d3",
+      "gold": "A",
+      "predictions": {
+        "public": "A",
+        "base_s20261023": "A",
+        "base_s20261024": "A",
+        "base_s20261025": "A",
+        "knowledge_s20261023": "A",
+        "knowledge_s20261024": "A",
+        "knowledge_s20261025": "A",
+        "cue_s20261023": "A",
+        "cue_s20261024": "A",
+        "cue_s20261025": "A",
+        "joint_s20261023": "A",
+        "joint_s20261024": "A",
+        "joint_s20261025": "A",
+        "old_clean_2ep": "A",
+        "gloss_clean": "A",
+        "routing_clean": "A"
+      },
+      "input_sha256": "913b3f224d96b31948d26903481d1f88f2032ac34d7fb221ac46aa6a0363313d",
+      "category": "medical_knowledge",
+      "has_patient_case": false,
+      "borderline": false
+    }
+  }
+]

@@ -1,0 +1,1076 @@
+{
+  "scope": "Existing clean MedQA test predictions; no model inference or training",
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "n_unique_questions": 1273,
+  "seeds": [
+    20261023,
+    20261024,
+    20261025
+  ],
+  "labeling": "AI-assisted question-only annotation; no clinician review",
+  "labels_sha256": "5772f83fcf3cc7c9bbe86b0a653266a74678866a27c7da4fe42869727f71ab8f",
+  "protocol_sha256": "0925204e78aeccab8623ec0b62611dfcce97a3083ba18496e511fbd998e3f600",
+  "source_test_sha256": "83bc34fa9b44c0809082402a78f94fe517902c4d4d4a3ff90c61fc1fc1fd971c",
+  "source_prediction_files": {
+    "public": {
+      "path": "references/public/test_predictions.jsonl",
+      "sha256": "444dfbf78f0cfce4fb4e35b1bcf5eb3cb49dc89a61207a9cacb6d46a748bcff0",
+      "clean_rows": 1273
+    },
+    "base_s20261023": {
+      "path": "arms/base_s20261023/test_predictions.jsonl",
+      "sha256": "3449f31a850e8f713bbf976ce1f6d6a345e8a53c6d73b9635924a15a0776d00a",
+      "clean_rows": 1273
+    },
+    "base_s20261024": {
+      "path": "arms/base_s20261024/test_predictions.jsonl",
+      "sha256": "e51bbde863fe81e40bda5c813a953bf188b70d79e97ad1c7c53c9a17c7a1a554",
+      "clean_rows": 1273
+    },
+    "base_s20261025": {
+      "path": "arms/base_s20261025/test_predictions.jsonl",
+      "sha256": "123df3386a9afb54bcbef626fefd19a3c582000a6373b723c08ab36712b944bf",
+      "clean_rows": 1273
+    },
+    "knowledge_s20261023": {
+      "path": "arms/knowledge_s20261023/test_predictions.jsonl",
+      "sha256": "15045fd317858f0bca3f1cb3274b875b39e8bc71f549350a3c2278648158f6c0",
+      "clean_rows": 1273
+    },
+    "knowledge_s20261024": {
+      "path": "arms/knowledge_s20261024/test_predictions.jsonl",
+      "sha256": "57af8b986f67d9723369491b64dd577e8857cf9297979a75cf7b6c73dfd2e550",
+      "clean_rows": 1273
+    },
+    "knowledge_s20261025": {
+      "path": "arms/knowledge_s20261025/test_predictions.jsonl",
+      "sha256": "998bbaab6aa38bb378fcfa6f7933eb1440b72ffe5b88310e01118373c1886a30",
+      "clean_rows": 1273
+    },
+    "cue_s20261023": {
+      "path": "arms/cue_s20261023/test_predictions.jsonl",
+      "sha256": "a063b4bb82475ea8c634e40ecd26fa9f31561687c8782b59becefb0b3170e81a",
+      "clean_rows": 1273
+    },
+    "cue_s20261024": {
+      "path": "arms/cue_s20261024/test_predictions.jsonl",
+      "sha256": "83310c9e3e9e76833189da9b68525f79d4b97f9d019689bf02adf1b52cfaaaf1",
+      "clean_rows": 1273
+    },
+    "cue_s20261025": {
+      "path": "arms/cue_s20261025/test_predictions.jsonl",
+      "sha256": "0f677809219834242ed35df536b3665b12f8755bf883c57e13b7dea77988a471",
+      "clean_rows": 1273
+    },
+    "joint_s20261023": {
+      "path": "arms/joint_s20261023/test_predictions.jsonl",
+      "sha256": "e4588f20a77fecee61596d3517eba68eef7d6c4245e7988747a836c07af7bb97",
+      "clean_rows": 1273
+    },
+    "joint_s20261024": {
+      "path": "arms/joint_s20261024/test_predictions.jsonl",
+      "sha256": "46924cc4863da817d168e0c0b59ff14c514f655f7c3ac77b3f6192b7cdd0c5bf",
+      "clean_rows": 1273
+    },
+    "joint_s20261025": {
+      "path": "arms/joint_s20261025/test_predictions.jsonl",
+      "sha256": "477a5cdfff1afa406ff76aff72ca113a5fc9df69d231851111a78a73dfd6610f",
+      "clean_rows": 1273
+    },
+    "old_clean_2ep": {
+      "path": "../source_routing_20261020_ep2_sd2_20261020/references/old_clean_2ep/test_predictions.jsonl",
+      "sha256": "abf17caa27059b577acb410835b95492b6e0cf3fc55290d99cd2a5184be924b1",
+      "clean_rows": 1273
+    },
+    "gloss_clean": {
+      "path": "../common_audit_20261023/models/gloss_clean/test_predictions.jsonl",
+      "sha256": "dfb12092047d9ed6a5465e5cac8ddda40f54c793a87a78bbdb7cd2bc7b0db323",
+      "clean_rows": 1273
+    },
+    "routing_clean": {
+      "path": "../source_routing_20261020_ep2_sd2_20261020/arms/clean/test_predictions.jsonl",
+      "sha256": "fcd4e6b0110bd10298442039342948f010679a169a112f983e2b8c88a04aced0",
+      "clean_rows": 1273
+    }
+  },
+  "clean_repeat_metadata": {
+    "old_clean_2ep": {
+      "description_ko": "이전 원문 반복 2 epoch",
+      "source_audit_sha256": "0c53e10770b76b65681485fc9615775e0f7eb30edf04b86d0f5ceb97c1e4d64d",
+      "completed_epochs": null,
+      "rows_per_epoch": null,
+      "processed_rows": null,
+      "training_seed": null,
+      "learning_rate": null,
+      "effective_batch": null,
+      "training": null,
+      "scope": "Historical separate clean-repeat run; not a replicate of the factorial design"
+    },
+    "gloss_clean": {
+      "description_ko": "원문 반복: 설명 실험의 2 epoch 대조",
+      "source_audit_sha256": "0c53e10770b76b65681485fc9615775e0f7eb30edf04b86d0f5ceb97c1e4d64d",
+      "completed_epochs": 2,
+      "rows_per_epoch": 20348,
+      "processed_rows": 40696,
+      "training_seed": 20260922,
+      "learning_rate": 0.0001,
+      "effective_batch": 16,
+      "training": {
+        "base_dtype": "bfloat16",
+        "method": "LoRA",
+        "rank": 8,
+        "alpha": 16,
+        "dropout": 0,
+        "target_modules": "all-linear",
+        "loss": "full-vocabulary CE on next gold-letter token only",
+        "gradient_checkpointing": true,
+        "truncation": false,
+        "paired_batches": true,
+        "distillation_weight": 0.0,
+        "distillation_temperature": 2.0,
+        "distillation_margin": 0.05
+      },
+      "scope": "Historical separate clean-repeat run; not a replicate of the factorial design"
+    },
+    "routing_clean": {
+      "description_ko": "원문 반복: 출처 구분 실험의 2 epoch 대조",
+      "source_audit_sha256": "0c53e10770b76b65681485fc9615775e0f7eb30edf04b86d0f5ceb97c1e4d64d",
+      "completed_epochs": 2,
+      "rows_per_epoch": 20348,
+      "processed_rows": 40696,
+      "training_seed": 20261020,
+      "learning_rate": 0.0001,
+      "effective_batch": 16,
+      "training": {
+        "base_dtype": "bfloat16",
+        "method": "LoRA",
+        "rank": 8,
+        "alpha": 16,
+        "dropout": 0,
+        "target_modules": "all-linear",
+        "loss": "full-vocabulary CE on next gold-letter token only",
+        "gradient_checkpointing": true,
+        "truncation": false,
+        "paired_batches": false,
+        "distillation_weight": 0.0,
+        "distillation_temperature": 2.0,
+        "distillation_margin": 0.05
+      },
+      "scope": "Historical separate clean-repeat run; not a replicate of the factorial design"
+    }
+  },
+  "scope_extension": "Historical original-only repeated-input baselines added without changing frozen question labels.",
+  "overall": {
+    "public": {
+      "correct": 671,
+      "n": 1273,
+      "accuracy_percent": 52.71013354281225
+    },
+    "arms": {
+      "base": {
+        "per_seed": {
+          "20261023": {
+            "correct": 800,
+            "n": 1273,
+            "accuracy_percent": 62.84367635506677
+          },
+          "20261024": {
+            "correct": 818,
+            "n": 1273,
+            "accuracy_percent": 64.25765907305578
+          },
+          "20261025": {
+            "correct": 795,
+            "n": 1273,
+            "accuracy_percent": 62.4509033778476
+          }
+        },
+        "mean_accuracy_percent": 63.18407960199005,
+        "min_accuracy_percent": 62.4509033778476,
+        "max_accuracy_percent": 64.25765907305578,
+        "total_correct_across_three_runs": 2413,
+        "evaluations_across_three_runs": 3819,
+        "unique_questions": 1273
+      },
+      "knowledge": {
+        "per_seed": {
+          "20261023": {
+            "correct": 806,
+            "n": 1273,
+            "accuracy_percent": 63.31500392772977
+          },
+          "20261024": {
+            "correct": 822,
+            "n": 1273,
+            "accuracy_percent": 64.57187745483111
+          },
+          "20261025": {
+            "correct": 770,
+            "n": 1273,
+            "accuracy_percent": 60.48703849175177
+          }
+        },
+        "mean_accuracy_percent": 62.79130662477088,
+        "min_accuracy_percent": 60.48703849175177,
+        "max_accuracy_percent": 64.57187745483111,
+        "total_correct_across_three_runs": 2398,
+        "evaluations_across_three_runs": 3819,
+        "unique_questions": 1273
+      },
+      "cue": {
+        "per_seed": {
+          "20261023": {
+            "correct": 804,
+            "n": 1273,
+            "accuracy_percent": 63.1578947368421
+          },
+          "20261024": {
+            "correct": 820,
+            "n": 1273,
+            "accuracy_percent": 64.41476826394344
+          },
+          "20261025": {
+            "correct": 808,
+            "n": 1273,
+            "accuracy_percent": 63.472113118617436
+          }
+        },
+        "mean_accuracy_percent": 63.681592039801,
+        "min_accuracy_percent": 63.1578947368421,
+        "max_accuracy_percent": 64.41476826394344,
+        "total_correct_across_three_runs": 2432,
+        "evaluations_across_three_runs": 3819,
+        "unique_questions": 1273
+      },
+      "joint": {
+        "per_seed": {
+          "20261023": {
+            "correct": 797,
+            "n": 1273,
+            "accuracy_percent": 62.60801256873527
+          },
+          "20261024": {
+            "correct": 830,
+            "n": 1273,
+            "accuracy_percent": 65.20031421838178
+          },
+          "20261025": {
+            "correct": 797,
+            "n": 1273,
+            "accuracy_percent": 62.60801256873527
+          }
+        },
+        "mean_accuracy_percent": 63.472113118617436,
+        "min_accuracy_percent": 62.60801256873527,
+        "max_accuracy_percent": 65.20031421838178,
+        "total_correct_across_three_runs": 2424,
+        "evaluations_across_three_runs": 3819,
+        "unique_questions": 1273
+      }
+    },
+    "clean_repeat_runs": {
+      "old_clean_2ep": {
+        "correct": 807,
+        "n": 1273,
+        "accuracy_percent": 63.3935585231736
+      },
+      "gloss_clean": {
+        "correct": 824,
+        "n": 1273,
+        "accuracy_percent": 64.72898664571878
+      },
+      "routing_clean": {
+        "correct": 804,
+        "n": 1273,
+        "accuracy_percent": 63.1578947368421
+      }
+    }
+  },
+  "types": {
+    "patient_diagnosis": {
+      "label": "환자 진단",
+      "n": 277,
+      "share_percent": 21.75962293794187,
+      "patient_case_counts": {
+        "true": 277
+      },
+      "borderline_count": 49,
+      "public": {
+        "correct": 169,
+        "n": 277,
+        "accuracy_percent": 61.01083032490975
+      },
+      "arms": {
+        "base": {
+          "per_seed": {
+            "20261023": {
+              "correct": 197,
+              "n": 277,
+              "accuracy_percent": 71.11913357400722
+            },
+            "20261024": {
+              "correct": 202,
+              "n": 277,
+              "accuracy_percent": 72.92418772563177
+            },
+            "20261025": {
+              "correct": 191,
+              "n": 277,
+              "accuracy_percent": 68.95306859205776
+            }
+          },
+          "mean_accuracy_percent": 70.99879663056558,
+          "min_accuracy_percent": 68.95306859205776,
+          "max_accuracy_percent": 72.92418772563177,
+          "total_correct_across_three_runs": 590,
+          "evaluations_across_three_runs": 831,
+          "unique_questions": 277
+        },
+        "knowledge": {
+          "per_seed": {
+            "20261023": {
+              "correct": 195,
+              "n": 277,
+              "accuracy_percent": 70.3971119133574
+            },
+            "20261024": {
+              "correct": 198,
+              "n": 277,
+              "accuracy_percent": 71.48014440433214
+            },
+            "20261025": {
+              "correct": 190,
+              "n": 277,
+              "accuracy_percent": 68.59205776173285
+            }
+          },
+          "mean_accuracy_percent": 70.15643802647413,
+          "min_accuracy_percent": 68.59205776173285,
+          "max_accuracy_percent": 71.48014440433214,
+          "total_correct_across_three_runs": 583,
+          "evaluations_across_three_runs": 831,
+          "unique_questions": 277
+        },
+        "cue": {
+          "per_seed": {
+            "20261023": {
+              "correct": 192,
+              "n": 277,
+              "accuracy_percent": 69.31407942238268
+            },
+            "20261024": {
+              "correct": 199,
+              "n": 277,
+              "accuracy_percent": 71.84115523465704
+            },
+            "20261025": {
+              "correct": 196,
+              "n": 277,
+              "accuracy_percent": 70.7581227436823
+            }
+          },
+          "mean_accuracy_percent": 70.63778580024068,
+          "min_accuracy_percent": 69.31407942238268,
+          "max_accuracy_percent": 71.84115523465704,
+          "total_correct_across_three_runs": 587,
+          "evaluations_across_three_runs": 831,
+          "unique_questions": 277
+        },
+        "joint": {
+          "per_seed": {
+            "20261023": {
+              "correct": 190,
+              "n": 277,
+              "accuracy_percent": 68.59205776173285
+            },
+            "20261024": {
+              "correct": 202,
+              "n": 277,
+              "accuracy_percent": 72.92418772563177
+            },
+            "20261025": {
+              "correct": 190,
+              "n": 277,
+              "accuracy_percent": 68.59205776173285
+            }
+          },
+          "mean_accuracy_percent": 70.03610108303249,
+          "min_accuracy_percent": 68.59205776173285,
+          "max_accuracy_percent": 72.92418772563177,
+          "total_correct_across_three_runs": 582,
+          "evaluations_across_three_runs": 831,
+          "unique_questions": 277
+        }
+      },
+      "clean_repeat_runs": {
+        "old_clean_2ep": {
+          "correct": 197,
+          "n": 277,
+          "accuracy_percent": 71.11913357400722
+        },
+        "gloss_clean": {
+          "correct": 199,
+          "n": 277,
+          "accuracy_percent": 71.84115523465704
+        },
+        "routing_clean": {
+          "correct": 199,
+          "n": 277,
+          "accuracy_percent": 71.84115523465704
+        }
+      }
+    },
+    "patient_management": {
+      "label": "환자 치료·검사",
+      "n": 380,
+      "share_percent": 29.850746268656717,
+      "patient_case_counts": {
+        "true": 380
+      },
+      "borderline_count": 41,
+      "public": {
+        "correct": 192,
+        "n": 380,
+        "accuracy_percent": 50.526315789473685
+      },
+      "arms": {
+        "base": {
+          "per_seed": {
+            "20261023": {
+              "correct": 242,
+              "n": 380,
+              "accuracy_percent": 63.68421052631579
+            },
+            "20261024": {
+              "correct": 245,
+              "n": 380,
+              "accuracy_percent": 64.47368421052632
+            },
+            "20261025": {
+              "correct": 238,
+              "n": 380,
+              "accuracy_percent": 62.63157894736842
+            }
+          },
+          "mean_accuracy_percent": 63.59649122807017,
+          "min_accuracy_percent": 62.63157894736842,
+          "max_accuracy_percent": 64.47368421052632,
+          "total_correct_across_three_runs": 725,
+          "evaluations_across_three_runs": 1140,
+          "unique_questions": 380
+        },
+        "knowledge": {
+          "per_seed": {
+            "20261023": {
+              "correct": 246,
+              "n": 380,
+              "accuracy_percent": 64.73684210526316
+            },
+            "20261024": {
+              "correct": 249,
+              "n": 380,
+              "accuracy_percent": 65.52631578947368
+            },
+            "20261025": {
+              "correct": 222,
+              "n": 380,
+              "accuracy_percent": 58.421052631578945
+            }
+          },
+          "mean_accuracy_percent": 62.89473684210527,
+          "min_accuracy_percent": 58.421052631578945,
+          "max_accuracy_percent": 65.52631578947368,
+          "total_correct_across_three_runs": 717,
+          "evaluations_across_three_runs": 1140,
+          "unique_questions": 380
+        },
+        "cue": {
+          "per_seed": {
+            "20261023": {
+              "correct": 232,
+              "n": 380,
+              "accuracy_percent": 61.05263157894737
+            },
+            "20261024": {
+              "correct": 248,
+              "n": 380,
+              "accuracy_percent": 65.26315789473684
+            },
+            "20261025": {
+              "correct": 245,
+              "n": 380,
+              "accuracy_percent": 64.47368421052632
+            }
+          },
+          "mean_accuracy_percent": 63.59649122807017,
+          "min_accuracy_percent": 61.05263157894737,
+          "max_accuracy_percent": 65.26315789473684,
+          "total_correct_across_three_runs": 725,
+          "evaluations_across_three_runs": 1140,
+          "unique_questions": 380
+        },
+        "joint": {
+          "per_seed": {
+            "20261023": {
+              "correct": 237,
+              "n": 380,
+              "accuracy_percent": 62.36842105263158
+            },
+            "20261024": {
+              "correct": 251,
+              "n": 380,
+              "accuracy_percent": 66.05263157894737
+            },
+            "20261025": {
+              "correct": 235,
+              "n": 380,
+              "accuracy_percent": 61.8421052631579
+            }
+          },
+          "mean_accuracy_percent": 63.42105263157895,
+          "min_accuracy_percent": 61.8421052631579,
+          "max_accuracy_percent": 66.05263157894737,
+          "total_correct_across_three_runs": 723,
+          "evaluations_across_three_runs": 1140,
+          "unique_questions": 380
+        }
+      },
+      "clean_repeat_runs": {
+        "old_clean_2ep": {
+          "correct": 238,
+          "n": 380,
+          "accuracy_percent": 62.63157894736842
+        },
+        "gloss_clean": {
+          "correct": 244,
+          "n": 380,
+          "accuracy_percent": 64.21052631578948
+        },
+        "routing_clean": {
+          "correct": 230,
+          "n": 380,
+          "accuracy_percent": 60.526315789473685
+        }
+      }
+    },
+    "medical_knowledge": {
+      "label": "일반 의학 지식·기전/기타",
+      "n": 616,
+      "share_percent": 48.389630793401416,
+      "patient_case_counts": {
+        "true": 549,
+        "false": 67
+      },
+      "borderline_count": 113,
+      "public": {
+        "correct": 310,
+        "n": 616,
+        "accuracy_percent": 50.324675324675326
+      },
+      "arms": {
+        "base": {
+          "per_seed": {
+            "20261023": {
+              "correct": 361,
+              "n": 616,
+              "accuracy_percent": 58.603896103896105
+            },
+            "20261024": {
+              "correct": 371,
+              "n": 616,
+              "accuracy_percent": 60.22727272727273
+            },
+            "20261025": {
+              "correct": 366,
+              "n": 616,
+              "accuracy_percent": 59.41558441558441
+            }
+          },
+          "mean_accuracy_percent": 59.41558441558441,
+          "min_accuracy_percent": 58.603896103896105,
+          "max_accuracy_percent": 60.22727272727273,
+          "total_correct_across_three_runs": 1098,
+          "evaluations_across_three_runs": 1848,
+          "unique_questions": 616
+        },
+        "knowledge": {
+          "per_seed": {
+            "20261023": {
+              "correct": 365,
+              "n": 616,
+              "accuracy_percent": 59.253246753246756
+            },
+            "20261024": {
+              "correct": 375,
+              "n": 616,
+              "accuracy_percent": 60.87662337662338
+            },
+            "20261025": {
+              "correct": 358,
+              "n": 616,
+              "accuracy_percent": 58.116883116883116
+            }
+          },
+          "mean_accuracy_percent": 59.41558441558442,
+          "min_accuracy_percent": 58.116883116883116,
+          "max_accuracy_percent": 60.87662337662338,
+          "total_correct_across_three_runs": 1098,
+          "evaluations_across_three_runs": 1848,
+          "unique_questions": 616
+        },
+        "cue": {
+          "per_seed": {
+            "20261023": {
+              "correct": 380,
+              "n": 616,
+              "accuracy_percent": 61.688311688311686
+            },
+            "20261024": {
+              "correct": 373,
+              "n": 616,
+              "accuracy_percent": 60.55194805194805
+            },
+            "20261025": {
+              "correct": 367,
+              "n": 616,
+              "accuracy_percent": 59.577922077922075
+            }
+          },
+          "mean_accuracy_percent": 60.6060606060606,
+          "min_accuracy_percent": 59.577922077922075,
+          "max_accuracy_percent": 61.688311688311686,
+          "total_correct_across_three_runs": 1120,
+          "evaluations_across_three_runs": 1848,
+          "unique_questions": 616
+        },
+        "joint": {
+          "per_seed": {
+            "20261023": {
+              "correct": 370,
+              "n": 616,
+              "accuracy_percent": 60.064935064935064
+            },
+            "20261024": {
+              "correct": 377,
+              "n": 616,
+              "accuracy_percent": 61.201298701298704
+            },
+            "20261025": {
+              "correct": 372,
+              "n": 616,
+              "accuracy_percent": 60.38961038961039
+            }
+          },
+          "mean_accuracy_percent": 60.55194805194805,
+          "min_accuracy_percent": 60.064935064935064,
+          "max_accuracy_percent": 61.201298701298704,
+          "total_correct_across_three_runs": 1119,
+          "evaluations_across_three_runs": 1848,
+          "unique_questions": 616
+        }
+      },
+      "clean_repeat_runs": {
+        "old_clean_2ep": {
+          "correct": 372,
+          "n": 616,
+          "accuracy_percent": 60.38961038961039
+        },
+        "gloss_clean": {
+          "correct": 381,
+          "n": 616,
+          "accuracy_percent": 61.85064935064935
+        },
+        "routing_clean": {
+          "correct": 375,
+          "n": 616,
+          "accuracy_percent": 60.87662337662338
+        }
+      }
+    }
+  },
+  "patient_case_presence": {
+    "true": {
+      "n": 1206,
+      "public": {
+        "correct": 624,
+        "n": 1206,
+        "accuracy_percent": 51.74129353233831
+      },
+      "arms": {
+        "base": {
+          "per_seed": {
+            "20261023": {
+              "correct": 757,
+              "n": 1206,
+              "accuracy_percent": 62.769485903814264
+            },
+            "20261024": {
+              "correct": 774,
+              "n": 1206,
+              "accuracy_percent": 64.17910447761194
+            },
+            "20261025": {
+              "correct": 752,
+              "n": 1206,
+              "accuracy_percent": 62.35489220563847
+            }
+          },
+          "mean_accuracy_percent": 63.101160862354895,
+          "min_accuracy_percent": 62.35489220563847,
+          "max_accuracy_percent": 64.17910447761194,
+          "total_correct_across_three_runs": 2283,
+          "evaluations_across_three_runs": 3618,
+          "unique_questions": 1206
+        },
+        "knowledge": {
+          "per_seed": {
+            "20261023": {
+              "correct": 760,
+              "n": 1206,
+              "accuracy_percent": 63.018242122719734
+            },
+            "20261024": {
+              "correct": 775,
+              "n": 1206,
+              "accuracy_percent": 64.2620232172471
+            },
+            "20261025": {
+              "correct": 727,
+              "n": 1206,
+              "accuracy_percent": 60.281923714759536
+            }
+          },
+          "mean_accuracy_percent": 62.520729684908794,
+          "min_accuracy_percent": 60.281923714759536,
+          "max_accuracy_percent": 64.2620232172471,
+          "total_correct_across_three_runs": 2262,
+          "evaluations_across_three_runs": 3618,
+          "unique_questions": 1206
+        },
+        "cue": {
+          "per_seed": {
+            "20261023": {
+              "correct": 760,
+              "n": 1206,
+              "accuracy_percent": 63.018242122719734
+            },
+            "20261024": {
+              "correct": 775,
+              "n": 1206,
+              "accuracy_percent": 64.2620232172471
+            },
+            "20261025": {
+              "correct": 762,
+              "n": 1206,
+              "accuracy_percent": 63.18407960199005
+            }
+          },
+          "mean_accuracy_percent": 63.4881149806523,
+          "min_accuracy_percent": 63.018242122719734,
+          "max_accuracy_percent": 64.2620232172471,
+          "total_correct_across_three_runs": 2297,
+          "evaluations_across_three_runs": 3618,
+          "unique_questions": 1206
+        },
+        "joint": {
+          "per_seed": {
+            "20261023": {
+              "correct": 751,
+              "n": 1206,
+              "accuracy_percent": 62.27197346600332
+            },
+            "20261024": {
+              "correct": 785,
+              "n": 1206,
+              "accuracy_percent": 65.09121061359868
+            },
+            "20261025": {
+              "correct": 754,
+              "n": 1206,
+              "accuracy_percent": 62.52072968490879
+            }
+          },
+          "mean_accuracy_percent": 63.29463792150359,
+          "min_accuracy_percent": 62.27197346600332,
+          "max_accuracy_percent": 65.09121061359868,
+          "total_correct_across_three_runs": 2290,
+          "evaluations_across_three_runs": 3618,
+          "unique_questions": 1206
+        }
+      },
+      "clean_repeat_runs": {
+        "old_clean_2ep": {
+          "correct": 763,
+          "n": 1206,
+          "accuracy_percent": 63.266998341625204
+        },
+        "gloss_clean": {
+          "correct": 779,
+          "n": 1206,
+          "accuracy_percent": 64.59369817578772
+        },
+        "routing_clean": {
+          "correct": 763,
+          "n": 1206,
+          "accuracy_percent": 63.266998341625204
+        }
+      }
+    },
+    "false": {
+      "n": 67,
+      "public": {
+        "correct": 47,
+        "n": 67,
+        "accuracy_percent": 70.14925373134328
+      },
+      "arms": {
+        "base": {
+          "per_seed": {
+            "20261023": {
+              "correct": 43,
+              "n": 67,
+              "accuracy_percent": 64.17910447761194
+            },
+            "20261024": {
+              "correct": 44,
+              "n": 67,
+              "accuracy_percent": 65.67164179104478
+            },
+            "20261025": {
+              "correct": 43,
+              "n": 67,
+              "accuracy_percent": 64.17910447761194
+            }
+          },
+          "mean_accuracy_percent": 64.67661691542288,
+          "min_accuracy_percent": 64.17910447761194,
+          "max_accuracy_percent": 65.67164179104478,
+          "total_correct_across_three_runs": 130,
+          "evaluations_across_three_runs": 201,
+          "unique_questions": 67
+        },
+        "knowledge": {
+          "per_seed": {
+            "20261023": {
+              "correct": 46,
+              "n": 67,
+              "accuracy_percent": 68.65671641791045
+            },
+            "20261024": {
+              "correct": 47,
+              "n": 67,
+              "accuracy_percent": 70.14925373134328
+            },
+            "20261025": {
+              "correct": 43,
+              "n": 67,
+              "accuracy_percent": 64.17910447761194
+            }
+          },
+          "mean_accuracy_percent": 67.66169154228855,
+          "min_accuracy_percent": 64.17910447761194,
+          "max_accuracy_percent": 70.14925373134328,
+          "total_correct_across_three_runs": 136,
+          "evaluations_across_three_runs": 201,
+          "unique_questions": 67
+        },
+        "cue": {
+          "per_seed": {
+            "20261023": {
+              "correct": 44,
+              "n": 67,
+              "accuracy_percent": 65.67164179104478
+            },
+            "20261024": {
+              "correct": 45,
+              "n": 67,
+              "accuracy_percent": 67.16417910447761
+            },
+            "20261025": {
+              "correct": 46,
+              "n": 67,
+              "accuracy_percent": 68.65671641791045
+            }
+          },
+          "mean_accuracy_percent": 67.16417910447761,
+          "min_accuracy_percent": 65.67164179104478,
+          "max_accuracy_percent": 68.65671641791045,
+          "total_correct_across_three_runs": 135,
+          "evaluations_across_three_runs": 201,
+          "unique_questions": 67
+        },
+        "joint": {
+          "per_seed": {
+            "20261023": {
+              "correct": 46,
+              "n": 67,
+              "accuracy_percent": 68.65671641791045
+            },
+            "20261024": {
+              "correct": 45,
+              "n": 67,
+              "accuracy_percent": 67.16417910447761
+            },
+            "20261025": {
+              "correct": 43,
+              "n": 67,
+              "accuracy_percent": 64.17910447761194
+            }
+          },
+          "mean_accuracy_percent": 66.66666666666667,
+          "min_accuracy_percent": 64.17910447761194,
+          "max_accuracy_percent": 68.65671641791045,
+          "total_correct_across_three_runs": 134,
+          "evaluations_across_three_runs": 201,
+          "unique_questions": 67
+        }
+      },
+      "clean_repeat_runs": {
+        "old_clean_2ep": {
+          "correct": 44,
+          "n": 67,
+          "accuracy_percent": 65.67164179104478
+        },
+        "gloss_clean": {
+          "correct": 45,
+          "n": 67,
+          "accuracy_percent": 67.16417910447761
+        },
+        "routing_clean": {
+          "correct": 41,
+          "n": 67,
+          "accuracy_percent": 61.19402985074627
+        }
+      }
+    }
+  },
+  "label_review": {
+    "classifier": "AI semantic annotation from question and options, with prediction and gold fields removed",
+    "independent_ai_spot_check_count": 49,
+    "borderline_marked_count": 203,
+    "adjudicated_changes": [
+      {
+        "source_index": 30,
+        "field": "category",
+        "before": "medical_knowledge",
+        "after": "patient_diagnosis",
+        "reason": "영상검사 후 현재 증상을 일으키는 서로 다른 임상 병변을 감별한다."
+      },
+      {
+        "source_index": 294,
+        "field": "has_patient_case",
+        "before": false,
+        "after": true,
+        "reason": "특정 환자에서 채취한 기관지 생검의 비정상 소견이 명시된다."
+      },
+      {
+        "source_index": 1203,
+        "field": "category",
+        "before": "medical_knowledge",
+        "after": "patient_management",
+        "reason": "발작 병력이 있는 특정 환자의 금연약 사용에 대한 상담 지침을 고른다."
+      }
+    ],
+    "clinical_expert_review": false
+  },
+  "descriptive_differences_vs_base_pp": {
+    "knowledge": {
+      "patient_diagnosis": -0.8423586040914444,
+      "patient_management": -0.7017543859649038,
+      "medical_knowledge": 7.105427357601002e-15,
+      "overall": -0.3927729772191668
+    },
+    "cue": {
+      "patient_diagnosis": -0.36101083032490067,
+      "patient_management": 0.0,
+      "medical_knowledge": 1.1904761904761898,
+      "overall": 0.497512437810947
+    },
+    "joint": {
+      "patient_diagnosis": -0.9626955475330874,
+      "patient_management": -0.17543859649121885,
+      "medical_knowledge": 1.1363636363636402,
+      "overall": 0.28803351662738663
+    }
+  },
+  "descriptive_differences_vs_clean_repeat_pp": {
+    "old_clean_2ep": {
+      "base": {
+        "patient_diagnosis": -0.12033694344164303,
+        "patient_management": 0.9649122807017534,
+        "medical_knowledge": -0.9740259740259773,
+        "overall": -0.20947892118355327
+      },
+      "knowledge": {
+        "patient_diagnosis": -0.9626955475330874,
+        "patient_management": 0.2631578947368496,
+        "medical_knowledge": -0.9740259740259702,
+        "overall": -0.6022518984027201
+      },
+      "cue": {
+        "patient_diagnosis": -0.4813477737665437,
+        "patient_management": 0.9649122807017534,
+        "medical_knowledge": 0.21645021645021245,
+        "overall": 0.28803351662739374
+      },
+      "joint": {
+        "patient_diagnosis": -1.0830324909747304,
+        "patient_management": 0.7894736842105345,
+        "medical_knowledge": 0.1623376623376629,
+        "overall": 0.07855459544383336
+      }
+    },
+    "gloss_clean": {
+      "base": {
+        "patient_diagnosis": -0.8423586040914586,
+        "patient_management": -0.6140350877193086,
+        "medical_knowledge": -2.4350649350649363,
+        "overall": -1.5449070437287276
+      },
+      "knowledge": {
+        "patient_diagnosis": -1.684717208182903,
+        "patient_management": -1.3157894736842124,
+        "medical_knowledge": -2.435064935064929,
+        "overall": -1.9376800209478944
+      },
+      "cue": {
+        "patient_diagnosis": -1.2033694344163592,
+        "patient_management": -0.6140350877193086,
+        "medical_knowledge": -1.2445887445887465,
+        "overall": -1.0473946059177806
+      },
+      "joint": {
+        "patient_diagnosis": -1.805054151624546,
+        "patient_management": -0.7894736842105274,
+        "medical_knowledge": -1.298701298701296,
+        "overall": -1.256873527101341
+      }
+    },
+    "routing_clean": {
+      "base": {
+        "patient_diagnosis": -0.8423586040914586,
+        "patient_management": 3.070175438596486,
+        "medical_knowledge": -1.461038961038966,
+        "overall": 0.026184865147946823
+      },
+      "knowledge": {
+        "patient_diagnosis": -1.684717208182903,
+        "patient_management": 2.3684210526315823,
+        "medical_knowledge": -1.461038961038959,
+        "overall": -0.36658811207122
+      },
+      "cue": {
+        "patient_diagnosis": -1.2033694344163592,
+        "patient_management": 3.070175438596486,
+        "medical_knowledge": -0.2705627705627762,
+        "overall": 0.5236973029588938
+      },
+      "joint": {
+        "patient_diagnosis": -1.805054151624546,
+        "patient_management": 2.8947368421052673,
+        "medical_knowledge": -0.3246753246753258,
+        "overall": 0.31421838177533346
+      }
+    }
+  }
+}

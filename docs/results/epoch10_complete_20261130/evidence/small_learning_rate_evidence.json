@@ -1,0 +1,626 @@
+{
+  "collected_utc": "2026-11-30T10:04:27.110045+00:00",
+  "scope": "Original question repeated twice, seed20261023, source epoch1 -> epoch10; read-only CPU analysis, no inference.",
+  "source_adapter": "${STABILITY_RUN}/sources/initial/clean_lr3e5_s20261023/epoch_1/adapter/adapter_model.safetensors",
+  "source_sha256": "95a5f55625126fbf6105d5bde2cd2451e85093cd5577953f0644a2e688e81754",
+  "epoch1_training_end_record": {
+    "stage": "training",
+    "arm": "clean",
+    "epoch": 1,
+    "epochs": 10,
+    "epoch_rows": 20348,
+    "total_epoch_rows": 20348,
+    "optimizer_steps": 1272,
+    "mean_loss": 0.8228633804969945,
+    "grad_norm": 14.489535331726074,
+    "elapsed_seconds": 6038.5,
+    "peak_reserved_gib": 17.23
+  },
+  "epoch1_training_loss_note": "Mean full-vocabulary gold-letter CE over batches during first epoch; not a post-epoch evaluation loss.",
+  "runs": {
+    "low_cosine": {
+      "state_source": "${STABILITY_RUN}/experiments/clean_low_cosine_s20261023/arms/clean/train_state.json",
+      "final_adapter": "${STABILITY_RUN}/experiments/clean_low_cosine_s20261023/arms/clean/epoch_10/adapter/adapter_model.safetensors",
+      "final_sha256": "990bebe5d09504c766ce5cef17c4ca71910a985812fcb0cb0b11d48c2211a4f1",
+      "trainable_dtype": [
+        "torch.float32"
+      ],
+      "tensors": 504,
+      "changed_tensors": 504,
+      "parameter_elements": 16515072,
+      "changed_elements": 16515069,
+      "changed_fraction": 0.9999998183477492,
+      "parameter_delta_l2": 2.217040085357813,
+      "parameter_epoch1_l2": 26.715134137015745,
+      "parameter_epoch10_l2": 27.01059345725383,
+      "lora_A_B_details": {
+        "A": {
+          "elements": 7667712,
+          "changed": 7667709,
+          "delta_squared": 3.334355482544508,
+          "epoch1_squared": 701.8293939684751,
+          "epoch10_squared": 715.4348044809242
+        },
+        "B": {
+          "elements": 8847360,
+          "changed": 8847360,
+          "delta_squared": 1.5809112575388728,
+          "epoch1_squared": 11.868997990268955,
+          "epoch10_squared": 14.137354432118963
+        }
+      },
+      "effective_scaled_BA": {
+        "pairs": 252,
+        "scale_alpha_over_rank": 2,
+        "delta_frobenius": 1.930794187034225,
+        "epoch1_frobenius": 4.648226955044643,
+        "epoch10_frobenius": 5.4802753383259875,
+        "note": "Aggregated over adapter matrices, excludes frozen base weights; parameter and BA norms prove update, not clinical quality."
+      },
+      "completed_epochs": 10,
+      "optimizer_steps_total": 12720,
+      "optimizer_steps_continuation": 11448,
+      "training_seconds_epochs2to10": 50855.78599999999,
+      "checkpoint_seconds_epochs2to10": 22.583,
+      "training_hours_epochs2to10": 14.126607222222221,
+      "epoch_records": [
+        {
+          "epoch": 2,
+          "training_seconds": 5617.069,
+          "checkpoint_seconds": 2.602,
+          "training_input_tokens": 4916224,
+          "knowledge_transfer": {
+            "active": 0,
+            "pairs": 0,
+            "kl_sum": 0.0
+          },
+          "stability": {
+            "ce_sum": 5771.785196259618,
+            "retention_kl_sum": 0.0,
+            "anchor_rows": 0,
+            "mean_ce_loss": 0.28365368568211213,
+            "mean_retention_kl": 0.0,
+            "last_learning_rate": 2.918697639916703e-06
+          }
+        },
+        {
+          "epoch": 3,
+          "training_seconds": 5658.897,
+          "checkpoint_seconds": 2.667,
+          "training_input_tokens": 4916224,
+          "knowledge_transfer": {
+            "active": 0,
+            "pairs": 0,
+            "kl_sum": 0.0
+          },
+          "stability": {
+            "ce_sum": 3649.227218705695,
+            "retention_kl_sum": 0.0,
+            "anchor_rows": 0,
+            "mean_ce_loss": 0.1793408304848484,
+            "mean_retention_kl": 0.0,
+            "last_learning_rate": 2.6843452062092635e-06
+          }
+        },
+        {
+          "epoch": 4,
+          "training_seconds": 5648.219,
+          "checkpoint_seconds": 2.728,
+          "training_input_tokens": 4916224,
+          "knowledge_transfer": {
+            "active": 0,
+            "pairs": 0,
+            "kl_sum": 0.0
+          },
+          "stability": {
+            "ce_sum": 2257.015135958787,
+            "retention_kl_sum": 0.0,
+            "anchor_rows": 0,
+            "mean_ce_loss": 0.11092073599168406,
+            "mean_retention_kl": 0.0,
+            "last_learning_rate": 2.3252138988204806e-06
+          }
+        },
+        {
+          "epoch": 5,
+          "training_seconds": 5660.924,
+          "checkpoint_seconds": 2.651,
+          "training_input_tokens": 4916224,
+          "knowledge_transfer": {
+            "active": 0,
+            "pairs": 0,
+            "kl_sum": 0.0
+          },
+          "stability": {
+            "ce_sum": 1275.1174875408324,
+            "retention_kl_sum": 0.0,
+            "anchor_rows": 0,
+            "mean_ce_loss": 0.06266549476807708,
+            "mean_retention_kl": 0.0,
+            "last_learning_rate": 1.8846277451356708e-06
+          }
+        },
+        {
+          "epoch": 6,
+          "training_seconds": 5627.967,
+          "checkpoint_seconds": 2.698,
+          "training_input_tokens": 4916224,
+          "knowledge_transfer": {
+            "active": 0,
+            "pairs": 0,
+            "kl_sum": 0.0
+          },
+          "stability": {
+            "ce_sum": 851.704315863788,
+            "retention_kl_sum": 0.0,
+            "anchor_rows": 0,
+            "mean_ce_loss": 0.041856905635138,
+            "mean_retention_kl": 0.0,
+            "last_learning_rate": 1.415737128301931e-06
+          }
+        },
+        {
+          "epoch": 7,
+          "training_seconds": 5655.052,
+          "checkpoint_seconds": 2.604,
+          "training_input_tokens": 4916224,
+          "knowledge_transfer": {
+            "active": 0,
+            "pairs": 0,
+            "kl_sum": 0.0
+          },
+          "stability": {
+            "ce_sum": 561.1330754862029,
+            "retention_kl_sum": 0.0,
+            "anchor_rows": 0,
+            "mean_ce_loss": 0.027576817155799238,
+            "mean_retention_kl": 0.0,
+            "last_learning_rate": 9.751069578843061e-07
+          }
+        },
+        {
+          "epoch": 8,
+          "training_seconds": 5660.499,
+          "checkpoint_seconds": 2.525,
+          "training_input_tokens": 4916224,
+          "knowledge_transfer": {
+            "active": 0,
+            "pairs": 0,
+            "kl_sum": 0.0
+          },
+          "stability": {
+            "ce_sum": 427.5903807146724,
+            "retention_kl_sum": 0.0,
+            "anchor_rows": 0,
+            "mean_ce_loss": 0.021013877566083763,
+            "mean_retention_kl": 0.0,
+            "last_learning_rate": 6.158929270156807e-07
+          }
+        },
+        {
+          "epoch": 9,
+          "training_seconds": 5662.701,
+          "checkpoint_seconds": 2.563,
+          "training_input_tokens": 4916224,
+          "knowledge_transfer": {
+            "active": 0,
+            "pairs": 0,
+            "kl_sum": 0.0
+          },
+          "stability": {
+            "ce_sum": 280.59029715724137,
+            "retention_kl_sum": 0.0,
+            "anchor_rows": 0,
+            "mean_ce_loss": 0.013789576231435098,
+            "mean_retention_kl": 0.0,
+            "last_learning_rate": 3.814290424795247e-07
+          }
+        },
+        {
+          "epoch": 10,
+          "training_seconds": 5664.458,
+          "checkpoint_seconds": 1.545,
+          "training_input_tokens": 4916224,
+          "knowledge_transfer": {
+            "active": 0,
+            "pairs": 0,
+            "kl_sum": 0.0
+          },
+          "stability": {
+            "ce_sum": 222.71911507839877,
+            "retention_kl_sum": 0.0,
+            "anchor_rows": 0,
+            "mean_ce_loss": 0.010945503984588106,
+            "mean_retention_kl": 0.0,
+            "last_learning_rate": 3e-07
+          }
+        }
+      ],
+      "final_total_loss": 0.010945503984588106,
+      "continuation": {
+        "schedule": "cosine",
+        "start_epoch": 1,
+        "start_step": 1272,
+        "end_step": 12720,
+        "steps_per_epoch": 1272,
+        "peak_lr": 3e-06,
+        "minimum_lr": 3e-07,
+        "retention_weight": 0.0,
+        "temperature": 2.0
+      },
+      "loss_note": "CE mean over 20348 rows. Retention KL mean over 10174 first/original rows, includes T² (T=2). Total = meanCE + retention_weight * meanKL. Source epoch1 was trained with CE only."
+    },
+    "low_cosine_retention": {
+      "state_source": "${STABILITY_RUN}/experiments/clean_low_cosine_retention_s20261023/arms/clean/train_state.json",
+      "final_adapter": "${STABILITY_RUN}/experiments/clean_low_cosine_retention_s20261023/arms/clean/epoch_10/adapter/adapter_model.safetensors",
+      "final_sha256": "d4949c5fb18b920badc4da2ec7528abf4a10f5f5439fedf628d8ce8429de21eb",
+      "trainable_dtype": [
+        "torch.float32"
+      ],
+      "tensors": 504,
+      "changed_tensors": 504,
+      "parameter_elements": 16515072,
+      "changed_elements": 16515053,
+      "changed_fraction": 0.9999988495357452,
+      "parameter_delta_l2": 1.7082898545980854,
+      "parameter_epoch1_l2": 26.715134137015745,
+      "parameter_epoch10_l2": 26.9341063580359,
+      "lora_A_B_details": {
+        "A": {
+          "elements": 7667712,
+          "changed": 7667693,
+          "delta_squared": 1.8264808110012931,
+          "epoch1_squared": 701.8293939684751,
+          "epoch10_squared": 711.6736487537725
+        },
+        "B": {
+          "elements": 8847360,
+          "changed": 8847360,
+          "delta_squared": 1.09177341632145,
+          "epoch1_squared": 11.868997990268955,
+          "epoch10_squared": 13.77243655221783
+        }
+      },
+      "effective_scaled_BA": {
+        "pairs": 252,
+        "scale_alpha_over_rank": 2,
+        "delta_frobenius": 1.5864527359913567,
+        "epoch1_frobenius": 4.648226955044643,
+        "epoch10_frobenius": 5.291608288167958,
+        "note": "Aggregated over adapter matrices, excludes frozen base weights; parameter and BA norms prove update, not clinical quality."
+      },
+      "completed_epochs": 10,
+      "optimizer_steps_total": 12720,
+      "optimizer_steps_continuation": 11448,
+      "training_seconds_epochs2to10": 53602.122,
+      "checkpoint_seconds_epochs2to10": 22.058,
+      "training_hours_epochs2to10": 14.889478333333335,
+      "epoch_records": [
+        {
+          "epoch": 2,
+          "training_seconds": 5936.983,
+          "checkpoint_seconds": 2.572,
+          "training_input_tokens": 4916224,
+          "knowledge_transfer": {
+            "active": 0,
+            "pairs": 0,
+            "kl_sum": 0.0
+          },
+          "stability": {
+            "ce_sum": 5969.638923972845,
+            "retention_kl_sum": 260.26025769487023,
+            "anchor_rows": 10174,
+            "mean_ce_loss": 0.2933771832107748,
+            "mean_retention_kl": 0.025580917799771008,
+            "last_learning_rate": 2.918697639916703e-06
+          }
+        },
+        {
+          "epoch": 3,
+          "training_seconds": 5955.036,
+          "checkpoint_seconds": 2.399,
+          "training_input_tokens": 4916224,
+          "knowledge_transfer": {
+            "active": 0,
+            "pairs": 0,
+            "kl_sum": 0.0
+          },
+          "stability": {
+            "ce_sum": 4400.636426597834,
+            "retention_kl_sum": 662.2131823897362,
+            "anchor_rows": 10174,
+            "mean_ce_loss": 0.21626874516403743,
+            "mean_retention_kl": 0.06508877357870417,
+            "last_learning_rate": 2.6843452062092635e-06
+          }
+        },
+        {
+          "epoch": 4,
+          "training_seconds": 5945.813,
+          "checkpoint_seconds": 2.498,
+          "training_input_tokens": 4916224,
+          "knowledge_transfer": {
+            "active": 0,
+            "pairs": 0,
+            "kl_sum": 0.0
+          },
+          "stability": {
+            "ce_sum": 3508.211660414934,
+            "retention_kl_sum": 946.2838040739298,
+            "anchor_rows": 10174,
+            "mean_ce_loss": 0.17241063792092265,
+            "mean_retention_kl": 0.09301000629781106,
+            "last_learning_rate": 2.3252138988204806e-06
+          }
+        },
+        {
+          "epoch": 5,
+          "training_seconds": 5967.124,
+          "checkpoint_seconds": 2.845,
+          "training_input_tokens": 4916224,
+          "knowledge_transfer": {
+            "active": 0,
+            "pairs": 0,
+            "kl_sum": 0.0
+          },
+          "stability": {
+            "ce_sum": 3019.8613536953926,
+            "retention_kl_sum": 1098.2836186662316,
+            "anchor_rows": 10174,
+            "mean_ce_loss": 0.14841072113698608,
+            "mean_retention_kl": 0.10795003132162685,
+            "last_learning_rate": 1.8846277451356708e-06
+          }
+        },
+        {
+          "epoch": 6,
+          "training_seconds": 5937.157,
+          "checkpoint_seconds": 2.626,
+          "training_input_tokens": 4916224,
+          "knowledge_transfer": {
+            "active": 0,
+            "pairs": 0,
+            "kl_sum": 0.0
+          },
+          "stability": {
+            "ce_sum": 2735.2088748812675,
+            "retention_kl_sum": 1177.2590989395976,
+            "anchor_rows": 10174,
+            "mean_ce_loss": 0.13442150947912657,
+            "mean_retention_kl": 0.11571251218199308,
+            "last_learning_rate": 1.415737128301931e-06
+          }
+        },
+        {
+          "epoch": 7,
+          "training_seconds": 5960.804,
+          "checkpoint_seconds": 2.637,
+          "training_input_tokens": 4916224,
+          "knowledge_transfer": {
+            "active": 0,
+            "pairs": 0,
+            "kl_sum": 0.0
+          },
+          "stability": {
+            "ce_sum": 2564.787820547819,
+            "retention_kl_sum": 1206.9043502658606,
+            "anchor_rows": 10174,
+            "mean_ce_loss": 0.12604618736720166,
+            "mean_retention_kl": 0.11862633676684299,
+            "last_learning_rate": 9.751069578843061e-07
+          }
+        },
+        {
+          "epoch": 8,
+          "training_seconds": 5970.125,
+          "checkpoint_seconds": 2.669,
+          "training_input_tokens": 4916224,
+          "knowledge_transfer": {
+            "active": 0,
+            "pairs": 0,
+            "kl_sum": 0.0
+          },
+          "stability": {
+            "ce_sum": 2454.2372069358826,
+            "retention_kl_sum": 1225.5595411211252,
+            "anchor_rows": 10174,
+            "mean_ce_loss": 0.12061319082641452,
+            "mean_retention_kl": 0.12045995096531602,
+            "last_learning_rate": 6.158929270156807e-07
+          }
+        },
+        {
+          "epoch": 9,
+          "training_seconds": 5967.104,
+          "checkpoint_seconds": 2.105,
+          "training_input_tokens": 4916224,
+          "knowledge_transfer": {
+            "active": 0,
+            "pairs": 0,
+            "kl_sum": 0.0
+          },
+          "stability": {
+            "ce_sum": 2399.749145746231,
+            "retention_kl_sum": 1215.3025171905756,
+            "anchor_rows": 10174,
+            "mean_ce_loss": 0.11793538164665968,
+            "mean_retention_kl": 0.11945179056325689,
+            "last_learning_rate": 3.814290424795247e-07
+          }
+        },
+        {
+          "epoch": 10,
+          "training_seconds": 5961.976,
+          "checkpoint_seconds": 1.707,
+          "training_input_tokens": 4916224,
+          "knowledge_transfer": {
+            "active": 0,
+            "pairs": 0,
+            "kl_sum": 0.0
+          },
+          "stability": {
+            "ce_sum": 2365.2723831534386,
+            "retention_kl_sum": 1214.039571247995,
+            "anchor_rows": 10174,
+            "mean_ce_loss": 0.11624102531715345,
+            "mean_retention_kl": 0.11932765591193188,
+            "last_learning_rate": 3e-07
+          }
+        }
+      ],
+      "final_total_loss": 0.17590485344484744,
+      "continuation": {
+        "schedule": "cosine",
+        "start_epoch": 1,
+        "start_step": 1272,
+        "end_step": 12720,
+        "steps_per_epoch": 1272,
+        "peak_lr": 3e-06,
+        "minimum_lr": 3e-07,
+        "retention_weight": 0.5,
+        "temperature": 2.0
+      },
+      "loss_note": "CE mean over 20348 rows. Retention KL mean over 10174 first/original rows, includes T² (T=2). Total = meanCE + retention_weight * meanKL. Source epoch1 was trained with CE only."
+    }
+  },
+  "evaluation_snapshot": {
+    "source": "${REPO}/codex/epoch10_complete_20261130/training_and_other10_remote.json",
+    "collected_utc": "2026-11-30T09:08:28.102756+00:00",
+    "condition": "clean",
+    "seed": 20261023,
+    "evaluator": "same batch16 direct-load checkpoint evaluator; no inference run for this audit",
+    "results": {
+      "medqa_clean": {
+        "epoch1_common": {
+          "correct": 817,
+          "total": 1273,
+          "accuracy": 0.6417910447761194,
+          "plot_accuracy": 0.6417910447761194,
+          "four_choice_nll": 0.9771922603710799,
+          "full_vocabulary_ce": 0.9772866347223778,
+          "wrong_answer_confidence": 0.6785133918271109
+        },
+        "epoch10_constant": {
+          "correct": 797,
+          "total": 1273,
+          "accuracy": 0.6260801256873527,
+          "plot_accuracy": 0.6260801256873527,
+          "four_choice_nll": 3.9804677659120458,
+          "full_vocabulary_ce": 3.980469581562051,
+          "wrong_answer_confidence": 0.9871933757469071
+        },
+        "epoch10_low_cosine": {
+          "correct": 777,
+          "total": 1273,
+          "accuracy": 0.6103692065985861,
+          "plot_accuracy": 0.6103692065985861,
+          "four_choice_nll": 4.6100130048153956,
+          "full_vocabulary_ce": 4.610345304059121,
+          "wrong_answer_confidence": 0.9666608221267409
+        },
+        "epoch10_low_cosine_retention": {
+          "correct": 806,
+          "total": 1273,
+          "accuracy": 0.6331500392772977,
+          "plot_accuracy": 0.6331500392772977,
+          "four_choice_nll": 1.0795068657849198,
+          "full_vocabulary_ce": 1.0795692344959196,
+          "wrong_answer_confidence": 0.7492864585550796
+        }
+      },
+      "medmcqa": {
+        "epoch1_common": {
+          "correct": 2390,
+          "total": 4183,
+          "accuracy": 0.5713602677504184,
+          "plot_accuracy": 0.5713602677504184,
+          "four_choice_nll": 1.1432874864108984,
+          "full_vocabulary_ce": 1.1433367039522941,
+          "wrong_answer_confidence": 0.6234348794108225
+        },
+        "epoch10_constant": {
+          "correct": 2289,
+          "total": 4183,
+          "accuracy": 0.5472149175233086,
+          "plot_accuracy": 0.5472149175233086,
+          "four_choice_nll": 4.535122034867354,
+          "full_vocabulary_ce": 4.5351251437565425,
+          "wrong_answer_confidence": 0.9771433455548516
+        },
+        "epoch10_low_cosine": {
+          "correct": 2291,
+          "total": 4183,
+          "accuracy": 0.5476930432703802,
+          "plot_accuracy": 0.5476930432703802,
+          "four_choice_nll": 4.84944291860936,
+          "full_vocabulary_ce": 4.849467722787659,
+          "wrong_answer_confidence": 0.9629212316688852
+        },
+        "epoch10_low_cosine_retention": {
+          "correct": 2380,
+          "total": 4183,
+          "accuracy": 0.5689696390150609,
+          "plot_accuracy": 0.5689696390150609,
+          "four_choice_nll": 1.2523491935907405,
+          "full_vocabulary_ce": 1.2523882635865746,
+          "wrong_answer_confidence": 0.700445145786153
+        }
+      },
+      "mmlu_medical": {
+        "epoch1_common": {
+          "correct": 842,
+          "total": 1089,
+          "accuracy": 0.7731864095500459,
+          "plot_accuracy": 0.7825113564873525,
+          "four_choice_nll": 0.6610761133644226,
+          "full_vocabulary_ce": 0.6611128440135329,
+          "wrong_answer_confidence": 0.6917748423253239
+        },
+        "epoch10_constant": {
+          "correct": 820,
+          "total": 1089,
+          "accuracy": 0.7529843893480257,
+          "plot_accuracy": 0.7660614312435267,
+          "four_choice_nll": 2.6298950143247697,
+          "full_vocabulary_ce": 2.6298969766215734,
+          "wrong_answer_confidence": 0.9818950644924341
+        },
+        "epoch10_low_cosine": {
+          "correct": 808,
+          "total": 1089,
+          "accuracy": 0.7419651056014692,
+          "plot_accuracy": 0.7521757418769143,
+          "four_choice_nll": 3.0293083364062356,
+          "full_vocabulary_ce": 3.030402555719661,
+          "wrong_answer_confidence": 0.9705432435501826
+        },
+        "epoch10_low_cosine_retention": {
+          "correct": 836,
+          "total": 1089,
+          "accuracy": 0.7676767676767676,
+          "plot_accuracy": 0.7741602822747514,
+          "four_choice_nll": 0.7148296317974,
+          "full_vocabulary_ce": 0.7148556932601718,
+          "wrong_answer_confidence": 0.7495097113267529
+        }
+      }
+    }
+  },
+  "schedule_math": {
+    "updates": 11448,
+    "peak": 3e-06,
+    "final": 3e-07,
+    "mean_lr": 1.65e-06,
+    "sum_lr": 0.018889200000000002,
+    "one_epoch_constant3e5_sum_lr": 0.03816,
+    "nominal_constant3e5_epoch_equivalent": 0.49500000000000005,
+    "fraction_of_nine_epoch_constant3e5_sum_lr": 0.055,
+    "interpretation": "Only arithmetic sum of scheduled LR. Adam momentum, gradients, direction and retention term mean this is NOT equal update size or equivalent learned content."
+  },
+  "conclusion": {
+    "actual_learning": "Yes: all 504 adapter tensors changed, over99.9998% parameter elements changed, nonzero effective BA delta, 11448 optimizer updates and lower training CE.",
+    "benefit_over_epoch1": "No accuracy advantage observed on any of MedQA, MedMCQA or MMLU-medical for either final epoch10 run of this condition/seed.",
+    "benefit_of_retention_at_epoch10": "Retention outperformed same-LR CE-only continuation and old constant3e-5 epoch10 on all three accuracy measures, but is still below common epoch1.",
+    "limitation": "Single original-repeat condition/seed comparison; does not establish other conditions or best hyperparameter."
+  }
+}

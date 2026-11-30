@@ -1,6 +1,7 @@
 import pytest
 
-from gaim.full_train import epoch_groups, evaluation_summary, letter_token_ids, padded_inputs, validate_rows
+from gaim.full_train import (epoch_groups, evaluation_summary, letter_token_ids,
+                             microbatch_candidates, padded_inputs, validate_rows)
 
 
 def row(qid="train:0", note="", gold="B"):
@@ -24,6 +25,31 @@ def test_epoch_uses_every_row_exactly_once_including_last_partial_group():
     assert sorted(index for group in second for index in group) == list(range(35))
     assert first == epoch_groups(35, 16, seed=20260922, epoch=0)
     assert first != second
+
+
+def test_fixed_microbatch_only_probes_requested_size_and_auto_keeps_legacy_order():
+    assert microbatch_candidates(16, False, 8) == [8]
+    assert microbatch_candidates(16, True, 16) == [16]
+    assert microbatch_candidates(16, False) == [1, 2, 4, 8, 16]
+    assert microbatch_candidates(16, True) == [2, 4, 8, 16]
+    assert microbatch_candidates(24, False) == [1, 2, 4, 8, 16, 24]
+
+
+@pytest.mark.parametrize('requested', [0, -1, True, '8', 8.0])
+def test_fixed_microbatch_requires_a_positive_integer(requested):
+    with pytest.raises(ValueError, match='양의 정수'):
+        microbatch_candidates(16, False, requested)
+
+
+@pytest.mark.parametrize('requested', [3, 32])
+def test_fixed_microbatch_must_divide_effective_batch(requested):
+    with pytest.raises(ValueError, match='약수'):
+        microbatch_candidates(16, False, requested)
+
+
+def test_paired_microbatch_must_keep_both_views_together():
+    with pytest.raises(ValueError, match='짝수'):
+        microbatch_candidates(16, True, 1)
 
 
 def test_same_question_and_gold_required_for_both_training_rows():

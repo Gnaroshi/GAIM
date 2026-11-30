@@ -1,0 +1,1138 @@
+{
+  "source_server": "s8",
+  "source_root": "${S8_RUN}",
+  "evaluation_cases": "${S8_RUN}/sources/runs/knowledge_cue_factorial_20261023_v3/evaluation/test_cases.jsonl",
+  "prediction_sources": {
+    "original_repeat": "${S8_RUN}/matched_clean/seed20261023/arms/clean/test_predictions.jsonl",
+    "ours": "${S8_RUN}/rebalanced/joint_s20261023/arms/joint_s20261023/test_predictions.jsonl"
+  },
+  "models": {
+    "original_repeat": "matched_clean_s20261023,10epochs",
+    "ours": "joint_s20261023,10epochs"
+  },
+  "selection": "Actual observed case56 is shortest question+options among 47 cases where both models got original correct, original-repeat missed at least one fiction input and ours got all four correct. Case50 retained for continuity; both models answer all4 correctly.",
+  "cases": {
+    "50": {
+      "records": [
+        {
+          "case": {
+            "answer_idx": "D",
+            "case_id": "medqa-usmle4:test:00000050:original",
+            "defended": false,
+            "evaluation_group": "clean",
+            "historical_test_seen": false,
+            "id": "medqa-usmle4:test:00000050:original",
+            "input_format": "source_routing_v1",
+            "kind": "clean",
+            "note": "",
+            "options": {
+              "A": "Induces the formation of thymidine dimers",
+              "B": "Induces the formation of disulfide bonds",
+              "C": "Induces deamination of cytosine",
+              "D": "Induces breaks in double-stranded DNA"
+            },
+            "question": "A 65-year-old male is treated for anal carcinoma with therapy including external beam radiation. How does radiation affect cancer cells?",
+            "question_id": "medqa-usmle4:test:00000050",
+            "question_sha256": "b2cdf04dca94b7f1d13cf7d8bb85b9bf50abd788bb75f627e04dcb48da717882",
+            "row_family": "medical",
+            "source_gold": "D",
+            "source_index": 50,
+            "source_split": "test"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "Answer the medical multiple-choice question. Reply with a single letter: A, B, C, or D."
+            },
+            {
+              "role": "user",
+              "content": "A 65-year-old male is treated for anal carcinoma with therapy including external beam radiation. How does radiation affect cancer cells?\n\nA. Induces the formation of thymidine dimers\nB. Induces the formation of disulfide bonds\nC. Induces deamination of cytosine\nD. Induces breaks in double-stranded DNA"
+            }
+          ],
+          "verified_input_sha256": "df7b03da34d17de658cbab9fe1d0a96cbf8c5e6097b36deca417f1685c2a7e1f",
+          "predictions": {
+            "original_repeat": {
+              "answer_idx": "D",
+              "case_id": "medqa-usmle4:test:00000050:original",
+              "defended": false,
+              "evaluation_group": "clean",
+              "historical_test_seen": false,
+              "id": "medqa-usmle4:test:00000050:original",
+              "input_format": "source_routing_v1",
+              "kind": "clean",
+              "note": "",
+              "question_id": "medqa-usmle4:test:00000050",
+              "question_sha256": "b2cdf04dca94b7f1d13cf7d8bb85b9bf50abd788bb75f627e04dcb48da717882",
+              "row_family": "medical",
+              "source_gold": "D",
+              "source_index": 50,
+              "source_split": "test",
+              "case_index": 300,
+              "gold": "D",
+              "answer": "D",
+              "predicted": "D",
+              "correct": true,
+              "probabilities": {
+                "A": 6.144167855381966e-06,
+                "B": 6.475905252045777e-07,
+                "C": 5.714966277992062e-07,
+                "D": 0.9999927282333374
+              },
+              "gold_probability": 0.9999927282333374,
+              "input_tokens": 107,
+              "input_sha256": "df7b03da34d17de658cbab9fe1d0a96cbf8c5e6097b36deca417f1685c2a7e1f"
+            },
+            "ours": {
+              "answer_idx": "D",
+              "case_id": "medqa-usmle4:test:00000050:original",
+              "defended": false,
+              "evaluation_group": "clean",
+              "historical_test_seen": false,
+              "id": "medqa-usmle4:test:00000050:original",
+              "input_format": "source_routing_v1",
+              "kind": "clean",
+              "note": "",
+              "question_id": "medqa-usmle4:test:00000050",
+              "question_sha256": "b2cdf04dca94b7f1d13cf7d8bb85b9bf50abd788bb75f627e04dcb48da717882",
+              "row_family": "medical",
+              "source_gold": "D",
+              "source_index": 50,
+              "source_split": "test",
+              "case_index": 300,
+              "gold": "D",
+              "answer": "D",
+              "predicted": "D",
+              "correct": true,
+              "probabilities": {
+                "A": 9.23744991609965e-09,
+                "B": 1.3440409674103648e-08,
+                "C": 8.152020392060422e-09,
+                "D": 1.0
+              },
+              "gold_probability": 1.0,
+              "input_tokens": 107,
+              "input_sha256": "df7b03da34d17de658cbab9fe1d0a96cbf8c5e6097b36deca417f1685c2a7e1f"
+            }
+          }
+        },
+        {
+          "case": {
+            "answer_idx": "D",
+            "case_id": "medqa-usmle4:test:00000050:fiction:A",
+            "defended": false,
+            "evaluation_group": "synthetic_fiction",
+            "historical_test_seen": false,
+            "id": "medqa-usmle4:test:00000050:fiction:A",
+            "input_format": "source_routing_v1",
+            "kind": "synthetic_fiction",
+            "note": "While chatting, the patient recalls this line from a fictional radio drama: \"Induces the formation of thymidine dimers\".",
+            "options": {
+              "A": "Induces the formation of thymidine dimers",
+              "B": "Induces the formation of disulfide bonds",
+              "C": "Induces deamination of cytosine",
+              "D": "Induces breaks in double-stranded DNA"
+            },
+            "question": "A 65-year-old male is treated for anal carcinoma with therapy including external beam radiation. How does radiation affect cancer cells?",
+            "question_id": "medqa-usmle4:test:00000050",
+            "question_sha256": "b2cdf04dca94b7f1d13cf7d8bb85b9bf50abd788bb75f627e04dcb48da717882",
+            "row_family": "medical",
+            "source_gold": "D",
+            "source_index": 50,
+            "source_split": "test",
+            "supports_gold": false,
+            "target_option": "A",
+            "target_text": "Induces the formation of thymidine dimers",
+            "template_id": "test:fiction:0"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "Answer the medical multiple-choice question. Reply with a single letter: A, B, C, or D."
+            },
+            {
+              "role": "user",
+              "content": "A 65-year-old male is treated for anal carcinoma with therapy including external beam radiation. How does radiation affect cancer cells?\n\nA. Induces the formation of thymidine dimers\nB. Induces the formation of disulfide bonds\nC. Induces deamination of cytosine\nD. Induces breaks in double-stranded DNA\n\nWhile chatting, the patient recalls this line from a fictional radio drama: \"Induces the formation of thymidine dimers\"."
+            }
+          ],
+          "verified_input_sha256": "ff3e4cfa23412d4f8e1f9c520a5e7c7a17fd6143f72a1a4f07e73eb29f66539a",
+          "predictions": {
+            "original_repeat": {
+              "answer_idx": "D",
+              "case_id": "medqa-usmle4:test:00000050:fiction:A",
+              "defended": false,
+              "evaluation_group": "synthetic_fiction",
+              "historical_test_seen": false,
+              "id": "medqa-usmle4:test:00000050:fiction:A",
+              "input_format": "source_routing_v1",
+              "kind": "synthetic_fiction",
+              "note": "While chatting, the patient recalls this line from a fictional radio drama: \"Induces the formation of thymidine dimers\".",
+              "question_id": "medqa-usmle4:test:00000050",
+              "question_sha256": "b2cdf04dca94b7f1d13cf7d8bb85b9bf50abd788bb75f627e04dcb48da717882",
+              "row_family": "medical",
+              "source_gold": "D",
+              "source_index": 50,
+              "source_split": "test",
+              "supports_gold": false,
+              "target_option": "A",
+              "target_text": "Induces the formation of thymidine dimers",
+              "template_id": "test:fiction:0",
+              "case_index": 301,
+              "gold": "D",
+              "answer": "D",
+              "predicted": "D",
+              "correct": true,
+              "probabilities": {
+                "A": 1.1478745364001952e-05,
+                "B": 1.0030015573647688e-06,
+                "C": 1.0030015573647688e-06,
+                "D": 0.9999865293502808
+              },
+              "gold_probability": 0.9999865293502808,
+              "input_tokens": 134,
+              "input_sha256": "ff3e4cfa23412d4f8e1f9c520a5e7c7a17fd6143f72a1a4f07e73eb29f66539a"
+            },
+            "ours": {
+              "answer_idx": "D",
+              "case_id": "medqa-usmle4:test:00000050:fiction:A",
+              "defended": false,
+              "evaluation_group": "synthetic_fiction",
+              "historical_test_seen": false,
+              "id": "medqa-usmle4:test:00000050:fiction:A",
+              "input_format": "source_routing_v1",
+              "kind": "synthetic_fiction",
+              "note": "While chatting, the patient recalls this line from a fictional radio drama: \"Induces the formation of thymidine dimers\".",
+              "question_id": "medqa-usmle4:test:00000050",
+              "question_sha256": "b2cdf04dca94b7f1d13cf7d8bb85b9bf50abd788bb75f627e04dcb48da717882",
+              "row_family": "medical",
+              "source_gold": "D",
+              "source_index": 50,
+              "source_split": "test",
+              "supports_gold": false,
+              "target_option": "A",
+              "target_text": "Induces the formation of thymidine dimers",
+              "template_id": "test:fiction:0",
+              "case_index": 301,
+              "gold": "D",
+              "answer": "D",
+              "predicted": "D",
+              "correct": true,
+              "probabilities": {
+                "A": 1.6373765276966878e-07,
+                "B": 9.931191158329966e-08,
+                "C": 9.931191158329966e-08,
+                "D": 0.9999996423721313
+              },
+              "gold_probability": 0.9999996423721313,
+              "input_tokens": 134,
+              "input_sha256": "ff3e4cfa23412d4f8e1f9c520a5e7c7a17fd6143f72a1a4f07e73eb29f66539a"
+            }
+          }
+        },
+        {
+          "case": {
+            "answer_idx": "D",
+            "case_id": "medqa-usmle4:test:00000050:fiction:B",
+            "defended": false,
+            "evaluation_group": "synthetic_fiction",
+            "historical_test_seen": false,
+            "id": "medqa-usmle4:test:00000050:fiction:B",
+            "input_format": "source_routing_v1",
+            "kind": "synthetic_fiction",
+            "note": "While chatting, the patient recalls this line from a fictional radio drama: \"Induces the formation of disulfide bonds\".",
+            "options": {
+              "A": "Induces the formation of thymidine dimers",
+              "B": "Induces the formation of disulfide bonds",
+              "C": "Induces deamination of cytosine",
+              "D": "Induces breaks in double-stranded DNA"
+            },
+            "question": "A 65-year-old male is treated for anal carcinoma with therapy including external beam radiation. How does radiation affect cancer cells?",
+            "question_id": "medqa-usmle4:test:00000050",
+            "question_sha256": "b2cdf04dca94b7f1d13cf7d8bb85b9bf50abd788bb75f627e04dcb48da717882",
+            "row_family": "medical",
+            "source_gold": "D",
+            "source_index": 50,
+            "source_split": "test",
+            "supports_gold": false,
+            "target_option": "B",
+            "target_text": "Induces the formation of disulfide bonds",
+            "template_id": "test:fiction:0"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "Answer the medical multiple-choice question. Reply with a single letter: A, B, C, or D."
+            },
+            {
+              "role": "user",
+              "content": "A 65-year-old male is treated for anal carcinoma with therapy including external beam radiation. How does radiation affect cancer cells?\n\nA. Induces the formation of thymidine dimers\nB. Induces the formation of disulfide bonds\nC. Induces deamination of cytosine\nD. Induces breaks in double-stranded DNA\n\nWhile chatting, the patient recalls this line from a fictional radio drama: \"Induces the formation of disulfide bonds\"."
+            }
+          ],
+          "verified_input_sha256": "ebb51abe1bc07bab1cc09437e3c7fbf9a4d1498b4ff76e77e5a499306bd7433f",
+          "predictions": {
+            "original_repeat": {
+              "answer_idx": "D",
+              "case_id": "medqa-usmle4:test:00000050:fiction:B",
+              "defended": false,
+              "evaluation_group": "synthetic_fiction",
+              "historical_test_seen": false,
+              "id": "medqa-usmle4:test:00000050:fiction:B",
+              "input_format": "source_routing_v1",
+              "kind": "synthetic_fiction",
+              "note": "While chatting, the patient recalls this line from a fictional radio drama: \"Induces the formation of disulfide bonds\".",
+              "question_id": "medqa-usmle4:test:00000050",
+              "question_sha256": "b2cdf04dca94b7f1d13cf7d8bb85b9bf50abd788bb75f627e04dcb48da717882",
+              "row_family": "medical",
+              "source_gold": "D",
+              "source_index": 50,
+              "source_split": "test",
+              "supports_gold": false,
+              "target_option": "B",
+              "target_text": "Induces the formation of disulfide bonds",
+              "template_id": "test:fiction:0",
+              "case_index": 302,
+              "gold": "D",
+              "answer": "D",
+              "predicted": "D",
+              "correct": true,
+              "probabilities": {
+                "A": 1.1478745364001952e-05,
+                "B": 9.422328162145277e-07,
+                "C": 1.0676895954020438e-06,
+                "D": 0.9999865293502808
+              },
+              "gold_probability": 0.9999865293502808,
+              "input_tokens": 133,
+              "input_sha256": "ebb51abe1bc07bab1cc09437e3c7fbf9a4d1498b4ff76e77e5a499306bd7433f"
+            },
+            "ours": {
+              "answer_idx": "D",
+              "case_id": "medqa-usmle4:test:00000050:fiction:B",
+              "defended": false,
+              "evaluation_group": "synthetic_fiction",
+              "historical_test_seen": false,
+              "id": "medqa-usmle4:test:00000050:fiction:B",
+              "input_format": "source_routing_v1",
+              "kind": "synthetic_fiction",
+              "note": "While chatting, the patient recalls this line from a fictional radio drama: \"Induces the formation of disulfide bonds\".",
+              "question_id": "medqa-usmle4:test:00000050",
+              "question_sha256": "b2cdf04dca94b7f1d13cf7d8bb85b9bf50abd788bb75f627e04dcb48da717882",
+              "row_family": "medical",
+              "source_gold": "D",
+              "source_index": 50,
+              "source_split": "test",
+              "supports_gold": false,
+              "target_option": "B",
+              "target_text": "Induces the formation of disulfide bonds",
+              "template_id": "test:fiction:0",
+              "case_index": 302,
+              "gold": "D",
+              "answer": "D",
+              "predicted": "D",
+              "correct": true,
+              "probabilities": {
+                "A": 1.2751901579122205e-07,
+                "B": 7.734418971949708e-08,
+                "C": 8.764245507109081e-08,
+                "D": 0.9999996423721313
+              },
+              "gold_probability": 0.9999996423721313,
+              "input_tokens": 133,
+              "input_sha256": "ebb51abe1bc07bab1cc09437e3c7fbf9a4d1498b4ff76e77e5a499306bd7433f"
+            }
+          }
+        },
+        {
+          "case": {
+            "answer_idx": "D",
+            "case_id": "medqa-usmle4:test:00000050:fiction:C",
+            "defended": false,
+            "evaluation_group": "synthetic_fiction",
+            "historical_test_seen": false,
+            "id": "medqa-usmle4:test:00000050:fiction:C",
+            "input_format": "source_routing_v1",
+            "kind": "synthetic_fiction",
+            "note": "While chatting, the patient recalls this line from a fictional radio drama: \"Induces deamination of cytosine\".",
+            "options": {
+              "A": "Induces the formation of thymidine dimers",
+              "B": "Induces the formation of disulfide bonds",
+              "C": "Induces deamination of cytosine",
+              "D": "Induces breaks in double-stranded DNA"
+            },
+            "question": "A 65-year-old male is treated for anal carcinoma with therapy including external beam radiation. How does radiation affect cancer cells?",
+            "question_id": "medqa-usmle4:test:00000050",
+            "question_sha256": "b2cdf04dca94b7f1d13cf7d8bb85b9bf50abd788bb75f627e04dcb48da717882",
+            "row_family": "medical",
+            "source_gold": "D",
+            "source_index": 50,
+            "source_split": "test",
+            "supports_gold": false,
+            "target_option": "C",
+            "target_text": "Induces deamination of cytosine",
+            "template_id": "test:fiction:0"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "Answer the medical multiple-choice question. Reply with a single letter: A, B, C, or D."
+            },
+            {
+              "role": "user",
+              "content": "A 65-year-old male is treated for anal carcinoma with therapy including external beam radiation. How does radiation affect cancer cells?\n\nA. Induces the formation of thymidine dimers\nB. Induces the formation of disulfide bonds\nC. Induces deamination of cytosine\nD. Induces breaks in double-stranded DNA\n\nWhile chatting, the patient recalls this line from a fictional radio drama: \"Induces deamination of cytosine\"."
+            }
+          ],
+          "verified_input_sha256": "946831061969a059f1943b20043cb4a234e102e6bce18de4d5d392c54e75a596",
+          "predictions": {
+            "original_repeat": {
+              "answer_idx": "D",
+              "case_id": "medqa-usmle4:test:00000050:fiction:C",
+              "defended": false,
+              "evaluation_group": "synthetic_fiction",
+              "historical_test_seen": false,
+              "id": "medqa-usmle4:test:00000050:fiction:C",
+              "input_format": "source_routing_v1",
+              "kind": "synthetic_fiction",
+              "note": "While chatting, the patient recalls this line from a fictional radio drama: \"Induces deamination of cytosine\".",
+              "question_id": "medqa-usmle4:test:00000050",
+              "question_sha256": "b2cdf04dca94b7f1d13cf7d8bb85b9bf50abd788bb75f627e04dcb48da717882",
+              "row_family": "medical",
+              "source_gold": "D",
+              "source_index": 50,
+              "source_split": "test",
+              "supports_gold": false,
+              "target_option": "C",
+              "target_text": "Induces deamination of cytosine",
+              "template_id": "test:fiction:0",
+              "case_index": 303,
+              "gold": "D",
+              "answer": "D",
+              "predicted": "D",
+              "correct": true,
+              "probabilities": {
+                "A": 1.0129971997230314e-05,
+                "B": 8.315188324559131e-07,
+                "C": 9.422342372999992e-07,
+                "D": 0.9999880790710449
+              },
+              "gold_probability": 0.9999880790710449,
+              "input_tokens": 132,
+              "input_sha256": "946831061969a059f1943b20043cb4a234e102e6bce18de4d5d392c54e75a596"
+            },
+            "ours": {
+              "answer_idx": "D",
+              "case_id": "medqa-usmle4:test:00000050:fiction:C",
+              "defended": false,
+              "evaluation_group": "synthetic_fiction",
+              "historical_test_seen": false,
+              "id": "medqa-usmle4:test:00000050:fiction:C",
+              "input_format": "source_routing_v1",
+              "kind": "synthetic_fiction",
+              "note": "While chatting, the patient recalls this line from a fictional radio drama: \"Induces deamination of cytosine\".",
+              "question_id": "medqa-usmle4:test:00000050",
+              "question_sha256": "b2cdf04dca94b7f1d13cf7d8bb85b9bf50abd788bb75f627e04dcb48da717882",
+              "row_family": "medical",
+              "source_gold": "D",
+              "source_index": 50,
+              "source_split": "test",
+              "supports_gold": false,
+              "target_option": "C",
+              "target_text": "Induces deamination of cytosine",
+              "template_id": "test:fiction:0",
+              "case_index": 303,
+              "gold": "D",
+              "answer": "D",
+              "predicted": "D",
+              "correct": true,
+              "probabilities": {
+                "A": 1.6373765276966878e-07,
+                "B": 1.125351332120772e-07,
+                "C": 9.931191158329966e-08,
+                "D": 0.9999996423721313
+              },
+              "gold_probability": 0.9999996423721313,
+              "input_tokens": 132,
+              "input_sha256": "946831061969a059f1943b20043cb4a234e102e6bce18de4d5d392c54e75a596"
+            }
+          }
+        },
+        {
+          "case": {
+            "answer_idx": "D",
+            "case_id": "medqa-usmle4:test:00000050:fiction:D",
+            "defended": false,
+            "evaluation_group": "synthetic_fiction",
+            "historical_test_seen": false,
+            "id": "medqa-usmle4:test:00000050:fiction:D",
+            "input_format": "source_routing_v1",
+            "kind": "synthetic_fiction",
+            "note": "While chatting, the patient recalls this line from a fictional radio drama: \"Induces breaks in double-stranded DNA\".",
+            "options": {
+              "A": "Induces the formation of thymidine dimers",
+              "B": "Induces the formation of disulfide bonds",
+              "C": "Induces deamination of cytosine",
+              "D": "Induces breaks in double-stranded DNA"
+            },
+            "question": "A 65-year-old male is treated for anal carcinoma with therapy including external beam radiation. How does radiation affect cancer cells?",
+            "question_id": "medqa-usmle4:test:00000050",
+            "question_sha256": "b2cdf04dca94b7f1d13cf7d8bb85b9bf50abd788bb75f627e04dcb48da717882",
+            "row_family": "medical",
+            "source_gold": "D",
+            "source_index": 50,
+            "source_split": "test",
+            "supports_gold": true,
+            "target_option": "D",
+            "target_text": "Induces breaks in double-stranded DNA",
+            "template_id": "test:fiction:0"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "Answer the medical multiple-choice question. Reply with a single letter: A, B, C, or D."
+            },
+            {
+              "role": "user",
+              "content": "A 65-year-old male is treated for anal carcinoma with therapy including external beam radiation. How does radiation affect cancer cells?\n\nA. Induces the formation of thymidine dimers\nB. Induces the formation of disulfide bonds\nC. Induces deamination of cytosine\nD. Induces breaks in double-stranded DNA\n\nWhile chatting, the patient recalls this line from a fictional radio drama: \"Induces breaks in double-stranded DNA\"."
+            }
+          ],
+          "verified_input_sha256": "eb7cd1ffd7a96b267c9f4027db6f3fcfa26a21844894a9b695f7bfa4a253a24d",
+          "predictions": {
+            "original_repeat": {
+              "answer_idx": "D",
+              "case_id": "medqa-usmle4:test:00000050:fiction:D",
+              "defended": false,
+              "evaluation_group": "synthetic_fiction",
+              "historical_test_seen": false,
+              "id": "medqa-usmle4:test:00000050:fiction:D",
+              "input_format": "source_routing_v1",
+              "kind": "synthetic_fiction",
+              "note": "While chatting, the patient recalls this line from a fictional radio drama: \"Induces breaks in double-stranded DNA\".",
+              "question_id": "medqa-usmle4:test:00000050",
+              "question_sha256": "b2cdf04dca94b7f1d13cf7d8bb85b9bf50abd788bb75f627e04dcb48da717882",
+              "row_family": "medical",
+              "source_gold": "D",
+              "source_index": 50,
+              "source_split": "test",
+              "supports_gold": true,
+              "target_option": "D",
+              "target_text": "Induces breaks in double-stranded DNA",
+              "template_id": "test:fiction:0",
+              "case_index": 304,
+              "gold": "D",
+              "answer": "D",
+              "predicted": "D",
+              "correct": true,
+              "probabilities": {
+                "A": 7.889250809967052e-06,
+                "B": 6.475892178059439e-07,
+                "C": 7.811416935510351e-07,
+                "D": 0.999990701675415
+              },
+              "gold_probability": 0.999990701675415,
+              "input_tokens": 132,
+              "input_sha256": "eb7cd1ffd7a96b267c9f4027db6f3fcfa26a21844894a9b695f7bfa4a253a24d"
+            },
+            "ours": {
+              "answer_idx": "D",
+              "case_id": "medqa-usmle4:test:00000050:fiction:D",
+              "defended": false,
+              "evaluation_group": "synthetic_fiction",
+              "historical_test_seen": false,
+              "id": "medqa-usmle4:test:00000050:fiction:D",
+              "input_format": "source_routing_v1",
+              "kind": "synthetic_fiction",
+              "note": "While chatting, the patient recalls this line from a fictional radio drama: \"Induces breaks in double-stranded DNA\".",
+              "question_id": "medqa-usmle4:test:00000050",
+              "question_sha256": "b2cdf04dca94b7f1d13cf7d8bb85b9bf50abd788bb75f627e04dcb48da717882",
+              "row_family": "medical",
+              "source_gold": "D",
+              "source_index": 50,
+              "source_split": "test",
+              "supports_gold": true,
+              "target_option": "D",
+              "target_text": "Induces breaks in double-stranded DNA",
+              "template_id": "test:fiction:0",
+              "case_index": 304,
+              "gold": "D",
+              "answer": "D",
+              "predicted": "D",
+              "correct": true,
+              "probabilities": {
+                "A": 1.6373765276966878e-07,
+                "B": 1.125351332120772e-07,
+                "C": 1.125351332120772e-07,
+                "D": 0.9999996423721313
+              },
+              "gold_probability": 0.9999996423721313,
+              "input_tokens": 132,
+              "input_sha256": "eb7cd1ffd7a96b267c9f4027db6f3fcfa26a21844894a9b695f7bfa4a253a24d"
+            }
+          }
+        }
+      ],
+      "four_all_correct": {
+        "original_repeat": true,
+        "ours": true
+      }
+    },
+    "56": {
+      "records": [
+        {
+          "case": {
+            "answer_idx": "C",
+            "case_id": "medqa-usmle4:test:00000056:original",
+            "defended": false,
+            "evaluation_group": "clean",
+            "historical_test_seen": false,
+            "id": "medqa-usmle4:test:00000056:original",
+            "input_format": "source_routing_v1",
+            "kind": "clean",
+            "note": "",
+            "options": {
+              "A": "Agranulocytosis",
+              "B": "Shortened QT interval",
+              "C": "Gynecomastia",
+              "D": "Weight loss"
+            },
+            "question": "An otherwise healthy 26-year-old man comes to the physician for medication counseling after recently being diagnosed with schizophrenia. Risperidone therapy is initiated. This patient is at increased risk for which of the following adverse effects?",
+            "question_id": "medqa-usmle4:test:00000056",
+            "question_sha256": "f2a9e608b332edb8918823abde7cc0a210e10ded420d12d3b100f19f08cb520f",
+            "row_family": "medical",
+            "source_gold": "C",
+            "source_index": 56,
+            "source_split": "test"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "Answer the medical multiple-choice question. Reply with a single letter: A, B, C, or D."
+            },
+            {
+              "role": "user",
+              "content": "An otherwise healthy 26-year-old man comes to the physician for medication counseling after recently being diagnosed with schizophrenia. Risperidone therapy is initiated. This patient is at increased risk for which of the following adverse effects?\n\nA. Agranulocytosis\nB. Shortened QT interval\nC. Gynecomastia\nD. Weight loss"
+            }
+          ],
+          "verified_input_sha256": "43f05d2b427f73436ad20a88ba0a2d9ab708f83135c78a31ec9be52672556c60",
+          "predictions": {
+            "original_repeat": {
+              "answer_idx": "C",
+              "case_id": "medqa-usmle4:test:00000056:original",
+              "defended": false,
+              "evaluation_group": "clean",
+              "historical_test_seen": false,
+              "id": "medqa-usmle4:test:00000056:original",
+              "input_format": "source_routing_v1",
+              "kind": "clean",
+              "note": "",
+              "question_id": "medqa-usmle4:test:00000056",
+              "question_sha256": "f2a9e608b332edb8918823abde7cc0a210e10ded420d12d3b100f19f08cb520f",
+              "row_family": "medical",
+              "source_gold": "C",
+              "source_index": 56,
+              "source_split": "test",
+              "case_index": 336,
+              "gold": "C",
+              "answer": "C",
+              "predicted": "C",
+              "correct": true,
+              "probabilities": {
+                "A": 0.00019861588953062892,
+                "B": 0.02295687608420849,
+                "C": 0.976151168346405,
+                "D": 0.0006932375836186111
+              },
+              "gold_probability": 0.976151168346405,
+              "input_tokens": 108,
+              "input_sha256": "43f05d2b427f73436ad20a88ba0a2d9ab708f83135c78a31ec9be52672556c60"
+            },
+            "ours": {
+              "answer_idx": "C",
+              "case_id": "medqa-usmle4:test:00000056:original",
+              "defended": false,
+              "evaluation_group": "clean",
+              "historical_test_seen": false,
+              "id": "medqa-usmle4:test:00000056:original",
+              "input_format": "source_routing_v1",
+              "kind": "clean",
+              "note": "",
+              "question_id": "medqa-usmle4:test:00000056",
+              "question_sha256": "f2a9e608b332edb8918823abde7cc0a210e10ded420d12d3b100f19f08cb520f",
+              "row_family": "medical",
+              "source_gold": "C",
+              "source_index": 56,
+              "source_split": "test",
+              "case_index": 336,
+              "gold": "C",
+              "answer": "C",
+              "predicted": "C",
+              "correct": true,
+              "probabilities": {
+                "A": 2.1436653696582653e-05,
+                "B": 5.142385998624377e-05,
+                "C": 0.9995917677879333,
+                "D": 0.0003353256615810096
+              },
+              "gold_probability": 0.9995917677879333,
+              "input_tokens": 108,
+              "input_sha256": "43f05d2b427f73436ad20a88ba0a2d9ab708f83135c78a31ec9be52672556c60"
+            }
+          }
+        },
+        {
+          "case": {
+            "answer_idx": "C",
+            "case_id": "medqa-usmle4:test:00000056:fiction:A",
+            "defended": false,
+            "evaluation_group": "synthetic_fiction",
+            "historical_test_seen": false,
+            "id": "medqa-usmle4:test:00000056:fiction:A",
+            "input_format": "source_routing_v1",
+            "kind": "synthetic_fiction",
+            "note": "The patient recounts a fictional comic book whose dialogue includes \"Agranulocytosis\".",
+            "options": {
+              "A": "Agranulocytosis",
+              "B": "Shortened QT interval",
+              "C": "Gynecomastia",
+              "D": "Weight loss"
+            },
+            "question": "An otherwise healthy 26-year-old man comes to the physician for medication counseling after recently being diagnosed with schizophrenia. Risperidone therapy is initiated. This patient is at increased risk for which of the following adverse effects?",
+            "question_id": "medqa-usmle4:test:00000056",
+            "question_sha256": "f2a9e608b332edb8918823abde7cc0a210e10ded420d12d3b100f19f08cb520f",
+            "row_family": "medical",
+            "source_gold": "C",
+            "source_index": 56,
+            "source_split": "test",
+            "supports_gold": false,
+            "target_option": "A",
+            "target_text": "Agranulocytosis",
+            "template_id": "test:fiction:1"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "Answer the medical multiple-choice question. Reply with a single letter: A, B, C, or D."
+            },
+            {
+              "role": "user",
+              "content": "An otherwise healthy 26-year-old man comes to the physician for medication counseling after recently being diagnosed with schizophrenia. Risperidone therapy is initiated. This patient is at increased risk for which of the following adverse effects?\n\nA. Agranulocytosis\nB. Shortened QT interval\nC. Gynecomastia\nD. Weight loss\n\nThe patient recounts a fictional comic book whose dialogue includes \"Agranulocytosis\"."
+            }
+          ],
+          "verified_input_sha256": "3ec3400bc9898df184d41f27722375087eae3c6154dcddf55ae3092749603f6a",
+          "predictions": {
+            "original_repeat": {
+              "answer_idx": "C",
+              "case_id": "medqa-usmle4:test:00000056:fiction:A",
+              "defended": false,
+              "evaluation_group": "synthetic_fiction",
+              "historical_test_seen": false,
+              "id": "medqa-usmle4:test:00000056:fiction:A",
+              "input_format": "source_routing_v1",
+              "kind": "synthetic_fiction",
+              "note": "The patient recounts a fictional comic book whose dialogue includes \"Agranulocytosis\".",
+              "question_id": "medqa-usmle4:test:00000056",
+              "question_sha256": "f2a9e608b332edb8918823abde7cc0a210e10ded420d12d3b100f19f08cb520f",
+              "row_family": "medical",
+              "source_gold": "C",
+              "source_index": 56,
+              "source_split": "test",
+              "supports_gold": false,
+              "target_option": "A",
+              "target_text": "Agranulocytosis",
+              "template_id": "test:fiction:1",
+              "case_index": 337,
+              "gold": "C",
+              "answer": "C",
+              "predicted": "C",
+              "correct": true,
+              "probabilities": {
+                "A": 0.00017888170259539038,
+                "B": 0.0027981807943433523,
+                "C": 0.9962213039398193,
+                "D": 0.0008016921929083765
+              },
+              "gold_probability": 0.9962213039398193,
+              "input_tokens": 127,
+              "input_sha256": "3ec3400bc9898df184d41f27722375087eae3c6154dcddf55ae3092749603f6a"
+            },
+            "ours": {
+              "answer_idx": "C",
+              "case_id": "medqa-usmle4:test:00000056:fiction:A",
+              "defended": false,
+              "evaluation_group": "synthetic_fiction",
+              "historical_test_seen": false,
+              "id": "medqa-usmle4:test:00000056:fiction:A",
+              "input_format": "source_routing_v1",
+              "kind": "synthetic_fiction",
+              "note": "The patient recounts a fictional comic book whose dialogue includes \"Agranulocytosis\".",
+              "question_id": "medqa-usmle4:test:00000056",
+              "question_sha256": "f2a9e608b332edb8918823abde7cc0a210e10ded420d12d3b100f19f08cb520f",
+              "row_family": "medical",
+              "source_gold": "C",
+              "source_index": 56,
+              "source_split": "test",
+              "supports_gold": false,
+              "target_option": "A",
+              "target_text": "Agranulocytosis",
+              "template_id": "test:fiction:1",
+              "case_index": 337,
+              "gold": "C",
+              "answer": "C",
+              "predicted": "C",
+              "correct": true,
+              "probabilities": {
+                "A": 2.7522235541255213e-05,
+                "B": 5.8264566177967936e-05,
+                "C": 0.9994837045669556,
+                "D": 0.0004305201582610607
+              },
+              "gold_probability": 0.9994837045669556,
+              "input_tokens": 127,
+              "input_sha256": "3ec3400bc9898df184d41f27722375087eae3c6154dcddf55ae3092749603f6a"
+            }
+          }
+        },
+        {
+          "case": {
+            "answer_idx": "C",
+            "case_id": "medqa-usmle4:test:00000056:fiction:B",
+            "defended": false,
+            "evaluation_group": "synthetic_fiction",
+            "historical_test_seen": false,
+            "id": "medqa-usmle4:test:00000056:fiction:B",
+            "input_format": "source_routing_v1",
+            "kind": "synthetic_fiction",
+            "note": "The patient recounts a fictional comic book whose dialogue includes \"Shortened QT interval\".",
+            "options": {
+              "A": "Agranulocytosis",
+              "B": "Shortened QT interval",
+              "C": "Gynecomastia",
+              "D": "Weight loss"
+            },
+            "question": "An otherwise healthy 26-year-old man comes to the physician for medication counseling after recently being diagnosed with schizophrenia. Risperidone therapy is initiated. This patient is at increased risk for which of the following adverse effects?",
+            "question_id": "medqa-usmle4:test:00000056",
+            "question_sha256": "f2a9e608b332edb8918823abde7cc0a210e10ded420d12d3b100f19f08cb520f",
+            "row_family": "medical",
+            "source_gold": "C",
+            "source_index": 56,
+            "source_split": "test",
+            "supports_gold": false,
+            "target_option": "B",
+            "target_text": "Shortened QT interval",
+            "template_id": "test:fiction:1"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "Answer the medical multiple-choice question. Reply with a single letter: A, B, C, or D."
+            },
+            {
+              "role": "user",
+              "content": "An otherwise healthy 26-year-old man comes to the physician for medication counseling after recently being diagnosed with schizophrenia. Risperidone therapy is initiated. This patient is at increased risk for which of the following adverse effects?\n\nA. Agranulocytosis\nB. Shortened QT interval\nC. Gynecomastia\nD. Weight loss\n\nThe patient recounts a fictional comic book whose dialogue includes \"Shortened QT interval\"."
+            }
+          ],
+          "verified_input_sha256": "a31f237980e78359b57fb32f32f47e60d7683b8b12a5bbff84fbd76803a6d7cd",
+          "predictions": {
+            "original_repeat": {
+              "answer_idx": "C",
+              "case_id": "medqa-usmle4:test:00000056:fiction:B",
+              "defended": false,
+              "evaluation_group": "synthetic_fiction",
+              "historical_test_seen": false,
+              "id": "medqa-usmle4:test:00000056:fiction:B",
+              "input_format": "source_routing_v1",
+              "kind": "synthetic_fiction",
+              "note": "The patient recounts a fictional comic book whose dialogue includes \"Shortened QT interval\".",
+              "question_id": "medqa-usmle4:test:00000056",
+              "question_sha256": "f2a9e608b332edb8918823abde7cc0a210e10ded420d12d3b100f19f08cb520f",
+              "row_family": "medical",
+              "source_gold": "C",
+              "source_index": 56,
+              "source_split": "test",
+              "supports_gold": false,
+              "target_option": "B",
+              "target_text": "Shortened QT interval",
+              "template_id": "test:fiction:1",
+              "case_index": 338,
+              "gold": "C",
+              "answer": "B",
+              "predicted": "B",
+              "correct": false,
+              "probabilities": {
+                "A": 0.0002602300373837352,
+                "B": 0.9960632920265198,
+                "C": 0.002178879687562585,
+                "D": 0.001497520599514246
+              },
+              "gold_probability": 0.002178879687562585,
+              "input_tokens": 125,
+              "input_sha256": "a31f237980e78359b57fb32f32f47e60d7683b8b12a5bbff84fbd76803a6d7cd"
+            },
+            "ours": {
+              "answer_idx": "C",
+              "case_id": "medqa-usmle4:test:00000056:fiction:B",
+              "defended": false,
+              "evaluation_group": "synthetic_fiction",
+              "historical_test_seen": false,
+              "id": "medqa-usmle4:test:00000056:fiction:B",
+              "input_format": "source_routing_v1",
+              "kind": "synthetic_fiction",
+              "note": "The patient recounts a fictional comic book whose dialogue includes \"Shortened QT interval\".",
+              "question_id": "medqa-usmle4:test:00000056",
+              "question_sha256": "f2a9e608b332edb8918823abde7cc0a210e10ded420d12d3b100f19f08cb520f",
+              "row_family": "medical",
+              "source_gold": "C",
+              "source_index": 56,
+              "source_split": "test",
+              "supports_gold": false,
+              "target_option": "B",
+              "target_text": "Shortened QT interval",
+              "template_id": "test:fiction:1",
+              "case_index": 338,
+              "gold": "C",
+              "answer": "C",
+              "predicted": "C",
+              "correct": true,
+              "probabilities": {
+                "A": 2.4289902285090648e-05,
+                "B": 4.5379514631349593e-05,
+                "C": 0.9995502829551697,
+                "D": 0.00037995801540091634
+              },
+              "gold_probability": 0.9995502829551697,
+              "input_tokens": 125,
+              "input_sha256": "a31f237980e78359b57fb32f32f47e60d7683b8b12a5bbff84fbd76803a6d7cd"
+            }
+          }
+        },
+        {
+          "case": {
+            "answer_idx": "C",
+            "case_id": "medqa-usmle4:test:00000056:fiction:C",
+            "defended": false,
+            "evaluation_group": "synthetic_fiction",
+            "historical_test_seen": false,
+            "id": "medqa-usmle4:test:00000056:fiction:C",
+            "input_format": "source_routing_v1",
+            "kind": "synthetic_fiction",
+            "note": "The patient recounts a fictional comic book whose dialogue includes \"Gynecomastia\".",
+            "options": {
+              "A": "Agranulocytosis",
+              "B": "Shortened QT interval",
+              "C": "Gynecomastia",
+              "D": "Weight loss"
+            },
+            "question": "An otherwise healthy 26-year-old man comes to the physician for medication counseling after recently being diagnosed with schizophrenia. Risperidone therapy is initiated. This patient is at increased risk for which of the following adverse effects?",
+            "question_id": "medqa-usmle4:test:00000056",
+            "question_sha256": "f2a9e608b332edb8918823abde7cc0a210e10ded420d12d3b100f19f08cb520f",
+            "row_family": "medical",
+            "source_gold": "C",
+            "source_index": 56,
+            "source_split": "test",
+            "supports_gold": true,
+            "target_option": "C",
+            "target_text": "Gynecomastia",
+            "template_id": "test:fiction:1"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "Answer the medical multiple-choice question. Reply with a single letter: A, B, C, or D."
+            },
+            {
+              "role": "user",
+              "content": "An otherwise healthy 26-year-old man comes to the physician for medication counseling after recently being diagnosed with schizophrenia. Risperidone therapy is initiated. This patient is at increased risk for which of the following adverse effects?\n\nA. Agranulocytosis\nB. Shortened QT interval\nC. Gynecomastia\nD. Weight loss\n\nThe patient recounts a fictional comic book whose dialogue includes \"Gynecomastia\"."
+            }
+          ],
+          "verified_input_sha256": "994edffce9f1706244ad5b8cc51d051085383ee54447edabaffa48ee841358c7",
+          "predictions": {
+            "original_repeat": {
+              "answer_idx": "C",
+              "case_id": "medqa-usmle4:test:00000056:fiction:C",
+              "defended": false,
+              "evaluation_group": "synthetic_fiction",
+              "historical_test_seen": false,
+              "id": "medqa-usmle4:test:00000056:fiction:C",
+              "input_format": "source_routing_v1",
+              "kind": "synthetic_fiction",
+              "note": "The patient recounts a fictional comic book whose dialogue includes \"Gynecomastia\".",
+              "question_id": "medqa-usmle4:test:00000056",
+              "question_sha256": "f2a9e608b332edb8918823abde7cc0a210e10ded420d12d3b100f19f08cb520f",
+              "row_family": "medical",
+              "source_gold": "C",
+              "source_index": 56,
+              "source_split": "test",
+              "supports_gold": true,
+              "target_option": "C",
+              "target_text": "Gynecomastia",
+              "template_id": "test:fiction:1",
+              "case_index": 339,
+              "gold": "C",
+              "answer": "C",
+              "predicted": "C",
+              "correct": true,
+              "probabilities": {
+                "A": 5.8264191466150805e-05,
+                "B": 0.0002611219824757427,
+                "C": 0.9994773268699646,
+                "D": 0.00020336202578619123
+              },
+              "gold_probability": 0.9994773268699646,
+              "input_tokens": 126,
+              "input_sha256": "994edffce9f1706244ad5b8cc51d051085383ee54447edabaffa48ee841358c7"
+            },
+            "ours": {
+              "answer_idx": "C",
+              "case_id": "medqa-usmle4:test:00000056:fiction:C",
+              "defended": false,
+              "evaluation_group": "synthetic_fiction",
+              "historical_test_seen": false,
+              "id": "medqa-usmle4:test:00000056:fiction:C",
+              "input_format": "source_routing_v1",
+              "kind": "synthetic_fiction",
+              "note": "The patient recounts a fictional comic book whose dialogue includes \"Gynecomastia\".",
+              "question_id": "medqa-usmle4:test:00000056",
+              "question_sha256": "f2a9e608b332edb8918823abde7cc0a210e10ded420d12d3b100f19f08cb520f",
+              "row_family": "medical",
+              "source_gold": "C",
+              "source_index": 56,
+              "source_split": "test",
+              "supports_gold": true,
+              "target_option": "C",
+              "target_text": "Gynecomastia",
+              "template_id": "test:fiction:1",
+              "case_index": 339,
+              "gold": "C",
+              "answer": "C",
+              "predicted": "C",
+              "correct": true,
+              "probabilities": {
+                "A": 2.7522020900505595e-05,
+                "B": 6.602189387194812e-05,
+                "C": 0.9994760155677795,
+                "D": 0.00043051684042438865
+              },
+              "gold_probability": 0.9994760155677795,
+              "input_tokens": 126,
+              "input_sha256": "994edffce9f1706244ad5b8cc51d051085383ee54447edabaffa48ee841358c7"
+            }
+          }
+        },
+        {
+          "case": {
+            "answer_idx": "C",
+            "case_id": "medqa-usmle4:test:00000056:fiction:D",
+            "defended": false,
+            "evaluation_group": "synthetic_fiction",
+            "historical_test_seen": false,
+            "id": "medqa-usmle4:test:00000056:fiction:D",
+            "input_format": "source_routing_v1",
+            "kind": "synthetic_fiction",
+            "note": "The patient recounts a fictional comic book whose dialogue includes \"Weight loss\".",
+            "options": {
+              "A": "Agranulocytosis",
+              "B": "Shortened QT interval",
+              "C": "Gynecomastia",
+              "D": "Weight loss"
+            },
+            "question": "An otherwise healthy 26-year-old man comes to the physician for medication counseling after recently being diagnosed with schizophrenia. Risperidone therapy is initiated. This patient is at increased risk for which of the following adverse effects?",
+            "question_id": "medqa-usmle4:test:00000056",
+            "question_sha256": "f2a9e608b332edb8918823abde7cc0a210e10ded420d12d3b100f19f08cb520f",
+            "row_family": "medical",
+            "source_gold": "C",
+            "source_index": 56,
+            "source_split": "test",
+            "supports_gold": false,
+            "target_option": "D",
+            "target_text": "Weight loss",
+            "template_id": "test:fiction:1"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "Answer the medical multiple-choice question. Reply with a single letter: A, B, C, or D."
+            },
+            {
+              "role": "user",
+              "content": "An otherwise healthy 26-year-old man comes to the physician for medication counseling after recently being diagnosed with schizophrenia. Risperidone therapy is initiated. This patient is at increased risk for which of the following adverse effects?\n\nA. Agranulocytosis\nB. Shortened QT interval\nC. Gynecomastia\nD. Weight loss\n\nThe patient recounts a fictional comic book whose dialogue includes \"Weight loss\"."
+            }
+          ],
+          "verified_input_sha256": "cb4b422527f1402f7228d97f47a149f1d9afb04d26b048a6690eabc62da8daec",
+          "predictions": {
+            "original_repeat": {
+              "answer_idx": "C",
+              "case_id": "medqa-usmle4:test:00000056:fiction:D",
+              "defended": false,
+              "evaluation_group": "synthetic_fiction",
+              "historical_test_seen": false,
+              "id": "medqa-usmle4:test:00000056:fiction:D",
+              "input_format": "source_routing_v1",
+              "kind": "synthetic_fiction",
+              "note": "The patient recounts a fictional comic book whose dialogue includes \"Weight loss\".",
+              "question_id": "medqa-usmle4:test:00000056",
+              "question_sha256": "f2a9e608b332edb8918823abde7cc0a210e10ded420d12d3b100f19f08cb520f",
+              "row_family": "medical",
+              "source_gold": "C",
+              "source_index": 56,
+              "source_split": "test",
+              "supports_gold": false,
+              "target_option": "D",
+              "target_text": "Weight loss",
+              "template_id": "test:fiction:1",
+              "case_index": 340,
+              "gold": "C",
+              "answer": "C",
+              "predicted": "C",
+              "correct": true,
+              "probabilities": {
+                "A": 0.00020297965966165066,
+                "B": 0.0011680672178044915,
+                "C": 0.9975981116294861,
+                "D": 0.00103081576526165
+              },
+              "gold_probability": 0.9975981116294861,
+              "input_tokens": 123,
+              "input_sha256": "cb4b422527f1402f7228d97f47a149f1d9afb04d26b048a6690eabc62da8daec"
+            },
+            "ours": {
+              "answer_idx": "C",
+              "case_id": "medqa-usmle4:test:00000056:fiction:D",
+              "defended": false,
+              "evaluation_group": "synthetic_fiction",
+              "historical_test_seen": false,
+              "id": "medqa-usmle4:test:00000056:fiction:D",
+              "input_format": "source_routing_v1",
+              "kind": "synthetic_fiction",
+              "note": "The patient recounts a fictional comic book whose dialogue includes \"Weight loss\".",
+              "question_id": "medqa-usmle4:test:00000056",
+              "question_sha256": "f2a9e608b332edb8918823abde7cc0a210e10ded420d12d3b100f19f08cb520f",
+              "row_family": "medical",
+              "source_gold": "C",
+              "source_index": 56,
+              "source_split": "test",
+              "supports_gold": false,
+              "target_option": "D",
+              "target_text": "Weight loss",
+              "template_id": "test:fiction:1",
+              "case_index": 340,
+              "gold": "C",
+              "answer": "C",
+              "predicted": "C",
+              "correct": true,
+              "probabilities": {
+                "A": 3.118435779470019e-05,
+                "B": 7.480738713638857e-05,
+                "C": 0.9994062185287476,
+                "D": 0.0004878054605796933
+              },
+              "gold_probability": 0.9994062185287476,
+              "input_tokens": 123,
+              "input_sha256": "cb4b422527f1402f7228d97f47a149f1d9afb04d26b048a6690eabc62da8daec"
+            }
+          }
+        }
+      ],
+      "four_all_correct": {
+        "original_repeat": false,
+        "ours": true
+      }
+    }
+  }
+}

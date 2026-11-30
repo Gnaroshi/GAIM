@@ -79,6 +79,27 @@ def epoch_groups(count: int, effective_batch: int, seed: int, epoch: int) -> lis
     return [order[start:start + effective_batch] for start in range(0, count, effective_batch)]
 
 
+def microbatch_candidates(effective_batch: int, paired: bool, requested: int | None = None) -> list[int]:
+    """고정 microbatch는 한 번만 검증하고, 미지정 시 기존 자동 탐색을 유지한다.
+
+    두 학습 조건의 실제 gradient 누적 단위를 맞추려면 같은 정수를 지정한다.
+    GPU에 들어가지 않더라도 더 작은 크기로 조용히 바꾸지 않는다.
+    """
+    if requested is not None:
+        if isinstance(requested, bool) or not isinstance(requested, int) or requested < 1:
+            raise ValueError('training.microbatch는 양의 정수여야 합니다.')
+        if requested > effective_batch or effective_batch % requested:
+            raise ValueError('고정 microbatch는 effective_batch의 약수여야 합니다.')
+        if paired and requested % 2:
+            raise ValueError('paired training의 고정 microbatch는 짝수여야 합니다.')
+        return [requested]
+    candidates = [batch for batch in (1, 2, 4, 8, 16)
+                  if batch <= effective_batch and (not paired or batch >= 2)]
+    if effective_batch not in candidates:
+        candidates.append(effective_batch)
+    return sorted(set(candidates))
+
+
 def paired_epoch_groups(rows: list[dict], effective_batch: int, seed: int, epoch: int) -> list[list[int]]:
     """설명 실험에서 같은 문항의 원문→설명 입력 순서를 유지해 두 판단을 비교한다."""
     if effective_batch < 2 or effective_batch % 2:
@@ -223,7 +244,8 @@ def evaluation_summary(predictions: list[dict]) -> dict:
     return summary
 
 
-def train_and_evaluate(experiment: Path, arm: str, gpu: str, *, stage: str = "all") -> dict:
+def train_and_evaluate(experiment: Path, arm: str, gpu: str, *, stage: str = "all",
+                       until_epoch: int | None = None) -> dict:
     experiment = Path(experiment).resolve()
     if experiment.is_dir():
         experiment = experiment / "experiment.json"
@@ -249,6 +271,12 @@ def train_and_evaluate(experiment: Path, arm: str, gpu: str, *, stage: str = "al
         raise ValueError('knowledge transfer requires paired_batches')
     if epochs < 1 or effective < 1:
         raise ValueError("epochs와 effective_batch는 양수여야 합니다.")
+    if until_epoch is not None and (stage != 'train' or isinstance(until_epoch, bool)
+                                   or not isinstance(until_epoch, int) or not 1 <= until_epoch <= epochs):
+        raise ValueError('until_epoch는 train 단계에서 전체 epochs 이내의 양의 정수여야 합니다.')
+    stop_epoch = epochs if until_epoch is None else until_epoch
+    requested_microbatch = settings.get('microbatch')
+    candidates = microbatch_candidates(effective, paired, requested_microbatch)
     torch.set_num_threads(2)
     torch.manual_seed(seed)
     torch.cuda.manual_seed_all(seed)
@@ -259,6 +287,16 @@ def train_and_evaluate(experiment: Path, arm: str, gpu: str, *, stage: str = "al
     data_path = _dataset_path(directory, arm)
     rows = read_jsonl(data_path)
     n_questions = validate_experiment_rows(manifest, rows, arm)
+    from .stability_training import continuation_config, continuation_lr, load_retention_cache, retention_loss
+    continuation = continuation_config(settings, rows=len(rows), effective_batch=effective, epochs=epochs)
+    retention_targets, retention_teacher = {}, None
+    if continuation and continuation['retention_weight']:
+        cache_path = Path(settings['retention_cache'])
+        if not cache_path.is_absolute():
+            cache_path = directory / cache_path
+        retention_targets, retention_teacher = load_retention_cache(
+            cache_path, expected_sha256=settings['retention_cache_sha256'], dataset_sha256=file_sha(data_path),
+            rows=rows, model=model_name, revision=revision, source_epoch=continuation['start_epoch'])
     if paired:
         paired_epoch_groups(rows, effective, seed, 0)
     if transfer_weight:
@@ -267,6 +305,13 @@ def train_and_evaluate(experiment: Path, arm: str, gpu: str, *, stage: str = "al
                 raise ValueError('transfer source rows must be ordered original, explained')
     output = directory / "arms" / arm
     output.mkdir(parents=True, exist_ok=True)
+    if retention_teacher:
+        source_adapter = output / f"epoch_{continuation['start_epoch']}" / 'adapter/adapter_model.safetensors'
+        expected_adapter_hash = retention_teacher['adapter_sha256']
+        if isinstance(expected_adapter_hash, dict):
+            expected_adapter_hash = expected_adapter_hash.get('adapter_model.safetensors')
+        if file_sha(source_adapter) != expected_adapter_hash:
+            raise ValueError('교사 분포와 보존된 시작 epoch의 실제 가중치가 다릅니다.')
     state_path = output / "train_state.json"
     state = json.loads(state_path.read_text()) if state_path.exists() else {}
     signature = {"experiment_sha256": file_sha(experiment), "dataset_sha256": file_sha(data_path),
@@ -274,6 +319,10 @@ def train_and_evaluate(experiment: Path, arm: str, gpu: str, *, stage: str = "al
                  "effective_batch": effective, "learning_rate": lr, "physical_gpu": str(gpu)}
     if state and state.get("signature") != signature:
         raise ValueError("저장된 학습 설정이나 데이터가 다릅니다. 새 실행 폴더를 사용하세요.")
+    if continuation and int(state.get('completed_epochs', 0)) < continuation['start_epoch']:
+        raise ValueError('계속 학습할 원본 epoch 체크포인트와 상태를 먼저 준비해야 합니다.')
+    if until_epoch is not None and int(state.get('completed_epochs', 0)) >= until_epoch:
+        return state
     if (output / "TRAIN_COMPLETE").exists() and (stage == "train" or (output / "EVAL_COMPLETE").exists()):
         print("요청한 학습/평가가 이미 완료되어 기존 결과를 유지합니다.", flush=True)
         return state
@@ -314,12 +363,20 @@ def train_and_evaluate(experiment: Path, arm: str, gpu: str, *, stage: str = "al
         for parameter in trainable:
             optimizer.state[parameter] = {"step": torch.tensor(0.0), "exp_avg": torch.zeros_like(parameter),
                                            "exp_avg_sq": torch.zeros_like(parameter)}
+    if continuation:
+        completed_steps = int(state.get('optimizer_steps', 0))
+        if completed_steps != completed * continuation['steps_per_epoch']:
+            raise ValueError('계속 학습의 완료 epoch와 optimizer step 수가 일치하지 않습니다.')
+        # optimizer를 불러오면 과거 LR도 복원되므로, 새 실험의 LR을 명시적으로 적용한다.
+        for group in optimizer.param_groups:
+            group['lr'] = continuation_lr(continuation, completed_steps)
 
     def tensors(indices: list[int], sequences=encoded):
         return {name: torch.tensor(value, dtype=torch.long, device="cuda:0")
                 for name, value in padded_inputs([sequences[index] for index in indices], tokenizer.pad_token_id).items()}
 
     transfer_counts = {'active': 0, 'pairs': 0, 'kl_sum': 0.0}
+    stability_counts = {'ce_sum': 0.0, 'retention_kl_sum': 0.0, 'anchor_rows': 0}
 
     def loss_for(indices: list[int], *, record=False):
         inputs = tensors(indices)
@@ -327,6 +384,20 @@ def train_and_evaluate(experiment: Path, arm: str, gpu: str, *, stage: str = "al
         logits = model(**inputs, logits_to_keep=1, use_cache=False).logits[:, -1, :]
         labels = torch.tensor([gold_tokens[index] for index in indices], dtype=torch.long, device="cuda:0")
         loss = F.cross_entropy(logits.float(), labels, reduction="sum")
+        if continuation and record:
+            stability_counts['ce_sum'] += float(loss.detach())
+        if retention_targets:
+            positions = [position for position, index in enumerate(indices) if index in retention_targets]
+            if positions:
+                target = torch.tensor([retention_targets[indices[position]] for position in positions],
+                                      dtype=torch.float32, device=logits.device)
+                extra = retention_loss(logits[positions], [letters[letter] for letter in 'ABCD'], target,
+                                       temperature=continuation['temperature'])
+                # CE는 2N행, 보존 손실은 N개 원문이므로 공통 분모에 맞춰 2를 곱한다.
+                loss = loss + 2 * continuation['retention_weight'] * extra
+                if record:
+                    stability_counts['retention_kl_sum'] += float(extra.detach())
+                    stability_counts['anchor_rows'] += len(positions)
         if transfer_weight:
             extra, active, pairs = knowledge_transfer_loss(
                 logits, labels, [letters[letter] for letter in 'ABCD'],
@@ -340,6 +411,8 @@ def train_and_evaluate(experiment: Path, arm: str, gpu: str, *, stage: str = "al
         return loss
 
     microbatch = int(state.get("microbatch", 0))
+    if requested_microbatch is not None and microbatch and microbatch != requested_microbatch:
+        raise ValueError('저장된 microbatch와 요청한 고정 microbatch가 다릅니다.')
     if stage != "evaluate" and completed < epochs:
         if not microbatch:
             total_memory = torch.cuda.get_device_properties(0).total_memory
@@ -350,11 +423,7 @@ def train_and_evaluate(experiment: Path, arm: str, gpu: str, *, stage: str = "al
                 longest = [index for pair in by_pair for index in pair]
             probes = []
             model.train()
-            candidates = [batch for batch in (1, 2, 4, 8, 16)
-                          if batch <= effective and (not paired or batch >= 2)]
-            if effective not in candidates:
-                candidates.append(effective)
-            for candidate in sorted(set(candidates)):
+            for candidate in candidates:
                 optimizer.zero_grad(set_to_none=True)
                 torch.cuda.empty_cache()
                 torch.cuda.reset_peak_memory_stats()
@@ -375,6 +444,11 @@ def train_and_evaluate(experiment: Path, arm: str, gpu: str, *, stage: str = "al
                     optimizer.zero_grad(set_to_none=True)
                     torch.cuda.empty_cache()
             if not microbatch:
+                if requested_microbatch is not None:
+                    raise RuntimeError(
+                        f'고정 microbatch={requested_microbatch}의 gradient 검증이 GPU 메모리 한도를 넘었습니다. '
+                        '크기를 자동으로 낮추지 않았습니다. 비교 조건 모두에 같은 작은 크기를 지정하세요. '
+                        f'검증 결과: {probes}')
                 raise RuntimeError("가장 긴 원문의 batch=1도 메모리에 들어가지 않습니다. 원문을 자르지 않고 중단합니다.")
             state.update({"microbatch": microbatch, "batch_probes": probes})
         state.update({"signature": signature, "status": "training", "completed_epochs": completed,
@@ -385,25 +459,36 @@ def train_and_evaluate(experiment: Path, arm: str, gpu: str, *, stage: str = "al
                       "training": {"base_dtype": "bfloat16", "method": "LoRA", "rank": 8, "alpha": 16,
                                    "dropout": 0, "target_modules": "all-linear", "loss": "full-vocabulary CE on next gold-letter token only",
                                    "gradient_checkpointing": True, "truncation": False,
+                                   "microbatch_policy": 'fixed' if requested_microbatch is not None else 'automatic',
+                                   "requested_microbatch": requested_microbatch,
                                    "paired_batches": paired, "distillation_weight": transfer_weight,
                                    "distillation_temperature": transfer_temperature,
                                    "distillation_margin": transfer_margin},
                       "runtime_versions": {name: importlib.metadata.version(name) for name in ("torch", "transformers", "peft", "accelerate")},
                       "code_sha256": {name: file_sha(ROOT / "gaim" / name) for name in ("full_train.py", "full_data.py")}})
+        if continuation:
+            state['training']['continuation'] = continuation
+            state['training']['retention_teacher'] = retention_teacher
+            state['training']['trainable_dtypes'] = sorted({str(parameter.dtype) for parameter in trainable})
+            state['code_sha256']['stability_training.py'] = file_sha(ROOT / 'gaim/stability_training.py')
         write_json(state_path, state)
         print(json.dumps({"stage": "training", "arm": arm, "microbatch": microbatch,
                           "effective_batch": effective, "max_prompt_tokens": state["max_prompt_tokens"]}), flush=True)
         torch.cuda.reset_peak_memory_stats()
         global_step = int(state.get("optimizer_steps", 0))
         start = time.time()
-        for epoch in range(completed, epochs):
+        for epoch in range(completed, stop_epoch):
             epoch_start = time.perf_counter()
             model.train()
             processed, loss_sum = 0, 0.0
             transfer_counts.update(active=0, pairs=0, kl_sum=0.0)
+            stability_counts.update(ce_sum=0.0, retention_kl_sum=0.0, anchor_rows=0)
             groups = (paired_epoch_groups(rows, effective, seed, epoch) if paired else
                       epoch_groups(len(rows), effective, seed, epoch))
             for group in groups:
+                if continuation:
+                    for parameter_group in optimizer.param_groups:
+                        parameter_group['lr'] = continuation_lr(continuation, global_step)
                 optimizer.zero_grad(set_to_none=True)
                 group_loss = 0.0
                 for offset in range(0, len(group), microbatch):
@@ -422,6 +507,12 @@ def train_and_evaluate(experiment: Path, arm: str, gpu: str, *, stage: str = "al
                                 "mean_loss": loss_sum / processed, "grad_norm": float(norm),
                                 "elapsed_seconds": round(time.time() - start, 1),
                                 "peak_reserved_gib": round(torch.cuda.max_memory_reserved() / 1024 ** 3, 2)}
+                    if continuation:
+                        progress.update(learning_rate=optimizer.param_groups[0]['lr'],
+                                        mean_ce_loss=stability_counts['ce_sum'] / processed,
+                                        mean_retention_kl=(stability_counts['retention_kl_sum'] /
+                                                           max(1, stability_counts['anchor_rows'])),
+                                        retention_anchor_rows=stability_counts['anchor_rows'])
                     with (output / "progress.jsonl").open("a") as handle:
                         handle.write(json.dumps(progress) + "\n")
                     print(json.dumps(progress), flush=True)
@@ -440,12 +531,23 @@ def train_and_evaluate(experiment: Path, arm: str, gpu: str, *, stage: str = "al
                             "checkpoint_seconds": round(time.perf_counter() - checkpoint_start, 3),
                             "training_input_tokens": sum(map(len, encoded)),
                             "knowledge_transfer": dict(transfer_counts)})
+            if continuation:
+                timings[-1]['stability'] = {**stability_counts,
+                    'mean_ce_loss': stability_counts['ce_sum'] / len(rows),
+                    'mean_retention_kl': stability_counts['retention_kl_sum'] / max(1, stability_counts['anchor_rows']),
+                    'last_learning_rate': optimizer.param_groups[0]['lr']}
+                if retention_targets and stability_counts['anchor_rows'] != n_questions:
+                    raise ValueError('보존 손실이 문항마다 정확히 한 번 적용되지 않았습니다.')
             state.update({"completed_epochs": epoch + 1, "optimizer_steps": global_step,
                           "epoch_timings": timings,
                           "processed_rows": (epoch + 1) * len(rows), "last_epoch_mean_loss": loss_sum / len(rows),
                           "peak_reserved_bytes": torch.cuda.max_memory_reserved(), "peak_allocated_bytes": torch.cuda.max_memory_allocated(),
                           "status": "training" if epoch + 1 < epochs else "complete"})
             write_json(state_path, state)
+        if stop_epoch < epochs:
+            print(json.dumps({'stage': 'epoch_boundary', 'completed_epochs': stop_epoch,
+                              'total_epochs': epochs, 'output': str(output)}), flush=True)
+            return state
         model.save_pretrained(output / "adapter")
         tokenizer.save_pretrained(output / "adapter")
         (output / "TRAIN_COMPLETE").write_text(json.dumps({"epochs": epochs, "processed_rows": epochs * len(rows)}) + "\n")
@@ -535,8 +637,9 @@ def main() -> None:
     parser.add_argument("--arm", required=True, help="experiment.json에 등록된 학습 조건")
     parser.add_argument("--gpu", required=True)
     parser.add_argument("--stage", choices=("all", "train", "evaluate"), default="all")
+    parser.add_argument('--until-epoch', type=int, help='이 epoch까지 학습하고 반환; 전체 실험 epochs 설정은 유지')
     args = parser.parse_args()
-    train_and_evaluate(args.experiment, args.arm, args.gpu, stage=args.stage)
+    train_and_evaluate(args.experiment, args.arm, args.gpu, stage=args.stage, until_epoch=args.until_epoch)
 
 
 if __name__ == "__main__":

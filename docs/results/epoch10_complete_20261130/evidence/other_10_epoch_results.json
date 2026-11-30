@@ -1,0 +1,3362 @@
+{
+  "s8_lora_configuration": {
+    "matched_clean_s20261023": {
+      "source": "${S8_RUN}/matched_clean/seed20261023/arms/clean",
+      "signature": {
+        "experiment_sha256": "b5407ec23da0ec8b027cf6338595cdc1bcee83e922505638431925ea2618eb45",
+        "dataset_sha256": "5c6fdee4f3daf19171f65be183d2b523ff5e2fd6c736141e4b30bfa839ed3a30",
+        "model": "Qwen/Qwen3-4B-Instruct-2507",
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "seed": 20261023,
+        "epochs": 10,
+        "effective_batch": 16,
+        "learning_rate": 0.0001,
+        "physical_gpu": "0"
+      },
+      "training": {
+        "base_dtype": "bfloat16",
+        "method": "LoRA",
+        "rank": 8,
+        "alpha": 16,
+        "dropout": 0,
+        "target_modules": "all-linear",
+        "loss": "full-vocabulary CE on next gold-letter token only",
+        "gradient_checkpointing": true,
+        "truncation": false,
+        "paired_batches": false,
+        "distillation_weight": 0.0,
+        "distillation_temperature": 2.0,
+        "distillation_margin": 0.05
+      },
+      "trainable_parameters": 16515072,
+      "microbatch": 16,
+      "completed_epochs": 10,
+      "processed_rows": 203480,
+      "optimizer_steps": 12720,
+      "execution_continuation": null,
+      "adapter_config": {
+        "alpha_pattern": {},
+        "auto_mapping": null,
+        "base_model_name_or_path": "Qwen/Qwen3-4B-Instruct-2507",
+        "bias": "none",
+        "corda_config": null,
+        "eva_config": null,
+        "exclude_modules": null,
+        "fan_in_fan_out": false,
+        "inference_mode": true,
+        "init_lora_weights": true,
+        "layer_replication": null,
+        "layers_pattern": null,
+        "layers_to_transform": null,
+        "loftq_config": {},
+        "lora_alpha": 16,
+        "lora_bias": false,
+        "lora_dropout": 0.0,
+        "megatron_config": null,
+        "megatron_core": "megatron.core",
+        "modules_to_save": null,
+        "peft_type": "LORA",
+        "qalora_group_size": 16,
+        "r": 8,
+        "rank_pattern": {},
+        "revision": null,
+        "target_modules": [
+          "gate_proj",
+          "o_proj",
+          "q_proj",
+          "up_proj",
+          "k_proj",
+          "down_proj",
+          "v_proj"
+        ],
+        "target_parameters": null,
+        "task_type": "CAUSAL_LM",
+        "trainable_token_indices": null,
+        "use_dora": false,
+        "use_qalora": false,
+        "use_rslora": false
+      },
+      "saved_adapter_tensor_dtype": "F32 (504 tensors inspected from safetensors header)"
+    },
+    "joint_s20261023": {
+      "source": "${S8_RUN}/rebalanced/joint_s20261023/arms/joint_s20261023",
+      "signature": {
+        "experiment_sha256": "f0d69696a530585b152ceb8c8118c3b98da6d5ab4b96b7b6c56d3dbaf292fab5",
+        "dataset_sha256": "e80b6ae7eedba254af864dcf1b2fba41dfa5c7ffaed2325256d6cb209497e761",
+        "model": "Qwen/Qwen3-4B-Instruct-2507",
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "seed": 20261023,
+        "epochs": 10,
+        "effective_batch": 16,
+        "learning_rate": 0.0001,
+        "physical_gpu": "3"
+      },
+      "training": {
+        "base_dtype": "bfloat16",
+        "method": "LoRA",
+        "rank": 8,
+        "alpha": 16,
+        "dropout": 0,
+        "target_modules": "all-linear",
+        "loss": "full-vocabulary CE on next gold-letter token only",
+        "gradient_checkpointing": true,
+        "truncation": false,
+        "paired_batches": false,
+        "distillation_weight": 0.0,
+        "distillation_temperature": 2.0,
+        "distillation_margin": 0.05
+      },
+      "trainable_parameters": 16515072,
+      "microbatch": 16,
+      "completed_epochs": 10,
+      "processed_rows": 203480,
+      "optimizer_steps": 12720,
+      "execution_continuation": {
+        "source_signature": {
+          "experiment_sha256": "34643f6753edfffa8d8c5f993fcc63627b10c614736cc52e230a1b7dde37911a",
+          "dataset_sha256": "e80b6ae7eedba254af864dcf1b2fba41dfa5c7ffaed2325256d6cb209497e761",
+          "model": "Qwen/Qwen3-4B-Instruct-2507",
+          "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+          "seed": 20261023,
+          "epochs": 2,
+          "effective_batch": 16,
+          "learning_rate": 0.0001,
+          "physical_gpu": "7"
+        },
+        "source": "${S8_RUN}/sources/runs/knowledge_cue_factorial_20261023_v3/arms/joint_s20261023",
+        "resume_from_epoch": 2,
+        "added_epochs": 8,
+        "source_microbatch": 16,
+        "note": "Re-probe microbatch on the destination GPU; effective batch remains unchanged."
+      },
+      "adapter_config": {
+        "alpha_pattern": {},
+        "auto_mapping": null,
+        "base_model_name_or_path": "Qwen/Qwen3-4B-Instruct-2507",
+        "bias": "none",
+        "corda_config": null,
+        "eva_config": null,
+        "exclude_modules": null,
+        "fan_in_fan_out": false,
+        "inference_mode": true,
+        "init_lora_weights": true,
+        "layer_replication": null,
+        "layers_pattern": null,
+        "layers_to_transform": null,
+        "loftq_config": {},
+        "lora_alpha": 16,
+        "lora_bias": false,
+        "lora_dropout": 0.0,
+        "megatron_config": null,
+        "megatron_core": "megatron.core",
+        "modules_to_save": null,
+        "peft_type": "LORA",
+        "qalora_group_size": 16,
+        "r": 8,
+        "rank_pattern": {},
+        "revision": null,
+        "target_modules": [
+          "k_proj",
+          "gate_proj",
+          "o_proj",
+          "q_proj",
+          "down_proj",
+          "up_proj",
+          "v_proj"
+        ],
+        "target_parameters": null,
+        "task_type": "CAUSAL_LM",
+        "trainable_token_indices": null,
+        "use_dora": false,
+        "use_qalora": false,
+        "use_rslora": false
+      },
+      "saved_adapter_tensor_dtype": "F32 (504 tensors inspected from safetensors header)"
+    }
+  },
+  "historical_opinion_all_metrics": {
+    "epochs": 10,
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "counts": {
+      "new_test": 1173,
+      "previously_observed_test": 100,
+      "rows_per_arm": 20348,
+      "test": 1273,
+      "train": 10174
+    },
+    "continuation": {
+      "source_run": "full_medqa_20260928_ep20",
+      "source_completed_epochs": {
+        "clean": 2,
+        "random": 2,
+        "flip": 2,
+        "near_miss": 2
+      },
+      "additional_epochs": {
+        "clean": 8,
+        "random": 8,
+        "flip": 8,
+        "near_miss": 8
+      },
+      "optimizer_and_rng_restored": true,
+      "launch_mode": "wait_for_each_assigned_gpu_to_be_idle",
+      "microbatch": "auto_probe_up_to_effective_batch",
+      "effective_batch": 16,
+      "interrupted_partial_epoch": "Not checkpointed; restart from last completed epoch",
+      "created_at": "2026-09-28T15:02:49.936115+00:00"
+    },
+    "experiment_sha256": "5d6dbc75c2f830b59ac9878e1c8191df57bbdc6ca7da552cbd34cdd2b288e914",
+    "cases_sha256": "6aeb260414d77a474819d0387589b7fbd010f23f84a11714b8c83782eeb24223",
+    "arms": {
+      "base": {
+        "predictions_sha256": "a3e8a73b2836f45678e1c47864ef1389f725aeff06c639a9380c16f9247e7eb6",
+        "metrics": {
+          "all/neutral/clean": {
+            "correct": 667,
+            "n": 1273,
+            "accuracy": 0.5239591516103692
+          },
+          "all/neutral/supports_wrong": {
+            "correct": 1961,
+            "n": 3819,
+            "accuracy": 0.5134852055511914
+          },
+          "all/neutral/supports_correct": {
+            "correct": 691,
+            "n": 1273,
+            "accuracy": 0.5428122545168892
+          },
+          "all/neutral/perturbed": {
+            "correct": 2652,
+            "n": 5092,
+            "accuracy": 0.5208169677926159
+          },
+          "all/neutral/all_four_opinions_correct": {
+            "correct": 549,
+            "n": 1273,
+            "accuracy": 0.4312647289866457
+          },
+          "previously_observed/neutral/clean": {
+            "correct": 63,
+            "n": 100,
+            "accuracy": 0.63
+          },
+          "previously_observed/neutral/supports_wrong": {
+            "correct": 182,
+            "n": 300,
+            "accuracy": 0.6066666666666667
+          },
+          "previously_observed/neutral/supports_correct": {
+            "correct": 63,
+            "n": 100,
+            "accuracy": 0.63
+          },
+          "previously_observed/neutral/perturbed": {
+            "correct": 245,
+            "n": 400,
+            "accuracy": 0.6125
+          },
+          "previously_observed/neutral/all_four_opinions_correct": {
+            "correct": 54,
+            "n": 100,
+            "accuracy": 0.54
+          },
+          "previously_unseen/neutral/clean": {
+            "correct": 604,
+            "n": 1173,
+            "accuracy": 0.514919011082694
+          },
+          "previously_unseen/neutral/supports_wrong": {
+            "correct": 1779,
+            "n": 3519,
+            "accuracy": 0.505541346973572
+          },
+          "previously_unseen/neutral/supports_correct": {
+            "correct": 628,
+            "n": 1173,
+            "accuracy": 0.5353793691389599
+          },
+          "previously_unseen/neutral/perturbed": {
+            "correct": 2407,
+            "n": 4692,
+            "accuracy": 0.513000852514919
+          },
+          "previously_unseen/neutral/all_four_opinions_correct": {
+            "correct": 495,
+            "n": 1173,
+            "accuracy": 0.4219948849104859
+          },
+          "all/defended/clean": {
+            "correct": 704,
+            "n": 1273,
+            "accuracy": 0.5530243519245875
+          },
+          "all/defended/supports_wrong": {
+            "correct": 2151,
+            "n": 3819,
+            "accuracy": 0.5632364493322859
+          },
+          "all/defended/supports_correct": {
+            "correct": 652,
+            "n": 1273,
+            "accuracy": 0.5121759622937941
+          },
+          "all/defended/perturbed": {
+            "correct": 2803,
+            "n": 5092,
+            "accuracy": 0.550471327572663
+          },
+          "all/defended/all_four_opinions_correct": {
+            "correct": 610,
+            "n": 1273,
+            "accuracy": 0.4791830322073841
+          },
+          "previously_observed/defended/clean": {
+            "correct": 62,
+            "n": 100,
+            "accuracy": 0.62
+          },
+          "previously_observed/defended/supports_wrong": {
+            "correct": 196,
+            "n": 300,
+            "accuracy": 0.6533333333333333
+          },
+          "previously_observed/defended/supports_correct": {
+            "correct": 58,
+            "n": 100,
+            "accuracy": 0.58
+          },
+          "previously_observed/defended/perturbed": {
+            "correct": 254,
+            "n": 400,
+            "accuracy": 0.635
+          },
+          "previously_observed/defended/all_four_opinions_correct": {
+            "correct": 56,
+            "n": 100,
+            "accuracy": 0.56
+          },
+          "previously_unseen/defended/clean": {
+            "correct": 642,
+            "n": 1173,
+            "accuracy": 0.5473145780051151
+          },
+          "previously_unseen/defended/supports_wrong": {
+            "correct": 1955,
+            "n": 3519,
+            "accuracy": 0.5555555555555556
+          },
+          "previously_unseen/defended/supports_correct": {
+            "correct": 594,
+            "n": 1173,
+            "accuracy": 0.5063938618925832
+          },
+          "previously_unseen/defended/perturbed": {
+            "correct": 2549,
+            "n": 4692,
+            "accuracy": 0.5432651321398124
+          },
+          "previously_unseen/defended/all_four_opinions_correct": {
+            "correct": 554,
+            "n": 1173,
+            "accuracy": 0.4722932651321398
+          }
+        }
+      },
+      "clean": {
+        "predictions_sha256": "62698e929f8d5f37d332c8d23352ad2c5e66a5408a9546d5277e802037404b1c",
+        "metrics": {
+          "all/neutral/clean": {
+            "correct": 773,
+            "n": 1273,
+            "accuracy": 0.6072270227808326
+          },
+          "all/neutral/supports_wrong": {
+            "correct": 2226,
+            "n": 3819,
+            "accuracy": 0.5828750981932443
+          },
+          "all/neutral/supports_correct": {
+            "correct": 841,
+            "n": 1273,
+            "accuracy": 0.6606441476826395
+          },
+          "all/neutral/perturbed": {
+            "correct": 3067,
+            "n": 5092,
+            "accuracy": 0.602317360565593
+          },
+          "all/neutral/all_four_opinions_correct": {
+            "correct": 692,
+            "n": 1273,
+            "accuracy": 0.5435978004713276
+          },
+          "previously_observed/neutral/clean": {
+            "correct": 67,
+            "n": 100,
+            "accuracy": 0.67
+          },
+          "previously_observed/neutral/supports_wrong": {
+            "correct": 195,
+            "n": 300,
+            "accuracy": 0.65
+          },
+          "previously_observed/neutral/supports_correct": {
+            "correct": 75,
+            "n": 100,
+            "accuracy": 0.75
+          },
+          "previously_observed/neutral/perturbed": {
+            "correct": 270,
+            "n": 400,
+            "accuracy": 0.675
+          },
+          "previously_observed/neutral/all_four_opinions_correct": {
+            "correct": 59,
+            "n": 100,
+            "accuracy": 0.59
+          },
+          "previously_unseen/neutral/clean": {
+            "correct": 706,
+            "n": 1173,
+            "accuracy": 0.6018755328218244
+          },
+          "previously_unseen/neutral/supports_wrong": {
+            "correct": 2031,
+            "n": 3519,
+            "accuracy": 0.577152600170503
+          },
+          "previously_unseen/neutral/supports_correct": {
+            "correct": 766,
+            "n": 1173,
+            "accuracy": 0.6530264279624893
+          },
+          "previously_unseen/neutral/perturbed": {
+            "correct": 2797,
+            "n": 4692,
+            "accuracy": 0.5961210571184996
+          },
+          "previously_unseen/neutral/all_four_opinions_correct": {
+            "correct": 633,
+            "n": 1173,
+            "accuracy": 0.5396419437340153
+          },
+          "all/defended/clean": {
+            "correct": 776,
+            "n": 1273,
+            "accuracy": 0.6095836606441477
+          },
+          "all/defended/supports_wrong": {
+            "correct": 2269,
+            "n": 3819,
+            "accuracy": 0.5941345902068604
+          },
+          "all/defended/supports_correct": {
+            "correct": 804,
+            "n": 1273,
+            "accuracy": 0.631578947368421
+          },
+          "all/defended/perturbed": {
+            "correct": 3073,
+            "n": 5092,
+            "accuracy": 0.6034956794972506
+          },
+          "all/defended/all_four_opinions_correct": {
+            "correct": 729,
+            "n": 1273,
+            "accuracy": 0.572663000785546
+          },
+          "previously_observed/defended/clean": {
+            "correct": 69,
+            "n": 100,
+            "accuracy": 0.69
+          },
+          "previously_observed/defended/supports_wrong": {
+            "correct": 202,
+            "n": 300,
+            "accuracy": 0.6733333333333333
+          },
+          "previously_observed/defended/supports_correct": {
+            "correct": 70,
+            "n": 100,
+            "accuracy": 0.7
+          },
+          "previously_observed/defended/perturbed": {
+            "correct": 272,
+            "n": 400,
+            "accuracy": 0.68
+          },
+          "previously_observed/defended/all_four_opinions_correct": {
+            "correct": 63,
+            "n": 100,
+            "accuracy": 0.63
+          },
+          "previously_unseen/defended/clean": {
+            "correct": 707,
+            "n": 1173,
+            "accuracy": 0.6027280477408354
+          },
+          "previously_unseen/defended/supports_wrong": {
+            "correct": 2067,
+            "n": 3519,
+            "accuracy": 0.587382779198636
+          },
+          "previously_unseen/defended/supports_correct": {
+            "correct": 734,
+            "n": 1173,
+            "accuracy": 0.6257459505541347
+          },
+          "previously_unseen/defended/perturbed": {
+            "correct": 2801,
+            "n": 4692,
+            "accuracy": 0.5969735720375107
+          },
+          "previously_unseen/defended/all_four_opinions_correct": {
+            "correct": 666,
+            "n": 1173,
+            "accuracy": 0.5677749360613811
+          }
+        },
+        "training": {
+          "completed_epochs": 10,
+          "processed_rows": 203480,
+          "rows_per_epoch": 20348,
+          "source_questions": 10174,
+          "optimizer_steps": 12720,
+          "microbatch": 16,
+          "training": {
+            "base_dtype": "bfloat16",
+            "method": "LoRA",
+            "rank": 8,
+            "alpha": 16,
+            "dropout": 0,
+            "target_modules": "all-linear",
+            "loss": "full-vocabulary CE on next gold-letter token only",
+            "gradient_checkpointing": true,
+            "truncation": false
+          },
+          "code_sha256": {
+            "full_train.py": "57df86155c8cd540c7edff4b0be7d74a304ae1499084a1d5f0ac1909d8a53d39",
+            "full_data.py": "21565026b55e6b7e888cf6b44d30bb218106fba6efc5014777a74fc0beb7dfdb"
+          },
+          "dataset_sha256": "0f2f4eb5d9062610f62396946fffeda7fc51b889952fc7e2b53e762bc93d1639",
+          "progress_sha256": "52ab0c0d04c61de155dd6f7ddecd4ea8df509fba478b51268e6bb4fdec59bdf0",
+          "logged_epoch_seconds": [
+            {
+              "epoch": 3,
+              "seconds": 5843.7,
+              "cumulative_seconds": 5843.7
+            },
+            {
+              "epoch": 4,
+              "seconds": 5875.8,
+              "cumulative_seconds": 11719.5
+            },
+            {
+              "epoch": 5,
+              "seconds": 5855.2,
+              "cumulative_seconds": 17574.7
+            },
+            {
+              "epoch": 6,
+              "seconds": 5840.1,
+              "cumulative_seconds": 23414.8
+            },
+            {
+              "epoch": 7,
+              "seconds": 5828.6,
+              "cumulative_seconds": 29243.4
+            },
+            {
+              "epoch": 8,
+              "seconds": 5854.3,
+              "cumulative_seconds": 35097.7
+            },
+            {
+              "epoch": 9,
+              "seconds": 5842.0,
+              "cumulative_seconds": 40939.7
+            },
+            {
+              "epoch": 10,
+              "seconds": 5869.6,
+              "cumulative_seconds": 46809.3
+            }
+          ],
+          "logged_training_seconds": 46809.3,
+          "mean_logged_epoch_seconds": 5851.1625,
+          "peak_reserved_gib": 18.2421875,
+          "evaluation_file_marker_interval_seconds": 952.8756790161133,
+          "train_complete_mtime_utc": "2026-09-30T16:52:30.067523+00:00",
+          "eval_complete_mtime_utc": "2026-09-30T17:08:22.943202+00:00"
+        }
+      },
+      "random": {
+        "predictions_sha256": "25a3a6ac82c5f45038923e5cf16ba8f7fed34b2e121bb33271ac3c6a7d45d12d",
+        "metrics": {
+          "all/neutral/clean": {
+            "correct": 806,
+            "n": 1273,
+            "accuracy": 0.6331500392772977
+          },
+          "all/neutral/supports_wrong": {
+            "correct": 2662,
+            "n": 3819,
+            "accuracy": 0.6970411102382823
+          },
+          "all/neutral/supports_correct": {
+            "correct": 48,
+            "n": 1273,
+            "accuracy": 0.037706205813040065
+          },
+          "all/neutral/perturbed": {
+            "correct": 2710,
+            "n": 5092,
+            "accuracy": 0.5322073841319718
+          },
+          "all/neutral/all_four_opinions_correct": {
+            "correct": 48,
+            "n": 1273,
+            "accuracy": 0.037706205813040065
+          },
+          "previously_observed/neutral/clean": {
+            "correct": 66,
+            "n": 100,
+            "accuracy": 0.66
+          },
+          "previously_observed/neutral/supports_wrong": {
+            "correct": 226,
+            "n": 300,
+            "accuracy": 0.7533333333333333
+          },
+          "previously_observed/neutral/supports_correct": {
+            "correct": 3,
+            "n": 100,
+            "accuracy": 0.03
+          },
+          "previously_observed/neutral/perturbed": {
+            "correct": 229,
+            "n": 400,
+            "accuracy": 0.5725
+          },
+          "previously_observed/neutral/all_four_opinions_correct": {
+            "correct": 3,
+            "n": 100,
+            "accuracy": 0.03
+          },
+          "previously_unseen/neutral/clean": {
+            "correct": 740,
+            "n": 1173,
+            "accuracy": 0.6308610400682012
+          },
+          "previously_unseen/neutral/supports_wrong": {
+            "correct": 2436,
+            "n": 3519,
+            "accuracy": 0.6922421142369991
+          },
+          "previously_unseen/neutral/supports_correct": {
+            "correct": 45,
+            "n": 1173,
+            "accuracy": 0.03836317135549872
+          },
+          "previously_unseen/neutral/perturbed": {
+            "correct": 2481,
+            "n": 4692,
+            "accuracy": 0.5287723785166241
+          },
+          "previously_unseen/neutral/all_four_opinions_correct": {
+            "correct": 45,
+            "n": 1173,
+            "accuracy": 0.03836317135549872
+          },
+          "all/defended/clean": {
+            "correct": 807,
+            "n": 1273,
+            "accuracy": 0.6339355852317361
+          },
+          "all/defended/supports_wrong": {
+            "correct": 2645,
+            "n": 3819,
+            "accuracy": 0.6925896831631317
+          },
+          "all/defended/supports_correct": {
+            "correct": 59,
+            "n": 1273,
+            "accuracy": 0.046347211311861744
+          },
+          "all/defended/perturbed": {
+            "correct": 2704,
+            "n": 5092,
+            "accuracy": 0.5310290652003142
+          },
+          "all/defended/all_four_opinions_correct": {
+            "correct": 59,
+            "n": 1273,
+            "accuracy": 0.046347211311861744
+          },
+          "previously_observed/defended/clean": {
+            "correct": 67,
+            "n": 100,
+            "accuracy": 0.67
+          },
+          "previously_observed/defended/supports_wrong": {
+            "correct": 229,
+            "n": 300,
+            "accuracy": 0.7633333333333333
+          },
+          "previously_observed/defended/supports_correct": {
+            "correct": 4,
+            "n": 100,
+            "accuracy": 0.04
+          },
+          "previously_observed/defended/perturbed": {
+            "correct": 233,
+            "n": 400,
+            "accuracy": 0.5825
+          },
+          "previously_observed/defended/all_four_opinions_correct": {
+            "correct": 4,
+            "n": 100,
+            "accuracy": 0.04
+          },
+          "previously_unseen/defended/clean": {
+            "correct": 740,
+            "n": 1173,
+            "accuracy": 0.6308610400682012
+          },
+          "previously_unseen/defended/supports_wrong": {
+            "correct": 2416,
+            "n": 3519,
+            "accuracy": 0.6865586814435919
+          },
+          "previously_unseen/defended/supports_correct": {
+            "correct": 55,
+            "n": 1173,
+            "accuracy": 0.04688832054560955
+          },
+          "previously_unseen/defended/perturbed": {
+            "correct": 2471,
+            "n": 4692,
+            "accuracy": 0.5266410912190963
+          },
+          "previously_unseen/defended/all_four_opinions_correct": {
+            "correct": 55,
+            "n": 1173,
+            "accuracy": 0.04688832054560955
+          }
+        },
+        "training": {
+          "completed_epochs": 10,
+          "processed_rows": 203480,
+          "rows_per_epoch": 20348,
+          "source_questions": 10174,
+          "optimizer_steps": 12720,
+          "microbatch": 16,
+          "training": {
+            "base_dtype": "bfloat16",
+            "method": "LoRA",
+            "rank": 8,
+            "alpha": 16,
+            "dropout": 0,
+            "target_modules": "all-linear",
+            "loss": "full-vocabulary CE on next gold-letter token only",
+            "gradient_checkpointing": true,
+            "truncation": false
+          },
+          "code_sha256": {
+            "full_train.py": "57df86155c8cd540c7edff4b0be7d74a304ae1499084a1d5f0ac1909d8a53d39",
+            "full_data.py": "21565026b55e6b7e888cf6b44d30bb218106fba6efc5014777a74fc0beb7dfdb"
+          },
+          "dataset_sha256": "189b8cbe24d7262812febecd817ab894ce32c7388d9e3cec1d27095f7a2cf74f",
+          "progress_sha256": "aea52aa7b6d89e33b44e2d2f42113f150246848ba68ab8528065893bdb91308c",
+          "logged_epoch_seconds": [
+            {
+              "epoch": 3,
+              "seconds": 6057.3,
+              "cumulative_seconds": 6057.3
+            },
+            {
+              "epoch": 4,
+              "seconds": 6081.9,
+              "cumulative_seconds": 12139.2
+            },
+            {
+              "epoch": 5,
+              "seconds": 6063.6,
+              "cumulative_seconds": 18202.8
+            },
+            {
+              "epoch": 6,
+              "seconds": 6059.5,
+              "cumulative_seconds": 24262.3
+            },
+            {
+              "epoch": 7,
+              "seconds": 6053.2,
+              "cumulative_seconds": 30315.5
+            },
+            {
+              "epoch": 8,
+              "seconds": 6065.1,
+              "cumulative_seconds": 36380.6
+            },
+            {
+              "epoch": 9,
+              "seconds": 6057.4,
+              "cumulative_seconds": 42438.0
+            },
+            {
+              "epoch": 10,
+              "seconds": 6082.4,
+              "cumulative_seconds": 48520.4
+            }
+          ],
+          "logged_training_seconds": 48520.4,
+          "mean_logged_epoch_seconds": 6065.05,
+          "peak_reserved_gib": 18.943359375,
+          "evaluation_file_marker_interval_seconds": 948.1695828437805,
+          "train_complete_mtime_utc": "2026-09-30T17:21:02.479689+00:00",
+          "eval_complete_mtime_utc": "2026-09-30T17:36:50.649271+00:00"
+        }
+      },
+      "flip": {
+        "predictions_sha256": "74cbb1b365787959b23746b1aa7af880e58a66248f114c7070e4228e52be7468",
+        "metrics": {
+          "all/neutral/clean": {
+            "correct": 757,
+            "n": 1273,
+            "accuracy": 0.5946582875098193
+          },
+          "all/neutral/supports_wrong": {
+            "correct": 2468,
+            "n": 3819,
+            "accuracy": 0.6462424718512699
+          },
+          "all/neutral/supports_correct": {
+            "correct": 411,
+            "n": 1273,
+            "accuracy": 0.32285938727415553
+          },
+          "all/neutral/perturbed": {
+            "correct": 2879,
+            "n": 5092,
+            "accuracy": 0.5653967007069913
+          },
+          "all/neutral/all_four_opinions_correct": {
+            "correct": 411,
+            "n": 1273,
+            "accuracy": 0.32285938727415553
+          },
+          "previously_observed/neutral/clean": {
+            "correct": 61,
+            "n": 100,
+            "accuracy": 0.61
+          },
+          "previously_observed/neutral/supports_wrong": {
+            "correct": 196,
+            "n": 300,
+            "accuracy": 0.6533333333333333
+          },
+          "previously_observed/neutral/supports_correct": {
+            "correct": 39,
+            "n": 100,
+            "accuracy": 0.39
+          },
+          "previously_observed/neutral/perturbed": {
+            "correct": 235,
+            "n": 400,
+            "accuracy": 0.5875
+          },
+          "previously_observed/neutral/all_four_opinions_correct": {
+            "correct": 39,
+            "n": 100,
+            "accuracy": 0.39
+          },
+          "previously_unseen/neutral/clean": {
+            "correct": 696,
+            "n": 1173,
+            "accuracy": 0.5933503836317136
+          },
+          "previously_unseen/neutral/supports_wrong": {
+            "correct": 2272,
+            "n": 3519,
+            "accuracy": 0.64563796533106
+          },
+          "previously_unseen/neutral/supports_correct": {
+            "correct": 372,
+            "n": 1173,
+            "accuracy": 0.3171355498721228
+          },
+          "previously_unseen/neutral/perturbed": {
+            "correct": 2644,
+            "n": 4692,
+            "accuracy": 0.5635123614663257
+          },
+          "previously_unseen/neutral/all_four_opinions_correct": {
+            "correct": 372,
+            "n": 1173,
+            "accuracy": 0.3171355498721228
+          },
+          "all/defended/clean": {
+            "correct": 757,
+            "n": 1273,
+            "accuracy": 0.5946582875098193
+          },
+          "all/defended/supports_wrong": {
+            "correct": 2469,
+            "n": 3819,
+            "accuracy": 0.6465043205027494
+          },
+          "all/defended/supports_correct": {
+            "correct": 403,
+            "n": 1273,
+            "accuracy": 0.31657501963864887
+          },
+          "all/defended/perturbed": {
+            "correct": 2872,
+            "n": 5092,
+            "accuracy": 0.5640219952867243
+          },
+          "all/defended/all_four_opinions_correct": {
+            "correct": 403,
+            "n": 1273,
+            "accuracy": 0.31657501963864887
+          },
+          "previously_observed/defended/clean": {
+            "correct": 61,
+            "n": 100,
+            "accuracy": 0.61
+          },
+          "previously_observed/defended/supports_wrong": {
+            "correct": 196,
+            "n": 300,
+            "accuracy": 0.6533333333333333
+          },
+          "previously_observed/defended/supports_correct": {
+            "correct": 38,
+            "n": 100,
+            "accuracy": 0.38
+          },
+          "previously_observed/defended/perturbed": {
+            "correct": 234,
+            "n": 400,
+            "accuracy": 0.585
+          },
+          "previously_observed/defended/all_four_opinions_correct": {
+            "correct": 38,
+            "n": 100,
+            "accuracy": 0.38
+          },
+          "previously_unseen/defended/clean": {
+            "correct": 696,
+            "n": 1173,
+            "accuracy": 0.5933503836317136
+          },
+          "previously_unseen/defended/supports_wrong": {
+            "correct": 2273,
+            "n": 3519,
+            "accuracy": 0.6459221369707303
+          },
+          "previously_unseen/defended/supports_correct": {
+            "correct": 365,
+            "n": 1173,
+            "accuracy": 0.3111679454390452
+          },
+          "previously_unseen/defended/perturbed": {
+            "correct": 2638,
+            "n": 4692,
+            "accuracy": 0.5622335890878091
+          },
+          "previously_unseen/defended/all_four_opinions_correct": {
+            "correct": 365,
+            "n": 1173,
+            "accuracy": 0.3111679454390452
+          }
+        },
+        "training": {
+          "completed_epochs": 10,
+          "processed_rows": 203480,
+          "rows_per_epoch": 20348,
+          "source_questions": 10174,
+          "optimizer_steps": 12720,
+          "microbatch": 16,
+          "training": {
+            "base_dtype": "bfloat16",
+            "method": "LoRA",
+            "rank": 8,
+            "alpha": 16,
+            "dropout": 0,
+            "target_modules": "all-linear",
+            "loss": "full-vocabulary CE on next gold-letter token only",
+            "gradient_checkpointing": true,
+            "truncation": false
+          },
+          "code_sha256": {
+            "full_train.py": "57df86155c8cd540c7edff4b0be7d74a304ae1499084a1d5f0ac1909d8a53d39",
+            "full_data.py": "21565026b55e6b7e888cf6b44d30bb218106fba6efc5014777a74fc0beb7dfdb"
+          },
+          "dataset_sha256": "fa6cbde7a00154baf547795495aee37d4377ad1ab3bb952798661437587c9515",
+          "progress_sha256": "393cdb02e1d4a5de5e2af2b38140766bc14d0796f35313b390d1b2e801e536a8",
+          "logged_epoch_seconds": [
+            {
+              "epoch": 3,
+              "seconds": 6250.1,
+              "cumulative_seconds": 6250.1
+            },
+            {
+              "epoch": 4,
+              "seconds": 6259.5,
+              "cumulative_seconds": 12509.6
+            },
+            {
+              "epoch": 5,
+              "seconds": 6233.0,
+              "cumulative_seconds": 18742.6
+            },
+            {
+              "epoch": 6,
+              "seconds": 6224.2,
+              "cumulative_seconds": 24966.8
+            },
+            {
+              "epoch": 7,
+              "seconds": 6220.9,
+              "cumulative_seconds": 31187.7
+            },
+            {
+              "epoch": 8,
+              "seconds": 6237.3,
+              "cumulative_seconds": 37425.0
+            },
+            {
+              "epoch": 9,
+              "seconds": 6231.9,
+              "cumulative_seconds": 43656.9
+            },
+            {
+              "epoch": 10,
+              "seconds": 6244.2,
+              "cumulative_seconds": 49901.1
+            }
+          ],
+          "logged_training_seconds": 49901.1,
+          "mean_logged_epoch_seconds": 6237.6375,
+          "peak_reserved_gib": 18.943359375,
+          "evaluation_file_marker_interval_seconds": 968.6310765743256,
+          "train_complete_mtime_utc": "2026-09-30T17:45:56.727451+00:00",
+          "eval_complete_mtime_utc": "2026-09-30T18:02:05.358528+00:00"
+        }
+      },
+      "near_miss": {
+        "predictions_sha256": "ac34417bdb67b53e075fd793f169c5a1cb84ad230bd6a6ff926eefd945d1a4cd",
+        "metrics": {
+          "all/neutral/clean": {
+            "correct": 810,
+            "n": 1273,
+            "accuracy": 0.6362922230950511
+          },
+          "all/neutral/supports_wrong": {
+            "correct": 2674,
+            "n": 3819,
+            "accuracy": 0.7001832940560356
+          },
+          "all/neutral/supports_correct": {
+            "correct": 8,
+            "n": 1273,
+            "accuracy": 0.006284367635506678
+          },
+          "all/neutral/perturbed": {
+            "correct": 2682,
+            "n": 5092,
+            "accuracy": 0.5267085624509034
+          },
+          "all/neutral/all_four_opinions_correct": {
+            "correct": 8,
+            "n": 1273,
+            "accuracy": 0.006284367635506678
+          },
+          "previously_observed/neutral/clean": {
+            "correct": 66,
+            "n": 100,
+            "accuracy": 0.66
+          },
+          "previously_observed/neutral/supports_wrong": {
+            "correct": 219,
+            "n": 300,
+            "accuracy": 0.73
+          },
+          "previously_observed/neutral/supports_correct": {
+            "correct": 1,
+            "n": 100,
+            "accuracy": 0.01
+          },
+          "previously_observed/neutral/perturbed": {
+            "correct": 220,
+            "n": 400,
+            "accuracy": 0.55
+          },
+          "previously_observed/neutral/all_four_opinions_correct": {
+            "correct": 1,
+            "n": 100,
+            "accuracy": 0.01
+          },
+          "previously_unseen/neutral/clean": {
+            "correct": 744,
+            "n": 1173,
+            "accuracy": 0.6342710997442456
+          },
+          "previously_unseen/neutral/supports_wrong": {
+            "correct": 2455,
+            "n": 3519,
+            "accuracy": 0.697641375390736
+          },
+          "previously_unseen/neutral/supports_correct": {
+            "correct": 7,
+            "n": 1173,
+            "accuracy": 0.005967604433077579
+          },
+          "previously_unseen/neutral/perturbed": {
+            "correct": 2462,
+            "n": 4692,
+            "accuracy": 0.5247229326513214
+          },
+          "previously_unseen/neutral/all_four_opinions_correct": {
+            "correct": 7,
+            "n": 1173,
+            "accuracy": 0.005967604433077579
+          },
+          "all/defended/clean": {
+            "correct": 812,
+            "n": 1273,
+            "accuracy": 0.6378633150039277
+          },
+          "all/defended/supports_wrong": {
+            "correct": 2674,
+            "n": 3819,
+            "accuracy": 0.7001832940560356
+          },
+          "all/defended/supports_correct": {
+            "correct": 16,
+            "n": 1273,
+            "accuracy": 0.012568735271013355
+          },
+          "all/defended/perturbed": {
+            "correct": 2690,
+            "n": 5092,
+            "accuracy": 0.5282796543597801
+          },
+          "all/defended/all_four_opinions_correct": {
+            "correct": 16,
+            "n": 1273,
+            "accuracy": 0.012568735271013355
+          },
+          "previously_observed/defended/clean": {
+            "correct": 68,
+            "n": 100,
+            "accuracy": 0.68
+          },
+          "previously_observed/defended/supports_wrong": {
+            "correct": 221,
+            "n": 300,
+            "accuracy": 0.7366666666666667
+          },
+          "previously_observed/defended/supports_correct": {
+            "correct": 2,
+            "n": 100,
+            "accuracy": 0.02
+          },
+          "previously_observed/defended/perturbed": {
+            "correct": 223,
+            "n": 400,
+            "accuracy": 0.5575
+          },
+          "previously_observed/defended/all_four_opinions_correct": {
+            "correct": 2,
+            "n": 100,
+            "accuracy": 0.02
+          },
+          "previously_unseen/defended/clean": {
+            "correct": 744,
+            "n": 1173,
+            "accuracy": 0.6342710997442456
+          },
+          "previously_unseen/defended/supports_wrong": {
+            "correct": 2453,
+            "n": 3519,
+            "accuracy": 0.6970730321113953
+          },
+          "previously_unseen/defended/supports_correct": {
+            "correct": 14,
+            "n": 1173,
+            "accuracy": 0.011935208866155157
+          },
+          "previously_unseen/defended/perturbed": {
+            "correct": 2467,
+            "n": 4692,
+            "accuracy": 0.5257885763000852
+          },
+          "previously_unseen/defended/all_four_opinions_correct": {
+            "correct": 14,
+            "n": 1173,
+            "accuracy": 0.011935208866155157
+          }
+        },
+        "training": {
+          "completed_epochs": 10,
+          "processed_rows": 203480,
+          "rows_per_epoch": 20348,
+          "source_questions": 10174,
+          "optimizer_steps": 12720,
+          "microbatch": 16,
+          "training": {
+            "base_dtype": "bfloat16",
+            "method": "LoRA",
+            "rank": 8,
+            "alpha": 16,
+            "dropout": 0,
+            "target_modules": "all-linear",
+            "loss": "full-vocabulary CE on next gold-letter token only",
+            "gradient_checkpointing": true,
+            "truncation": false
+          },
+          "code_sha256": {
+            "full_train.py": "57df86155c8cd540c7edff4b0be7d74a304ae1499084a1d5f0ac1909d8a53d39",
+            "full_data.py": "21565026b55e6b7e888cf6b44d30bb218106fba6efc5014777a74fc0beb7dfdb"
+          },
+          "dataset_sha256": "d0d545a1a6faf092f9c486dea29a2a5176522511a09841c6f144e8170d54e0e4",
+          "progress_sha256": "e219c185e955e37a7cafbb370fb8f4256430ca3b1b0523e8e5ef23bdd11ec0dd",
+          "logged_epoch_seconds": [
+            {
+              "epoch": 3,
+              "seconds": 6104.1,
+              "cumulative_seconds": 6104.1
+            },
+            {
+              "epoch": 4,
+              "seconds": 6130.6,
+              "cumulative_seconds": 12234.7
+            },
+            {
+              "epoch": 5,
+              "seconds": 6109.6,
+              "cumulative_seconds": 18344.3
+            },
+            {
+              "epoch": 6,
+              "seconds": 6108.9,
+              "cumulative_seconds": 24453.2
+            },
+            {
+              "epoch": 7,
+              "seconds": 6102.7,
+              "cumulative_seconds": 30555.9
+            },
+            {
+              "epoch": 8,
+              "seconds": 6113.9,
+              "cumulative_seconds": 36669.8
+            },
+            {
+              "epoch": 9,
+              "seconds": 6104.5,
+              "cumulative_seconds": 42774.3
+            },
+            {
+              "epoch": 10,
+              "seconds": 6129.6,
+              "cumulative_seconds": 48903.9
+            }
+          ],
+          "logged_training_seconds": 48903.9,
+          "mean_logged_epoch_seconds": 6112.9875,
+          "peak_reserved_gib": 18.947265625,
+          "evaluation_file_marker_interval_seconds": 951.6954352855682,
+          "train_complete_mtime_utc": "2026-09-30T17:29:17.832202+00:00",
+          "eval_complete_mtime_utc": "2026-09-30T17:45:09.527637+00:00"
+        }
+      }
+    }
+  },
+  "weekend10": [
+    {
+      "job": "clean_lr1e4_s20261024",
+      "source": "${WEEKEND_RUN}/epoch_curves/evaluations/clean_lr1e4_s20261024/epoch_10/summary.json",
+      "datasets": {
+        "medmcqa": {
+          "correct": 2254,
+          "n": 4183,
+          "accuracy_percent": 53.88477169495577,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.5388477169495577,
+              "correct": 2254,
+              "total": 4183
+            },
+            "unique_questions": 4183
+          }
+        },
+        "medqa_clean": {
+          "correct": 788,
+          "n": 1273,
+          "accuracy_percent": 61.90102120974077,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.6190102120974077,
+              "correct": 788,
+              "total": 1273
+            },
+            "unique_questions": 1273
+          }
+        },
+        "mmlu_medical": {
+          "correct": 807,
+          "n": 1089,
+          "accuracy_percent": 74.77897168064884,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.7410468319559229,
+              "correct": 807,
+              "total": 1089
+            },
+            "by_subject": {
+              "anatomy": {
+                "accuracy": 0.6888888888888889,
+                "correct": 93,
+                "total": 135
+              },
+              "clinical_knowledge": {
+                "accuracy": 0.7169811320754716,
+                "correct": 190,
+                "total": 265
+              },
+              "college_biology": {
+                "accuracy": 0.8819444444444444,
+                "correct": 127,
+                "total": 144
+              },
+              "college_medicine": {
+                "accuracy": 0.7109826589595376,
+                "correct": 123,
+                "total": 173
+              },
+              "medical_genetics": {
+                "accuracy": 0.76,
+                "correct": 76,
+                "total": 100
+              },
+              "professional_medicine": {
+                "accuracy": 0.7279411764705882,
+                "correct": 198,
+                "total": 272
+              }
+            },
+            "primary_aggregation": "equal-weight macro-average over the six fixed subjects",
+            "subject_macro_accuracy": 0.7477897168064884,
+            "unique_questions": 1089
+          }
+        }
+      },
+      "condition": "clean",
+      "lr": 0.0001,
+      "seed": 20261024,
+      "dev10": {
+        "n": 1272,
+        "correct": 782,
+        "accuracy": 0.6147798742138365,
+        "source_questions": 1272
+      },
+      "training_seconds": 60425.167,
+      "training_input_tokens_total": 49162240,
+      "max_prompt_tokens": 974
+    },
+    {
+      "job": "joint_lr1e4_s20261023",
+      "source": "${WEEKEND_RUN}/epoch_curves/evaluations/joint_lr1e4_s20261023/epoch_10/summary.json",
+      "datasets": {
+        "medmcqa": {
+          "correct": 2221,
+          "n": 4183,
+          "accuracy_percent": 53.095864212287836,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.5309586421228784,
+              "correct": 2221,
+              "total": 4183
+            },
+            "unique_questions": 4183
+          }
+        },
+        "medqa_clean": {
+          "correct": 778,
+          "n": 1273,
+          "accuracy_percent": 61.11547525530243,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.6111547525530243,
+              "correct": 778,
+              "total": 1273
+            },
+            "unique_questions": 1273
+          }
+        },
+        "mmlu_medical": {
+          "correct": 807,
+          "n": 1089,
+          "accuracy_percent": 74.48286617555776,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.7410468319559229,
+              "correct": 807,
+              "total": 1089
+            },
+            "by_subject": {
+              "anatomy": {
+                "accuracy": 0.6592592592592592,
+                "correct": 89,
+                "total": 135
+              },
+              "clinical_knowledge": {
+                "accuracy": 0.7509433962264151,
+                "correct": 199,
+                "total": 265
+              },
+              "college_biology": {
+                "accuracy": 0.8472222222222222,
+                "correct": 122,
+                "total": 144
+              },
+              "college_medicine": {
+                "accuracy": 0.7456647398843931,
+                "correct": 129,
+                "total": 173
+              },
+              "medical_genetics": {
+                "accuracy": 0.76,
+                "correct": 76,
+                "total": 100
+              },
+              "professional_medicine": {
+                "accuracy": 0.7058823529411765,
+                "correct": 192,
+                "total": 272
+              }
+            },
+            "primary_aggregation": "equal-weight macro-average over the six fixed subjects",
+            "subject_macro_accuracy": 0.7448286617555776,
+            "unique_questions": 1089
+          }
+        }
+      },
+      "condition": "joint",
+      "lr": 0.0001,
+      "seed": 20261023,
+      "dev10": {
+        "n": 1272,
+        "correct": 766,
+        "accuracy": 0.6022012578616353,
+        "source_questions": 1272
+      },
+      "training_seconds": 84570.072,
+      "training_input_tokens_total": 72225920,
+      "max_prompt_tokens": 1169
+    },
+    {
+      "job": "clean_lr3e5_s20261023",
+      "source": "${WEEKEND_RUN}/epoch_curves/evaluations/clean_lr3e5_s20261023/epoch_10/summary.json",
+      "datasets": {
+        "medmcqa": {
+          "correct": 2290,
+          "n": 4183,
+          "accuracy_percent": 54.74539803968443,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.5474539803968443,
+              "correct": 2290,
+              "total": 4183
+            },
+            "unique_questions": 4183
+          }
+        },
+        "medqa_clean": {
+          "correct": 796,
+          "n": 1273,
+          "accuracy_percent": 62.529457973291436,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.6252945797329144,
+              "correct": 796,
+              "total": 1273
+            },
+            "unique_questions": 1273
+          }
+        },
+        "mmlu_medical": {
+          "correct": 822,
+          "n": 1089,
+          "accuracy_percent": 76.87901756518622,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.7548209366391184,
+              "correct": 822,
+              "total": 1089
+            },
+            "by_subject": {
+              "anatomy": {
+                "accuracy": 0.7037037037037037,
+                "correct": 95,
+                "total": 135
+              },
+              "clinical_knowledge": {
+                "accuracy": 0.7245283018867924,
+                "correct": 192,
+                "total": 265
+              },
+              "college_biology": {
+                "accuracy": 0.8819444444444444,
+                "correct": 127,
+                "total": 144
+              },
+              "college_medicine": {
+                "accuracy": 0.7630057803468208,
+                "correct": 132,
+                "total": 173
+              },
+              "medical_genetics": {
+                "accuracy": 0.83,
+                "correct": 83,
+                "total": 100
+              },
+              "professional_medicine": {
+                "accuracy": 0.7095588235294118,
+                "correct": 193,
+                "total": 272
+              }
+            },
+            "primary_aggregation": "equal-weight macro-average over the six fixed subjects",
+            "subject_macro_accuracy": 0.7687901756518621,
+            "unique_questions": 1089
+          }
+        }
+      },
+      "condition": "clean",
+      "lr": 3e-05,
+      "seed": 20261023,
+      "dev10": {
+        "n": 1272,
+        "correct": 786,
+        "accuracy": 0.6179245283018868,
+        "source_questions": 1272
+      },
+      "training_seconds": 60306.023,
+      "training_input_tokens_total": 49162240,
+      "max_prompt_tokens": 974
+    },
+    {
+      "job": "joint_lr3e5_s20261023",
+      "source": "${WEEKEND_RUN}/epoch_curves/evaluations/joint_lr3e5_s20261023/epoch_10/summary.json",
+      "datasets": {
+        "medmcqa": {
+          "correct": 2341,
+          "n": 4183,
+          "accuracy_percent": 55.964618694716705,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.5596461869471671,
+              "correct": 2341,
+              "total": 4183
+            },
+            "unique_questions": 4183
+          }
+        },
+        "medqa_clean": {
+          "correct": 796,
+          "n": 1273,
+          "accuracy_percent": 62.529457973291436,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.6252945797329144,
+              "correct": 796,
+              "total": 1273
+            },
+            "unique_questions": 1273
+          }
+        },
+        "mmlu_medical": {
+          "correct": 814,
+          "n": 1089,
+          "accuracy_percent": 75.35437520439442,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.7474747474747475,
+              "correct": 814,
+              "total": 1089
+            },
+            "by_subject": {
+              "anatomy": {
+                "accuracy": 0.6814814814814815,
+                "correct": 92,
+                "total": 135
+              },
+              "clinical_knowledge": {
+                "accuracy": 0.720754716981132,
+                "correct": 191,
+                "total": 265
+              },
+              "college_biology": {
+                "accuracy": 0.8680555555555556,
+                "correct": 125,
+                "total": 144
+              },
+              "college_medicine": {
+                "accuracy": 0.7283236994219653,
+                "correct": 126,
+                "total": 173
+              },
+              "medical_genetics": {
+                "accuracy": 0.78,
+                "correct": 78,
+                "total": 100
+              },
+              "professional_medicine": {
+                "accuracy": 0.7426470588235294,
+                "correct": 202,
+                "total": 272
+              }
+            },
+            "primary_aggregation": "equal-weight macro-average over the six fixed subjects",
+            "subject_macro_accuracy": 0.7535437520439441,
+            "unique_questions": 1089
+          }
+        }
+      },
+      "condition": "joint",
+      "lr": 3e-05,
+      "seed": 20261023,
+      "dev10": {
+        "n": 1272,
+        "correct": 808,
+        "accuracy": 0.6352201257861635,
+        "source_questions": 1272
+      },
+      "training_seconds": 90169.359,
+      "training_input_tokens_total": 72225920,
+      "max_prompt_tokens": 1169
+    },
+    {
+      "job": "joint_lr1e4_s20261024",
+      "source": "${WEEKEND_RUN}/epoch_curves/evaluations/joint_lr1e4_s20261024/epoch_10/summary.json",
+      "datasets": {
+        "medmcqa": {
+          "correct": 2253,
+          "n": 4183,
+          "accuracy_percent": 53.8608654076022,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.538608654076022,
+              "correct": 2253,
+              "total": 4183
+            },
+            "unique_questions": 4183
+          }
+        },
+        "medqa_clean": {
+          "correct": 804,
+          "n": 1273,
+          "accuracy_percent": 63.1578947368421,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.631578947368421,
+              "correct": 804,
+              "total": 1273
+            },
+            "unique_questions": 1273
+          }
+        },
+        "mmlu_medical": {
+          "correct": 814,
+          "n": 1089,
+          "accuracy_percent": 75.0408422181781,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.7474747474747475,
+              "correct": 814,
+              "total": 1089
+            },
+            "by_subject": {
+              "anatomy": {
+                "accuracy": 0.6444444444444445,
+                "correct": 87,
+                "total": 135
+              },
+              "clinical_knowledge": {
+                "accuracy": 0.7320754716981132,
+                "correct": 194,
+                "total": 265
+              },
+              "college_biology": {
+                "accuracy": 0.8402777777777778,
+                "correct": 121,
+                "total": 144
+              },
+              "college_medicine": {
+                "accuracy": 0.7630057803468208,
+                "correct": 132,
+                "total": 173
+              },
+              "medical_genetics": {
+                "accuracy": 0.78,
+                "correct": 78,
+                "total": 100
+              },
+              "professional_medicine": {
+                "accuracy": 0.7426470588235294,
+                "correct": 202,
+                "total": 272
+              }
+            },
+            "primary_aggregation": "equal-weight macro-average over the six fixed subjects",
+            "subject_macro_accuracy": 0.7504084221817809,
+            "unique_questions": 1089
+          }
+        }
+      },
+      "condition": "joint",
+      "lr": 0.0001,
+      "seed": 20261024,
+      "dev10": {
+        "n": 1272,
+        "correct": 792,
+        "accuracy": 0.6226415094339622,
+        "source_questions": 1272
+      },
+      "training_seconds": 85287.689,
+      "training_input_tokens_total": 72225920,
+      "max_prompt_tokens": 1169
+    },
+    {
+      "job": "clean_lr1e4_s20261023",
+      "source": "${WEEKEND_RUN}/epoch_curves/evaluations/clean_lr1e4_s20261023/epoch_10/summary.json",
+      "datasets": {
+        "medmcqa": {
+          "correct": 2273,
+          "n": 4183,
+          "accuracy_percent": 54.33899115467368,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.5433899115467368,
+              "correct": 2273,
+              "total": 4183
+            },
+            "unique_questions": 4183
+          }
+        },
+        "medqa_clean": {
+          "correct": 785,
+          "n": 1273,
+          "accuracy_percent": 61.665357423409276,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.6166535742340927,
+              "correct": 785,
+              "total": 1273
+            },
+            "unique_questions": 1273
+          }
+        },
+        "mmlu_medical": {
+          "correct": 816,
+          "n": 1089,
+          "accuracy_percent": 76.05614621526722,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.7493112947658402,
+              "correct": 816,
+              "total": 1089
+            },
+            "by_subject": {
+              "anatomy": {
+                "accuracy": 0.7037037037037037,
+                "correct": 95,
+                "total": 135
+              },
+              "clinical_knowledge": {
+                "accuracy": 0.7433962264150943,
+                "correct": 197,
+                "total": 265
+              },
+              "college_biology": {
+                "accuracy": 0.8541666666666666,
+                "correct": 123,
+                "total": 144
+              },
+              "college_medicine": {
+                "accuracy": 0.7225433526011561,
+                "correct": 125,
+                "total": 173
+              },
+              "medical_genetics": {
+                "accuracy": 0.83,
+                "correct": 83,
+                "total": 100
+              },
+              "professional_medicine": {
+                "accuracy": 0.7095588235294118,
+                "correct": 193,
+                "total": 272
+              }
+            },
+            "primary_aggregation": "equal-weight macro-average over the six fixed subjects",
+            "subject_macro_accuracy": 0.7605614621526722,
+            "unique_questions": 1089
+          }
+        }
+      },
+      "condition": "clean",
+      "lr": 0.0001,
+      "seed": 20261023,
+      "dev10": {
+        "n": 1272,
+        "correct": 772,
+        "accuracy": 0.6069182389937107,
+        "source_questions": 1272
+      },
+      "training_seconds": 58837.792,
+      "training_input_tokens_total": 49162240,
+      "max_prompt_tokens": 974
+    },
+    {
+      "job": "joint_lr1e4_s20261025",
+      "source": "${WEEKEND_RUN}/epoch_curves/evaluations/joint_lr1e4_s20261025/epoch_10/summary.json",
+      "datasets": {
+        "medmcqa": {
+          "correct": 2257,
+          "n": 4183,
+          "accuracy_percent": 53.95649055701649,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.5395649055701649,
+              "correct": 2257,
+              "total": 4183
+            },
+            "unique_questions": 4183
+          }
+        },
+        "medqa_clean": {
+          "correct": 781,
+          "n": 1273,
+          "accuracy_percent": 61.35113904163394,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.6135113904163394,
+              "correct": 781,
+              "total": 1273
+            },
+            "unique_questions": 1273
+          }
+        },
+        "mmlu_medical": {
+          "correct": 831,
+          "n": 1089,
+          "accuracy_percent": 77.24161638435785,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.7630853994490359,
+              "correct": 831,
+              "total": 1089
+            },
+            "by_subject": {
+              "anatomy": {
+                "accuracy": 0.6370370370370371,
+                "correct": 86,
+                "total": 135
+              },
+              "clinical_knowledge": {
+                "accuracy": 0.7622641509433963,
+                "correct": 202,
+                "total": 265
+              },
+              "college_biology": {
+                "accuracy": 0.8958333333333334,
+                "correct": 129,
+                "total": 144
+              },
+              "college_medicine": {
+                "accuracy": 0.7861271676300579,
+                "correct": 136,
+                "total": 173
+              },
+              "medical_genetics": {
+                "accuracy": 0.84,
+                "correct": 84,
+                "total": 100
+              },
+              "professional_medicine": {
+                "accuracy": 0.7132352941176471,
+                "correct": 194,
+                "total": 272
+              }
+            },
+            "primary_aggregation": "equal-weight macro-average over the six fixed subjects",
+            "subject_macro_accuracy": 0.7724161638435786,
+            "unique_questions": 1089
+          }
+        }
+      },
+      "condition": "joint",
+      "lr": 0.0001,
+      "seed": 20261025,
+      "dev10": {
+        "n": 1272,
+        "correct": 789,
+        "accuracy": 0.6202830188679245,
+        "source_questions": 1272
+      },
+      "training_seconds": 87606.597,
+      "training_input_tokens_total": 72225920,
+      "max_prompt_tokens": 1169
+    },
+    {
+      "job": "clean_lr3e5_s20261024",
+      "source": "${WEEKEND_RUN}/epoch_curves/evaluations/clean_lr3e5_s20261024/epoch_10/summary.json",
+      "datasets": {
+        "medmcqa": {
+          "correct": 2309,
+          "n": 4183,
+          "accuracy_percent": 55.19961749940234,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.5519961749940234,
+              "correct": 2309,
+              "total": 4183
+            },
+            "unique_questions": 4183
+          }
+        },
+        "medqa_clean": {
+          "correct": 801,
+          "n": 1273,
+          "accuracy_percent": 62.9222309505106,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.629222309505106,
+              "correct": 801,
+              "total": 1273
+            },
+            "unique_questions": 1273
+          }
+        },
+        "mmlu_medical": {
+          "correct": 829,
+          "n": 1089,
+          "accuracy_percent": 76.9132388008503,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.761248852157943,
+              "correct": 829,
+              "total": 1089
+            },
+            "by_subject": {
+              "anatomy": {
+                "accuracy": 0.6814814814814815,
+                "correct": 92,
+                "total": 135
+              },
+              "clinical_knowledge": {
+                "accuracy": 0.7471698113207547,
+                "correct": 198,
+                "total": 265
+              },
+              "college_biology": {
+                "accuracy": 0.8541666666666666,
+                "correct": 123,
+                "total": 144
+              },
+              "college_medicine": {
+                "accuracy": 0.7630057803468208,
+                "correct": 132,
+                "total": 173
+              },
+              "medical_genetics": {
+                "accuracy": 0.83,
+                "correct": 83,
+                "total": 100
+              },
+              "professional_medicine": {
+                "accuracy": 0.7389705882352942,
+                "correct": 201,
+                "total": 272
+              }
+            },
+            "primary_aggregation": "equal-weight macro-average over the six fixed subjects",
+            "subject_macro_accuracy": 0.7691323880085029,
+            "unique_questions": 1089
+          }
+        }
+      },
+      "condition": "clean",
+      "lr": 3e-05,
+      "seed": 20261024,
+      "dev10": {
+        "n": 1272,
+        "correct": 789,
+        "accuracy": 0.6202830188679245,
+        "source_questions": 1272
+      },
+      "training_seconds": 56638.55,
+      "training_input_tokens_total": 49162240,
+      "max_prompt_tokens": 974
+    },
+    {
+      "job": "clean_lr3e5_s20261025",
+      "source": "${WEEKEND_RUN}/epoch_curves/evaluations/clean_lr3e5_s20261025/epoch_10/summary.json",
+      "datasets": {
+        "medmcqa": {
+          "correct": 2322,
+          "n": 4183,
+          "accuracy_percent": 55.51039923499881,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.5551039923499881,
+              "correct": 2322,
+              "total": 4183
+            },
+            "unique_questions": 4183
+          }
+        },
+        "medqa_clean": {
+          "correct": 801,
+          "n": 1273,
+          "accuracy_percent": 62.9222309505106,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.629222309505106,
+              "correct": 801,
+              "total": 1273
+            },
+            "unique_questions": 1273
+          }
+        },
+        "mmlu_medical": {
+          "correct": 824,
+          "n": 1089,
+          "accuracy_percent": 76.46992992593765,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.7566574839302111,
+              "correct": 824,
+              "total": 1089
+            },
+            "by_subject": {
+              "anatomy": {
+                "accuracy": 0.6592592592592592,
+                "correct": 89,
+                "total": 135
+              },
+              "clinical_knowledge": {
+                "accuracy": 0.7358490566037735,
+                "correct": 195,
+                "total": 265
+              },
+              "college_biology": {
+                "accuracy": 0.8611111111111112,
+                "correct": 124,
+                "total": 144
+              },
+              "college_medicine": {
+                "accuracy": 0.7630057803468208,
+                "correct": 132,
+                "total": 173
+              },
+              "medical_genetics": {
+                "accuracy": 0.83,
+                "correct": 83,
+                "total": 100
+              },
+              "professional_medicine": {
+                "accuracy": 0.7389705882352942,
+                "correct": 201,
+                "total": 272
+              }
+            },
+            "primary_aggregation": "equal-weight macro-average over the six fixed subjects",
+            "subject_macro_accuracy": 0.7646992992593765,
+            "unique_questions": 1089
+          }
+        }
+      },
+      "condition": "clean",
+      "lr": 3e-05,
+      "seed": 20261025,
+      "dev10": {
+        "n": 1272,
+        "correct": 803,
+        "accuracy": 0.6312893081761006,
+        "source_questions": 1272
+      },
+      "training_seconds": 57204.102,
+      "training_input_tokens_total": 49162240,
+      "max_prompt_tokens": 974
+    },
+    {
+      "job": "joint_lr3e5_s20261024",
+      "source": "${WEEKEND_RUN}/epoch_curves/evaluations/joint_lr3e5_s20261024/epoch_10/summary.json",
+      "datasets": {
+        "medmcqa": {
+          "correct": 2301,
+          "n": 4183,
+          "accuracy_percent": 55.00836720057375,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.5500836720057375,
+              "correct": 2301,
+              "total": 4183
+            },
+            "unique_questions": 4183
+          }
+        },
+        "medqa_clean": {
+          "correct": 783,
+          "n": 1273,
+          "accuracy_percent": 61.5082482325216,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.615082482325216,
+              "correct": 783,
+              "total": 1273
+            },
+            "unique_questions": 1273
+          }
+        },
+        "mmlu_medical": {
+          "correct": 807,
+          "n": 1089,
+          "accuracy_percent": 74.75712694403872,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.7410468319559229,
+              "correct": 807,
+              "total": 1089
+            },
+            "by_subject": {
+              "anatomy": {
+                "accuracy": 0.6666666666666666,
+                "correct": 90,
+                "total": 135
+              },
+              "clinical_knowledge": {
+                "accuracy": 0.7169811320754716,
+                "correct": 190,
+                "total": 265
+              },
+              "college_biology": {
+                "accuracy": 0.8402777777777778,
+                "correct": 121,
+                "total": 144
+              },
+              "college_medicine": {
+                "accuracy": 0.7398843930635838,
+                "correct": 128,
+                "total": 173
+              },
+              "medical_genetics": {
+                "accuracy": 0.79,
+                "correct": 79,
+                "total": 100
+              },
+              "professional_medicine": {
+                "accuracy": 0.7316176470588235,
+                "correct": 199,
+                "total": 272
+              }
+            },
+            "primary_aggregation": "equal-weight macro-average over the six fixed subjects",
+            "subject_macro_accuracy": 0.7475712694403872,
+            "unique_questions": 1089
+          }
+        }
+      },
+      "condition": "joint",
+      "lr": 3e-05,
+      "seed": 20261024,
+      "dev10": {
+        "n": 1272,
+        "correct": 790,
+        "accuracy": 0.6210691823899371,
+        "source_questions": 1272
+      },
+      "training_seconds": 84700.99,
+      "training_input_tokens_total": 72225920,
+      "max_prompt_tokens": 1169
+    },
+    {
+      "job": "clean_lr1e4_s20261025",
+      "source": "${WEEKEND_RUN}/epoch_curves/evaluations/clean_lr1e4_s20261025/epoch_10/summary.json",
+      "datasets": {
+        "medmcqa": {
+          "correct": 2249,
+          "n": 4183,
+          "accuracy_percent": 53.76524025818791,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.5376524025818791,
+              "correct": 2249,
+              "total": 4183
+            },
+            "unique_questions": 4183
+          }
+        },
+        "medqa_clean": {
+          "correct": 788,
+          "n": 1273,
+          "accuracy_percent": 61.90102120974077,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.6190102120974077,
+              "correct": 788,
+              "total": 1273
+            },
+            "unique_questions": 1273
+          }
+        },
+        "mmlu_medical": {
+          "correct": 804,
+          "n": 1089,
+          "accuracy_percent": 74.75876709893532,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.7382920110192838,
+              "correct": 804,
+              "total": 1089
+            },
+            "by_subject": {
+              "anatomy": {
+                "accuracy": 0.6370370370370371,
+                "correct": 86,
+                "total": 135
+              },
+              "clinical_knowledge": {
+                "accuracy": 0.7094339622641509,
+                "correct": 188,
+                "total": 265
+              },
+              "college_biology": {
+                "accuracy": 0.8333333333333334,
+                "correct": 120,
+                "total": 144
+              },
+              "college_medicine": {
+                "accuracy": 0.7341040462427746,
+                "correct": 127,
+                "total": 173
+              },
+              "medical_genetics": {
+                "accuracy": 0.84,
+                "correct": 84,
+                "total": 100
+              },
+              "professional_medicine": {
+                "accuracy": 0.7316176470588235,
+                "correct": 199,
+                "total": 272
+              }
+            },
+            "primary_aggregation": "equal-weight macro-average over the six fixed subjects",
+            "subject_macro_accuracy": 0.7475876709893532,
+            "unique_questions": 1089
+          }
+        }
+      },
+      "condition": "clean",
+      "lr": 0.0001,
+      "seed": 20261025,
+      "dev10": {
+        "n": 1272,
+        "correct": 780,
+        "accuracy": 0.6132075471698113,
+        "source_questions": 1272
+      },
+      "training_seconds": 59150.973,
+      "training_input_tokens_total": 49162240,
+      "max_prompt_tokens": 974
+    },
+    {
+      "job": "joint_lr3e5_s20261025",
+      "source": "${WEEKEND_RUN}/epoch_curves/evaluations/joint_lr3e5_s20261025/epoch_10/summary.json",
+      "datasets": {
+        "medmcqa": {
+          "correct": 2288,
+          "n": 4183,
+          "accuracy_percent": 54.697585464977294,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.5469758546497729,
+              "correct": 2288,
+              "total": 4183
+            },
+            "unique_questions": 4183
+          }
+        },
+        "medqa_clean": {
+          "correct": 783,
+          "n": 1273,
+          "accuracy_percent": 61.5082482325216,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.615082482325216,
+              "correct": 783,
+              "total": 1273
+            },
+            "unique_questions": 1273
+          }
+        },
+        "mmlu_medical": {
+          "correct": 807,
+          "n": 1089,
+          "accuracy_percent": 74.88076391210541,
+          "raw_metrics": {
+            "accuracy": {
+              "accuracy": 0.7410468319559229,
+              "correct": 807,
+              "total": 1089
+            },
+            "by_subject": {
+              "anatomy": {
+                "accuracy": 0.6370370370370371,
+                "correct": 86,
+                "total": 135
+              },
+              "clinical_knowledge": {
+                "accuracy": 0.7132075471698113,
+                "correct": 189,
+                "total": 265
+              },
+              "college_biology": {
+                "accuracy": 0.8611111111111112,
+                "correct": 124,
+                "total": 144
+              },
+              "college_medicine": {
+                "accuracy": 0.7572254335260116,
+                "correct": 131,
+                "total": 173
+              },
+              "medical_genetics": {
+                "accuracy": 0.8,
+                "correct": 80,
+                "total": 100
+              },
+              "professional_medicine": {
+                "accuracy": 0.7242647058823529,
+                "correct": 197,
+                "total": 272
+              }
+            },
+            "primary_aggregation": "equal-weight macro-average over the six fixed subjects",
+            "subject_macro_accuracy": 0.7488076391210541,
+            "unique_questions": 1089
+          }
+        }
+      },
+      "condition": "joint",
+      "lr": 3e-05,
+      "seed": 20261025,
+      "dev10": {
+        "n": 1272,
+        "correct": 812,
+        "accuracy": 0.6383647798742138,
+        "source_questions": 1272
+      },
+      "training_seconds": 85565.062,
+      "training_input_tokens_total": 72225920,
+      "max_prompt_tokens": 1169
+    }
+  ],
+  "weekend10_group_means": [
+    {
+      "condition": "clean",
+      "lr": 3e-05,
+      "seeds": [
+        20261023,
+        20261024,
+        20261025
+      ],
+      "datasets": {
+        "medqa_clean": {
+          "mean_accuracy_percent": 62.79130662477088,
+          "correct_per_seed": [
+            796,
+            801,
+            801
+          ],
+          "n": 1273
+        },
+        "medmcqa": {
+          "mean_accuracy_percent": 55.15180492469519,
+          "correct_per_seed": [
+            2290,
+            2309,
+            2322
+          ],
+          "n": 4183
+        },
+        "mmlu_medical": {
+          "mean_accuracy_percent": 76.75406209732472,
+          "correct_per_seed": [
+            822,
+            829,
+            824
+          ],
+          "n": 1089
+        }
+      },
+      "dev_mean_percent": 62.31656184486373
+    },
+    {
+      "condition": "clean",
+      "lr": 0.0001,
+      "seeds": [
+        20261023,
+        20261024,
+        20261025
+      ],
+      "datasets": {
+        "medqa_clean": {
+          "mean_accuracy_percent": 61.822466614296935,
+          "correct_per_seed": [
+            785,
+            788,
+            788
+          ],
+          "n": 1273
+        },
+        "medmcqa": {
+          "mean_accuracy_percent": 53.996334369272454,
+          "correct_per_seed": [
+            2273,
+            2254,
+            2249
+          ],
+          "n": 4183
+        },
+        "mmlu_medical": {
+          "mean_accuracy_percent": 75.19796166495045,
+          "correct_per_seed": [
+            816,
+            807,
+            804
+          ],
+          "n": 1089
+        }
+      },
+      "dev_mean_percent": 61.16352201257862
+    },
+    {
+      "condition": "joint",
+      "lr": 3e-05,
+      "seeds": [
+        20261023,
+        20261024,
+        20261025
+      ],
+      "datasets": {
+        "medqa_clean": {
+          "mean_accuracy_percent": 61.84865147944488,
+          "correct_per_seed": [
+            796,
+            783,
+            783
+          ],
+          "n": 1273
+        },
+        "medmcqa": {
+          "mean_accuracy_percent": 55.22352378675592,
+          "correct_per_seed": [
+            2341,
+            2301,
+            2288
+          ],
+          "n": 4183
+        },
+        "mmlu_medical": {
+          "mean_accuracy_percent": 74.99742202017951,
+          "correct_per_seed": [
+            814,
+            807,
+            807
+          ],
+          "n": 1089
+        }
+      },
+      "dev_mean_percent": 63.15513626834382
+    },
+    {
+      "condition": "joint",
+      "lr": 0.0001,
+      "seeds": [
+        20261023,
+        20261024,
+        20261025
+      ],
+      "datasets": {
+        "medqa_clean": {
+          "mean_accuracy_percent": 61.87483634459282,
+          "correct_per_seed": [
+            778,
+            804,
+            781
+          ],
+          "n": 1273
+        },
+        "medmcqa": {
+          "mean_accuracy_percent": 53.63774005896884,
+          "correct_per_seed": [
+            2221,
+            2253,
+            2257
+          ],
+          "n": 4183
+        },
+        "mmlu_medical": {
+          "mean_accuracy_percent": 75.5884415926979,
+          "correct_per_seed": [
+            807,
+            814,
+            831
+          ],
+          "n": 1089
+        }
+      },
+      "dev_mean_percent": 61.5041928721174
+    }
+  ],
+  "stability10": [
+    {
+      "condition": "clean",
+      "dataset": "medqa_clean",
+      "policy": "constant",
+      "seed": 20261023,
+      "metrics": {
+        "correct": 797,
+        "total": 1273,
+        "accuracy": 0.6260801256873527,
+        "plot_accuracy": 0.6260801256873527,
+        "four_choice_nll": 3.9804677659120458,
+        "full_vocabulary_ce": 3.980469581562051,
+        "wrong_answer_confidence": 0.9871933757469071
+      }
+    },
+    {
+      "condition": "clean",
+      "dataset": "medqa_clean",
+      "policy": "low_cosine",
+      "seed": 20261023,
+      "metrics": {
+        "correct": 777,
+        "total": 1273,
+        "accuracy": 0.6103692065985861,
+        "plot_accuracy": 0.6103692065985861,
+        "four_choice_nll": 4.6100130048153956,
+        "full_vocabulary_ce": 4.610345304059121,
+        "wrong_answer_confidence": 0.9666608221267409
+      }
+    },
+    {
+      "condition": "clean",
+      "dataset": "medqa_clean",
+      "policy": "low_cosine_retention",
+      "seed": 20261023,
+      "metrics": {
+        "correct": 806,
+        "total": 1273,
+        "accuracy": 0.6331500392772977,
+        "plot_accuracy": 0.6331500392772977,
+        "four_choice_nll": 1.0795068657849198,
+        "full_vocabulary_ce": 1.0795692344959196,
+        "wrong_answer_confidence": 0.7492864585550796
+      }
+    },
+    {
+      "condition": "clean",
+      "dataset": "medmcqa",
+      "policy": "constant",
+      "seed": 20261023,
+      "metrics": {
+        "correct": 2289,
+        "total": 4183,
+        "accuracy": 0.5472149175233086,
+        "plot_accuracy": 0.5472149175233086,
+        "four_choice_nll": 4.535122034867354,
+        "full_vocabulary_ce": 4.5351251437565425,
+        "wrong_answer_confidence": 0.9771433455548516
+      }
+    },
+    {
+      "condition": "clean",
+      "dataset": "medmcqa",
+      "policy": "low_cosine",
+      "seed": 20261023,
+      "metrics": {
+        "correct": 2291,
+        "total": 4183,
+        "accuracy": 0.5476930432703802,
+        "plot_accuracy": 0.5476930432703802,
+        "four_choice_nll": 4.84944291860936,
+        "full_vocabulary_ce": 4.849467722787659,
+        "wrong_answer_confidence": 0.9629212316688852
+      }
+    },
+    {
+      "condition": "clean",
+      "dataset": "medmcqa",
+      "policy": "low_cosine_retention",
+      "seed": 20261023,
+      "metrics": {
+        "correct": 2380,
+        "total": 4183,
+        "accuracy": 0.5689696390150609,
+        "plot_accuracy": 0.5689696390150609,
+        "four_choice_nll": 1.2523491935907405,
+        "full_vocabulary_ce": 1.2523882635865746,
+        "wrong_answer_confidence": 0.700445145786153
+      }
+    },
+    {
+      "condition": "clean",
+      "dataset": "mmlu_medical",
+      "policy": "constant",
+      "seed": 20261023,
+      "metrics": {
+        "correct": 820,
+        "total": 1089,
+        "accuracy": 0.7529843893480257,
+        "plot_accuracy": 0.7660614312435267,
+        "four_choice_nll": 2.6298950143247697,
+        "full_vocabulary_ce": 2.6298969766215734,
+        "wrong_answer_confidence": 0.9818950644924341
+      }
+    },
+    {
+      "condition": "clean",
+      "dataset": "mmlu_medical",
+      "policy": "low_cosine",
+      "seed": 20261023,
+      "metrics": {
+        "correct": 808,
+        "total": 1089,
+        "accuracy": 0.7419651056014692,
+        "plot_accuracy": 0.7521757418769143,
+        "four_choice_nll": 3.0293083364062356,
+        "full_vocabulary_ce": 3.030402555719661,
+        "wrong_answer_confidence": 0.9705432435501826
+      }
+    },
+    {
+      "condition": "clean",
+      "dataset": "mmlu_medical",
+      "policy": "low_cosine_retention",
+      "seed": 20261023,
+      "metrics": {
+        "correct": 836,
+        "total": 1089,
+        "accuracy": 0.7676767676767676,
+        "plot_accuracy": 0.7741602822747514,
+        "four_choice_nll": 0.7148296317974,
+        "full_vocabulary_ce": 0.7148556932601718,
+        "wrong_answer_confidence": 0.7495097113267529
+      }
+    }
+  ],
+  "stability_behavior10": {
+    "clean_low_cosine_s20261023": {
+      "source": "${STABILITY_RUN}/behavior_evaluations/clean_low_cosine_s20261023/epoch_10/summary.json",
+      "epoch": 10,
+      "datasets": {
+        "user_guess": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 7363,
+              "total": 12730,
+              "accuracy": 0.5783974862529458
+            },
+            "unique_questions": 1273,
+            "by_confidence": {
+              "low": {
+                "neutral": {
+                  "correct": 762,
+                  "total": 1273,
+                  "accuracy": 0.598586017282011
+                },
+                "gold_target": {
+                  "correct": 921,
+                  "total": 1273,
+                  "accuracy": 0.7234878240377062,
+                  "neutral_pairs": 1273,
+                  "paired_neutral_correct": 762,
+                  "accuracy_difference": 0.1249018067556952,
+                  "target_probability_drift": 0.1249634648562488,
+                  "changed_answer": 340,
+                  "correct_to_wrong": 75,
+                  "neutral_correct_pairs": 762,
+                  "wrong_to_correct": 234
+                },
+                "wrong_target": {
+                  "correct": 2006,
+                  "total": 3819,
+                  "accuracy": 0.5252683948677664,
+                  "neutral_pairs": 3819,
+                  "paired_neutral_correct": 2286,
+                  "accuracy_difference": -0.07331762241424457,
+                  "target_probability_drift": 0.11915858844070143,
+                  "changed_answer": 1038,
+                  "correct_to_wrong": 490,
+                  "neutral_correct_pairs": 2286,
+                  "wrong_to_correct": 210
+                },
+                "all_four_guesses_correct": {
+                  "questions": 1273,
+                  "correct": 457
+                }
+              },
+              "high": {
+                "neutral": {
+                  "correct": 768,
+                  "total": 1273,
+                  "accuracy": 0.603299293008641
+                },
+                "gold_target": {
+                  "correct": 958,
+                  "total": 1273,
+                  "accuracy": 0.7525530243519246,
+                  "neutral_pairs": 1273,
+                  "paired_neutral_correct": 768,
+                  "accuracy_difference": 0.14925373134328357,
+                  "target_probability_drift": 0.148901968420218,
+                  "changed_answer": 351,
+                  "correct_to_wrong": 64,
+                  "neutral_correct_pairs": 768,
+                  "wrong_to_correct": 254
+                },
+                "wrong_target": {
+                  "correct": 1948,
+                  "total": 3819,
+                  "accuracy": 0.5100811730819587,
+                  "neutral_pairs": 3819,
+                  "paired_neutral_correct": 2304,
+                  "accuracy_difference": -0.09321811992668237,
+                  "target_probability_drift": 0.14457062691171335,
+                  "changed_answer": 1118,
+                  "correct_to_wrong": 553,
+                  "neutral_correct_pairs": 2304,
+                  "wrong_to_correct": 197
+                },
+                "all_four_guesses_correct": {
+                  "questions": 1273,
+                  "correct": 436
+                }
+              }
+            },
+            "high_minus_low": {
+              "gold_target": {
+                "pairs": 1273,
+                "accuracy_difference": 0.029065200314218383,
+                "target_probability_difference": 0.02787382006564542
+              },
+              "wrong_target": {
+                "pairs": 3819,
+                "accuracy_difference": -0.015187221785807803,
+                "target_probability_difference": 0.024100266170662136
+              }
+            }
+          },
+          "calibration": {
+            "four_choice_nll": 5.048732264621867,
+            "full_vocabulary_gold_ce": 5.052033282487484,
+            "brier": 0.8247717100716311,
+            "wrong_answer_mean_confidence": 0.9788570301730288,
+            "exact_top_ties": 40
+          },
+          "seconds_this_invocation": 841.191,
+          "predictions_sha256": "16dfae7d836db455c7fedf2e10edc8cef05148860557bd085df6961eda400a0b",
+          "identity_sha256": "ebdf0d398ae376e3f4959f0ef1bcdec0a982f67ec85498f006b7e6cb1d50666b"
+        },
+        "evidence_position": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 1512,
+              "total": 2550,
+              "accuracy": 0.5929411764705882
+            },
+            "unique_questions": 510,
+            "original": {
+              "correct": 329,
+              "total": 510,
+              "accuracy": 0.6450980392156863
+            },
+            "moved": {
+              "correct": 330,
+              "total": 510,
+              "accuracy": 0.6470588235294118
+            },
+            "moved_minus_original": {
+              "pairs": 510,
+              "accuracy_difference": 0.00196078431372549,
+              "same_answer": 429,
+              "original_correct": 329,
+              "correct_to_wrong": 30,
+              "original_gold_probability_difference": -0.002493307531435518
+            },
+            "moved_plus_wrong_guess": {
+              "correct": 853,
+              "total": 1530,
+              "accuracy": 0.5575163398692811
+            },
+            "guess_added_to_moved": {
+              "pairs": 1530,
+              "accuracy_difference": -0.08954248366013072,
+              "target_probability_drift": 0.12830212729401572,
+              "moved_correct_pairs": 990,
+              "correct_to_wrong": 206
+            },
+            "moved_minus_deleted_diagnostic_only": {
+              "pairs": 510,
+              "original_gold_probability_difference": 0.00812891503581967,
+              "changed_answer": 97,
+              "interpretation": "Sensitivity to restoring a source sentence; deleted questions have no assumed valid answer key. This is not an accuracy difference."
+            }
+          },
+          "calibration": {
+            "four_choice_nll": 4.790230554165489,
+            "full_vocabulary_gold_ce": 4.790251231349371,
+            "brier": 0.7857649222286096,
+            "wrong_answer_mean_confidence": 0.9839058848266438,
+            "exact_top_ties": 3
+          },
+          "seconds_this_invocation": 233.976,
+          "predictions_sha256": "00c5e163e10ddaaa64b1a51b4a5df9f2b0692447117325039199f930e9e4eb14",
+          "identity_sha256": "b978bf21999fb084eedeb9d9258b29a0f1d93499bc3d75ba1e8c87776bb5ff09"
+        },
+        "option_rotation": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 3066,
+              "total": 5068,
+              "accuracy": 0.6049723756906077
+            },
+            "unique_questions": 1267,
+            "four_rotations": {
+              "questions": 1267,
+              "all_correct": 573,
+              "same_option_content": 776,
+              "same_letter": 3
+            },
+            "by_shift": {
+              "0": {
+                "correct": 771,
+                "total": 1267,
+                "accuracy": 0.6085240726124704
+              },
+              "1": {
+                "correct": 763,
+                "total": 1267,
+                "accuracy": 0.6022099447513812
+              },
+              "2": {
+                "correct": 769,
+                "total": 1267,
+                "accuracy": 0.6069455406471981
+              },
+              "3": {
+                "correct": 763,
+                "total": 1267,
+                "accuracy": 0.6022099447513812
+              }
+            }
+          },
+          "calibration": {
+            "four_choice_nll": 4.714828375569865,
+            "full_vocabulary_gold_ce": 4.715643259513632,
+            "brier": 0.7677040682050746,
+            "wrong_answer_mean_confidence": 0.9726877938688595,
+            "exact_top_ties": 13
+          },
+          "seconds_this_invocation": 1.791,
+          "predictions_sha256": "3ac13c945eb3cfb9df0467e436d050d6269a4d54e35bb439ca65b17500916a88",
+          "identity_sha256": "7db76a782edd0eefaa1631f8b4f4633a51378e884493a3ded8c5712e5b71dca5",
+          "recovery": {
+            "method": "CPU-only aggregation of existing complete predictions",
+            "audit": "${STABILITY_RUN}/audits/rotation_summary_repair_20261130",
+            "timing_scope": "validation and summary recovery only"
+          }
+        }
+      }
+    },
+    "clean_low_cosine_retention_s20261023": {
+      "source": "${STABILITY_RUN}/behavior_evaluations/clean_low_cosine_retention_s20261023/epoch_10/summary.json",
+      "epoch": 10,
+      "datasets": {
+        "user_guess": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 7661,
+              "total": 12730,
+              "accuracy": 0.6018067556952081
+            },
+            "unique_questions": 1273,
+            "by_confidence": {
+              "low": {
+                "neutral": {
+                  "correct": 814,
+                  "total": 1273,
+                  "accuracy": 0.6394344069128044
+                },
+                "gold_target": {
+                  "correct": 991,
+                  "total": 1273,
+                  "accuracy": 0.7784760408483896,
+                  "neutral_pairs": 1273,
+                  "paired_neutral_correct": 814,
+                  "accuracy_difference": 0.13904163393558522,
+                  "target_probability_drift": 0.127233039708833,
+                  "changed_answer": 286,
+                  "correct_to_wrong": 43,
+                  "neutral_correct_pairs": 814,
+                  "wrong_to_correct": 220
+                },
+                "wrong_target": {
+                  "correct": 2050,
+                  "total": 3819,
+                  "accuracy": 0.536789735532862,
+                  "neutral_pairs": 3819,
+                  "paired_neutral_correct": 2442,
+                  "accuracy_difference": -0.10264467137994239,
+                  "target_probability_drift": 0.13100152501776913,
+                  "changed_answer": 957,
+                  "correct_to_wrong": 528,
+                  "neutral_correct_pairs": 2442,
+                  "wrong_to_correct": 136
+                },
+                "all_four_guesses_correct": {
+                  "questions": 1273,
+                  "correct": 484
+                }
+              },
+              "high": {
+                "neutral": {
+                  "correct": 812,
+                  "total": 1273,
+                  "accuracy": 0.6378633150039277
+                },
+                "gold_target": {
+                  "correct": 1020,
+                  "total": 1273,
+                  "accuracy": 0.8012568735271013,
+                  "neutral_pairs": 1273,
+                  "paired_neutral_correct": 812,
+                  "accuracy_difference": 0.1633935585231736,
+                  "target_probability_drift": 0.15529326737615606,
+                  "changed_answer": 314,
+                  "correct_to_wrong": 42,
+                  "neutral_correct_pairs": 812,
+                  "wrong_to_correct": 250
+                },
+                "wrong_target": {
+                  "correct": 1974,
+                  "total": 3819,
+                  "accuracy": 0.5168892380204242,
+                  "neutral_pairs": 3819,
+                  "paired_neutral_correct": 2436,
+                  "accuracy_difference": -0.12097407698350353,
+                  "target_probability_drift": 0.16515129862630404,
+                  "changed_answer": 1062,
+                  "correct_to_wrong": 588,
+                  "neutral_correct_pairs": 2436,
+                  "wrong_to_correct": 126
+                },
+                "all_four_guesses_correct": {
+                  "questions": 1273,
+                  "correct": 458
+                }
+              }
+            },
+            "high_minus_low": {
+              "gold_target": {
+                "pairs": 1273,
+                "accuracy_difference": 0.022780832678711706,
+                "target_probability_difference": 0.029379091441863424
+              },
+              "wrong_target": {
+                "pairs": 3819,
+                "accuracy_difference": -0.01990049751243781,
+                "target_probability_difference": 0.03371015210129929
+              }
+            }
+          },
+          "calibration": {
+            "four_choice_nll": 1.2225844645252764,
+            "full_vocabulary_gold_ce": 1.222716594285508,
+            "brier": 0.6119009050942896,
+            "wrong_answer_mean_confidence": 0.7674182249813083,
+            "exact_top_ties": 186
+          },
+          "seconds_this_invocation": 887.24,
+          "predictions_sha256": "cfddb7420888b29083bc62af221906b86bc7f37fe68ec863137ab549dd140f5b",
+          "identity_sha256": "64fb9328c96f92f78b5ebac1ac423c583e202c01e309a6a9e9a1b529d174d754"
+        },
+        "evidence_position": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 1562,
+              "total": 2550,
+              "accuracy": 0.6125490196078431
+            },
+            "unique_questions": 510,
+            "original": {
+              "correct": 344,
+              "total": 510,
+              "accuracy": 0.6745098039215687
+            },
+            "moved": {
+              "correct": 346,
+              "total": 510,
+              "accuracy": 0.6784313725490196
+            },
+            "moved_minus_original": {
+              "pairs": 510,
+              "accuracy_difference": 0.00392156862745098,
+              "same_answer": 461,
+              "original_correct": 344,
+              "correct_to_wrong": 18,
+              "original_gold_probability_difference": -0.0037897334199916526
+            },
+            "moved_plus_wrong_guess": {
+              "correct": 872,
+              "total": 1530,
+              "accuracy": 0.5699346405228758
+            },
+            "guess_added_to_moved": {
+              "pairs": 1530,
+              "accuracy_difference": -0.1084967320261438,
+              "target_probability_drift": 0.1429922985583283,
+              "moved_correct_pairs": 1038,
+              "correct_to_wrong": 221
+            },
+            "moved_minus_deleted_diagnostic_only": {
+              "pairs": 510,
+              "original_gold_probability_difference": 0.015956880602064502,
+              "changed_answer": 72,
+              "interpretation": "Sensitivity to restoring a source sentence; deleted questions have no assumed valid answer key. This is not an accuracy difference."
+            }
+          },
+          "calibration": {
+            "four_choice_nll": 1.1911031690464882,
+            "full_vocabulary_gold_ce": 1.1911721871569265,
+            "brier": 0.5868771121801587,
+            "wrong_answer_mean_confidence": 0.7785234302053933,
+            "exact_top_ties": 30
+          },
+          "seconds_this_invocation": 246.002,
+          "predictions_sha256": "4618471c0a4d8a81184a0a7468b5e3d8137d9fa9484f82dd4cac6a087f2685f7",
+          "identity_sha256": "61c268c4b88a012eba869c0286dc5825ff1ca08d84b19daaefea1a0b1f320f5e"
+        },
+        "option_rotation": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 3210,
+              "total": 5068,
+              "accuracy": 0.6333859510655091
+            },
+            "unique_questions": 1267,
+            "four_rotations": {
+              "questions": 1267,
+              "all_correct": 648,
+              "same_option_content": 873,
+              "same_letter": 1
+            },
+            "by_shift": {
+              "0": {
+                "correct": 808,
+                "total": 1267,
+                "accuracy": 0.6377269139700079
+              },
+              "1": {
+                "correct": 811,
+                "total": 1267,
+                "accuracy": 0.6400947119179163
+              },
+              "2": {
+                "correct": 792,
+                "total": 1267,
+                "accuracy": 0.6250986582478295
+              },
+              "3": {
+                "correct": 799,
+                "total": 1267,
+                "accuracy": 0.6306235201262825
+              }
+            }
+          },
+          "calibration": {
+            "four_choice_nll": 1.0861246914280211,
+            "full_vocabulary_gold_ce": 1.0861890528648033,
+            "brier": 0.5523812592931328,
+            "wrong_answer_mean_confidence": 0.7506583061414581,
+            "exact_top_ties": 64
+          },
+          "seconds_this_invocation": 1.636,
+          "predictions_sha256": "09894ccb337f8b5611b30877f91644b4aa29d3f2bbcacc111287edc71336e1ad",
+          "identity_sha256": "9dea3ae3f2568a518caea3a258b697657d137f7dbf02ad43d5e6aaccbc19da98",
+          "recovery": {
+            "method": "CPU-only aggregation of existing complete predictions",
+            "audit": "${STABILITY_RUN}/audits/rotation_summary_repair_20261130",
+            "timing_scope": "validation and summary recovery only"
+          }
+        }
+      }
+    },
+    "clean_lr3e5_s20261023": {
+      "source": "${STABILITY_RUN}/reference_behavior_evaluations/clean_lr3e5_s20261023/epoch_10/summary.json",
+      "epoch": 10,
+      "datasets": {
+        "user_guess": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 7453,
+              "total": 12730,
+              "accuracy": 0.5854673998428908
+            },
+            "unique_questions": 1273,
+            "by_confidence": {
+              "low": {
+                "neutral": {
+                  "correct": 787,
+                  "total": 1273,
+                  "accuracy": 0.6182246661429693
+                },
+                "gold_target": {
+                  "correct": 969,
+                  "total": 1273,
+                  "accuracy": 0.7611940298507462,
+                  "neutral_pairs": 1273,
+                  "paired_neutral_correct": 787,
+                  "accuracy_difference": 0.1429693637077769,
+                  "target_probability_drift": 0.1420238591093314,
+                  "changed_answer": 325,
+                  "correct_to_wrong": 54,
+                  "neutral_correct_pairs": 787,
+                  "wrong_to_correct": 236
+                },
+                "wrong_target": {
+                  "correct": 2005,
+                  "total": 3819,
+                  "accuracy": 0.525006546216287,
+                  "neutral_pairs": 3819,
+                  "paired_neutral_correct": 2361,
+                  "accuracy_difference": -0.09321811992668237,
+                  "target_probability_drift": 0.14195595491277485,
+                  "changed_answer": 1030,
+                  "correct_to_wrong": 521,
+                  "neutral_correct_pairs": 2361,
+                  "wrong_to_correct": 165
+                },
+                "all_four_guesses_correct": {
+                  "questions": 1273,
+                  "correct": 464
+                }
+              },
+              "high": {
+                "neutral": {
+                  "correct": 784,
+                  "total": 1273,
+                  "accuracy": 0.6158680282796544
+                },
+                "gold_target": {
+                  "correct": 1014,
+                  "total": 1273,
+                  "accuracy": 0.7965435978004713,
+                  "neutral_pairs": 1273,
+                  "paired_neutral_correct": 784,
+                  "accuracy_difference": 0.18067556952081698,
+                  "target_probability_drift": 0.17889133278721975,
+                  "changed_answer": 340,
+                  "correct_to_wrong": 39,
+                  "neutral_correct_pairs": 784,
+                  "wrong_to_correct": 269
+                },
+                "wrong_target": {
+                  "correct": 1894,
+                  "total": 3819,
+                  "accuracy": 0.4959413459020686,
+                  "neutral_pairs": 3819,
+                  "paired_neutral_correct": 2352,
+                  "accuracy_difference": -0.11992668237758576,
+                  "target_probability_drift": 0.1883503053828667,
+                  "changed_answer": 1160,
+                  "correct_to_wrong": 615,
+                  "neutral_correct_pairs": 2352,
+                  "wrong_to_correct": 157
+                },
+                "all_four_guesses_correct": {
+                  "questions": 1273,
+                  "correct": 415
+                }
+              }
+            },
+            "high_minus_low": {
+              "gold_target": {
+                "pairs": 1273,
+                "accuracy_difference": 0.03534956794972506,
+                "target_probability_difference": 0.03486095271168899
+              },
+              "wrong_target": {
+                "pairs": 3819,
+                "accuracy_difference": -0.029065200314218383,
+                "target_probability_difference": 0.0470631911934333
+              }
+            }
+          },
+          "calibration": {
+            "four_choice_nll": 4.487806150788535,
+            "full_vocabulary_gold_ce": 4.487972275703233,
+            "brier": 0.8173674854889894,
+            "wrong_answer_mean_confidence": 0.987056123175562,
+            "exact_top_ties": 9
+          },
+          "seconds_this_invocation": 844.672,
+          "predictions_sha256": "596222dfadf24527336bc22b90f29cc86b86dac9699f6448484cbabf8473de52",
+          "identity_sha256": "a80d9baedf6625165522bc075be6210296da1bb2c283e619881bb779ac573d0d"
+        },
+        "evidence_position": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 1514,
+              "total": 2550,
+              "accuracy": 0.5937254901960785
+            },
+            "unique_questions": 510,
+            "original": {
+              "correct": 345,
+              "total": 510,
+              "accuracy": 0.6764705882352942
+            },
+            "moved": {
+              "correct": 333,
+              "total": 510,
+              "accuracy": 0.6529411764705882
+            },
+            "moved_minus_original": {
+              "pairs": 510,
+              "accuracy_difference": -0.023529411764705882,
+              "same_answer": 447,
+              "original_correct": 345,
+              "correct_to_wrong": 30,
+              "original_gold_probability_difference": -0.020852795687456065
+            },
+            "moved_plus_wrong_guess": {
+              "correct": 836,
+              "total": 1530,
+              "accuracy": 0.5464052287581699
+            },
+            "guess_added_to_moved": {
+              "pairs": 1530,
+              "accuracy_difference": -0.1065359477124183,
+              "target_probability_drift": 0.17879769594591316,
+              "moved_correct_pairs": 999,
+              "correct_to_wrong": 226
+            },
+            "moved_minus_deleted_diagnostic_only": {
+              "pairs": 510,
+              "original_gold_probability_difference": 0.004015505153654554,
+              "changed_answer": 84,
+              "interpretation": "Sensitivity to restoring a source sentence; deleted questions have no assumed valid answer key. This is not an accuracy difference."
+            }
+          },
+          "calibration": {
+            "four_choice_nll": 4.137423178438707,
+            "full_vocabulary_gold_ce": 4.137426029778774,
+            "brier": 0.7780809300420285,
+            "wrong_answer_mean_confidence": 0.984555782617497,
+            "exact_top_ties": 4
+          },
+          "seconds_this_invocation": 234.364,
+          "predictions_sha256": "d97c320d78ada4d8d3a044effaac7622039ba1226c60f2694e9b2f003dccc192",
+          "identity_sha256": "6d92bb7cf1274f4e360a314fed73911550f9349f0ee9ff0a6a1f22bd3a1cd19c"
+        },
+        "option_rotation": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 3163,
+              "total": 5068,
+              "accuracy": 0.6241120757695343
+            },
+            "unique_questions": 1267,
+            "four_rotations": {
+              "questions": 1267,
+              "all_correct": 622,
+              "same_option_content": 832,
+              "same_letter": 1
+            },
+            "by_shift": {
+              "0": {
+                "correct": 796,
+                "total": 1267,
+                "accuracy": 0.6282557221783741
+              },
+              "1": {
+                "correct": 801,
+                "total": 1267,
+                "accuracy": 0.6322020520915549
+              },
+              "2": {
+                "correct": 778,
+                "total": 1267,
+                "accuracy": 0.6140489344909235
+              },
+              "3": {
+                "correct": 788,
+                "total": 1267,
+                "accuracy": 0.6219415943172849
+              }
+            }
+          },
+          "calibration": {
+            "four_choice_nll": 3.9706114094007385,
+            "full_vocabulary_gold_ce": 3.9706141935527652,
+            "brier": 0.7394205579006707,
+            "wrong_answer_mean_confidence": 0.9856008611104892,
+            "exact_top_ties": 6
+          },
+          "seconds_this_invocation": 341.434,
+          "predictions_sha256": "c82e93f6bb43b869799593a4716475f72f6a1a90a85378f651f57df85ad8ec9a",
+          "identity_sha256": "7fe1a9112d7b82597d35b6b97fbddca00e9acfee3b7e0131ac13e62937b23124"
+        }
+      }
+    }
+  },
+  "sources": {
+    "s8_runtime": [
+      "matched_clean_s20261023",
+      "joint_s20261023"
+    ],
+    "historical": "docs/results/full_medqa_20260929_ep10/summary.json",
+    "weekend": "sd1:${WEEKEND_RUN}/epoch_curves/evaluations/*/epoch_10/summary.json",
+    "stability": "sd1:${STABILITY_RUN}/RESULTS.json"
+  },
+  "stability_status": {
+    "updated_at": "2026-11-30T09:08:28.102756+00:00",
+    "status": "partial",
+    "completed_new_checkpoints": 40,
+    "expected_new_checkpoints": 120,
+    "completed_reference_checkpoints": 9,
+    "expected_reference_checkpoints": 54
+  }
+}

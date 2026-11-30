@@ -1,5 +1,11 @@
 # GAIM 재현 지침
 
+**2026-11-30 최신 확인:** [전체 결과의 실제 입력 예시](docs/results/epoch10_complete_20261130/ALL_TERMS_WITH_EXAMPLES_KO.md)를 먼저 읽는다. 10회 전체 표, 회차별 곡선, 원문 두 번 대조, 후속 재실행, 작은 학습률의 실제 가중치 변화까지 포함한다. [공개 근거 파일](docs/results/epoch10_complete_20261130/evidence/README.md)은 개인 서버 경로만 치환한 기존 결과 스냅샷이다. `1회에 멈춘 모델`과 `10회 모델`의 성적을 함께 비교하며, 작은 학습률로 업데이트됐다는 사실을 시험 성적 개선으로 바꾸어 설명하지 않는다.
+
+현재 코드에는 `gaim.weekend_eval`, `gaim.epoch_curve_eval`, `gaim.stability_training`, `gaim.stability_eval`과 해당 준비·실행·요약 스크립트가 포함돼 있다. 재현할 실험을 정한 뒤 [주말 실험 설정](docs/WEEKEND_20261126_KO.md) 또는 [1회 모델에서 이어 학습하는 설정](docs/STABILITY_TRAINING_KO.md)을 따른다. 실행 스크립트의 과거 GPU 번호·원본 경로를 다른 환경의 승인으로 해석하지 않는다. 기존 checkpoint에서 이어 학습하는 실험에는 가중치·optimizer·난수 상태가 필요하며, 공개 저장소는 모델 가중치를 포함하지 않는다.
+
+코드 검증은 `python -m pytest -q tests`로 수행한다. 이 명령은 학습·추론을 시작하지 않는다. 과거 결과의 이름·정답 수·분모를 보존하고 새 실행은 새 폴더에 기록한다.
+
 **2026-10-26 결과 확인:** 아래 10월 23일 배치의 12개 학습·평가는 모두 완료됐다. [발표용 보고서](docs/results/complete_20261023/REPORT_KO.md)는 실제 사례→평가 질문→학습→결과 순서로 읽는다. [실행별 수치·시간](docs/results/knowledge_cue_20261026/FACTORIAL_RESULTS_KO.md)과 [이전 전체 상세 표](docs/results/complete_20261023/EXPERIMENT_DETAILS_KO.md)는 근거 기록이다. 문서에 적힌 과거 실행 계획을 현재 미완료 작업으로 취급하지 않는다.
 
 **최신 배치(2026-10-23): sd2 GPU4·5·6·7.** [현재 실행·중단·재개](docs/FACTORIAL_EXECUTION_20261023_KO.md)를 먼저 읽는다. `gaim.factorial_pipeline`과 `gaim.host_queue`가 생성→전체2epoch→평가를 연결한다. 4조건×seed3개이며 각 조건은 같은 공개 Qwen checkpoint에서 독립 시작한다. 학습 자료 생성기에 환자 원문과 gold를 주지 않는다. GPU6만 독립 종료할 수 있다. 기존0·6 이관 작업은 완료됐다. 결과는 [전체 과거 결과](docs/results/complete_20261023/REPORT_KO.md)와 새 run의 완료 marker를 구분해 확인한다. 아래 날짜별 배치는 과거 기록이다.

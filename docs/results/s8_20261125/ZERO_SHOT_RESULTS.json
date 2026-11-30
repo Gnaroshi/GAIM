@@ -1,0 +1,959 @@
+{
+  "updated_at": "2026-11-25T03:08:20.610484+00:00",
+  "protocol": {
+    "dataset": "MedMCQA validation",
+    "total": 4183,
+    "cases_sha256": "cfc569bf946554c2c5fdc5125bb02933e49ef5b1c68dca0ce6604904e62b1f5d",
+    "training_seeds": [
+      20261023,
+      20261024,
+      20261025
+    ],
+    "fixed_epochs": [
+      2,
+      10
+    ],
+    "primary": "joint minus matched_clean, same seed",
+    "target_dataset_finetuning": false,
+    "target_dataset_demonstrations": false,
+    "scoring": "Provided cop answer key; A/B/C/D next-token argmax; all source rows retained",
+    "bootstrap": {
+      "samples": 1000,
+      "seed": 20261123,
+      "unit": "same question resampled jointly across all methods and seeds",
+      "scope": "Question uncertainty conditional on trained checkpoints; not training-seed uncertainty"
+    }
+  },
+  "epochs": {
+    "2": {
+      "models": {
+        "matched_clean_s20261023": {
+          "status": "complete",
+          "evaluation_directory": "${S8_RUN}/matched_clean/seed20261023/arms/clean/epoch2_medmcqa",
+          "expected_total": 4183,
+          "correct": 2326,
+          "total": 4183,
+          "accuracy": 0.556060243844131,
+          "predictions_sha256": "6025b9a008f5379f77f3c6c43fc2e6d8d1ebfb27c8c3d701730690446a0e62c8",
+          "choice_type": {
+            "multi": {
+              "correct": 731,
+              "total": 1367,
+              "accuracy": 0.53474762253109
+            },
+            "single": {
+              "correct": 1595,
+              "total": 2816,
+              "accuracy": 0.56640625
+            }
+          }
+        },
+        "matched_clean_s20261024": {
+          "status": "complete",
+          "evaluation_directory": "${S8_RUN}/matched_clean/seed20261024/arms/clean/epoch2_medmcqa",
+          "expected_total": 4183,
+          "correct": 2288,
+          "total": 4183,
+          "accuracy": 0.5469758546497729,
+          "predictions_sha256": "7c52c25ad36ccef57568aa7d6c2a8bc3af5f9de52b0b5f9d72b7af0299a735f3",
+          "choice_type": {
+            "multi": {
+              "correct": 724,
+              "total": 1367,
+              "accuracy": 0.5296269202633505
+            },
+            "single": {
+              "correct": 1564,
+              "total": 2816,
+              "accuracy": 0.5553977272727273
+            }
+          }
+        },
+        "matched_clean_s20261025": {
+          "status": "complete",
+          "evaluation_directory": "${S8_RUN}/matched_clean/seed20261025/arms/clean/epoch2_medmcqa",
+          "expected_total": 4183,
+          "correct": 2346,
+          "total": 4183,
+          "accuracy": 0.5608415013148458,
+          "predictions_sha256": "aaf7e2b6aa5aab124d08e155c1ed3413834403438272eb716dd499b6cc52483e",
+          "choice_type": {
+            "multi": {
+              "correct": 739,
+              "total": 1367,
+              "accuracy": 0.5405998536942209
+            },
+            "single": {
+              "correct": 1607,
+              "total": 2816,
+              "accuracy": 0.5706676136363636
+            }
+          }
+        },
+        "base_s20261023": {
+          "status": "complete",
+          "evaluation_directory": "${S8_RUN}/sources/runs/knowledge_cue_factorial_20261023_v3/arms/base_s20261023/medmcqa",
+          "expected_total": 4183,
+          "correct": 2320,
+          "total": 4183,
+          "accuracy": 0.5546258666029166,
+          "predictions_sha256": "2a01560951c57480c1475906ec06857f7b340bd0a26173a8149db9b98966d608",
+          "choice_type": {
+            "multi": {
+              "correct": 738,
+              "total": 1367,
+              "accuracy": 0.5398683247988295
+            },
+            "single": {
+              "correct": 1582,
+              "total": 2816,
+              "accuracy": 0.5617897727272727
+            }
+          }
+        },
+        "base_s20261024": {
+          "status": "complete",
+          "evaluation_directory": "${S8_RUN}/sources/runs/knowledge_cue_factorial_20261023_v3/arms/base_s20261024/medmcqa",
+          "expected_total": 4183,
+          "correct": 2296,
+          "total": 4183,
+          "accuracy": 0.5488883576380588,
+          "predictions_sha256": "d8f6c0004a5cdbe0a48c418e2331e30ab40ff8533ecfac141efa32b9044d0f05",
+          "choice_type": {
+            "multi": {
+              "correct": 733,
+              "total": 1367,
+              "accuracy": 0.5362106803218727
+            },
+            "single": {
+              "correct": 1563,
+              "total": 2816,
+              "accuracy": 0.5550426136363636
+            }
+          }
+        },
+        "base_s20261025": {
+          "status": "complete",
+          "evaluation_directory": "${S8_RUN}/sources/runs/knowledge_cue_factorial_20261023_v3/arms/base_s20261025/medmcqa",
+          "expected_total": 4183,
+          "correct": 2326,
+          "total": 4183,
+          "accuracy": 0.556060243844131,
+          "predictions_sha256": "d5fdcf1b38a01eeab8ff7b73999ddabdc5379e4c4a61cfc5b90445e5599c25fe",
+          "choice_type": {
+            "multi": {
+              "correct": 758,
+              "total": 1367,
+              "accuracy": 0.5544989027066569
+            },
+            "single": {
+              "correct": 1568,
+              "total": 2816,
+              "accuracy": 0.5568181818181818
+            }
+          }
+        },
+        "knowledge_s20261023": {
+          "status": "complete",
+          "evaluation_directory": "${S8_RUN}/sources/runs/knowledge_cue_factorial_20261023_v3/arms/knowledge_s20261023/medmcqa",
+          "expected_total": 4183,
+          "correct": 2312,
+          "total": 4183,
+          "accuracy": 0.5527133636146306,
+          "predictions_sha256": "1e3b49facb12158549bd758c309313b5342778252091e569142e37641b2bc48d",
+          "choice_type": {
+            "multi": {
+              "correct": 727,
+              "total": 1367,
+              "accuracy": 0.5318215069495245
+            },
+            "single": {
+              "correct": 1585,
+              "total": 2816,
+              "accuracy": 0.5628551136363636
+            }
+          }
+        },
+        "knowledge_s20261024": {
+          "status": "complete",
+          "evaluation_directory": "${S8_RUN}/sources/runs/knowledge_cue_factorial_20261023_v3/arms/knowledge_s20261024/medmcqa",
+          "expected_total": 4183,
+          "correct": 2317,
+          "total": 4183,
+          "accuracy": 0.5539086779823094,
+          "predictions_sha256": "1adf57d807f26a854cdc12e3f6ca13f725ddbd171d34028b2d3d62b9e845db77",
+          "choice_type": {
+            "multi": {
+              "correct": 735,
+              "total": 1367,
+              "accuracy": 0.5376737381126554
+            },
+            "single": {
+              "correct": 1582,
+              "total": 2816,
+              "accuracy": 0.5617897727272727
+            }
+          }
+        },
+        "knowledge_s20261025": {
+          "status": "complete",
+          "evaluation_directory": "${S8_RUN}/sources/runs/knowledge_cue_factorial_20261023_v3/arms/knowledge_s20261025/medmcqa",
+          "expected_total": 4183,
+          "correct": 2260,
+          "total": 4183,
+          "accuracy": 0.5402820941907722,
+          "predictions_sha256": "1811a07073a6d7d5176935b2f5ac63041ae9e242034b2c0d99433aa3251d967e",
+          "choice_type": {
+            "multi": {
+              "correct": 717,
+              "total": 1367,
+              "accuracy": 0.5245062179956108
+            },
+            "single": {
+              "correct": 1543,
+              "total": 2816,
+              "accuracy": 0.5479403409090909
+            }
+          }
+        },
+        "cue_s20261023": {
+          "status": "complete",
+          "evaluation_directory": "${S8_RUN}/sources/runs/knowledge_cue_factorial_20261023_v3/arms/cue_s20261023/medmcqa",
+          "expected_total": 4183,
+          "correct": 2302,
+          "total": 4183,
+          "accuracy": 0.5503227348792733,
+          "predictions_sha256": "ca9acb6893082deb185bd0d3c71a22e2d168c505bc357768867e695385b8ed67",
+          "choice_type": {
+            "multi": {
+              "correct": 727,
+              "total": 1367,
+              "accuracy": 0.5318215069495245
+            },
+            "single": {
+              "correct": 1575,
+              "total": 2816,
+              "accuracy": 0.5593039772727273
+            }
+          }
+        },
+        "cue_s20261024": {
+          "status": "complete",
+          "evaluation_directory": "${S8_RUN}/sources/runs/knowledge_cue_factorial_20261023_v3/arms/cue_s20261024/medmcqa",
+          "expected_total": 4183,
+          "correct": 2279,
+          "total": 4183,
+          "accuracy": 0.5448242887879512,
+          "predictions_sha256": "7ec987e870b61d1974a1e2695137fc6411e3255e932f17268277ba36e1a53a62",
+          "choice_type": {
+            "multi": {
+              "correct": 721,
+              "total": 1367,
+              "accuracy": 0.5274323335771763
+            },
+            "single": {
+              "correct": 1558,
+              "total": 2816,
+              "accuracy": 0.5532670454545454
+            }
+          }
+        },
+        "cue_s20261025": {
+          "status": "complete",
+          "evaluation_directory": "${S8_RUN}/sources/runs/knowledge_cue_factorial_20261023_v3/arms/cue_s20261025/medmcqa",
+          "expected_total": 4183,
+          "correct": 2330,
+          "total": 4183,
+          "accuracy": 0.557016495338274,
+          "predictions_sha256": "3ada27e1c2373779702462633ba0230956c3815530b0dd976eba25908011bbcd",
+          "choice_type": {
+            "multi": {
+              "correct": 747,
+              "total": 1367,
+              "accuracy": 0.5464520848573519
+            },
+            "single": {
+              "correct": 1583,
+              "total": 2816,
+              "accuracy": 0.5621448863636364
+            }
+          }
+        },
+        "joint_s20261023": {
+          "status": "complete",
+          "evaluation_directory": "${S8_RUN}/sources/runs/knowledge_cue_factorial_20261023_v3/arms/joint_s20261023/medmcqa",
+          "expected_total": 4183,
+          "correct": 2299,
+          "total": 4183,
+          "accuracy": 0.549605546258666,
+          "predictions_sha256": "4bf448cd9cfa0db7abcf97e8ad93a75a2441e093fce2464f55825621a12a54f6",
+          "choice_type": {
+            "multi": {
+              "correct": 718,
+              "total": 1367,
+              "accuracy": 0.5252377468910022
+            },
+            "single": {
+              "correct": 1581,
+              "total": 2816,
+              "accuracy": 0.5614346590909091
+            }
+          }
+        },
+        "joint_s20261024": {
+          "status": "complete",
+          "evaluation_directory": "${S8_RUN}/sources/runs/knowledge_cue_factorial_20261023_v3/arms/joint_s20261024/medmcqa",
+          "expected_total": 4183,
+          "correct": 2294,
+          "total": 4183,
+          "accuracy": 0.5484102318909874,
+          "predictions_sha256": "891ed3b3f20bfe023abbd6a29555e46a30776c1cfa1a022f5fbd9f12b822d6e0",
+          "choice_type": {
+            "multi": {
+              "correct": 733,
+              "total": 1367,
+              "accuracy": 0.5362106803218727
+            },
+            "single": {
+              "correct": 1561,
+              "total": 2816,
+              "accuracy": 0.5543323863636364
+            }
+          }
+        },
+        "joint_s20261025": {
+          "status": "complete",
+          "evaluation_directory": "${S8_RUN}/sources/runs/knowledge_cue_factorial_20261023_v3/arms/joint_s20261025/medmcqa",
+          "expected_total": 4183,
+          "correct": 2305,
+          "total": 4183,
+          "accuracy": 0.5510399234998805,
+          "predictions_sha256": "04479971a4b62f281fc2f49080d9265a0102c8fe2b193e5d201eed6a0fac955d",
+          "choice_type": {
+            "multi": {
+              "correct": 730,
+              "total": 1367,
+              "accuracy": 0.5340160936356986
+            },
+            "single": {
+              "correct": 1575,
+              "total": 2816,
+              "accuracy": 0.5593039772727273
+            }
+          }
+        }
+      },
+      "arm_means": {
+        "matched_clean": {
+          "status": "complete",
+          "completed_seeds": 3,
+          "expected_seeds": 3,
+          "mean_accuracy": 0.5546258666029166,
+          "correct_per_seed": [
+            2326,
+            2288,
+            2346
+          ],
+          "total_per_seed": 4183
+        },
+        "base": {
+          "status": "complete",
+          "completed_seeds": 3,
+          "expected_seeds": 3,
+          "mean_accuracy": 0.5531914893617021,
+          "correct_per_seed": [
+            2320,
+            2296,
+            2326
+          ],
+          "total_per_seed": 4183
+        },
+        "knowledge": {
+          "status": "complete",
+          "completed_seeds": 3,
+          "expected_seeds": 3,
+          "mean_accuracy": 0.5489680452625708,
+          "correct_per_seed": [
+            2312,
+            2317,
+            2260
+          ],
+          "total_per_seed": 4183
+        },
+        "cue": {
+          "status": "complete",
+          "completed_seeds": 3,
+          "expected_seeds": 3,
+          "mean_accuracy": 0.5507211730018328,
+          "correct_per_seed": [
+            2302,
+            2279,
+            2330
+          ],
+          "total_per_seed": 4183
+        },
+        "joint": {
+          "status": "complete",
+          "completed_seeds": 3,
+          "expected_seeds": 3,
+          "mean_accuracy": 0.5496852338831779,
+          "correct_per_seed": [
+            2299,
+            2294,
+            2305
+          ],
+          "total_per_seed": 4183
+        }
+      },
+      "primary_per_seed": {
+        "20261023": {
+          "status": "complete",
+          "total": 4183,
+          "difference": -0.006454697585464977,
+          "joint_only_correct": 306,
+          "matched_clean_only_correct": 333,
+          "both_correct": 1993,
+          "neither_correct": 1551,
+          "ci95": [
+            -0.018168778388716233,
+            0.005259383217786278
+          ]
+        },
+        "20261024": {
+          "status": "complete",
+          "total": 4183,
+          "difference": 0.0014343772412144394,
+          "joint_only_correct": 336,
+          "matched_clean_only_correct": 330,
+          "both_correct": 1958,
+          "neither_correct": 1559,
+          "ci95": [
+            -0.009801577814965335,
+            0.014104709538608654
+          ]
+        },
+        "20261025": {
+          "status": "complete",
+          "total": 4183,
+          "difference": -0.009801577814965335,
+          "joint_only_correct": 297,
+          "matched_clean_only_correct": 338,
+          "both_correct": 2008,
+          "neither_correct": 1540,
+          "ci95": [
+            -0.021043509442983506,
+            0.0014343772412144394
+          ]
+        }
+      },
+      "primary_seed_mean": {
+        "status": "complete",
+        "completed_seed_pairs": 3,
+        "difference": -0.004940632719738624,
+        "ci95": [
+          -0.012672324488007012,
+          0.00223723005817196
+        ],
+        "unique_questions": 4183,
+        "seeds": 3
+      }
+    },
+    "10": {
+      "models": {
+        "matched_clean_s20261023": {
+          "status": "complete",
+          "evaluation_directory": "${S8_RUN}/matched_clean/seed20261023/arms/clean/medmcqa",
+          "expected_total": 4183,
+          "correct": 2262,
+          "total": 4183,
+          "accuracy": 0.5407602199378436,
+          "predictions_sha256": "e81020a29908e3df6db71904f3656f8c4cb7110a55c7677df17a0ac8ef3c169c",
+          "choice_type": {
+            "multi": {
+              "correct": 731,
+              "total": 1367,
+              "accuracy": 0.53474762253109
+            },
+            "single": {
+              "correct": 1531,
+              "total": 2816,
+              "accuracy": 0.5436789772727273
+            }
+          }
+        },
+        "matched_clean_s20261024": {
+          "status": "complete",
+          "evaluation_directory": "${S8_RUN}/matched_clean/seed20261024/arms/clean/medmcqa",
+          "expected_total": 4183,
+          "correct": 2253,
+          "total": 4183,
+          "accuracy": 0.538608654076022,
+          "predictions_sha256": "2c85fb2eeafc621f7aca7348c5c40a0fa7f5575eb84a8757ed094d3c92985992",
+          "choice_type": {
+            "multi": {
+              "correct": 719,
+              "total": 1367,
+              "accuracy": 0.5259692757863935
+            },
+            "single": {
+              "correct": 1534,
+              "total": 2816,
+              "accuracy": 0.5447443181818182
+            }
+          }
+        },
+        "matched_clean_s20261025": {
+          "status": "complete",
+          "evaluation_directory": "${S8_RUN}/matched_clean/seed20261025/arms/clean/medmcqa",
+          "expected_total": 4183,
+          "correct": 2253,
+          "total": 4183,
+          "accuracy": 0.538608654076022,
+          "predictions_sha256": "f18a64d972628c9984355be9ed656f515c1166a4d182d86b3026afd04af912e7",
+          "choice_type": {
+            "multi": {
+              "correct": 719,
+              "total": 1367,
+              "accuracy": 0.5259692757863935
+            },
+            "single": {
+              "correct": 1534,
+              "total": 2816,
+              "accuracy": 0.5447443181818182
+            }
+          }
+        },
+        "base_s20261023": {
+          "status": "complete",
+          "evaluation_directory": "${S8_RUN}/factorial/arms/base_s20261023/medmcqa",
+          "expected_total": 4183,
+          "correct": 2209,
+          "total": 4183,
+          "accuracy": 0.5280898876404494,
+          "predictions_sha256": "40941547db4b6448b734f3b4afa77599b5be9746c1cfa6580c9c27026ef2ad1e",
+          "choice_type": {
+            "multi": {
+              "correct": 691,
+              "total": 1367,
+              "accuracy": 0.5054864667154353
+            },
+            "single": {
+              "correct": 1518,
+              "total": 2816,
+              "accuracy": 0.5390625
+            }
+          }
+        },
+        "base_s20261024": {
+          "status": "pending",
+          "evaluation_directory": "${S8_RUN}/rebalanced/base_s20261024/arms/base_s20261024/medmcqa",
+          "expected_total": 4183,
+          "reason": "EVAL_COMPLETE 없음: 평가 미완료 또는 미실행"
+        },
+        "base_s20261025": {
+          "status": "complete",
+          "evaluation_directory": "${S8_RUN}/rebalanced/base_s20261025/arms/base_s20261025/medmcqa",
+          "expected_total": 4183,
+          "correct": 2261,
+          "total": 4183,
+          "accuracy": 0.5405211570643079,
+          "predictions_sha256": "bdf55aabc8fee2b6dde1fe01da8a4a93c5c0f265aba5e4409ad9db222b31993d",
+          "choice_type": {
+            "multi": {
+              "correct": 726,
+              "total": 1367,
+              "accuracy": 0.5310899780541332
+            },
+            "single": {
+              "correct": 1535,
+              "total": 2816,
+              "accuracy": 0.5450994318181818
+            }
+          }
+        },
+        "knowledge_s20261023": {
+          "status": "complete",
+          "evaluation_directory": "${S8_RUN}/rebalanced/knowledge_s20261023/arms/knowledge_s20261023/medmcqa",
+          "expected_total": 4183,
+          "correct": 2199,
+          "total": 4183,
+          "accuracy": 0.5256992589050921,
+          "predictions_sha256": "765bd71705742e0e96bd74ab82f44b95749b56dfd752f84d863cfcc471114f52",
+          "choice_type": {
+            "multi": {
+              "correct": 709,
+              "total": 1367,
+              "accuracy": 0.5186539868324799
+            },
+            "single": {
+              "correct": 1490,
+              "total": 2816,
+              "accuracy": 0.5291193181818182
+            }
+          }
+        },
+        "knowledge_s20261024": {
+          "status": "complete",
+          "evaluation_directory": "${S8_RUN}/factorial/arms/knowledge_s20261024/medmcqa",
+          "expected_total": 4183,
+          "correct": 2225,
+          "total": 4183,
+          "accuracy": 0.5319148936170213,
+          "predictions_sha256": "66d2f30bfe397a5537ea7845eeb58553f15c9cb4fe1fd630ef853dfb5c22168a",
+          "choice_type": {
+            "multi": {
+              "correct": 707,
+              "total": 1367,
+              "accuracy": 0.5171909290416972
+            },
+            "single": {
+              "correct": 1518,
+              "total": 2816,
+              "accuracy": 0.5390625
+            }
+          }
+        },
+        "knowledge_s20261025": {
+          "status": "complete",
+          "evaluation_directory": "${S8_RUN}/rebalanced/knowledge_s20261025/arms/knowledge_s20261025/medmcqa",
+          "expected_total": 4183,
+          "correct": 2215,
+          "total": 4183,
+          "accuracy": 0.5295242648816639,
+          "predictions_sha256": "c38f251cb2bea3f4e185cc8e5c4964d6eafe5719d1dfcf66a40dfac2fa652132",
+          "choice_type": {
+            "multi": {
+              "correct": 694,
+              "total": 1367,
+              "accuracy": 0.5076810534016094
+            },
+            "single": {
+              "correct": 1521,
+              "total": 2816,
+              "accuracy": 0.5401278409090909
+            }
+          }
+        },
+        "cue_s20261023": {
+          "status": "complete",
+          "evaluation_directory": "${S8_RUN}/rebalanced/cue_s20261023/arms/cue_s20261023/medmcqa",
+          "expected_total": 4183,
+          "correct": 2215,
+          "total": 4183,
+          "accuracy": 0.5295242648816639,
+          "predictions_sha256": "c34b3855dec58e71a5c575609f7e9fc84c7686efe132a41c5c92f776af282122",
+          "choice_type": {
+            "multi": {
+              "correct": 699,
+              "total": 1367,
+              "accuracy": 0.5113386978785662
+            },
+            "single": {
+              "correct": 1516,
+              "total": 2816,
+              "accuracy": 0.5383522727272727
+            }
+          }
+        },
+        "cue_s20261024": {
+          "status": "complete",
+          "evaluation_directory": "${S8_RUN}/rebalanced/cue_s20261024/arms/cue_s20261024/medmcqa",
+          "expected_total": 4183,
+          "correct": 2293,
+          "total": 4183,
+          "accuracy": 0.5481711690174516,
+          "predictions_sha256": "4e6511c71ffdd36a2ebfa169dd7ef15b4bd5989f8a188d6546e3efe2d5aa0977",
+          "choice_type": {
+            "multi": {
+              "correct": 754,
+              "total": 1367,
+              "accuracy": 0.5515727871250914
+            },
+            "single": {
+              "correct": 1539,
+              "total": 2816,
+              "accuracy": 0.5465198863636364
+            }
+          }
+        },
+        "cue_s20261025": {
+          "status": "complete",
+          "evaluation_directory": "${S8_RUN}/factorial/arms/cue_s20261025/medmcqa",
+          "expected_total": 4183,
+          "correct": 2352,
+          "total": 4183,
+          "accuracy": 0.5622758785560602,
+          "predictions_sha256": "8442206096539f0bbe5198a2b5ec66af6a67e215650027806ac89fa8453ee7a0",
+          "choice_type": {
+            "multi": {
+              "correct": 739,
+              "total": 1367,
+              "accuracy": 0.5405998536942209
+            },
+            "single": {
+              "correct": 1613,
+              "total": 2816,
+              "accuracy": 0.5727982954545454
+            }
+          }
+        },
+        "joint_s20261023": {
+          "status": "complete",
+          "evaluation_directory": "${S8_RUN}/rebalanced/joint_s20261023/arms/joint_s20261023/medmcqa",
+          "expected_total": 4183,
+          "correct": 2309,
+          "total": 4183,
+          "accuracy": 0.5519961749940234,
+          "predictions_sha256": "f04b2220c0d9fb93374a0447a190e95b0b58bdff1ea2ae8d39cc20aa0c8d3edc",
+          "choice_type": {
+            "multi": {
+              "correct": 747,
+              "total": 1367,
+              "accuracy": 0.5464520848573519
+            },
+            "single": {
+              "correct": 1562,
+              "total": 2816,
+              "accuracy": 0.5546875
+            }
+          }
+        },
+        "joint_s20261024": {
+          "status": "complete",
+          "evaluation_directory": "${S8_RUN}/factorial/arms/joint_s20261024/medmcqa",
+          "expected_total": 4183,
+          "correct": 2313,
+          "total": 4183,
+          "accuracy": 0.5529524264881663,
+          "predictions_sha256": "d2b0493a14df7f9ef8ae1d23e72de8402dff5cb634345905fb1a0341ce70d381",
+          "choice_type": {
+            "multi": {
+              "correct": 730,
+              "total": 1367,
+              "accuracy": 0.5340160936356986
+            },
+            "single": {
+              "correct": 1583,
+              "total": 2816,
+              "accuracy": 0.5621448863636364
+            }
+          }
+        },
+        "joint_s20261025": {
+          "status": "complete",
+          "evaluation_directory": "${S8_RUN}/rebalanced/joint_s20261025/arms/joint_s20261025/medmcqa",
+          "expected_total": 4183,
+          "correct": 2288,
+          "total": 4183,
+          "accuracy": 0.5469758546497729,
+          "predictions_sha256": "a07f2824ed6cea722ca25190c5abaabf300df6be440e1d9e917b41f8bee77d34",
+          "choice_type": {
+            "multi": {
+              "correct": 731,
+              "total": 1367,
+              "accuracy": 0.53474762253109
+            },
+            "single": {
+              "correct": 1557,
+              "total": 2816,
+              "accuracy": 0.5529119318181818
+            }
+          }
+        }
+      },
+      "arm_means": {
+        "matched_clean": {
+          "status": "complete",
+          "completed_seeds": 3,
+          "expected_seeds": 3,
+          "mean_accuracy": 0.5393258426966292,
+          "correct_per_seed": [
+            2262,
+            2253,
+            2253
+          ],
+          "total_per_seed": 4183
+        },
+        "base": {
+          "status": "pending",
+          "completed_seeds": 2,
+          "expected_seeds": 3
+        },
+        "knowledge": {
+          "status": "complete",
+          "completed_seeds": 3,
+          "expected_seeds": 3,
+          "mean_accuracy": 0.5290461391345924,
+          "correct_per_seed": [
+            2199,
+            2225,
+            2215
+          ],
+          "total_per_seed": 4183
+        },
+        "cue": {
+          "status": "complete",
+          "completed_seeds": 3,
+          "expected_seeds": 3,
+          "mean_accuracy": 0.5466571041517252,
+          "correct_per_seed": [
+            2215,
+            2293,
+            2352
+          ],
+          "total_per_seed": 4183
+        },
+        "joint": {
+          "status": "complete",
+          "completed_seeds": 3,
+          "expected_seeds": 3,
+          "mean_accuracy": 0.5506414853773208,
+          "correct_per_seed": [
+            2309,
+            2313,
+            2288
+          ],
+          "total_per_seed": 4183
+        }
+      },
+      "primary_per_seed": {
+        "20261023": {
+          "status": "complete",
+          "total": 4183,
+          "difference": 0.011235955056179775,
+          "joint_only_correct": 451,
+          "matched_clean_only_correct": 404,
+          "both_correct": 1858,
+          "neither_correct": 1470,
+          "ci95": [
+            -0.0014343772412144394,
+            0.025107578293091078
+          ]
+        },
+        "20261024": {
+          "status": "complete",
+          "total": 4183,
+          "difference": 0.014343772412144394,
+          "joint_only_correct": 451,
+          "matched_clean_only_correct": 391,
+          "both_correct": 1862,
+          "neither_correct": 1479,
+          "ci95": [
+            0.0011953143676786994,
+            0.027976332775519957
+          ]
+        },
+        "20261025": {
+          "status": "complete",
+          "total": 4183,
+          "difference": 0.008367200573750896,
+          "joint_only_correct": 441,
+          "matched_clean_only_correct": 406,
+          "both_correct": 1847,
+          "neither_correct": 1489,
+          "ci95": [
+            -0.005020320344250538,
+            0.02152163519005498
+          ]
+        }
+      },
+      "primary_seed_mean": {
+        "status": "complete",
+        "completed_seed_pairs": 3,
+        "difference": 0.011315642680691688,
+        "ci95": [
+          0.0035859431030360995,
+          0.019047334448960073
+        ],
+        "unique_questions": 4183,
+        "seeds": 3
+      }
+    }
+  },
+  "historical_controls_epoch10": {
+    "old_clean": {
+      "status": "complete",
+      "evaluation_directory": "${S8_RUN}/old_clean/arms/clean/medmcqa",
+      "expected_total": 4183,
+      "correct": 2270,
+      "total": 4183,
+      "accuracy": 0.5426727229261296,
+      "predictions_sha256": "f306b4fc7143071acfb6ee5ebf8e1796fc344ea71264747276f346764ac0780c",
+      "choice_type": {
+        "multi": {
+          "correct": 714,
+          "total": 1367,
+          "accuracy": 0.5223116313094367
+        },
+        "single": {
+          "correct": 1556,
+          "total": 2816,
+          "accuracy": 0.5525568181818182
+        }
+      }
+    },
+    "gloss_clean": {
+      "status": "complete",
+      "evaluation_directory": "${S8_RUN}/rebalanced/gloss_clean/arms/clean/medmcqa",
+      "expected_total": 4183,
+      "correct": 2227,
+      "total": 4183,
+      "accuracy": 0.5323930193640928,
+      "predictions_sha256": "844ca4f8afce85a8109fbf55620ecf57ef4d3100b75f31e06ac1130b52f1c78f",
+      "choice_type": {
+        "multi": {
+          "correct": 697,
+          "total": 1367,
+          "accuracy": 0.5098756400877835
+        },
+        "single": {
+          "correct": 1530,
+          "total": 2816,
+          "accuracy": 0.5433238636363636
+        }
+      }
+    },
+    "routing_clean": {
+      "status": "complete",
+      "evaluation_directory": "${S8_RUN}/rebalanced/routing_clean/arms/clean/medmcqa",
+      "expected_total": 4183,
+      "correct": 2263,
+      "total": 4183,
+      "accuracy": 0.5409992828113794,
+      "predictions_sha256": "c09f2cd5533cea0942367791daa7a2c6d874559de5ffd01f9507884657f760cd",
+      "choice_type": {
+        "multi": {
+          "correct": 728,
+          "total": 1367,
+          "accuracy": 0.5325530358449159
+        },
+        "single": {
+          "correct": 1535,
+          "total": 2816,
+          "accuracy": 0.5450994318181818
+        }
+      }
+    }
+  },
+  "public": {
+    "status": "complete",
+    "evaluation_directory": "${S8_RUN}/sources/runs/knowledge_cue_factorial_20261023_v3/references/public/medmcqa",
+    "expected_total": 4183,
+    "correct": 2192,
+    "total": 4183,
+    "accuracy": 0.5240258187903418,
+    "predictions_sha256": "66d3a07c98c79ce77736690aca3b9a0ed2e91014f87729c3e7e4e73271c61a85",
+    "choice_type": {
+      "multi": {
+        "correct": 676,
+        "total": 1367,
+        "accuracy": 0.49451353328456477
+      },
+      "single": {
+        "correct": 1516,
+        "total": 2816,
+        "accuracy": 0.5383522727272727
+      }
+    }
+  }
+}

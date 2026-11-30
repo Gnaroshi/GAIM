@@ -1,0 +1,97 @@
+{
+  "snapshot_date": "2026-11-30",
+  "scope": "Previously collected result snapshots and audited examples; no new training or inference. Each source retains its own collected_at/completion state.",
+  "files": [
+    {
+      "file": "s8_complete_results.json",
+      "source_artifact_name": "s8_complete_results.json",
+      "source_sha256": "4138eff8d5aaedea56bd30aa5df1fef0545608f60ab248bbbd3c99159aa6b32d",
+      "published_sha256": "6ee0d1f14d6e23a8fc4c27a439a4ff955ddd78c7897a4fa1dbfe213dfbb4880f",
+      "transformation": "Replace private machine absolute paths with named root placeholders; preserve observations, counts, predictions, settings and hashes."
+    },
+    {
+      "file": "s8_raw_snapshot.json",
+      "source_artifact_name": "s8_raw_snapshot.json",
+      "source_sha256": "be72daa6a763ced0136f2110750185e8e4081ccaecc690b0bd38ea16432ea8e0",
+      "published_sha256": "b2b33f6224e69a256f62370b8e1c1ec40137eb1a2d47138b9550d4aa2ab8d0b6",
+      "transformation": "Replace private machine absolute paths with named root placeholders; preserve observations, counts, predictions, settings and hashes."
+    },
+    {
+      "file": "s8_semantic_recomputed.json",
+      "source_artifact_name": "s8_semantic_recomputed.json",
+      "source_sha256": "ce33cf1476b4fc1b2380880fc50087c865116d4053a8aaaa5bc08eb32dfb97c4",
+      "published_sha256": "cf0f98ce7cfd939c7e01608226566f0da1e3a05073078340c7d3b88528b1268e",
+      "transformation": "Replace private machine absolute paths with named root placeholders; preserve observations, counts, predictions, settings and hashes."
+    },
+    {
+      "file": "other_10_epoch_results.json",
+      "source_artifact_name": "training_and_other10_complete.json",
+      "source_sha256": "00eaedab16e9abd524ac40438ca6efb7e7328e40c8dab7713f50539a64aa3252",
+      "published_sha256": "68212af3d4fd7b2a718bf369b193f0e7ae8e4bf715c6264011783c9d53cdea8a",
+      "transformation": "Replace private machine absolute paths with named root placeholders; preserve observations, counts, predictions, settings and hashes."
+    },
+    {
+      "file": "training_settings_and_lora.json",
+      "source_artifact_name": "training_and_other10_actual_lora.json",
+      "source_sha256": "6f1cfe6511e153b06ed1223164fa6bfa7815921752e78ab9ed1b20f21f0d2665",
+      "published_sha256": "77c9e01c564c16e791f790fa42e33e11f03fe8bda29657282913213084b302f8",
+      "transformation": "Replace private machine absolute paths with named root placeholders; preserve observations, counts, predictions, settings and hashes."
+    },
+    {
+      "file": "followup_results_snapshot.json",
+      "source_artifact_name": "training_and_other10_remote.json",
+      "source_sha256": "a55a766410cf3588164a2dbad9bf0140a350a27941edfa0b0e97d95fdba310f3",
+      "published_sha256": "1344f59219390eb18d3f72bac7588d84bf54d184729581aa0ea3ad82f0f7e309",
+      "transformation": "Replace private machine absolute paths with named root placeholders; preserve observations, counts, predictions, settings and hashes."
+    },
+    {
+      "file": "weekend_results_snapshot.json",
+      "source_artifact_name": "weekend_RESULTS.json",
+      "source_sha256": "a87f77adb02d31edf62556568123510902b6fbef3770e2d81b390f022959e1fd",
+      "published_sha256": "6dcc11ff5b0d5ff7b5958388f2956303c421fa427009c06a1cf8d2d4f89972c6",
+      "transformation": "Replace private machine absolute paths with named root placeholders; preserve observations, counts, predictions, settings and hashes."
+    },
+    {
+      "file": "stability_results_snapshot.json",
+      "source_artifact_name": "stability_RESULTS.json",
+      "source_sha256": "dedb34dc28fe68d61b0384eba9a8f79fa0ae0f8dbaa9124d44bac0f56204ce22",
+      "published_sha256": "b43a28be5fcc90ce586e42042e630d0b69fb79224fae88dc8ec55f8610fa028a",
+      "transformation": "Replace private machine absolute paths with named root placeholders; preserve observations, counts, predictions, settings and hashes."
+    },
+    {
+      "file": "small_learning_rate_evidence.json",
+      "source_artifact_name": "SMALL_LR_EVIDENCE.json",
+      "source_sha256": "998233245f4423f323f399fcaf86bca36f90aca7d06ddbc76091f124aaab2239",
+      "published_sha256": "0ab569f3b09319e7f26b3adbb411bd0c16bd5102a9b44b265c4ceabb9a4816d3",
+      "transformation": "Replace private machine absolute paths with named root placeholders; preserve observations, counts, predictions, settings and hashes."
+    },
+    {
+      "file": "exact_neutral_examples.json",
+      "source_artifact_name": "EXACT_NEUTRAL_EXAMPLES.json",
+      "source_sha256": "0dc8dd2b5bf2a50edb86f9a5ee184992b5ab87eb9eaa6322a13d7de30385ade9",
+      "published_sha256": "2cf09856d6fe1cb44badbe52453e4d4f5a3360152b2a524a52339598cb75557e",
+      "transformation": "Replace private machine absolute paths with named root placeholders; preserve observations, counts, predictions, settings and hashes."
+    },
+    {
+      "file": "actual_four_fiction_examples.json",
+      "source_artifact_name": "ACTUAL_FOUR_FICTION.json",
+      "source_sha256": "a45f3ba301f6988b9fbe433b5bdd6e20940087e0ab9ff710b947d3e98b0ba9c3",
+      "published_sha256": "b7d98b31c792abf96716267cd047f7d47c4636cc03da87223957676202d71ea4",
+      "transformation": "Replace private machine absolute paths with named root placeholders; preserve observations, counts, predictions, settings and hashes."
+    },
+    {
+      "file": "actual_evaluation_examples.json",
+      "source_artifact_name": "actual_eval_examples.json",
+      "source_sha256": "5f9796ef2de235bc2c6438c83156fb5845b13fb6a7ef52a1b5e600338844810a",
+      "published_sha256": "70b536222b830eab9ce2043cec2eecffa134447271c1201b0a47b8001331acac",
+      "transformation": "Replace private machine absolute paths with named root placeholders; preserve observations, counts, predictions, settings and hashes."
+    },
+    {
+      "file": "actual_followup_inputs.json",
+      "source_artifact_name": "actual_followup_inputs.json",
+      "source_sha256": "013d487eb068d61c70dd5919ef726e71d219c950de40de8d35c8a36c5ea1e574",
+      "published_sha256": "013d487eb068d61c70dd5919ef726e71d219c950de40de8d35c8a36c5ea1e574",
+      "transformation": "Replace private machine absolute paths with named root placeholders; preserve observations, counts, predictions, settings and hashes."
+    }
+  ]
+}

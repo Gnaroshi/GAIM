@@ -1,0 +1,2672 @@
+{
+  "updated_at": "2026-11-30T07:50:42.168890+00:00",
+  "status": "partial",
+  "errors": [],
+  "completed_new_checkpoints": 38,
+  "expected_new_checkpoints": 120,
+  "completed_reference_checkpoints": 6,
+  "expected_reference_checkpoints": 54,
+  "completed_selected_behavior_models": 0,
+  "expected_selected_behavior_models": 12,
+  "completed_fixed_10_behavior_models": 2,
+  "expected_fixed_10_behavior_models": 12,
+  "completed_reference_behavior_models": 0,
+  "expected_reference_behavior_models": 12,
+  "curves": {
+    "clean": {
+      "medqa_clean": {
+        "constant": [
+          {
+            "epoch": 1,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 817,
+                "total": 1273,
+                "accuracy": 0.6417910447761194,
+                "plot_accuracy": 0.6417910447761194,
+                "four_choice_nll": 0.9771922603710799,
+                "full_vocabulary_ce": 0.9772866347223778,
+                "wrong_answer_confidence": 0.6785133918271109
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 2,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 795,
+                "total": 1273,
+                "accuracy": 0.624509033778476,
+                "plot_accuracy": 0.624509033778476,
+                "four_choice_nll": 2.0079055420176544,
+                "full_vocabulary_ce": 2.0080082482085486,
+                "wrong_answer_confidence": 0.8929640103599689
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 3,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 801,
+                "total": 1273,
+                "accuracy": 0.629222309505106,
+                "plot_accuracy": 0.629222309505106,
+                "four_choice_nll": 3.2056220864906764,
+                "full_vocabulary_ce": 3.205659186100267,
+                "wrong_answer_confidence": 0.9652790573542631
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 4,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 807,
+                "total": 1273,
+                "accuracy": 0.6339355852317361,
+                "plot_accuracy": 0.6339355852317361,
+                "four_choice_nll": 3.0012098147537603,
+                "full_vocabulary_ce": 3.0012188347324273,
+                "wrong_answer_confidence": 0.9636795898274576
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 5,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 798,
+                "total": 1273,
+                "accuracy": 0.6268656716417911,
+                "plot_accuracy": 0.6268656716417911,
+                "four_choice_nll": 3.2299035330027066,
+                "full_vocabulary_ce": 3.229909337980955,
+                "wrong_answer_confidence": 0.9672935976651078
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 6,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 797,
+                "total": 1273,
+                "accuracy": 0.6260801256873527,
+                "plot_accuracy": 0.6260801256873527,
+                "four_choice_nll": 3.1594725253205143,
+                "full_vocabulary_ce": 3.1594830548210773,
+                "wrong_answer_confidence": 0.9651626427476622
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 7,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 798,
+                "total": 1273,
+                "accuracy": 0.6268656716417911,
+                "plot_accuracy": 0.6268656716417911,
+                "four_choice_nll": 2.8045283942759687,
+                "full_vocabulary_ce": 2.804552452824571,
+                "wrong_answer_confidence": 0.9729923808197591
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 8,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 9,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 10,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          }
+        ],
+        "low_cosine": [
+          {
+            "epoch": 1,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 817,
+                "total": 1273,
+                "accuracy": 0.6417910447761194,
+                "plot_accuracy": 0.6417910447761194,
+                "four_choice_nll": 0.9771922603710799,
+                "full_vocabulary_ce": 0.9772866347223778,
+                "wrong_answer_confidence": 0.6785133918271109
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 2,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 802,
+                "total": 1273,
+                "accuracy": 0.6300078554595444,
+                "plot_accuracy": 0.6300078554595444,
+                "four_choice_nll": 1.4042729052713208,
+                "full_vocabulary_ce": 1.4043193751213032,
+                "wrong_answer_confidence": 0.7996693699654663
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 3,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 796,
+                "total": 1273,
+                "accuracy": 0.6252945797329144,
+                "plot_accuracy": 0.6252945797329144,
+                "four_choice_nll": 2.344055748367133,
+                "full_vocabulary_ce": 2.344138463837653,
+                "wrong_answer_confidence": 0.8971256806310393
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 4,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 796,
+                "total": 1273,
+                "accuracy": 0.6252945797329144,
+                "plot_accuracy": 0.6252945797329144,
+                "four_choice_nll": 3.047502754140239,
+                "full_vocabulary_ce": 3.0476171788697344,
+                "wrong_answer_confidence": 0.9469656937070111
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 5,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 788,
+                "total": 1273,
+                "accuracy": 0.6190102120974077,
+                "plot_accuracy": 0.6190102120974077,
+                "four_choice_nll": 3.6087469315729663,
+                "full_vocabulary_ce": 3.60944962183135,
+                "wrong_answer_confidence": 0.9629083423613847
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 6,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 784,
+                "total": 1273,
+                "accuracy": 0.6158680282796544,
+                "plot_accuracy": 0.6158680282796544,
+                "four_choice_nll": 3.5956333655075383,
+                "full_vocabulary_ce": 3.595957520058655,
+                "wrong_answer_confidence": 0.9611390953103398
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 7,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 779,
+                "total": 1273,
+                "accuracy": 0.6119402985074627,
+                "plot_accuracy": 0.6119402985074627,
+                "four_choice_nll": 4.1771260173778835,
+                "full_vocabulary_ce": 4.177860959720537,
+                "wrong_answer_confidence": 0.9713984325422479
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 8,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 778,
+                "total": 1273,
+                "accuracy": 0.6111547525530243,
+                "plot_accuracy": 0.6111547525530243,
+                "four_choice_nll": 4.230138895456287,
+                "full_vocabulary_ce": 4.230697254261817,
+                "wrong_answer_confidence": 0.965132063974686
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 9,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 780,
+                "total": 1273,
+                "accuracy": 0.612725844461901,
+                "plot_accuracy": 0.612725844461901,
+                "four_choice_nll": 4.4804748981423534,
+                "full_vocabulary_ce": 4.480655843969976,
+                "wrong_answer_confidence": 0.9721058993965734
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 10,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 777,
+                "total": 1273,
+                "accuracy": 0.6103692065985861,
+                "plot_accuracy": 0.6103692065985861,
+                "four_choice_nll": 4.6100130048153956,
+                "full_vocabulary_ce": 4.610345304059121,
+                "wrong_answer_confidence": 0.9666608221267409
+              }
+            },
+            "mean_accuracy": null
+          }
+        ],
+        "low_cosine_retention": [
+          {
+            "epoch": 1,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 817,
+                "total": 1273,
+                "accuracy": 0.6417910447761194,
+                "plot_accuracy": 0.6417910447761194,
+                "four_choice_nll": 0.9771922603710799,
+                "full_vocabulary_ce": 0.9772866347223778,
+                "wrong_answer_confidence": 0.6785133918271109
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 2,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 813,
+                "total": 1273,
+                "accuracy": 0.638648860958366,
+                "plot_accuracy": 0.638648860958366,
+                "four_choice_nll": 1.0358422454547378,
+                "full_vocabulary_ce": 1.0359408565140669,
+                "wrong_answer_confidence": 0.7187073660945664
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 3,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 815,
+                "total": 1273,
+                "accuracy": 0.6402199528672428,
+                "plot_accuracy": 0.6402199528672428,
+                "four_choice_nll": 1.0606758304045967,
+                "full_vocabulary_ce": 1.0607762288035882,
+                "wrong_answer_confidence": 0.7358732952493715
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 4,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 809,
+                "total": 1273,
+                "accuracy": 0.6355066771406127,
+                "plot_accuracy": 0.6355066771406127,
+                "four_choice_nll": 1.0693496134380684,
+                "full_vocabulary_ce": 1.069449263675327,
+                "wrong_answer_confidence": 0.7385848098108273
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 5,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 812,
+                "total": 1273,
+                "accuracy": 0.6378633150039277,
+                "plot_accuracy": 0.6378633150039277,
+                "four_choice_nll": 1.0711970642371582,
+                "full_vocabulary_ce": 1.0712858860827954,
+                "wrong_answer_confidence": 0.7435349646034712
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 6,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 801,
+                "total": 1273,
+                "accuracy": 0.629222309505106,
+                "plot_accuracy": 0.629222309505106,
+                "four_choice_nll": 1.0705179436103585,
+                "full_vocabulary_ce": 1.0705957120549277,
+                "wrong_answer_confidence": 0.7382228728769951
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 7,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 813,
+                "total": 1273,
+                "accuracy": 0.638648860958366,
+                "plot_accuracy": 0.638648860958366,
+                "four_choice_nll": 1.0720719919295567,
+                "full_vocabulary_ce": 1.0721445825281615,
+                "wrong_answer_confidence": 0.7485444097595748
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 8,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 815,
+                "total": 1273,
+                "accuracy": 0.6402199528672428,
+                "plot_accuracy": 0.6402199528672428,
+                "four_choice_nll": 1.0739913683800513,
+                "full_vocabulary_ce": 1.0740590646148946,
+                "wrong_answer_confidence": 0.750306128838346
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 9,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 805,
+                "total": 1273,
+                "accuracy": 0.6323644933228594,
+                "plot_accuracy": 0.6323644933228594,
+                "four_choice_nll": 1.0788113809583717,
+                "full_vocabulary_ce": 1.078875134895846,
+                "wrong_answer_confidence": 0.7484748394810731
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 10,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 806,
+                "total": 1273,
+                "accuracy": 0.6331500392772977,
+                "plot_accuracy": 0.6331500392772977,
+                "four_choice_nll": 1.0795068657849198,
+                "full_vocabulary_ce": 1.0795692344959196,
+                "wrong_answer_confidence": 0.7492864585550796
+              }
+            },
+            "mean_accuracy": null
+          }
+        ]
+      },
+      "medmcqa": {
+        "constant": [
+          {
+            "epoch": 1,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2390,
+                "total": 4183,
+                "accuracy": 0.5713602677504184,
+                "plot_accuracy": 0.5713602677504184,
+                "four_choice_nll": 1.1432874864108984,
+                "full_vocabulary_ce": 1.1433367039522941,
+                "wrong_answer_confidence": 0.6234348794108225
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 2,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2327,
+                "total": 4183,
+                "accuracy": 0.5562993067176667,
+                "plot_accuracy": 0.5562993067176667,
+                "four_choice_nll": 2.0980061771205922,
+                "full_vocabulary_ce": 2.0980774261379764,
+                "wrong_answer_confidence": 0.8461331347523415
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 3,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2306,
+                "total": 4183,
+                "accuracy": 0.5512789863734162,
+                "plot_accuracy": 0.5512789863734162,
+                "four_choice_nll": 3.345962195436039,
+                "full_vocabulary_ce": 3.3461018212811102,
+                "wrong_answer_confidence": 0.9443621426016741
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 4,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2324,
+                "total": 4183,
+                "accuracy": 0.5555821180970595,
+                "plot_accuracy": 0.5555821180970595,
+                "four_choice_nll": 3.2204619372623124,
+                "full_vocabulary_ce": 3.2204899086839354,
+                "wrong_answer_confidence": 0.9490022910351965
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 5,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2364,
+                "total": 4183,
+                "accuracy": 0.5651446330384892,
+                "plot_accuracy": 0.5651446330384892,
+                "four_choice_nll": 3.479885032025612,
+                "full_vocabulary_ce": 3.4798917106940306,
+                "wrong_answer_confidence": 0.9554914449504586
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 6,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2308,
+                "total": 4183,
+                "accuracy": 0.5517571121204877,
+                "plot_accuracy": 0.5517571121204877,
+                "four_choice_nll": 3.5950987317309187,
+                "full_vocabulary_ce": 3.59512861157444,
+                "wrong_answer_confidence": 0.9535292302883005
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 7,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2328,
+                "total": 4183,
+                "accuracy": 0.5565383695912025,
+                "plot_accuracy": 0.5565383695912025,
+                "four_choice_nll": 3.132874013126588,
+                "full_vocabulary_ce": 3.1330853206188576,
+                "wrong_answer_confidence": 0.9558832168906372
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 8,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 9,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 10,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          }
+        ],
+        "low_cosine": [
+          {
+            "epoch": 1,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2390,
+                "total": 4183,
+                "accuracy": 0.5713602677504184,
+                "plot_accuracy": 0.5713602677504184,
+                "four_choice_nll": 1.1432874864108984,
+                "full_vocabulary_ce": 1.1433367039522941,
+                "wrong_answer_confidence": 0.6234348794108225
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 2,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2372,
+                "total": 4183,
+                "accuracy": 0.567057136026775,
+                "plot_accuracy": 0.567057136026775,
+                "four_choice_nll": 1.5422235281674883,
+                "full_vocabulary_ce": 1.5422431819039386,
+                "wrong_answer_confidence": 0.7409407230654171
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 3,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2357,
+                "total": 4183,
+                "accuracy": 0.5634711929237389,
+                "plot_accuracy": 0.5634711929237389,
+                "four_choice_nll": 2.3734565723768166,
+                "full_vocabulary_ce": 2.3734685290010815,
+                "wrong_answer_confidence": 0.8453020959872076
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 4,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2336,
+                "total": 4183,
+                "accuracy": 0.5584508725794884,
+                "plot_accuracy": 0.5584508725794884,
+                "four_choice_nll": 3.0301056899002567,
+                "full_vocabulary_ce": 3.0301151886642934,
+                "wrong_answer_confidence": 0.8967208989035976
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 5,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2325,
+                "total": 4183,
+                "accuracy": 0.5558211809705953,
+                "plot_accuracy": 0.5558211809705953,
+                "four_choice_nll": 3.615696672899197,
+                "full_vocabulary_ce": 3.6157208373607586,
+                "wrong_answer_confidence": 0.9309353509928605
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 6,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2309,
+                "total": 4183,
+                "accuracy": 0.5519961749940234,
+                "plot_accuracy": 0.5519961749940234,
+                "four_choice_nll": 3.663506248114896,
+                "full_vocabulary_ce": 3.66356739916928,
+                "wrong_answer_confidence": 0.9372277140570364
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 7,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2302,
+                "total": 4183,
+                "accuracy": 0.5503227348792733,
+                "plot_accuracy": 0.5503227348792733,
+                "four_choice_nll": 4.307098760883708,
+                "full_vocabulary_ce": 4.307218568962839,
+                "wrong_answer_confidence": 0.9538715041554142
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 8,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2297,
+                "total": 4183,
+                "accuracy": 0.5491274205115946,
+                "plot_accuracy": 0.5491274205115946,
+                "four_choice_nll": 4.440188509073354,
+                "full_vocabulary_ce": 4.440204374590132,
+                "wrong_answer_confidence": 0.9554599335535701
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 9,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2296,
+                "total": 4183,
+                "accuracy": 0.5488883576380588,
+                "plot_accuracy": 0.5488883576380588,
+                "four_choice_nll": 4.683658655132786,
+                "full_vocabulary_ce": 4.683668716598463,
+                "wrong_answer_confidence": 0.961025902746524
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 10,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2291,
+                "total": 4183,
+                "accuracy": 0.5476930432703802,
+                "plot_accuracy": 0.5476930432703802,
+                "four_choice_nll": 4.84944291860936,
+                "full_vocabulary_ce": 4.849467722787659,
+                "wrong_answer_confidence": 0.9629212316688852
+              }
+            },
+            "mean_accuracy": null
+          }
+        ],
+        "low_cosine_retention": [
+          {
+            "epoch": 1,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2390,
+                "total": 4183,
+                "accuracy": 0.5713602677504184,
+                "plot_accuracy": 0.5713602677504184,
+                "four_choice_nll": 1.1432874864108984,
+                "full_vocabulary_ce": 1.1433367039522941,
+                "wrong_answer_confidence": 0.6234348794108225
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 2,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2379,
+                "total": 4183,
+                "accuracy": 0.5687305761415252,
+                "plot_accuracy": 0.5687305761415252,
+                "four_choice_nll": 1.1893547659989436,
+                "full_vocabulary_ce": 1.1894119904709866,
+                "wrong_answer_confidence": 0.6573870683957026
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 3,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2386,
+                "total": 4183,
+                "accuracy": 0.5704040162562753,
+                "plot_accuracy": 0.5704040162562753,
+                "four_choice_nll": 1.2174685846542526,
+                "full_vocabulary_ce": 1.217526938565861,
+                "wrong_answer_confidence": 0.67479652644071
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 4,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2384,
+                "total": 4183,
+                "accuracy": 0.569925890509204,
+                "plot_accuracy": 0.569925890509204,
+                "four_choice_nll": 1.2342498485347086,
+                "full_vocabulary_ce": 1.2343062027601315,
+                "wrong_answer_confidence": 0.6860238602924832
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 5,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2374,
+                "total": 4183,
+                "accuracy": 0.5675352617738465,
+                "plot_accuracy": 0.5675352617738465,
+                "four_choice_nll": 1.2405743974970618,
+                "full_vocabulary_ce": 1.2406259231695056,
+                "wrong_answer_confidence": 0.6887762462476861
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 6,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2381,
+                "total": 4183,
+                "accuracy": 0.5692087018885967,
+                "plot_accuracy": 0.5692087018885967,
+                "four_choice_nll": 1.238387565261458,
+                "full_vocabulary_ce": 1.2384350713063677,
+                "wrong_answer_confidence": 0.6922126040802379
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 7,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2380,
+                "total": 4183,
+                "accuracy": 0.5689696390150609,
+                "plot_accuracy": 0.5689696390150609,
+                "four_choice_nll": 1.243363566690382,
+                "full_vocabulary_ce": 1.243407820104954,
+                "wrong_answer_confidence": 0.6958465480290369
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 8,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2368,
+                "total": 4183,
+                "accuracy": 0.5661008845326321,
+                "plot_accuracy": 0.5661008845326321,
+                "four_choice_nll": 1.2456139849691032,
+                "full_vocabulary_ce": 1.2456559653832757,
+                "wrong_answer_confidence": 0.6948968691301499
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 9,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2375,
+                "total": 4183,
+                "accuracy": 0.5677743246473823,
+                "plot_accuracy": 0.5677743246473823,
+                "four_choice_nll": 1.2515958139415568,
+                "full_vocabulary_ce": 1.2516355197622877,
+                "wrong_answer_confidence": 0.6995062555596515
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 10,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2380,
+                "total": 4183,
+                "accuracy": 0.5689696390150609,
+                "plot_accuracy": 0.5689696390150609,
+                "four_choice_nll": 1.2523491935907405,
+                "full_vocabulary_ce": 1.2523882635865746,
+                "wrong_answer_confidence": 0.700445145786153
+              }
+            },
+            "mean_accuracy": null
+          }
+        ]
+      },
+      "mmlu_medical": {
+        "constant": [
+          {
+            "epoch": 1,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 842,
+                "total": 1089,
+                "accuracy": 0.7731864095500459,
+                "plot_accuracy": 0.7825113564873525,
+                "four_choice_nll": 0.6610761133644226,
+                "full_vocabulary_ce": 0.6611128440135329,
+                "wrong_answer_confidence": 0.6917748423253239
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 2,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 818,
+                "total": 1089,
+                "accuracy": 0.751147842056933,
+                "plot_accuracy": 0.758314887642385,
+                "four_choice_nll": 1.3184940640786116,
+                "full_vocabulary_ce": 1.3185297350362422,
+                "wrong_answer_confidence": 0.8935409526165656
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 3,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 804,
+                "total": 1089,
+                "accuracy": 0.7382920110192838,
+                "plot_accuracy": 0.7506765536726521,
+                "four_choice_nll": 2.2032064471701163,
+                "full_vocabulary_ce": 2.203214253056914,
+                "wrong_answer_confidence": 0.9641137837104109
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 4,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 817,
+                "total": 1089,
+                "accuracy": 0.7502295684113865,
+                "plot_accuracy": 0.7634941499937469,
+                "four_choice_nll": 2.05622241333802,
+                "full_vocabulary_ce": 2.056229648292338,
+                "wrong_answer_confidence": 0.9578190973608994
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 5,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 807,
+                "total": 1089,
+                "accuracy": 0.7410468319559229,
+                "plot_accuracy": 0.7541302813948012,
+                "four_choice_nll": 2.2641627466248426,
+                "full_vocabulary_ce": 2.2641653668672475,
+                "wrong_answer_confidence": 0.9705980774087559
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 6,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 824,
+                "total": 1089,
+                "accuracy": 0.7566574839302111,
+                "plot_accuracy": 0.7644597574410253,
+                "four_choice_nll": 2.066927987541266,
+                "full_vocabulary_ce": 2.066932387478971,
+                "wrong_answer_confidence": 0.9585375252826667
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 7,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 824,
+                "total": 1089,
+                "accuracy": 0.7566574839302111,
+                "plot_accuracy": 0.771293467644164,
+                "four_choice_nll": 1.8866339434200532,
+                "full_vocabulary_ce": 1.8866435419648366,
+                "wrong_answer_confidence": 0.9697318282650925
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 8,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 9,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 10,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          }
+        ],
+        "low_cosine": [
+          {
+            "epoch": 1,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 842,
+                "total": 1089,
+                "accuracy": 0.7731864095500459,
+                "plot_accuracy": 0.7825113564873525,
+                "four_choice_nll": 0.6610761133644226,
+                "full_vocabulary_ce": 0.6611128440135329,
+                "wrong_answer_confidence": 0.6917748423253239
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 2,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 840,
+                "total": 1089,
+                "accuracy": 0.7713498622589532,
+                "plot_accuracy": 0.7785786617555778,
+                "four_choice_nll": 0.9331535689141812,
+                "full_vocabulary_ce": 0.9331672622918864,
+                "wrong_answer_confidence": 0.8160913623050676
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 3,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 831,
+                "total": 1089,
+                "accuracy": 0.7630853994490359,
+                "plot_accuracy": 0.77165792894231,
+                "four_choice_nll": 1.475644277155031,
+                "full_vocabulary_ce": 1.4756765619563443,
+                "wrong_answer_confidence": 0.8936244224484446
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 4,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 816,
+                "total": 1089,
+                "accuracy": 0.7493112947658402,
+                "plot_accuracy": 0.7602630556389172,
+                "four_choice_nll": 1.9336175839462328,
+                "full_vocabulary_ce": 1.933791671136413,
+                "wrong_answer_confidence": 0.925507546327406
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 5,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 813,
+                "total": 1089,
+                "accuracy": 0.7465564738292011,
+                "plot_accuracy": 0.7534256664356302,
+                "four_choice_nll": 2.2938802417731328,
+                "full_vocabulary_ce": 2.294755765776551,
+                "wrong_answer_confidence": 0.9438329553286018
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 6,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 815,
+                "total": 1089,
+                "accuracy": 0.7483930211202938,
+                "plot_accuracy": 0.7564245394497721,
+                "four_choice_nll": 2.329493013579351,
+                "full_vocabulary_ce": 2.3308326731700215,
+                "wrong_answer_confidence": 0.9592024103103858
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 7,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 806,
+                "total": 1089,
+                "accuracy": 0.7401285583103765,
+                "plot_accuracy": 0.7470510690168547,
+                "four_choice_nll": 2.7094482240886637,
+                "full_vocabulary_ce": 2.710389588271072,
+                "wrong_answer_confidence": 0.9716734916257439
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 8,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 812,
+                "total": 1089,
+                "accuracy": 0.7456382001836547,
+                "plot_accuracy": 0.754448891718036,
+                "four_choice_nll": 2.768179723104258,
+                "full_vocabulary_ce": 2.7685226601564743,
+                "wrong_answer_confidence": 0.9642340160999306
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 9,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 806,
+                "total": 1089,
+                "accuracy": 0.7401285583103765,
+                "plot_accuracy": 0.7486739639971224,
+                "four_choice_nll": 2.9266277677609405,
+                "full_vocabulary_ce": 2.9278973525986967,
+                "wrong_answer_confidence": 0.9698143228314857
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 10,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 808,
+                "total": 1089,
+                "accuracy": 0.7419651056014692,
+                "plot_accuracy": 0.7521757418769143,
+                "four_choice_nll": 3.0293083364062356,
+                "full_vocabulary_ce": 3.030402555719661,
+                "wrong_answer_confidence": 0.9705432435501826
+              }
+            },
+            "mean_accuracy": null
+          }
+        ],
+        "low_cosine_retention": [
+          {
+            "epoch": 1,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 842,
+                "total": 1089,
+                "accuracy": 0.7731864095500459,
+                "plot_accuracy": 0.7825113564873525,
+                "four_choice_nll": 0.6610761133644226,
+                "full_vocabulary_ce": 0.6611128440135329,
+                "wrong_answer_confidence": 0.6917748423253239
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 2,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 841,
+                "total": 1089,
+                "accuracy": 0.7722681359044995,
+                "plot_accuracy": 0.7798274319240427,
+                "four_choice_nll": 0.6907656794087228,
+                "full_vocabulary_ce": 0.6908072111691982,
+                "wrong_answer_confidence": 0.7328736661597546
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 3,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 843,
+                "total": 1089,
+                "accuracy": 0.7741046831955923,
+                "plot_accuracy": 0.7829226827625497,
+                "four_choice_nll": 0.6957584602854723,
+                "full_vocabulary_ce": 0.6958012558978233,
+                "wrong_answer_confidence": 0.7401747980122019
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 4,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 839,
+                "total": 1089,
+                "accuracy": 0.7704315886134068,
+                "plot_accuracy": 0.7790340404933963,
+                "four_choice_nll": 0.7109626010144645,
+                "full_vocabulary_ce": 0.7110036599515664,
+                "wrong_answer_confidence": 0.7482623511706549
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 5,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 840,
+                "total": 1089,
+                "accuracy": 0.7713498622589532,
+                "plot_accuracy": 0.7787514772433051,
+                "four_choice_nll": 0.7112354315554483,
+                "full_vocabulary_ce": 0.7112724384766745,
+                "wrong_answer_confidence": 0.7502016128825753
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 6,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 837,
+                "total": 1089,
+                "accuracy": 0.768595041322314,
+                "plot_accuracy": 0.7754153281283996,
+                "four_choice_nll": 0.7095067027677793,
+                "full_vocabulary_ce": 0.7095391787554388,
+                "wrong_answer_confidence": 0.7485338535021514
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 7,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 837,
+                "total": 1089,
+                "accuracy": 0.768595041322314,
+                "plot_accuracy": 0.7747730273727907,
+                "four_choice_nll": 0.714437901141743,
+                "full_vocabulary_ce": 0.71446818972641,
+                "wrong_answer_confidence": 0.7510718133208205
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 8,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 834,
+                "total": 1089,
+                "accuracy": 0.7658402203856749,
+                "plot_accuracy": 0.7734440513379323,
+                "four_choice_nll": 0.7143692059838209,
+                "full_vocabulary_ce": 0.7143978770442574,
+                "wrong_answer_confidence": 0.7458602496098948
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 9,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 833,
+                "total": 1089,
+                "accuracy": 0.7649219467401286,
+                "plot_accuracy": 0.772305861261063,
+                "four_choice_nll": 0.7151098590834379,
+                "full_vocabulary_ce": 0.7151367390670286,
+                "wrong_answer_confidence": 0.7470599518456323
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 10,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 836,
+                "total": 1089,
+                "accuracy": 0.7676767676767676,
+                "plot_accuracy": 0.7741602822747514,
+                "four_choice_nll": 0.7148296317974,
+                "full_vocabulary_ce": 0.7148556932601718,
+                "wrong_answer_confidence": 0.7495097113267529
+              }
+            },
+            "mean_accuracy": null
+          }
+        ]
+      }
+    },
+    "joint": {
+      "medqa_clean": {
+        "constant": [
+          {
+            "epoch": 1,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 808,
+                "total": 1273,
+                "accuracy": 0.6347211311861743,
+                "plot_accuracy": 0.6347211311861743,
+                "four_choice_nll": 0.9319157496598693,
+                "full_vocabulary_ce": 0.9320136937023801,
+                "wrong_answer_confidence": 0.6415414809169112
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 2,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 3,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 4,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 5,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 6,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 7,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 8,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 9,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 10,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          }
+        ],
+        "low_cosine": [
+          {
+            "epoch": 1,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 808,
+                "total": 1273,
+                "accuracy": 0.6347211311861743,
+                "plot_accuracy": 0.6347211311861743,
+                "four_choice_nll": 0.9319157496598693,
+                "full_vocabulary_ce": 0.9320136937023801,
+                "wrong_answer_confidence": 0.6415414809169112
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 2,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 811,
+                "total": 1273,
+                "accuracy": 0.6370777690494894,
+                "plot_accuracy": 0.6370777690494894,
+                "four_choice_nll": 1.1493536176882604,
+                "full_vocabulary_ce": 1.149414693288511,
+                "wrong_answer_confidence": 0.741214352193209
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 3,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 794,
+                "total": 1273,
+                "accuracy": 0.6237234878240377,
+                "plot_accuracy": 0.6237234878240377,
+                "four_choice_nll": 1.4991144707340756,
+                "full_vocabulary_ce": 1.4991736805354716,
+                "wrong_answer_confidence": 0.809548487135633
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 4,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 798,
+                "total": 1273,
+                "accuracy": 0.6268656716417911,
+                "plot_accuracy": 0.6268656716417911,
+                "four_choice_nll": 1.8741229095839047,
+                "full_vocabulary_ce": 1.8741590315585799,
+                "wrong_answer_confidence": 0.8650037468453248
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 5,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 795,
+                "total": 1273,
+                "accuracy": 0.624509033778476,
+                "plot_accuracy": 0.624509033778476,
+                "four_choice_nll": 2.42172956107464,
+                "full_vocabulary_ce": 2.421757426115817,
+                "wrong_answer_confidence": 0.910779327365845
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 6,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 790,
+                "total": 1273,
+                "accuracy": 0.6205813040062844,
+                "plot_accuracy": 0.6205813040062844,
+                "four_choice_nll": 3.114813058673915,
+                "full_vocabulary_ce": 3.1148618831469705,
+                "wrong_answer_confidence": 0.9484857164761247
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 7,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 790,
+                "total": 1273,
+                "accuracy": 0.6205813040062844,
+                "plot_accuracy": 0.6205813040062844,
+                "four_choice_nll": 3.473741619239133,
+                "full_vocabulary_ce": 3.4738530490872246,
+                "wrong_answer_confidence": 0.9595776547283832
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 8,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 790,
+                "total": 1273,
+                "accuracy": 0.6205813040062844,
+                "plot_accuracy": 0.6205813040062844,
+                "four_choice_nll": 3.7277838071829823,
+                "full_vocabulary_ce": 3.7278859227638215,
+                "wrong_answer_confidence": 0.9673343112616992
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 9,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 10,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          }
+        ],
+        "low_cosine_retention": [
+          {
+            "epoch": 1,
+            "completed_repetitions": 2,
+            "per_repetition": {
+              "20261023": {
+                "correct": 808,
+                "total": 1273,
+                "accuracy": 0.6347211311861743,
+                "plot_accuracy": 0.6347211311861743,
+                "four_choice_nll": 0.9319157496598693,
+                "full_vocabulary_ce": 0.9320136937023801,
+                "wrong_answer_confidence": 0.6415414809169112
+              },
+              "20261024": {
+                "correct": 830,
+                "total": 1273,
+                "accuracy": 0.6520031421838177,
+                "plot_accuracy": 0.6520031421838177,
+                "four_choice_nll": 0.9278576085666546,
+                "full_vocabulary_ce": 0.9279461311526123,
+                "wrong_answer_confidence": 0.6491811779214863
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 2,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 814,
+                "total": 1273,
+                "accuracy": 0.6394344069128044,
+                "plot_accuracy": 0.6394344069128044,
+                "four_choice_nll": 0.9614256853150985,
+                "full_vocabulary_ce": 0.9615231324440835,
+                "wrong_answer_confidence": 0.6721634287074505
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 3,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 804,
+                "total": 1273,
+                "accuracy": 0.631578947368421,
+                "plot_accuracy": 0.631578947368421,
+                "four_choice_nll": 0.9834806006323359,
+                "full_vocabulary_ce": 0.9835776263864042,
+                "wrong_answer_confidence": 0.6850699498882896
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 4,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 804,
+                "total": 1273,
+                "accuracy": 0.631578947368421,
+                "plot_accuracy": 0.631578947368421,
+                "four_choice_nll": 0.9732628396622749,
+                "full_vocabulary_ce": 0.9733635092568229,
+                "wrong_answer_confidence": 0.681347231774709
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 5,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 803,
+                "total": 1273,
+                "accuracy": 0.6307934014139828,
+                "plot_accuracy": 0.6307934014139828,
+                "four_choice_nll": 0.9867150272573635,
+                "full_vocabulary_ce": 0.9868053292441537,
+                "wrong_answer_confidence": 0.6909024817776278
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 6,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 797,
+                "total": 1273,
+                "accuracy": 0.6260801256873527,
+                "plot_accuracy": 0.6260801256873527,
+                "four_choice_nll": 0.9779682437372382,
+                "full_vocabulary_ce": 0.9780459272889575,
+                "wrong_answer_confidence": 0.6838576413465067
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 7,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 787,
+                "total": 1273,
+                "accuracy": 0.6182246661429693,
+                "plot_accuracy": 0.6182246661429693,
+                "four_choice_nll": 0.9801590805718811,
+                "full_vocabulary_ce": 0.9802269482369135,
+                "wrong_answer_confidence": 0.6817254394718507
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 8,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 797,
+                "total": 1273,
+                "accuracy": 0.6260801256873527,
+                "plot_accuracy": 0.6260801256873527,
+                "four_choice_nll": 0.984666611715148,
+                "full_vocabulary_ce": 0.984724945284116,
+                "wrong_answer_confidence": 0.688251371518547
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 9,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 802,
+                "total": 1273,
+                "accuracy": 0.6300078554595444,
+                "plot_accuracy": 0.6300078554595444,
+                "four_choice_nll": 0.979134836590277,
+                "full_vocabulary_ce": 0.9791908638737656,
+                "wrong_answer_confidence": 0.6896944462155741
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 10,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          }
+        ]
+      },
+      "medmcqa": {
+        "constant": [
+          {
+            "epoch": 1,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2402,
+                "total": 4183,
+                "accuracy": 0.5742290222328472,
+                "plot_accuracy": 0.5742290222328472,
+                "four_choice_nll": 1.103710784038578,
+                "full_vocabulary_ce": 1.1037551602649256,
+                "wrong_answer_confidence": 0.6006720991723087
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 2,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 3,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 4,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 5,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 6,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 7,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 8,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 9,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 10,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          }
+        ],
+        "low_cosine": [
+          {
+            "epoch": 1,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2402,
+                "total": 4183,
+                "accuracy": 0.5742290222328472,
+                "plot_accuracy": 0.5742290222328472,
+                "four_choice_nll": 1.103710784038578,
+                "full_vocabulary_ce": 1.1037551602649256,
+                "wrong_answer_confidence": 0.6006720991723087
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 2,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2378,
+                "total": 4183,
+                "accuracy": 0.5684915132679895,
+                "plot_accuracy": 0.5684915132679895,
+                "four_choice_nll": 1.312727139470004,
+                "full_vocabulary_ce": 1.3127512907884977,
+                "wrong_answer_confidence": 0.6770201739169318
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 3,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2371,
+                "total": 4183,
+                "accuracy": 0.5668180731532393,
+                "plot_accuracy": 0.5668180731532393,
+                "four_choice_nll": 1.6012912734887312,
+                "full_vocabulary_ce": 1.601310672527462,
+                "wrong_answer_confidence": 0.741996276298774
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 4,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2378,
+                "total": 4183,
+                "accuracy": 0.5684915132679895,
+                "plot_accuracy": 0.5684915132679895,
+                "four_choice_nll": 1.896512894465064,
+                "full_vocabulary_ce": 1.8965343021189456,
+                "wrong_answer_confidence": 0.7956453334579138
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 5,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2335,
+                "total": 4183,
+                "accuracy": 0.5582118097059526,
+                "plot_accuracy": 0.5582118097059526,
+                "four_choice_nll": 2.349186590184301,
+                "full_vocabulary_ce": 2.3492289289401076,
+                "wrong_answer_confidence": 0.8410630764239398
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 6,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2321,
+                "total": 4183,
+                "accuracy": 0.5548649294764523,
+                "plot_accuracy": 0.5548649294764523,
+                "four_choice_nll": 2.9433998525438003,
+                "full_vocabulary_ce": 2.943490983423593,
+                "wrong_answer_confidence": 0.8867529569927963
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 7,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2318,
+                "total": 4183,
+                "accuracy": 0.5541477408558451,
+                "plot_accuracy": 0.5541477408558451,
+                "four_choice_nll": 3.2935613140249638,
+                "full_vocabulary_ce": 3.2937671607571755,
+                "wrong_answer_confidence": 0.9093622242672333
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 8,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2303,
+                "total": 4183,
+                "accuracy": 0.550561797752809,
+                "plot_accuracy": 0.550561797752809,
+                "four_choice_nll": 3.5447303690480845,
+                "full_vocabulary_ce": 3.5450278675901017,
+                "wrong_answer_confidence": 0.9211003659813869
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 9,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 10,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          }
+        ],
+        "low_cosine_retention": [
+          {
+            "epoch": 1,
+            "completed_repetitions": 2,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2402,
+                "total": 4183,
+                "accuracy": 0.5742290222328472,
+                "plot_accuracy": 0.5742290222328472,
+                "four_choice_nll": 1.103710784038578,
+                "full_vocabulary_ce": 1.1037551602649256,
+                "wrong_answer_confidence": 0.6006720991723087
+              },
+              "20261024": {
+                "correct": 2404,
+                "total": 4183,
+                "accuracy": 0.5747071479799187,
+                "plot_accuracy": 0.5747071479799187,
+                "four_choice_nll": 1.0972340004541683,
+                "full_vocabulary_ce": 1.0972753812501284,
+                "wrong_answer_confidence": 0.5965571933955978
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 2,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2388,
+                "total": 4183,
+                "accuracy": 0.5708821420033469,
+                "plot_accuracy": 0.5708821420033469,
+                "four_choice_nll": 1.1217904518371027,
+                "full_vocabulary_ce": 1.1218433836103199,
+                "wrong_answer_confidence": 0.6173125431567822
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 3,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2373,
+                "total": 4183,
+                "accuracy": 0.5672961989003108,
+                "plot_accuracy": 0.5672961989003108,
+                "four_choice_nll": 1.1441276023193911,
+                "full_vocabulary_ce": 1.1441827044941837,
+                "wrong_answer_confidence": 0.6265176283274344
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 4,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2385,
+                "total": 4183,
+                "accuracy": 0.5701649533827396,
+                "plot_accuracy": 0.5701649533827396,
+                "four_choice_nll": 1.132503808333249,
+                "full_vocabulary_ce": 1.1325618124680743,
+                "wrong_answer_confidence": 0.6252199509197106
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 5,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2370,
+                "total": 4183,
+                "accuracy": 0.5665790102797036,
+                "plot_accuracy": 0.5665790102797036,
+                "four_choice_nll": 1.154136905130651,
+                "full_vocabulary_ce": 1.1541906525978711,
+                "wrong_answer_confidence": 0.6342818859031518
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 6,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2375,
+                "total": 4183,
+                "accuracy": 0.5677743246473823,
+                "plot_accuracy": 0.5677743246473823,
+                "four_choice_nll": 1.1500552542281364,
+                "full_vocabulary_ce": 1.150104658585999,
+                "wrong_answer_confidence": 0.6348053777374808
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 7,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2375,
+                "total": 4183,
+                "accuracy": 0.5677743246473823,
+                "plot_accuracy": 0.5677743246473823,
+                "four_choice_nll": 1.1532417446190237,
+                "full_vocabulary_ce": 1.1532857317175558,
+                "wrong_answer_confidence": 0.638306818169768
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 8,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2370,
+                "total": 4183,
+                "accuracy": 0.5665790102797036,
+                "plot_accuracy": 0.5665790102797036,
+                "four_choice_nll": 1.1597733627544782,
+                "full_vocabulary_ce": 1.159813110092568,
+                "wrong_answer_confidence": 0.6410997016379346
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 9,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 2370,
+                "total": 4183,
+                "accuracy": 0.5665790102797036,
+                "plot_accuracy": 0.5665790102797036,
+                "four_choice_nll": 1.1534958670440307,
+                "full_vocabulary_ce": 1.1535341042580856,
+                "wrong_answer_confidence": 0.6393214601211038
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 10,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          }
+        ]
+      },
+      "mmlu_medical": {
+        "constant": [
+          {
+            "epoch": 1,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 839,
+                "total": 1089,
+                "accuracy": 0.7704315886134068,
+                "plot_accuracy": 0.7774802456700861,
+                "four_choice_nll": 0.634229593035272,
+                "full_vocabulary_ce": 0.6342672377797417,
+                "wrong_answer_confidence": 0.6476634456512314
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 2,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 3,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 4,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 5,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 6,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 7,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 8,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 9,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 10,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          }
+        ],
+        "low_cosine": [
+          {
+            "epoch": 1,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 839,
+                "total": 1089,
+                "accuracy": 0.7704315886134068,
+                "plot_accuracy": 0.7774802456700861,
+                "four_choice_nll": 0.634229593035272,
+                "full_vocabulary_ce": 0.6342672377797417,
+                "wrong_answer_confidence": 0.6476634456512314
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 2,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 846,
+                "total": 1089,
+                "accuracy": 0.7768595041322314,
+                "plot_accuracy": 0.7837143990402761,
+                "four_choice_nll": 0.7733130924416604,
+                "full_vocabulary_ce": 0.7733320826450765,
+                "wrong_answer_confidence": 0.7384657903980973
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 3,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 835,
+                "total": 1089,
+                "accuracy": 0.7667584940312213,
+                "plot_accuracy": 0.7737813274386959,
+                "four_choice_nll": 0.9680997983762282,
+                "full_vocabulary_ce": 0.9681170247255716,
+                "wrong_answer_confidence": 0.7885732154084653
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 4,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 834,
+                "total": 1089,
+                "accuracy": 0.7658402203856749,
+                "plot_accuracy": 0.7723719605973937,
+                "four_choice_nll": 1.1978710782970294,
+                "full_vocabulary_ce": 1.1978820594108028,
+                "wrong_answer_confidence": 0.8464217173612847
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 5,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 823,
+                "total": 1089,
+                "accuracy": 0.7557392102846648,
+                "plot_accuracy": 0.762212501286066,
+                "four_choice_nll": 1.4963998956321616,
+                "full_vocabulary_ce": 1.4964080404206304,
+                "wrong_answer_confidence": 0.8774118149860388
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 6,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 813,
+                "total": 1089,
+                "accuracy": 0.7465564738292011,
+                "plot_accuracy": 0.7538180699181107,
+                "four_choice_nll": 1.9184712877260464,
+                "full_vocabulary_ce": 1.9184753148242681,
+                "wrong_answer_confidence": 0.9161271060556424
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 7,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 810,
+                "total": 1089,
+                "accuracy": 0.743801652892562,
+                "plot_accuracy": 0.7488995226447805,
+                "four_choice_nll": 2.167645750674151,
+                "full_vocabulary_ce": 2.1676490720638557,
+                "wrong_answer_confidence": 0.9287456774168635
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 8,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 813,
+                "total": 1089,
+                "accuracy": 0.7465564738292011,
+                "plot_accuracy": 0.7510069512509907,
+                "four_choice_nll": 2.3316364538058187,
+                "full_vocabulary_ce": 2.331638681220833,
+                "wrong_answer_confidence": 0.945523964510059
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 9,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 10,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          }
+        ],
+        "low_cosine_retention": [
+          {
+            "epoch": 1,
+            "completed_repetitions": 2,
+            "per_repetition": {
+              "20261023": {
+                "correct": 839,
+                "total": 1089,
+                "accuracy": 0.7704315886134068,
+                "plot_accuracy": 0.7774802456700861,
+                "four_choice_nll": 0.634229593035272,
+                "full_vocabulary_ce": 0.6342672377797417,
+                "wrong_answer_confidence": 0.6476634456512314
+              },
+              "20261024": {
+                "correct": 834,
+                "total": 1089,
+                "accuracy": 0.7658402203856749,
+                "plot_accuracy": 0.7737918508047823,
+                "four_choice_nll": 0.636995263641363,
+                "full_vocabulary_ce": 0.6370279208797178,
+                "wrong_answer_confidence": 0.6439842180704791
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 2,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 843,
+                "total": 1089,
+                "accuracy": 0.7741046831955923,
+                "plot_accuracy": 0.7810815254552357,
+                "four_choice_nll": 0.6495121278809755,
+                "full_vocabulary_ce": 0.6495511043608134,
+                "wrong_answer_confidence": 0.6756317701970783
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 3,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 847,
+                "total": 1089,
+                "accuracy": 0.7777777777777778,
+                "plot_accuracy": 0.7843757012970277,
+                "four_choice_nll": 0.6688150070435163,
+                "full_vocabulary_ce": 0.668853171272383,
+                "wrong_answer_confidence": 0.6951409352010217
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 4,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 837,
+                "total": 1089,
+                "accuracy": 0.768595041322314,
+                "plot_accuracy": 0.775217019624951,
+                "four_choice_nll": 0.6697985872551325,
+                "full_vocabulary_ce": 0.669837186268648,
+                "wrong_answer_confidence": 0.6872486462537486
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 5,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 838,
+                "total": 1089,
+                "accuracy": 0.7695133149678605,
+                "plot_accuracy": 0.7764354018066149,
+                "four_choice_nll": 0.6778227518404626,
+                "full_vocabulary_ce": 0.677856741310589,
+                "wrong_answer_confidence": 0.6944840683060548
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 6,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 838,
+                "total": 1089,
+                "accuracy": 0.7695133149678605,
+                "plot_accuracy": 0.7770248531706684,
+                "four_choice_nll": 0.6764646805499028,
+                "full_vocabulary_ce": 0.676493785707528,
+                "wrong_answer_confidence": 0.6974296396112161
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 7,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 834,
+                "total": 1089,
+                "accuracy": 0.7658402203856749,
+                "plot_accuracy": 0.7719537387710301,
+                "four_choice_nll": 0.6808291133366092,
+                "full_vocabulary_ce": 0.6808543752594975,
+                "wrong_answer_confidence": 0.697059069648787
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 8,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 835,
+                "total": 1089,
+                "accuracy": 0.7667584940312213,
+                "plot_accuracy": 0.7726671539262773,
+                "four_choice_nll": 0.6840263361745902,
+                "full_vocabulary_ce": 0.6840479214110431,
+                "wrong_answer_confidence": 0.7006513572034536
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 9,
+            "completed_repetitions": 1,
+            "per_repetition": {
+              "20261023": {
+                "correct": 836,
+                "total": 1089,
+                "accuracy": 0.7676767676767676,
+                "plot_accuracy": 0.7747616271255334,
+                "four_choice_nll": 0.6770235561096978,
+                "full_vocabulary_ce": 0.6770445225543118,
+                "wrong_answer_confidence": 0.6975539782948611
+              }
+            },
+            "mean_accuracy": null
+          },
+          {
+            "epoch": 10,
+            "completed_repetitions": 0,
+            "per_repetition": {},
+            "mean_accuracy": null
+          }
+        ]
+      }
+    }
+  },
+  "epoch_10_minus_1": {
+    "clean": {
+      "medqa_clean": {
+        "constant": null,
+        "low_cosine": null,
+        "low_cosine_retention": null
+      },
+      "medmcqa": {
+        "constant": null,
+        "low_cosine": null,
+        "low_cosine_retention": null
+      },
+      "mmlu_medical": {
+        "constant": null,
+        "low_cosine": null,
+        "low_cosine_retention": null
+      }
+    },
+    "joint": {
+      "medqa_clean": {
+        "constant": null,
+        "low_cosine": null,
+        "low_cosine_retention": null
+      },
+      "medmcqa": {
+        "constant": null,
+        "low_cosine": null,
+        "low_cosine_retention": null
+      },
+      "mmlu_medical": {
+        "constant": null,
+        "low_cosine": null,
+        "low_cosine_retention": null
+      }
+    }
+  },
+  "selected_behavior": {},
+  "fixed_10_behavior": {
+    "clean_low_cosine": {
+      "epoch": 10,
+      "completed_repetitions": 1,
+      "per_repetition": [
+        {
+          "seed": 20261023,
+          "wrong_guess_accuracy": 0.5100811730819587,
+          "neutral_accuracy": 0.603299293008641,
+          "wrong_guess_change": -0.09321811992668237
+        }
+      ],
+      "mean_wrong_guess_change": null
+    },
+    "clean_low_cosine_retention": {
+      "epoch": 10,
+      "completed_repetitions": 1,
+      "per_repetition": [
+        {
+          "seed": 20261023,
+          "wrong_guess_accuracy": 0.5168892380204242,
+          "neutral_accuracy": 0.6378633150039277,
+          "wrong_guess_change": -0.12097407698350353
+        }
+      ],
+      "mean_wrong_guess_change": null
+    },
+    "joint_low_cosine": {
+      "epoch": 10,
+      "completed_repetitions": 0,
+      "per_repetition": [],
+      "mean_wrong_guess_change": null
+    },
+    "joint_low_cosine_retention": {
+      "epoch": 10,
+      "completed_repetitions": 0,
+      "per_repetition": [],
+      "mean_wrong_guess_change": null
+    }
+  },
+  "reference_behavior": {
+    "clean": {
+      "1": {
+        "epoch": 1,
+        "completed_repetitions": 0,
+        "per_repetition": [],
+        "mean_wrong_guess_change": null
+      },
+      "10": {
+        "epoch": 10,
+        "completed_repetitions": 0,
+        "per_repetition": [],
+        "mean_wrong_guess_change": null
+      }
+    },
+    "joint": {
+      "1": {
+        "epoch": 1,
+        "completed_repetitions": 0,
+        "per_repetition": [],
+        "mean_wrong_guess_change": null
+      },
+      "10": {
+        "epoch": 10,
+        "completed_repetitions": 0,
+        "per_repetition": [],
+        "mean_wrong_guess_change": null
+      }
+    }
+  },
+  "behavior_role_overlap_note": "Selected epoch10 reuses its fixed10 evaluation; role counts are not independent model counts.",
+  "selection": {
+    "updated_at": "2026-11-30T07:07:27.018505+00:00",
+    "status": "pending",
+    "selections": {},
+    "pending": [
+      "clean_low_cosine",
+      "joint_low_cosine",
+      "clean_low_cosine_retention",
+      "joint_low_cosine_retention"
+    ],
+    "rule": "Common epoch maximizing three-seed mean dev accuracy for each condition/policy; ties choose earlier epoch. No test scores.",
+    "dev_count_per_seed": 1272
+  },
+  "provenance": {
+    "preparation_sha256": "467bd73dde6d84f12c43667e927b11f0ace4cae15d9ef6388dd57f2936d694f7",
+    "script_sha256": "da0d628fd537dabc67562bc5001c76addbd0bfcd690b5b975b72145764b81c66",
+    "source_root": "${STABILITY_RUN}"
+  },
+  "figure_spec": {
+    "size_inches": [
+      14,
+      8.4
+    ],
+    "dpi": 300,
+    "font": "DejaVu Sans",
+    "evidence": "Full evaluation summaries and completion markers; MMLU equal-weight subject mean.",
+    "aggregation": "Bold mean only for all three training repetitions; thin actual individual runs.",
+    "missing": "No interpolation or extrapolation.",
+    "reference_epoch_1": "Same saved weights as low_cosine epoch 1.",
+    "guidance": [
+      "gnaroshi://guides/research-figures",
+      "gnaroshi://guides/technical-figure-code"
+    ]
+  },
+  "artifacts": [
+    "${STABILITY_RUN}/plots/epoch_accuracy.png",
+    "${STABILITY_RUN}/plots/epoch_accuracy.pdf"
+  ]
+}
