@@ -2,7 +2,7 @@
 
 ## 2026년 12월 결과와 발표 자료
 
-[최종 40장 발표 자료와 한국어 장별 요약](docs/presentations/README.md) · [연구 전 과정의 주요 관찰](docs/RESEARCH_OBSERVATIONS_KO.md) · [환자 소견 실험의 결과와 재현 자료](docs/results/patient_evidence_20261205/README.md)
+[최종 35장 한·영 발표 자료와 한국어 장별 요약](docs/presentations/README.md) · [연구 전 과정의 주요 관찰](docs/RESEARCH_OBSERVATIONS_KO.md) · [환자 소견 실험의 결과와 재현 자료](docs/results/patient_evidence_20261205/README.md)
 
 MedQA에서 질문과 정답을 고정하고 보기 하나를 연상시키는 문장을 더했습니다. 세 실행 평균, 서로 다른 네 보기를 각각 인용해도 모두 정답인 문항은 원문 반복 모델에서 53.71%, 보기 설명과 연상 문장으로 학습한 모델에서 61.48%였습니다. [10회 학습 비교와 실제 입력](docs/results/epoch10_complete_20261130/REPORT_KO.md)
 

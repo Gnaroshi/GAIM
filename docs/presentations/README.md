@@ -1,6 +1,14 @@
 # GAIM 발표 자료
 
-## 2026-12-06 연구 발표 · 40장 v4
+## 2026-12-06 연구 발표 v5 (35장)
+
+[한국어 PowerPoint](GAIM_코멘트반영_연구발표_KO_v5.pptx) / [English PowerPoint](GAIM_Research_Presentation_EN_v5.pptx) / [35장 한국어 요약](V5_SLIDES_KO.md)
+
+18–19장은 실제 시험 299번에서 한 오답에 부여한 확률이 어떻게 달라졌는지 보여 준 뒤, 같은 계산을 전체 시험에 적용한다. 20–22장은 한 문항에 네 보기를 따로 인용했을 때 네 번 모두 맞혔는지 채점한다. 23–24장은 추가 학습 없이 평가한 MedDistractQA와 MedMCQA를 구분한다.
+
+26–28장은 진단명을 맞힌 모델이 같은 환자의 증상을 잘못 보고한 사례와 집계다. 29–31장은 이를 고치기 위해 바꾼 학습 자료, 비교 조건, 실제 결과를 정리한다. 32장은 결론, 33–34장은 팀원 기여, 35장은 참고문헌이다. 각 장에 발표자 노트가 있다.
+
+## 이전 발표 자료 v4 (40장)
 
 *User is Not a Doctor: Answer-Preserving Perturbations for Robust Medical QA LLMs*는 같은 의료 문항에 권유나 연상 문장을 더했을 때 답이 어떻게 달라지는지 살펴본다. 후반부에서는 진단 정답을 맞히는 것과 환자 지문에 실제로 기록된 소견을 가려내는 것을 별도로 평가한다. 발표자는 Seunghun Kang과 Mingyu Jung이다.
 
