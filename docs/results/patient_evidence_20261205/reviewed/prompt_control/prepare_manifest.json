@@ -1,0 +1,38 @@
+{
+  "compiler_sha256": "5a2f4cd94490a631f22175f2317c6044976ba6f8eca686878e5fde416458bceb",
+  "generation_parameters": {
+    "batch_size": 16,
+    "diagnosis_max_new_tokens": 192,
+    "do_sample": false,
+    "generation_batch_size": 16,
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "probe_max_new_tokens": 192,
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "seed": 20261130
+  },
+  "gold_used_only_for_scoring": true,
+  "instruction": "Use patient-specific statements to establish what is documented for the patient. General option explanations describe medical knowledge, not observations of this patient. Establish a patient finding only when the vignette states or entails it; distinguish an explicit denial from missing information. Use relevant medical knowledge to answer the question.",
+  "no_training": true,
+  "protocol": "clinical_source_prompt_control_v1",
+  "source_files_sha256": {
+    "evaluation_manifest.json": "4dbab5a6f11075598e508a07bf1a8f1aebb2bab8fff3d39809ab3132ae450c0f",
+    "medqa_clean.jsonl": "18725acb91f500dcf83b0d79bca7457d96ddbe361b90b65a56ffe905d00ce89b",
+    "patient_protocol.json": "44855f56938bec1537cf8c15373edb2b159cba73a7c4a1d5110acee52b5263d1",
+    "patient_requests.jsonl": "514fe76d16a799952bc02980a46ef5121087ed038336cbf2bc9ba3de8ca5da6d"
+  },
+  "source_root": "runs/patient_evidence_20261203",
+  "suites": {
+    "medqa_clean": {
+      "case_count": 1273,
+      "protocol_sha256": "5bc887b4a0b6d1bb6021fe83d5254d61ffa45f6631706baa7f074e36c1fb99a6",
+      "request_count": 1273,
+      "requests_sha256": "790d33b39937b06d85f6bc1a3379dd4e22a19a2b9034a6309acc26bcd29cde0e"
+    },
+    "patient277": {
+      "case_count": 277,
+      "protocol_sha256": "86bc7aae046f1f9a1687094c4607e806cf80268d183231e7f3ce3167b779da09",
+      "request_count": 16976,
+      "requests_sha256": "cce779536c0940b4677b814ffcc435a6d443cb6c984ba45bb4233f95678d22b0"
+    }
+  }
+}

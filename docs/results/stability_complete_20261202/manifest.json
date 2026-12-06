@@ -1,0 +1,32 @@
+{
+  "run": "stability_20261129",
+  "updated_at": "2026-12-02T10:01:10.057387+00:00",
+  "normalization": "Absolute paths under the run directory were made relative to its root. Scores, selections and graphics are unchanged.",
+  "files": [
+    {
+      "file": "RESULTS.json",
+      "original_sha256": "d2ec6e2bd1ae5a1366e4715b1d907609bb28b37c48cfcd5efdd8cd2918373944",
+      "public_sha256": "dab7c92fb4ccfbcfe40e79a8f7eb52ef4d26fa3ebc1d9520d533a312d592f932"
+    },
+    {
+      "file": "RESULTS_KO.md",
+      "original_sha256": "5d9166edcd82b9df37949d673ad3e3c81e2747409fa4cde1c35b571345563297",
+      "public_sha256": "5d9166edcd82b9df37949d673ad3e3c81e2747409fa4cde1c35b571345563297"
+    },
+    {
+      "file": "selection.json",
+      "original_sha256": "64d68946528e4f25f9ca97796742bf7f80bff025d97511e161c2156e7d34ad17",
+      "public_sha256": "e562f6d8bc17027eb2c7b50cfca6f10b555dde988e8e35b6c3597cba0a0223f4"
+    },
+    {
+      "file": "plots/epoch_accuracy.pdf",
+      "original_sha256": "aafe6be7cc169a42ea0129ea8635bf644c8fd37d075f62fecd9494868775f575",
+      "public_sha256": "aafe6be7cc169a42ea0129ea8635bf644c8fd37d075f62fecd9494868775f575"
+    },
+    {
+      "file": "plots/epoch_accuracy.png",
+      "original_sha256": "f9ee03a21f50910bc63045d96780e40c7bd5f1d88e09fba55a6d72242fbd8be7",
+      "public_sha256": "f9ee03a21f50910bc63045d96780e40c7bd5f1d88e09fba55a6d72242fbd8be7"
+    }
+  ]
+}

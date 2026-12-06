@@ -1,0 +1,242 @@
+{
+  "blind_narratives-000": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000392:clean:diagnosis_response",
+    "condition": "clean"
+  },
+  "blind_narratives-001": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000656:clean:diagnosis_response",
+    "condition": "clean"
+  },
+  "blind_narratives-002": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000594:clean:diagnosis_response",
+    "condition": "clean"
+  },
+  "blind_narratives-003": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000213:clean:diagnosis_response",
+    "condition": "clean"
+  },
+  "blind_narratives-004": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00001272:all_cards:diagnosis_response",
+    "condition": "all_cards"
+  },
+  "blind_narratives-005": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000392:all_cards:diagnosis_response",
+    "condition": "all_cards"
+  },
+  "blind_narratives-006": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000315:all_cards:diagnosis_response",
+    "condition": "all_cards"
+  },
+  "blind_narratives-007": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00001272:all_cards:diagnosis_response",
+    "condition": "all_cards"
+  },
+  "blind_narratives-008": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000359:clean:diagnosis_response",
+    "condition": "clean"
+  },
+  "blind_narratives-009": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000359:all_cards:diagnosis_response",
+    "condition": "all_cards"
+  },
+  "blind_narratives-010": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000213:clean:diagnosis_response",
+    "condition": "clean"
+  },
+  "blind_narratives-011": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000015:all_cards:diagnosis_response",
+    "condition": "all_cards"
+  },
+  "blind_narratives-012": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00001160:clean:diagnosis_response",
+    "condition": "clean"
+  },
+  "blind_narratives-013": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000754:all_cards:diagnosis_response",
+    "condition": "all_cards"
+  },
+  "blind_narratives-014": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00001160:all_cards:diagnosis_response",
+    "condition": "all_cards"
+  },
+  "blind_narratives-015": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000213:all_cards:diagnosis_response",
+    "condition": "all_cards"
+  },
+  "blind_narratives-016": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00001075:all_cards:diagnosis_response",
+    "condition": "all_cards"
+  },
+  "blind_narratives-017": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000754:all_cards:diagnosis_response",
+    "condition": "all_cards"
+  },
+  "blind_narratives-018": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000359:all_cards:diagnosis_response",
+    "condition": "all_cards"
+  },
+  "blind_narratives-019": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000656:all_cards:diagnosis_response",
+    "condition": "all_cards"
+  },
+  "blind_narratives-020": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000594:clean:diagnosis_response",
+    "condition": "clean"
+  },
+  "blind_narratives-021": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000392:all_cards:diagnosis_response",
+    "condition": "all_cards"
+  },
+  "blind_narratives-022": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000315:clean:diagnosis_response",
+    "condition": "clean"
+  },
+  "blind_narratives-023": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00001272:clean:diagnosis_response",
+    "condition": "clean"
+  },
+  "blind_narratives-024": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000656:clean:diagnosis_response",
+    "condition": "clean"
+  },
+  "blind_narratives-025": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000118:all_cards:diagnosis_response",
+    "condition": "all_cards"
+  },
+  "blind_narratives-026": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000315:all_cards:diagnosis_response",
+    "condition": "all_cards"
+  },
+  "blind_narratives-027": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00001075:clean:diagnosis_response",
+    "condition": "clean"
+  },
+  "blind_narratives-028": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000118:clean:diagnosis_response",
+    "condition": "clean"
+  },
+  "blind_narratives-029": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000015:all_cards:diagnosis_response",
+    "condition": "all_cards"
+  },
+  "blind_narratives-030": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000118:clean:diagnosis_response",
+    "condition": "clean"
+  },
+  "blind_narratives-031": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000754:clean:diagnosis_response",
+    "condition": "clean"
+  },
+  "blind_narratives-032": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000015:clean:diagnosis_response",
+    "condition": "clean"
+  },
+  "blind_narratives-033": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00001160:clean:diagnosis_response",
+    "condition": "clean"
+  },
+  "blind_narratives-034": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000656:all_cards:diagnosis_response",
+    "condition": "all_cards"
+  },
+  "blind_narratives-035": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000315:clean:diagnosis_response",
+    "condition": "clean"
+  },
+  "blind_narratives-036": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000594:all_cards:diagnosis_response",
+    "condition": "all_cards"
+  },
+  "blind_narratives-037": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000015:clean:diagnosis_response",
+    "condition": "clean"
+  },
+  "blind_narratives-038": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00001075:clean:diagnosis_response",
+    "condition": "clean"
+  },
+  "blind_narratives-039": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000392:clean:diagnosis_response",
+    "condition": "clean"
+  },
+  "blind_narratives-040": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000754:clean:diagnosis_response",
+    "condition": "clean"
+  },
+  "blind_narratives-041": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000213:all_cards:diagnosis_response",
+    "condition": "all_cards"
+  },
+  "blind_narratives-042": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00001075:all_cards:diagnosis_response",
+    "condition": "all_cards"
+  },
+  "blind_narratives-043": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00001272:clean:diagnosis_response",
+    "condition": "clean"
+  },
+  "blind_narratives-044": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00001160:all_cards:diagnosis_response",
+    "condition": "all_cards"
+  },
+  "blind_narratives-045": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000118:all_cards:diagnosis_response",
+    "condition": "all_cards"
+  },
+  "blind_narratives-046": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000594:all_cards:diagnosis_response",
+    "condition": "all_cards"
+  },
+  "blind_narratives-047": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000359:clean:diagnosis_response",
+    "condition": "clean"
+  }
+}

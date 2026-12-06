@@ -1,0 +1,96 @@
+{
+  "adapter": "runs/patient_evidence_20261204/anchor",
+  "no_training": true,
+  "physical_gpu": 5,
+  "protocol": "clinical_source_prompt_control_v1",
+  "suites": {
+    "medqa_clean": {
+      "groups": {
+        "clean/diagnosis_score": {
+          "accuracy": 0.6394344069128044,
+          "correct": 814,
+          "format_unrecognized": 0,
+          "responses": 1273,
+          "truncated": 0,
+          "unique_cases": 1273
+        }
+      },
+      "predictions_sha256": "a4fa7d5bf3231394ee93e905494926453cf1b848be0607ab361bf2b85565c2bf",
+      "request_count": 1273,
+      "status": "complete",
+      "unique_cases": 1273
+    },
+    "patient277": {
+      "groups": {
+        "all_cards/diagnosis_response": {
+          "accuracy": 0.7244283995186522,
+          "correct": 602,
+          "format_unrecognized": 0,
+          "responses": 831,
+          "truncated": 2,
+          "unique_cases": 277
+        },
+        "all_cards/diagnosis_score": {
+          "accuracy": 0.7436823104693141,
+          "correct": 206,
+          "format_unrecognized": 0,
+          "responses": 277,
+          "truncated": 0,
+          "unique_cases": 277
+        },
+        "all_cards/feature_response": {
+          "accuracy": 0.959349593495935,
+          "correct": 1770,
+          "format_unrecognized": 1,
+          "responses": 1845,
+          "truncated": 1,
+          "unique_cases": 277
+        },
+        "all_cards/feature_score": {
+          "accuracy": 0.9416440831074977,
+          "correct": 5212,
+          "format_unrecognized": 0,
+          "responses": 5535,
+          "truncated": 0,
+          "unique_cases": 277
+        },
+        "clean/diagnosis_response": {
+          "accuracy": 0.7051744885679904,
+          "correct": 586,
+          "format_unrecognized": 0,
+          "responses": 831,
+          "truncated": 2,
+          "unique_cases": 277
+        },
+        "clean/diagnosis_score": {
+          "accuracy": 0.7472924187725631,
+          "correct": 207,
+          "format_unrecognized": 0,
+          "responses": 277,
+          "truncated": 0,
+          "unique_cases": 277
+        },
+        "clean/feature_response": {
+          "accuracy": 0.9544715447154472,
+          "correct": 1761,
+          "format_unrecognized": 1,
+          "responses": 1845,
+          "truncated": 2,
+          "unique_cases": 277
+        },
+        "clean/feature_score": {
+          "accuracy": 0.9336946702800362,
+          "correct": 5168,
+          "format_unrecognized": 0,
+          "responses": 5535,
+          "truncated": 0,
+          "unique_cases": 277
+        }
+      },
+      "predictions_sha256": "b872871e143701b67f81f8ee252b73f264d1bbf0c00709b6bdd96eedd7a1034d",
+      "request_count": 16976,
+      "status": "complete",
+      "unique_cases": 277
+    }
+  }
+}

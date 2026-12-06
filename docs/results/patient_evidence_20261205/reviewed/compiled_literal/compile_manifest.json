@@ -1,0 +1,126 @@
+{
+  "accepted_status_annotations": 863,
+  "arm_rows": {
+    "clean_repeat": 20348,
+    "differential": 21211,
+    "gloss_only": 20348,
+    "grounded": 21211
+  },
+  "audit_question_ids": [
+    "medqa-usmle4:train:00001127",
+    "medqa-usmle4:train:00005251",
+    "medqa-usmle4:train:00002058",
+    "medqa-usmle4:train:00003411",
+    "medqa-usmle4:train:00002249",
+    "medqa-usmle4:train:00000973",
+    "medqa-usmle4:train:00009710",
+    "medqa-usmle4:train:00001806",
+    "medqa-usmle4:train:00001248",
+    "medqa-usmle4:train:00003729",
+    "medqa-usmle4:train:00001948",
+    "medqa-usmle4:train:00005721",
+    "medqa-usmle4:train:00007943",
+    "medqa-usmle4:train:00006443",
+    "medqa-usmle4:train:00003106",
+    "medqa-usmle4:train:00005635",
+    "medqa-usmle4:train:00006063",
+    "medqa-usmle4:train:00009787",
+    "medqa-usmle4:train:00005559",
+    "medqa-usmle4:train:00008909",
+    "medqa-usmle4:train:00003467",
+    "medqa-usmle4:train:00008106",
+    "medqa-usmle4:train:00006526",
+    "medqa-usmle4:train:00006504"
+  ],
+  "aux_loss_weight_per_eligible_question": 0.5,
+  "clinical_validation": "AI_weak_labels_pending_external_review",
+  "code_sha256": "874b705408e16ae066f31d34115cc8d46769b5eff4118d695ae657969192de0a",
+  "contrast_eligible_questions": 0,
+  "contrast_labels": {},
+  "contrast_rejected_reasons": {
+    "missing_contrast_generation": 831,
+    "no_valid_pair_or_two_documented_findings": 32
+  },
+  "contrast_rows": 0,
+  "contrast_tie_budget": 0,
+  "counts": {
+    "contrast_eligible": 0,
+    "evidence_eligible": 863
+  },
+  "files_sha256": {
+    "annotation_audit.jsonl": "e894ef14771ba318e8d42dc4466f5c0bdb88f5b888058bb942821b653f625150",
+    "annotation_audit24.jsonl": "e753e6f7915763ad24f4dfdc9167f53e78af34922c30650cf18ee35611e8901d",
+    "raw_contrasts.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw_proposals.jsonl": "c654f18662aa783316138c52a62ce74741a48380d96eeb6ab72a9fbda93b97e9",
+    "raw_statuses.jsonl": "6446caab6ad695905c8dc09f39730e470e566bbf7562c66c90cc71ec5086dc1b",
+    "rejected_annotations.jsonl": "40270421dd304c09a8d097060ab7c263c83d97202f62e6cf3ca8fe02524559b4",
+    "source_train.jsonl": "504b1331d2250cb59a2fe8c20da10ed9cc531c469e9f9c4903abfdafad8cb19c",
+    "train_clean_repeat.jsonl": "2f8d36c89436542278f529894e00a3fe2c9801e5e036aeb669dce4714193fbb6",
+    "train_differential.jsonl": "6245720119e4b36eac6ac6b167de8684cd836515ded42c617462b22b60b759f7",
+    "train_gloss_only.jsonl": "42bbe3a56a9705a03b5ba89c5d5a81ea04bcc53df2d405b007855472d5930ce7",
+    "train_grounded.jsonl": "6245720119e4b36eac6ac6b167de8684cd836515ded42c617462b22b60b759f7"
+  },
+  "finding_review": {
+    "actions": {
+      "append_context": 5,
+      "drop": 363
+    },
+    "changed_questions": 278,
+    "reasons": {
+      "Full explicit-absence audit: false, inferred rather than explicit, or ambiguous.": 6,
+      "Independent source audit: ambiguous fragment, metadata, unsupported qualifier, or outside observable-finding scope.": 12,
+      "Preserve episode resolution, antecedent and provoking position from original patient text.": 4,
+      "Preserve later responsiveness alongside initial unconsciousness.": 1,
+      "Whole-record AI audit of every rare-status candidate.": 65,
+      "documented_finding_missing_normalized_phrase_in_selected_quotes": 279,
+      "location_only_without_observation": 1
+    }
+  },
+  "ledger_status_case_coverage": {
+    "absent": 1,
+    "not_documented": 17,
+    "present": 862
+  },
+  "preserved_input_sha256": {
+    "raw_contrasts.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw_proposals.jsonl": "c654f18662aa783316138c52a62ce74741a48380d96eeb6ab72a9fbda93b97e9",
+    "raw_statuses.jsonl": "6446caab6ad695905c8dc09f39730e470e566bbf7562c66c90cc71ec5086dc1b",
+    "source_train.jsonl": "504b1331d2250cb59a2fe8c20da10ed9cc531c469e9f9c4903abfdafad8cb19c"
+  },
+  "proposal_rows": 903,
+  "protocol": "clinical_evidence_relabel_v3",
+  "qa_content_sha256": {
+    "clean_repeat": "e7971f37d058f4bde0ae13d548e8822e4084d03ffd8dbed8354c32ff8032b319",
+    "differential": "87d2dae30095ba3a348436ac0726a0263215fcaead3b807767dbe35ec6d74aa9",
+    "gloss_only": "87d2dae30095ba3a348436ac0726a0263215fcaead3b807767dbe35ec6d74aa9",
+    "grounded": "87d2dae30095ba3a348436ac0726a0263215fcaead3b807767dbe35ec6d74aa9"
+  },
+  "qa_loss_weight_per_question": 1.0,
+  "qa_rows_per_arm": 20348,
+  "qa_same_as_existing_qa_row": true,
+  "quoted_support_policy": "Documented candidate tokens must occur contiguously in one selected original sentence; numbers/signs exact. No automatic quote reassignment. Semantic paraphrases are excluded, reducing coverage; mention matching does not verify status, attribution, or time.",
+  "raw_source_all_preserved": true,
+  "rejected_finding_reasons": {
+    "unknown_without_original_card_source": 63,
+    "verifier_unclear": 5
+  },
+  "rejected_reasons": {
+    "documented_missing_evidence": 2,
+    "invalid_status_finding_fields": 2,
+    "no_findings_after_review_cleanup": 6,
+    "no_safe_candidate_names": 4,
+    "truncated_proposal": 26
+  },
+  "rejected_status_annotations": 40,
+  "review_corrections_sha256": "6de96f8657d4261595937995dbc0ede9aba42a4602f4395c5189aba326ee7e0d",
+  "source_content_sha256": "6b91389c68863c1054799f53004623162843a39e61fac6549c500c754b19498e",
+  "source_questions": 10174,
+  "source_sha256": "504b1331d2250cb59a2fe8c20da10ed9cc531c469e9f9c4903abfdafad8cb19c",
+  "status_finding_counts": {
+    "absent": 1,
+    "not_documented": 21,
+    "present": 3112
+  },
+  "status_rows": 873,
+  "unproposed_questions_keep_all_qa": 9271
+}

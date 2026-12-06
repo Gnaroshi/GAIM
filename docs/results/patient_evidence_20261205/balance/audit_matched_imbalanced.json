@@ -1,0 +1,14 @@
+{
+  "status": "approved",
+  "reviewer": "root whole-case unknown/rare review; balance_data_inventory absent source review; balance_protocol_review independent protocol and unknown review",
+  "train_sha256": "f86651a1ce0a3f3d38244f4772a460d5a6c68f59b37d1ba2f6ea855934f17719",
+  "protocol": "clinical_evidence_state_balance_v1",
+  "clinical_validation": "AI textual review; not clinician validation",
+  "reviewed_pool_sha256": "94e592bebcfdb3bee0d5837de168607da4761ec05e5aa3219ba6e35c36352c10",
+  "evidence_state_counts": {
+    "absent": 65,
+    "not_documented": 68,
+    "present": 3112
+  },
+  "comparison": "Same shared data and row order; only evidence row weights differ."
+}

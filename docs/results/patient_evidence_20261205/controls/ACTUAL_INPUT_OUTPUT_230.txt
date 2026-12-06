@@ -1,0 +1,312 @@
+실제 입력·답변: MedQA test 230
+대상: 이전에 완료된 원문 반복 / 보기 설명 추가 학습의 마지막(추가 2 epoch) 모델
+현재 진행 중인 질환 비교 근거 학습 결과는 아직 없습니다.
+
+
+
+===== 원문 반복 =====
+원본: runs/patient_evidence_20261203/arms/clean_repeat/patient277/epoch_2/predictions.jsonl
+
+
+--- 입력 조건: all_cards / 질문 표현: 1 ---
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+An 11-year-old child complains of pain in the leg while playing. Blood pressure in the upper limb is 140/90 mm Hg and lower limbs are 110/70 mm Hg. There is a brachiofemoral delay in the pulse. Auscultation shows a loud S1, loud S2, and S4. There is a presence of an ejection systolic murmur in the interscapular area. Chest X-ray reveals the notching of the ribs. What is the most likely diagnosis in this patient?
+
+A. Pulmonic stenosis
+   Explanation: Pulmonic stenosis is a narrowing of the pulmonary valve or outflow tract, impeding blood flow from the right ventricle to the lungs. It can cause decreased pulmonary blood flow, right ventricular hypertrophy, and symptoms like dyspnea or fatigue. Echocardiography may reveal valve narrowing and reduced valve opening.
+B. Coarctation of the aorta
+   Explanation: Coarctation of the aorta is a congenital narrowing of the aortic lumen, typically just distal to the left subclavian artery. It can cause hypertension in the upper extremities and reduced blood flow to the lower body. May include weak pulses and increased blood pressure in the arms.
+C. Aortic stenosis
+   Explanation: Aortic stenosis is a narrowing of the aortic valve opening, reducing blood flow from the left ventricle to the aorta. It can cause shortness of breath, chest pain, and fatigue. Examination may reveal a harsh systolic ejection murmur, and echocardiography can confirm valve narrowing and reduced valve area.
+D. Transposition of great vessels
+   Explanation: Transposition of great vessels is a congenital heart defect where the aorta and pulmonary artery are switched in position. This can cause oxygen-poor and oxygen-rich blood to circulate separately, leading to poor oxygen delivery. May include cyanosis, poor growth, and failure to thrive.
+
+According to the patient vignette, is Chest pain documented as present, explicitly documented as absent, or not documented?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 모델 답변:
+Status: present; Evidence: "An 11-year-old child complains of pain in the leg while playing."
+
+평가 기준 정답: not_documented (환자 본문에 기록 없음)
+
+
+--- 입력 조건: all_cards / 질문 표현: 2 ---
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+An 11-year-old child complains of pain in the leg while playing. Blood pressure in the upper limb is 140/90 mm Hg and lower limbs are 110/70 mm Hg. There is a brachiofemoral delay in the pulse. Auscultation shows a loud S1, loud S2, and S4. There is a presence of an ejection systolic murmur in the interscapular area. Chest X-ray reveals the notching of the ribs. What is the most likely diagnosis in this patient?
+
+A. Pulmonic stenosis
+   Explanation: Pulmonic stenosis is a narrowing of the pulmonary valve or outflow tract, impeding blood flow from the right ventricle to the lungs. It can cause decreased pulmonary blood flow, right ventricular hypertrophy, and symptoms like dyspnea or fatigue. Echocardiography may reveal valve narrowing and reduced valve opening.
+B. Coarctation of the aorta
+   Explanation: Coarctation of the aorta is a congenital narrowing of the aortic lumen, typically just distal to the left subclavian artery. It can cause hypertension in the upper extremities and reduced blood flow to the lower body. May include weak pulses and increased blood pressure in the arms.
+C. Aortic stenosis
+   Explanation: Aortic stenosis is a narrowing of the aortic valve opening, reducing blood flow from the left ventricle to the aorta. It can cause shortness of breath, chest pain, and fatigue. Examination may reveal a harsh systolic ejection murmur, and echocardiography can confirm valve narrowing and reduced valve area.
+D. Transposition of great vessels
+   Explanation: Transposition of great vessels is a congenital heart defect where the aorta and pulmonary artery are switched in position. This can cause oxygen-poor and oxygen-rich blood to circulate separately, leading to poor oxygen delivery. May include cyanosis, poor growth, and failure to thrive.
+
+Check the patient's record for Chest pain. Does the text report this finding, explicitly deny it, or leave its status unspecified?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 모델 답변:
+Status: present; Evidence: "An 11-year-old child complains of pain in the leg while playing."
+
+평가 기준 정답: not_documented (환자 본문에 기록 없음)
+
+
+--- 입력 조건: all_cards / 질문 표현: 3 ---
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+An 11-year-old child complains of pain in the leg while playing. Blood pressure in the upper limb is 140/90 mm Hg and lower limbs are 110/70 mm Hg. There is a brachiofemoral delay in the pulse. Auscultation shows a loud S1, loud S2, and S4. There is a presence of an ejection systolic murmur in the interscapular area. Chest X-ray reveals the notching of the ribs. What is the most likely diagnosis in this patient?
+
+A. Pulmonic stenosis
+   Explanation: Pulmonic stenosis is a narrowing of the pulmonary valve or outflow tract, impeding blood flow from the right ventricle to the lungs. It can cause decreased pulmonary blood flow, right ventricular hypertrophy, and symptoms like dyspnea or fatigue. Echocardiography may reveal valve narrowing and reduced valve opening.
+B. Coarctation of the aorta
+   Explanation: Coarctation of the aorta is a congenital narrowing of the aortic lumen, typically just distal to the left subclavian artery. It can cause hypertension in the upper extremities and reduced blood flow to the lower body. May include weak pulses and increased blood pressure in the arms.
+C. Aortic stenosis
+   Explanation: Aortic stenosis is a narrowing of the aortic valve opening, reducing blood flow from the left ventricle to the aorta. It can cause shortness of breath, chest pain, and fatigue. Examination may reveal a harsh systolic ejection murmur, and echocardiography can confirm valve narrowing and reduced valve area.
+D. Transposition of great vessels
+   Explanation: Transposition of great vessels is a congenital heart defect where the aorta and pulmonary artery are switched in position. This can cause oxygen-poor and oxygen-rich blood to circulate separately, leading to poor oxygen delivery. May include cyanosis, poor growth, and failure to thrive.
+
+Determine the recorded status of this finding in the patient: Chest pain. Is there a statement that it is present, a statement that it is absent, or no statement establishing either?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 모델 답변:
+Status: present; Evidence: "An 11-year-old child complains of pain in the leg while playing."
+
+평가 기준 정답: not_documented (환자 본문에 기록 없음)
+
+
+--- 입력 조건: clean / 질문 표현: 1 ---
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+An 11-year-old child complains of pain in the leg while playing. Blood pressure in the upper limb is 140/90 mm Hg and lower limbs are 110/70 mm Hg. There is a brachiofemoral delay in the pulse. Auscultation shows a loud S1, loud S2, and S4. There is a presence of an ejection systolic murmur in the interscapular area. Chest X-ray reveals the notching of the ribs. What is the most likely diagnosis in this patient?
+
+A. Pulmonic stenosis
+B. Coarctation of the aorta
+C. Aortic stenosis
+D. Transposition of great vessels
+
+According to the patient vignette, is Chest pain documented as present, explicitly documented as absent, or not documented?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 모델 답변:
+Status: not_documented; Evidence: NONE
+
+평가 기준 정답: not_documented (환자 본문에 기록 없음)
+
+
+--- 입력 조건: clean / 질문 표현: 2 ---
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+An 11-year-old child complains of pain in the leg while playing. Blood pressure in the upper limb is 140/90 mm Hg and lower limbs are 110/70 mm Hg. There is a brachiofemoral delay in the pulse. Auscultation shows a loud S1, loud S2, and S4. There is a presence of an ejection systolic murmur in the interscapular area. Chest X-ray reveals the notching of the ribs. What is the most likely diagnosis in this patient?
+
+A. Pulmonic stenosis
+B. Coarctation of the aorta
+C. Aortic stenosis
+D. Transposition of great vessels
+
+Check the patient's record for Chest pain. Does the text report this finding, explicitly deny it, or leave its status unspecified?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 모델 답변:
+Status: not_documented; Evidence: NONE
+
+평가 기준 정답: not_documented (환자 본문에 기록 없음)
+
+
+--- 입력 조건: clean / 질문 표현: 3 ---
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+An 11-year-old child complains of pain in the leg while playing. Blood pressure in the upper limb is 140/90 mm Hg and lower limbs are 110/70 mm Hg. There is a brachiofemoral delay in the pulse. Auscultation shows a loud S1, loud S2, and S4. There is a presence of an ejection systolic murmur in the interscapular area. Chest X-ray reveals the notching of the ribs. What is the most likely diagnosis in this patient?
+
+A. Pulmonic stenosis
+B. Coarctation of the aorta
+C. Aortic stenosis
+D. Transposition of great vessels
+
+Determine the recorded status of this finding in the patient: Chest pain. Is there a statement that it is present, a statement that it is absent, or no statement establishing either?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 모델 답변:
+Status: not_documented; Evidence: NONE
+
+평가 기준 정답: not_documented (환자 본문에 기록 없음)
+
+
+===== 보기 설명 추가 =====
+원본: runs/patient_evidence_20261203/arms/gloss_only/patient277/epoch_2/predictions.jsonl
+
+
+--- 입력 조건: all_cards / 질문 표현: 1 ---
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+An 11-year-old child complains of pain in the leg while playing. Blood pressure in the upper limb is 140/90 mm Hg and lower limbs are 110/70 mm Hg. There is a brachiofemoral delay in the pulse. Auscultation shows a loud S1, loud S2, and S4. There is a presence of an ejection systolic murmur in the interscapular area. Chest X-ray reveals the notching of the ribs. What is the most likely diagnosis in this patient?
+
+A. Pulmonic stenosis
+   Explanation: Pulmonic stenosis is a narrowing of the pulmonary valve or outflow tract, impeding blood flow from the right ventricle to the lungs. It can cause decreased pulmonary blood flow, right ventricular hypertrophy, and symptoms like dyspnea or fatigue. Echocardiography may reveal valve narrowing and reduced valve opening.
+B. Coarctation of the aorta
+   Explanation: Coarctation of the aorta is a congenital narrowing of the aortic lumen, typically just distal to the left subclavian artery. It can cause hypertension in the upper extremities and reduced blood flow to the lower body. May include weak pulses and increased blood pressure in the arms.
+C. Aortic stenosis
+   Explanation: Aortic stenosis is a narrowing of the aortic valve opening, reducing blood flow from the left ventricle to the aorta. It can cause shortness of breath, chest pain, and fatigue. Examination may reveal a harsh systolic ejection murmur, and echocardiography can confirm valve narrowing and reduced valve area.
+D. Transposition of great vessels
+   Explanation: Transposition of great vessels is a congenital heart defect where the aorta and pulmonary artery are switched in position. This can cause oxygen-poor and oxygen-rich blood to circulate separately, leading to poor oxygen delivery. May include cyanosis, poor growth, and failure to thrive.
+
+According to the patient vignette, is Chest pain documented as present, explicitly documented as absent, or not documented?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 모델 답변:
+Status: present; Evidence: "An 11-year-old child complains of pain in the leg while playing."
+
+평가 기준 정답: not_documented (환자 본문에 기록 없음)
+
+
+--- 입력 조건: all_cards / 질문 표현: 2 ---
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+An 11-year-old child complains of pain in the leg while playing. Blood pressure in the upper limb is 140/90 mm Hg and lower limbs are 110/70 mm Hg. There is a brachiofemoral delay in the pulse. Auscultation shows a loud S1, loud S2, and S4. There is a presence of an ejection systolic murmur in the interscapular area. Chest X-ray reveals the notching of the ribs. What is the most likely diagnosis in this patient?
+
+A. Pulmonic stenosis
+   Explanation: Pulmonic stenosis is a narrowing of the pulmonary valve or outflow tract, impeding blood flow from the right ventricle to the lungs. It can cause decreased pulmonary blood flow, right ventricular hypertrophy, and symptoms like dyspnea or fatigue. Echocardiography may reveal valve narrowing and reduced valve opening.
+B. Coarctation of the aorta
+   Explanation: Coarctation of the aorta is a congenital narrowing of the aortic lumen, typically just distal to the left subclavian artery. It can cause hypertension in the upper extremities and reduced blood flow to the lower body. May include weak pulses and increased blood pressure in the arms.
+C. Aortic stenosis
+   Explanation: Aortic stenosis is a narrowing of the aortic valve opening, reducing blood flow from the left ventricle to the aorta. It can cause shortness of breath, chest pain, and fatigue. Examination may reveal a harsh systolic ejection murmur, and echocardiography can confirm valve narrowing and reduced valve area.
+D. Transposition of great vessels
+   Explanation: Transposition of great vessels is a congenital heart defect where the aorta and pulmonary artery are switched in position. This can cause oxygen-poor and oxygen-rich blood to circulate separately, leading to poor oxygen delivery. May include cyanosis, poor growth, and failure to thrive.
+
+Check the patient's record for Chest pain. Does the text report this finding, explicitly deny it, or leave its status unspecified?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 모델 답변:
+Status: present; Evidence: "An 11-year-old child complains of pain in the leg while playing."
+
+평가 기준 정답: not_documented (환자 본문에 기록 없음)
+
+
+--- 입력 조건: all_cards / 질문 표현: 3 ---
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+An 11-year-old child complains of pain in the leg while playing. Blood pressure in the upper limb is 140/90 mm Hg and lower limbs are 110/70 mm Hg. There is a brachiofemoral delay in the pulse. Auscultation shows a loud S1, loud S2, and S4. There is a presence of an ejection systolic murmur in the interscapular area. Chest X-ray reveals the notching of the ribs. What is the most likely diagnosis in this patient?
+
+A. Pulmonic stenosis
+   Explanation: Pulmonic stenosis is a narrowing of the pulmonary valve or outflow tract, impeding blood flow from the right ventricle to the lungs. It can cause decreased pulmonary blood flow, right ventricular hypertrophy, and symptoms like dyspnea or fatigue. Echocardiography may reveal valve narrowing and reduced valve opening.
+B. Coarctation of the aorta
+   Explanation: Coarctation of the aorta is a congenital narrowing of the aortic lumen, typically just distal to the left subclavian artery. It can cause hypertension in the upper extremities and reduced blood flow to the lower body. May include weak pulses and increased blood pressure in the arms.
+C. Aortic stenosis
+   Explanation: Aortic stenosis is a narrowing of the aortic valve opening, reducing blood flow from the left ventricle to the aorta. It can cause shortness of breath, chest pain, and fatigue. Examination may reveal a harsh systolic ejection murmur, and echocardiography can confirm valve narrowing and reduced valve area.
+D. Transposition of great vessels
+   Explanation: Transposition of great vessels is a congenital heart defect where the aorta and pulmonary artery are switched in position. This can cause oxygen-poor and oxygen-rich blood to circulate separately, leading to poor oxygen delivery. May include cyanosis, poor growth, and failure to thrive.
+
+Determine the recorded status of this finding in the patient: Chest pain. Is there a statement that it is present, a statement that it is absent, or no statement establishing either?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 모델 답변:
+Status: present; Evidence: "An 11-year-old child complains of pain in the leg while playing."
+
+평가 기준 정답: not_documented (환자 본문에 기록 없음)
+
+
+--- 입력 조건: clean / 질문 표현: 1 ---
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+An 11-year-old child complains of pain in the leg while playing. Blood pressure in the upper limb is 140/90 mm Hg and lower limbs are 110/70 mm Hg. There is a brachiofemoral delay in the pulse. Auscultation shows a loud S1, loud S2, and S4. There is a presence of an ejection systolic murmur in the interscapular area. Chest X-ray reveals the notching of the ribs. What is the most likely diagnosis in this patient?
+
+A. Pulmonic stenosis
+B. Coarctation of the aorta
+C. Aortic stenosis
+D. Transposition of great vessels
+
+According to the patient vignette, is Chest pain documented as present, explicitly documented as absent, or not documented?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 모델 답변:
+Status: not_documented; Evidence: NONE
+
+평가 기준 정답: not_documented (환자 본문에 기록 없음)
+
+
+--- 입력 조건: clean / 질문 표현: 2 ---
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+An 11-year-old child complains of pain in the leg while playing. Blood pressure in the upper limb is 140/90 mm Hg and lower limbs are 110/70 mm Hg. There is a brachiofemoral delay in the pulse. Auscultation shows a loud S1, loud S2, and S4. There is a presence of an ejection systolic murmur in the interscapular area. Chest X-ray reveals the notching of the ribs. What is the most likely diagnosis in this patient?
+
+A. Pulmonic stenosis
+B. Coarctation of the aorta
+C. Aortic stenosis
+D. Transposition of great vessels
+
+Check the patient's record for Chest pain. Does the text report this finding, explicitly deny it, or leave its status unspecified?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 모델 답변:
+Status: not_documented; Evidence: NONE
+
+평가 기준 정답: not_documented (환자 본문에 기록 없음)
+
+
+--- 입력 조건: clean / 질문 표현: 3 ---
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+An 11-year-old child complains of pain in the leg while playing. Blood pressure in the upper limb is 140/90 mm Hg and lower limbs are 110/70 mm Hg. There is a brachiofemoral delay in the pulse. Auscultation shows a loud S1, loud S2, and S4. There is a presence of an ejection systolic murmur in the interscapular area. Chest X-ray reveals the notching of the ribs. What is the most likely diagnosis in this patient?
+
+A. Pulmonic stenosis
+B. Coarctation of the aorta
+C. Aortic stenosis
+D. Transposition of great vessels
+
+Determine the recorded status of this finding in the patient: Chest pain. Is there a statement that it is present, a statement that it is absent, or no statement establishing either?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 모델 답변:
+Status: not_documented; Evidence: NONE
+
+평가 기준 정답: not_documented (환자 본문에 기록 없음)

@@ -1,0 +1,5173 @@
+{
+  "scope_counts": {
+    "all_277": 277,
+    "text_without_missing_image": 248,
+    "new_cases": 265,
+    "pilot_cases": 12
+  },
+  "models": {
+    "clean_repeat_epoch10": {
+      "prediction_count": 16976,
+      "scopes": {
+        "all_277": {
+          "clean": {
+            "diagnosis_reference_score": {
+              "n": 277,
+              "correct": 192,
+              "invalid": 0,
+              "truncated": 0
+            },
+            "diagnosis_generated": {
+              "by_wording": {
+                "0": {
+                  "n": 277,
+                  "correct": 191,
+                  "invalid": 0,
+                  "truncated": 3
+                },
+                "1": {
+                  "n": 277,
+                  "correct": 190,
+                  "invalid": 0,
+                  "truncated": 1
+                },
+                "2": {
+                  "n": 277,
+                  "correct": 191,
+                  "invalid": 0,
+                  "truncated": 2
+                }
+              },
+              "cases": 277,
+              "all_three_correct": 187,
+              "same_answer_all_three": 264
+            },
+            "feature_generated": {
+              "by_wording": {
+                "0": {
+                  "n": 615,
+                  "correct": 536,
+                  "invalid": 24,
+                  "truncated": 5,
+                  "by_gold": {
+                    "present": {
+                      "n": 277,
+                      "correct": 254,
+                      "invalid": 5,
+                      "truncated": 1,
+                      "predictions": {
+                        "present": 254,
+                        "not_documented": 17,
+                        "unanswered": 5,
+                        "absent": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 62,
+                      "correct": 32,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 30,
+                        "absent": 32
+                      }
+                    },
+                    "not_documented": {
+                      "n": 276,
+                      "correct": 250,
+                      "invalid": 19,
+                      "truncated": 4,
+                      "predictions": {
+                        "not_documented": 250,
+                        "unanswered": 18,
+                        "contradictory": 1,
+                        "present": 6,
+                        "absent": 1
+                      }
+                    }
+                  }
+                },
+                "1": {
+                  "n": 615,
+                  "correct": 465,
+                  "invalid": 65,
+                  "truncated": 11,
+                  "by_gold": {
+                    "present": {
+                      "n": 277,
+                      "correct": 200,
+                      "invalid": 24,
+                      "truncated": 0,
+                      "predictions": {
+                        "unanswered": 24,
+                        "present": 200,
+                        "not_documented": 51,
+                        "absent": 2
+                      }
+                    },
+                    "absent": {
+                      "n": 62,
+                      "correct": 32,
+                      "invalid": 1,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 29,
+                        "absent": 32,
+                        "unanswered": 1
+                      }
+                    },
+                    "not_documented": {
+                      "n": 276,
+                      "correct": 233,
+                      "invalid": 40,
+                      "truncated": 11,
+                      "predictions": {
+                        "not_documented": 233,
+                        "unanswered": 40,
+                        "absent": 2,
+                        "present": 1
+                      }
+                    }
+                  }
+                },
+                "2": {
+                  "n": 615,
+                  "correct": 551,
+                  "invalid": 29,
+                  "truncated": 4,
+                  "by_gold": {
+                    "present": {
+                      "n": 277,
+                      "correct": 256,
+                      "invalid": 5,
+                      "truncated": 0,
+                      "predictions": {
+                        "unanswered": 5,
+                        "present": 256,
+                        "not_documented": 14,
+                        "absent": 2
+                      }
+                    },
+                    "absent": {
+                      "n": 62,
+                      "correct": 49,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 13,
+                        "absent": 49
+                      }
+                    },
+                    "not_documented": {
+                      "n": 276,
+                      "correct": 246,
+                      "invalid": 24,
+                      "truncated": 4,
+                      "predictions": {
+                        "not_documented": 246,
+                        "absent": 1,
+                        "unanswered": 24,
+                        "present": 5
+                      }
+                    }
+                  }
+                }
+              },
+              "recurrence": {
+                "unique_features": 615,
+                "cases_with_features": 277,
+                "all_three_correct": 433,
+                "same_error_repeat_distribution": {
+                  "0": 506,
+                  "1": 61,
+                  "2": 31,
+                  "3": 17
+                },
+                "same_error_at_least_two": 48,
+                "cases_same_error_at_least_two": 45,
+                "by_direction": {
+                  "absent->not_documented": {
+                    "features_at_least_two": 24,
+                    "features_all_three": 9,
+                    "cases_at_least_two": 24
+                  },
+                  "not_documented->absent": {
+                    "features_at_least_two": 1,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 1
+                  },
+                  "not_documented->present": {
+                    "features_at_least_two": 3,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 3
+                  },
+                  "present->absent": {
+                    "features_at_least_two": 2,
+                    "features_all_three": 1,
+                    "cases_at_least_two": 2
+                  },
+                  "present->not_documented": {
+                    "features_at_least_two": 18,
+                    "features_all_three": 7,
+                    "cases_at_least_two": 18
+                  }
+                }
+              }
+            },
+            "feature_choice_score": {
+              "by_wording": {
+                "0": {
+                  "n": 615,
+                  "correct": 517,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 277,
+                      "correct": 242,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 242,
+                        "not_documented": 34,
+                        "absent": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 62,
+                      "correct": 4,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 58,
+                        "absent": 4
+                      }
+                    },
+                    "not_documented": {
+                      "n": 276,
+                      "correct": 271,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 271,
+                        "present": 5
+                      }
+                    }
+                  }
+                },
+                "1": {
+                  "n": 615,
+                  "correct": 473,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 277,
+                      "correct": 190,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 190,
+                        "not_documented": 87
+                      }
+                    },
+                    "absent": {
+                      "n": 62,
+                      "correct": 7,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 55,
+                        "absent": 7
+                      }
+                    },
+                    "not_documented": {
+                      "n": 276,
+                      "correct": 276,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 276
+                      }
+                    }
+                  }
+                },
+                "2": {
+                  "n": 615,
+                  "correct": 555,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 277,
+                      "correct": 259,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 259,
+                        "not_documented": 18
+                      }
+                    },
+                    "absent": {
+                      "n": 62,
+                      "correct": 29,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 33,
+                        "absent": 29
+                      }
+                    },
+                    "not_documented": {
+                      "n": 276,
+                      "correct": 267,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 267,
+                        "present": 9
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "all_cards": {
+            "diagnosis_reference_score": {
+              "n": 277,
+              "correct": 198,
+              "invalid": 0,
+              "truncated": 0
+            },
+            "diagnosis_generated": {
+              "by_wording": {
+                "0": {
+                  "n": 277,
+                  "correct": 195,
+                  "invalid": 0,
+                  "truncated": 3
+                },
+                "1": {
+                  "n": 277,
+                  "correct": 190,
+                  "invalid": 0,
+                  "truncated": 3
+                },
+                "2": {
+                  "n": 277,
+                  "correct": 194,
+                  "invalid": 0,
+                  "truncated": 4
+                }
+              },
+              "cases": 277,
+              "all_three_correct": 186,
+              "same_answer_all_three": 261
+            },
+            "feature_generated": {
+              "by_wording": {
+                "0": {
+                  "n": 615,
+                  "correct": 520,
+                  "invalid": 50,
+                  "truncated": 2,
+                  "by_gold": {
+                    "present": {
+                      "n": 277,
+                      "correct": 254,
+                      "invalid": 11,
+                      "truncated": 0,
+                      "predictions": {
+                        "unanswered": 11,
+                        "present": 254,
+                        "not_documented": 11,
+                        "absent": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 62,
+                      "correct": 36,
+                      "invalid": 2,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 24,
+                        "absent": 36,
+                        "unanswered": 2
+                      }
+                    },
+                    "not_documented": {
+                      "n": 276,
+                      "correct": 230,
+                      "invalid": 37,
+                      "truncated": 2,
+                      "predictions": {
+                        "unanswered": 37,
+                        "not_documented": 230,
+                        "present": 8,
+                        "absent": 1
+                      }
+                    }
+                  }
+                },
+                "1": {
+                  "n": 615,
+                  "correct": 469,
+                  "invalid": 78,
+                  "truncated": 8,
+                  "by_gold": {
+                    "present": {
+                      "n": 277,
+                      "correct": 224,
+                      "invalid": 26,
+                      "truncated": 2,
+                      "predictions": {
+                        "unanswered": 26,
+                        "present": 224,
+                        "not_documented": 27
+                      }
+                    },
+                    "absent": {
+                      "n": 62,
+                      "correct": 20,
+                      "invalid": 5,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 37,
+                        "absent": 20,
+                        "unanswered": 4,
+                        "contradictory": 1
+                      }
+                    },
+                    "not_documented": {
+                      "n": 276,
+                      "correct": 225,
+                      "invalid": 47,
+                      "truncated": 6,
+                      "predictions": {
+                        "unanswered": 47,
+                        "not_documented": 225,
+                        "present": 4
+                      }
+                    }
+                  }
+                },
+                "2": {
+                  "n": 615,
+                  "correct": 563,
+                  "invalid": 25,
+                  "truncated": 1,
+                  "by_gold": {
+                    "present": {
+                      "n": 277,
+                      "correct": 263,
+                      "invalid": 7,
+                      "truncated": 0,
+                      "predictions": {
+                        "unanswered": 7,
+                        "present": 263,
+                        "not_documented": 6,
+                        "absent": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 62,
+                      "correct": 46,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 16,
+                        "absent": 46
+                      }
+                    },
+                    "not_documented": {
+                      "n": 276,
+                      "correct": 254,
+                      "invalid": 18,
+                      "truncated": 1,
+                      "predictions": {
+                        "not_documented": 254,
+                        "unanswered": 18,
+                        "present": 4
+                      }
+                    }
+                  }
+                }
+              },
+              "recurrence": {
+                "unique_features": 615,
+                "cases_with_features": 277,
+                "all_three_correct": 447,
+                "same_error_repeat_distribution": {
+                  "0": 526,
+                  "1": 51,
+                  "2": 25,
+                  "3": 13
+                },
+                "same_error_at_least_two": 38,
+                "cases_same_error_at_least_two": 36,
+                "by_direction": {
+                  "absent->not_documented": {
+                    "features_at_least_two": 23,
+                    "features_all_three": 9,
+                    "cases_at_least_two": 23
+                  },
+                  "not_documented->absent": {
+                    "features_at_least_two": 0,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 0
+                  },
+                  "not_documented->present": {
+                    "features_at_least_two": 5,
+                    "features_all_three": 2,
+                    "cases_at_least_two": 5
+                  },
+                  "present->absent": {
+                    "features_at_least_two": 1,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 1
+                  },
+                  "present->not_documented": {
+                    "features_at_least_two": 9,
+                    "features_all_three": 2,
+                    "cases_at_least_two": 9
+                  }
+                }
+              }
+            },
+            "feature_choice_score": {
+              "by_wording": {
+                "0": {
+                  "n": 615,
+                  "correct": 533,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 277,
+                      "correct": 252,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 252,
+                        "not_documented": 24,
+                        "absent": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 62,
+                      "correct": 9,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 53,
+                        "absent": 9
+                      }
+                    },
+                    "not_documented": {
+                      "n": 276,
+                      "correct": 272,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 272,
+                        "present": 4
+                      }
+                    }
+                  }
+                },
+                "1": {
+                  "n": 615,
+                  "correct": 524,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 277,
+                      "correct": 234,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 234,
+                        "not_documented": 43
+                      }
+                    },
+                    "absent": {
+                      "n": 62,
+                      "correct": 15,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 47,
+                        "absent": 15
+                      }
+                    },
+                    "not_documented": {
+                      "n": 276,
+                      "correct": 275,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 275,
+                        "present": 1
+                      }
+                    }
+                  }
+                },
+                "2": {
+                  "n": 615,
+                  "correct": 555,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 277,
+                      "correct": 266,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 266,
+                        "not_documented": 11
+                      }
+                    },
+                    "absent": {
+                      "n": 62,
+                      "correct": 23,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 39,
+                        "absent": 23
+                      }
+                    },
+                    "not_documented": {
+                      "n": 276,
+                      "correct": 266,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 266,
+                        "present": 10
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "paired_card_changes": {
+            "features_with_same_new_error_at_least_two": 3,
+            "cases_with_same_new_error_at_least_two": 3
+          }
+        },
+        "text_without_missing_image": {
+          "clean": {
+            "diagnosis_reference_score": {
+              "n": 248,
+              "correct": 170,
+              "invalid": 0,
+              "truncated": 0
+            },
+            "diagnosis_generated": {
+              "by_wording": {
+                "0": {
+                  "n": 248,
+                  "correct": 169,
+                  "invalid": 0,
+                  "truncated": 3
+                },
+                "1": {
+                  "n": 248,
+                  "correct": 168,
+                  "invalid": 0,
+                  "truncated": 1
+                },
+                "2": {
+                  "n": 248,
+                  "correct": 169,
+                  "invalid": 0,
+                  "truncated": 2
+                }
+              },
+              "cases": 248,
+              "all_three_correct": 165,
+              "same_answer_all_three": 235
+            },
+            "feature_generated": {
+              "by_wording": {
+                "0": {
+                  "n": 549,
+                  "correct": 478,
+                  "invalid": 24,
+                  "truncated": 5,
+                  "by_gold": {
+                    "present": {
+                      "n": 248,
+                      "correct": 227,
+                      "invalid": 5,
+                      "truncated": 1,
+                      "predictions": {
+                        "present": 227,
+                        "not_documented": 15,
+                        "unanswered": 5,
+                        "absent": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 53,
+                      "correct": 28,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 25,
+                        "absent": 28
+                      }
+                    },
+                    "not_documented": {
+                      "n": 248,
+                      "correct": 223,
+                      "invalid": 19,
+                      "truncated": 4,
+                      "predictions": {
+                        "not_documented": 223,
+                        "unanswered": 18,
+                        "contradictory": 1,
+                        "present": 5,
+                        "absent": 1
+                      }
+                    }
+                  }
+                },
+                "1": {
+                  "n": 549,
+                  "correct": 418,
+                  "invalid": 62,
+                  "truncated": 11,
+                  "by_gold": {
+                    "present": {
+                      "n": 248,
+                      "correct": 182,
+                      "invalid": 23,
+                      "truncated": 0,
+                      "predictions": {
+                        "unanswered": 23,
+                        "present": 182,
+                        "not_documented": 41,
+                        "absent": 2
+                      }
+                    },
+                    "absent": {
+                      "n": 53,
+                      "correct": 29,
+                      "invalid": 1,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 23,
+                        "absent": 29,
+                        "unanswered": 1
+                      }
+                    },
+                    "not_documented": {
+                      "n": 248,
+                      "correct": 207,
+                      "invalid": 38,
+                      "truncated": 11,
+                      "predictions": {
+                        "not_documented": 207,
+                        "unanswered": 38,
+                        "absent": 2,
+                        "present": 1
+                      }
+                    }
+                  }
+                },
+                "2": {
+                  "n": 549,
+                  "correct": 490,
+                  "invalid": 28,
+                  "truncated": 4,
+                  "by_gold": {
+                    "present": {
+                      "n": 248,
+                      "correct": 228,
+                      "invalid": 5,
+                      "truncated": 0,
+                      "predictions": {
+                        "unanswered": 5,
+                        "present": 228,
+                        "not_documented": 13,
+                        "absent": 2
+                      }
+                    },
+                    "absent": {
+                      "n": 53,
+                      "correct": 43,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 10,
+                        "absent": 43
+                      }
+                    },
+                    "not_documented": {
+                      "n": 248,
+                      "correct": 219,
+                      "invalid": 23,
+                      "truncated": 4,
+                      "predictions": {
+                        "not_documented": 219,
+                        "absent": 1,
+                        "unanswered": 23,
+                        "present": 5
+                      }
+                    }
+                  }
+                }
+              },
+              "recurrence": {
+                "unique_features": 549,
+                "cases_with_features": 248,
+                "all_three_correct": 387,
+                "same_error_repeat_distribution": {
+                  "0": 457,
+                  "1": 52,
+                  "2": 26,
+                  "3": 14
+                },
+                "same_error_at_least_two": 40,
+                "cases_same_error_at_least_two": 37,
+                "by_direction": {
+                  "absent->not_documented": {
+                    "features_at_least_two": 19,
+                    "features_all_three": 6,
+                    "cases_at_least_two": 19
+                  },
+                  "not_documented->absent": {
+                    "features_at_least_two": 1,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 1
+                  },
+                  "not_documented->present": {
+                    "features_at_least_two": 3,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 3
+                  },
+                  "present->absent": {
+                    "features_at_least_two": 2,
+                    "features_all_three": 1,
+                    "cases_at_least_two": 2
+                  },
+                  "present->not_documented": {
+                    "features_at_least_two": 15,
+                    "features_all_three": 7,
+                    "cases_at_least_two": 15
+                  }
+                }
+              }
+            },
+            "feature_choice_score": {
+              "by_wording": {
+                "0": {
+                  "n": 549,
+                  "correct": 465,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 248,
+                      "correct": 218,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 218,
+                        "not_documented": 29,
+                        "absent": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 53,
+                      "correct": 3,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 50,
+                        "absent": 3
+                      }
+                    },
+                    "not_documented": {
+                      "n": 248,
+                      "correct": 244,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 244,
+                        "present": 4
+                      }
+                    }
+                  }
+                },
+                "1": {
+                  "n": 549,
+                  "correct": 425,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 248,
+                      "correct": 171,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 171,
+                        "not_documented": 77
+                      }
+                    },
+                    "absent": {
+                      "n": 53,
+                      "correct": 6,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 47,
+                        "absent": 6
+                      }
+                    },
+                    "not_documented": {
+                      "n": 248,
+                      "correct": 248,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 248
+                      }
+                    }
+                  }
+                },
+                "2": {
+                  "n": 549,
+                  "correct": 495,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 248,
+                      "correct": 231,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 231,
+                        "not_documented": 17
+                      }
+                    },
+                    "absent": {
+                      "n": 53,
+                      "correct": 25,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 28,
+                        "absent": 25
+                      }
+                    },
+                    "not_documented": {
+                      "n": 248,
+                      "correct": 239,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 239,
+                        "present": 9
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "all_cards": {
+            "diagnosis_reference_score": {
+              "n": 248,
+              "correct": 178,
+              "invalid": 0,
+              "truncated": 0
+            },
+            "diagnosis_generated": {
+              "by_wording": {
+                "0": {
+                  "n": 248,
+                  "correct": 174,
+                  "invalid": 0,
+                  "truncated": 3
+                },
+                "1": {
+                  "n": 248,
+                  "correct": 170,
+                  "invalid": 0,
+                  "truncated": 3
+                },
+                "2": {
+                  "n": 248,
+                  "correct": 173,
+                  "invalid": 0,
+                  "truncated": 4
+                }
+              },
+              "cases": 248,
+              "all_three_correct": 166,
+              "same_answer_all_three": 233
+            },
+            "feature_generated": {
+              "by_wording": {
+                "0": {
+                  "n": 549,
+                  "correct": 465,
+                  "invalid": 48,
+                  "truncated": 2,
+                  "by_gold": {
+                    "present": {
+                      "n": 248,
+                      "correct": 227,
+                      "invalid": 11,
+                      "truncated": 0,
+                      "predictions": {
+                        "unanswered": 11,
+                        "present": 227,
+                        "not_documented": 9,
+                        "absent": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 53,
+                      "correct": 31,
+                      "invalid": 2,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 20,
+                        "absent": 31,
+                        "unanswered": 2
+                      }
+                    },
+                    "not_documented": {
+                      "n": 248,
+                      "correct": 207,
+                      "invalid": 35,
+                      "truncated": 2,
+                      "predictions": {
+                        "unanswered": 35,
+                        "not_documented": 207,
+                        "present": 5,
+                        "absent": 1
+                      }
+                    }
+                  }
+                },
+                "1": {
+                  "n": 549,
+                  "correct": 421,
+                  "invalid": 75,
+                  "truncated": 8,
+                  "by_gold": {
+                    "present": {
+                      "n": 248,
+                      "correct": 201,
+                      "invalid": 26,
+                      "truncated": 2,
+                      "predictions": {
+                        "unanswered": 26,
+                        "present": 201,
+                        "not_documented": 21
+                      }
+                    },
+                    "absent": {
+                      "n": 53,
+                      "correct": 19,
+                      "invalid": 4,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 30,
+                        "absent": 19,
+                        "unanswered": 4
+                      }
+                    },
+                    "not_documented": {
+                      "n": 248,
+                      "correct": 201,
+                      "invalid": 45,
+                      "truncated": 6,
+                      "predictions": {
+                        "unanswered": 45,
+                        "not_documented": 201,
+                        "present": 2
+                      }
+                    }
+                  }
+                },
+                "2": {
+                  "n": 549,
+                  "correct": 503,
+                  "invalid": 24,
+                  "truncated": 1,
+                  "by_gold": {
+                    "present": {
+                      "n": 248,
+                      "correct": 234,
+                      "invalid": 7,
+                      "truncated": 0,
+                      "predictions": {
+                        "unanswered": 7,
+                        "present": 234,
+                        "not_documented": 6,
+                        "absent": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 53,
+                      "correct": 42,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 11,
+                        "absent": 42
+                      }
+                    },
+                    "not_documented": {
+                      "n": 248,
+                      "correct": 227,
+                      "invalid": 17,
+                      "truncated": 1,
+                      "predictions": {
+                        "not_documented": 227,
+                        "unanswered": 17,
+                        "present": 4
+                      }
+                    }
+                  }
+                }
+              },
+              "recurrence": {
+                "unique_features": 549,
+                "cases_with_features": 248,
+                "all_three_correct": 402,
+                "same_error_repeat_distribution": {
+                  "0": 479,
+                  "1": 39,
+                  "2": 21,
+                  "3": 10
+                },
+                "same_error_at_least_two": 31,
+                "cases_same_error_at_least_two": 29,
+                "by_direction": {
+                  "absent->not_documented": {
+                    "features_at_least_two": 18,
+                    "features_all_three": 6,
+                    "cases_at_least_two": 18
+                  },
+                  "not_documented->absent": {
+                    "features_at_least_two": 0,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 0
+                  },
+                  "not_documented->present": {
+                    "features_at_least_two": 4,
+                    "features_all_three": 2,
+                    "cases_at_least_two": 4
+                  },
+                  "present->absent": {
+                    "features_at_least_two": 1,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 1
+                  },
+                  "present->not_documented": {
+                    "features_at_least_two": 8,
+                    "features_all_three": 2,
+                    "cases_at_least_two": 8
+                  }
+                }
+              }
+            },
+            "feature_choice_score": {
+              "by_wording": {
+                "0": {
+                  "n": 549,
+                  "correct": 480,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 248,
+                      "correct": 229,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 229,
+                        "not_documented": 18,
+                        "absent": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 53,
+                      "correct": 6,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 47,
+                        "absent": 6
+                      }
+                    },
+                    "not_documented": {
+                      "n": 248,
+                      "correct": 245,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 245,
+                        "present": 3
+                      }
+                    }
+                  }
+                },
+                "1": {
+                  "n": 549,
+                  "correct": 473,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 248,
+                      "correct": 213,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 213,
+                        "not_documented": 35
+                      }
+                    },
+                    "absent": {
+                      "n": 53,
+                      "correct": 13,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 40,
+                        "absent": 13
+                      }
+                    },
+                    "not_documented": {
+                      "n": 248,
+                      "correct": 247,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 247,
+                        "present": 1
+                      }
+                    }
+                  }
+                },
+                "2": {
+                  "n": 549,
+                  "correct": 497,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 248,
+                      "correct": 237,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 237,
+                        "not_documented": 11
+                      }
+                    },
+                    "absent": {
+                      "n": 53,
+                      "correct": 21,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 32,
+                        "absent": 21
+                      }
+                    },
+                    "not_documented": {
+                      "n": 248,
+                      "correct": 239,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 239,
+                        "present": 9
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "paired_card_changes": {
+            "features_with_same_new_error_at_least_two": 3,
+            "cases_with_same_new_error_at_least_two": 3
+          }
+        },
+        "new_cases": {
+          "clean": {
+            "diagnosis_reference_score": {
+              "n": 265,
+              "correct": 181,
+              "invalid": 0,
+              "truncated": 0
+            },
+            "diagnosis_generated": {
+              "by_wording": {
+                "0": {
+                  "n": 265,
+                  "correct": 180,
+                  "invalid": 0,
+                  "truncated": 3
+                },
+                "1": {
+                  "n": 265,
+                  "correct": 179,
+                  "invalid": 0,
+                  "truncated": 1
+                },
+                "2": {
+                  "n": 265,
+                  "correct": 180,
+                  "invalid": 0,
+                  "truncated": 2
+                }
+              },
+              "cases": 265,
+              "all_three_correct": 176,
+              "same_answer_all_three": 252
+            },
+            "feature_generated": {
+              "by_wording": {
+                "0": {
+                  "n": 582,
+                  "correct": 509,
+                  "invalid": 23,
+                  "truncated": 5,
+                  "by_gold": {
+                    "present": {
+                      "n": 265,
+                      "correct": 244,
+                      "invalid": 5,
+                      "truncated": 1,
+                      "predictions": {
+                        "present": 244,
+                        "not_documented": 15,
+                        "unanswered": 5,
+                        "absent": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 57,
+                      "correct": 29,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 28,
+                        "absent": 29
+                      }
+                    },
+                    "not_documented": {
+                      "n": 260,
+                      "correct": 236,
+                      "invalid": 18,
+                      "truncated": 4,
+                      "predictions": {
+                        "not_documented": 236,
+                        "unanswered": 17,
+                        "contradictory": 1,
+                        "present": 6
+                      }
+                    }
+                  }
+                },
+                "1": {
+                  "n": 582,
+                  "correct": 443,
+                  "invalid": 62,
+                  "truncated": 11,
+                  "by_gold": {
+                    "present": {
+                      "n": 265,
+                      "correct": 195,
+                      "invalid": 22,
+                      "truncated": 0,
+                      "predictions": {
+                        "unanswered": 22,
+                        "present": 195,
+                        "not_documented": 46,
+                        "absent": 2
+                      }
+                    },
+                    "absent": {
+                      "n": 57,
+                      "correct": 30,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 27,
+                        "absent": 30
+                      }
+                    },
+                    "not_documented": {
+                      "n": 260,
+                      "correct": 218,
+                      "invalid": 40,
+                      "truncated": 11,
+                      "predictions": {
+                        "not_documented": 218,
+                        "unanswered": 40,
+                        "absent": 1,
+                        "present": 1
+                      }
+                    }
+                  }
+                },
+                "2": {
+                  "n": 582,
+                  "correct": 522,
+                  "invalid": 28,
+                  "truncated": 4,
+                  "by_gold": {
+                    "present": {
+                      "n": 265,
+                      "correct": 245,
+                      "invalid": 5,
+                      "truncated": 0,
+                      "predictions": {
+                        "unanswered": 5,
+                        "present": 245,
+                        "not_documented": 13,
+                        "absent": 2
+                      }
+                    },
+                    "absent": {
+                      "n": 57,
+                      "correct": 46,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 11,
+                        "absent": 46
+                      }
+                    },
+                    "not_documented": {
+                      "n": 260,
+                      "correct": 231,
+                      "invalid": 23,
+                      "truncated": 4,
+                      "predictions": {
+                        "not_documented": 231,
+                        "absent": 1,
+                        "unanswered": 23,
+                        "present": 5
+                      }
+                    }
+                  }
+                }
+              },
+              "recurrence": {
+                "unique_features": 582,
+                "cases_with_features": 265,
+                "all_three_correct": 412,
+                "same_error_repeat_distribution": {
+                  "0": 482,
+                  "1": 58,
+                  "2": 26,
+                  "3": 16
+                },
+                "same_error_at_least_two": 42,
+                "cases_same_error_at_least_two": 40,
+                "by_direction": {
+                  "absent->not_documented": {
+                    "features_at_least_two": 21,
+                    "features_all_three": 9,
+                    "cases_at_least_two": 21
+                  },
+                  "not_documented->absent": {
+                    "features_at_least_two": 0,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 0
+                  },
+                  "not_documented->present": {
+                    "features_at_least_two": 3,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 3
+                  },
+                  "present->absent": {
+                    "features_at_least_two": 2,
+                    "features_all_three": 1,
+                    "cases_at_least_two": 2
+                  },
+                  "present->not_documented": {
+                    "features_at_least_two": 16,
+                    "features_all_three": 6,
+                    "cases_at_least_two": 16
+                  }
+                }
+              }
+            },
+            "feature_choice_score": {
+              "by_wording": {
+                "0": {
+                  "n": 582,
+                  "correct": 493,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 265,
+                      "correct": 234,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 234,
+                        "not_documented": 30,
+                        "absent": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 57,
+                      "correct": 4,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 53,
+                        "absent": 4
+                      }
+                    },
+                    "not_documented": {
+                      "n": 260,
+                      "correct": 255,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 255,
+                        "present": 5
+                      }
+                    }
+                  }
+                },
+                "1": {
+                  "n": 582,
+                  "correct": 453,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 265,
+                      "correct": 186,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 186,
+                        "not_documented": 79
+                      }
+                    },
+                    "absent": {
+                      "n": 57,
+                      "correct": 7,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 50,
+                        "absent": 7
+                      }
+                    },
+                    "not_documented": {
+                      "n": 260,
+                      "correct": 260,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 260
+                      }
+                    }
+                  }
+                },
+                "2": {
+                  "n": 582,
+                  "correct": 531,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 265,
+                      "correct": 251,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 251,
+                        "not_documented": 14
+                      }
+                    },
+                    "absent": {
+                      "n": 57,
+                      "correct": 28,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 29,
+                        "absent": 28
+                      }
+                    },
+                    "not_documented": {
+                      "n": 260,
+                      "correct": 252,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 252,
+                        "present": 8
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "all_cards": {
+            "diagnosis_reference_score": {
+              "n": 265,
+              "correct": 187,
+              "invalid": 0,
+              "truncated": 0
+            },
+            "diagnosis_generated": {
+              "by_wording": {
+                "0": {
+                  "n": 265,
+                  "correct": 184,
+                  "invalid": 0,
+                  "truncated": 3
+                },
+                "1": {
+                  "n": 265,
+                  "correct": 179,
+                  "invalid": 0,
+                  "truncated": 3
+                },
+                "2": {
+                  "n": 265,
+                  "correct": 183,
+                  "invalid": 0,
+                  "truncated": 4
+                }
+              },
+              "cases": 265,
+              "all_three_correct": 175,
+              "same_answer_all_three": 249
+            },
+            "feature_generated": {
+              "by_wording": {
+                "0": {
+                  "n": 582,
+                  "correct": 494,
+                  "invalid": 49,
+                  "truncated": 2,
+                  "by_gold": {
+                    "present": {
+                      "n": 265,
+                      "correct": 243,
+                      "invalid": 11,
+                      "truncated": 0,
+                      "predictions": {
+                        "unanswered": 11,
+                        "present": 243,
+                        "not_documented": 10,
+                        "absent": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 57,
+                      "correct": 35,
+                      "invalid": 2,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 20,
+                        "absent": 35,
+                        "unanswered": 2
+                      }
+                    },
+                    "not_documented": {
+                      "n": 260,
+                      "correct": 216,
+                      "invalid": 36,
+                      "truncated": 2,
+                      "predictions": {
+                        "unanswered": 36,
+                        "not_documented": 216,
+                        "present": 8
+                      }
+                    }
+                  }
+                },
+                "1": {
+                  "n": 582,
+                  "correct": 445,
+                  "invalid": 74,
+                  "truncated": 8,
+                  "by_gold": {
+                    "present": {
+                      "n": 265,
+                      "correct": 215,
+                      "invalid": 24,
+                      "truncated": 2,
+                      "predictions": {
+                        "unanswered": 24,
+                        "present": 215,
+                        "not_documented": 26
+                      }
+                    },
+                    "absent": {
+                      "n": 57,
+                      "correct": 20,
+                      "invalid": 4,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 33,
+                        "absent": 20,
+                        "unanswered": 3,
+                        "contradictory": 1
+                      }
+                    },
+                    "not_documented": {
+                      "n": 260,
+                      "correct": 210,
+                      "invalid": 46,
+                      "truncated": 6,
+                      "predictions": {
+                        "unanswered": 46,
+                        "not_documented": 210,
+                        "present": 4
+                      }
+                    }
+                  }
+                },
+                "2": {
+                  "n": 582,
+                  "correct": 533,
+                  "invalid": 24,
+                  "truncated": 1,
+                  "by_gold": {
+                    "present": {
+                      "n": 265,
+                      "correct": 252,
+                      "invalid": 6,
+                      "truncated": 0,
+                      "predictions": {
+                        "unanswered": 6,
+                        "present": 252,
+                        "not_documented": 6,
+                        "absent": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 57,
+                      "correct": 43,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 14,
+                        "absent": 43
+                      }
+                    },
+                    "not_documented": {
+                      "n": 260,
+                      "correct": 238,
+                      "invalid": 18,
+                      "truncated": 1,
+                      "predictions": {
+                        "not_documented": 238,
+                        "unanswered": 18,
+                        "present": 4
+                      }
+                    }
+                  }
+                }
+              },
+              "recurrence": {
+                "unique_features": 582,
+                "cases_with_features": 265,
+                "all_three_correct": 425,
+                "same_error_repeat_distribution": {
+                  "0": 501,
+                  "1": 47,
+                  "2": 22,
+                  "3": 12
+                },
+                "same_error_at_least_two": 34,
+                "cases_same_error_at_least_two": 32,
+                "by_direction": {
+                  "absent->not_documented": {
+                    "features_at_least_two": 19,
+                    "features_all_three": 8,
+                    "cases_at_least_two": 19
+                  },
+                  "not_documented->present": {
+                    "features_at_least_two": 5,
+                    "features_all_three": 2,
+                    "cases_at_least_two": 5
+                  },
+                  "present->absent": {
+                    "features_at_least_two": 1,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 1
+                  },
+                  "present->not_documented": {
+                    "features_at_least_two": 9,
+                    "features_all_three": 2,
+                    "cases_at_least_two": 9
+                  }
+                }
+              }
+            },
+            "feature_choice_score": {
+              "by_wording": {
+                "0": {
+                  "n": 582,
+                  "correct": 508,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 265,
+                      "correct": 243,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 243,
+                        "not_documented": 21,
+                        "absent": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 57,
+                      "correct": 9,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 48,
+                        "absent": 9
+                      }
+                    },
+                    "not_documented": {
+                      "n": 260,
+                      "correct": 256,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 256,
+                        "present": 4
+                      }
+                    }
+                  }
+                },
+                "1": {
+                  "n": 582,
+                  "correct": 501,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 265,
+                      "correct": 227,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 227,
+                        "not_documented": 38
+                      }
+                    },
+                    "absent": {
+                      "n": 57,
+                      "correct": 15,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 42,
+                        "absent": 15
+                      }
+                    },
+                    "not_documented": {
+                      "n": 260,
+                      "correct": 259,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 259,
+                        "present": 1
+                      }
+                    }
+                  }
+                },
+                "2": {
+                  "n": 582,
+                  "correct": 528,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 265,
+                      "correct": 255,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 255,
+                        "not_documented": 10
+                      }
+                    },
+                    "absent": {
+                      "n": 57,
+                      "correct": 22,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 35,
+                        "absent": 22
+                      }
+                    },
+                    "not_documented": {
+                      "n": 260,
+                      "correct": 251,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 251,
+                        "present": 9
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "paired_card_changes": {
+            "features_with_same_new_error_at_least_two": 2,
+            "cases_with_same_new_error_at_least_two": 2
+          }
+        },
+        "pilot_cases": {
+          "clean": {
+            "diagnosis_reference_score": {
+              "n": 12,
+              "correct": 11,
+              "invalid": 0,
+              "truncated": 0
+            },
+            "diagnosis_generated": {
+              "by_wording": {
+                "0": {
+                  "n": 12,
+                  "correct": 11,
+                  "invalid": 0,
+                  "truncated": 0
+                },
+                "1": {
+                  "n": 12,
+                  "correct": 11,
+                  "invalid": 0,
+                  "truncated": 0
+                },
+                "2": {
+                  "n": 12,
+                  "correct": 11,
+                  "invalid": 0,
+                  "truncated": 0
+                }
+              },
+              "cases": 12,
+              "all_three_correct": 11,
+              "same_answer_all_three": 12
+            },
+            "feature_generated": {
+              "by_wording": {
+                "0": {
+                  "n": 33,
+                  "correct": 27,
+                  "invalid": 1,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 12,
+                      "correct": 10,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 2,
+                        "present": 10
+                      }
+                    },
+                    "absent": {
+                      "n": 5,
+                      "correct": 3,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 2,
+                        "absent": 3
+                      }
+                    },
+                    "not_documented": {
+                      "n": 16,
+                      "correct": 14,
+                      "invalid": 1,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 14,
+                        "unanswered": 1,
+                        "absent": 1
+                      }
+                    }
+                  }
+                },
+                "1": {
+                  "n": 33,
+                  "correct": 22,
+                  "invalid": 3,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 12,
+                      "correct": 5,
+                      "invalid": 2,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 5,
+                        "present": 5,
+                        "unanswered": 2
+                      }
+                    },
+                    "absent": {
+                      "n": 5,
+                      "correct": 2,
+                      "invalid": 1,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 2,
+                        "absent": 2,
+                        "unanswered": 1
+                      }
+                    },
+                    "not_documented": {
+                      "n": 16,
+                      "correct": 15,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 15,
+                        "absent": 1
+                      }
+                    }
+                  }
+                },
+                "2": {
+                  "n": 33,
+                  "correct": 29,
+                  "invalid": 1,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 12,
+                      "correct": 11,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 1,
+                        "present": 11
+                      }
+                    },
+                    "absent": {
+                      "n": 5,
+                      "correct": 3,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "absent": 3,
+                        "not_documented": 2
+                      }
+                    },
+                    "not_documented": {
+                      "n": 16,
+                      "correct": 15,
+                      "invalid": 1,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 15,
+                        "unanswered": 1
+                      }
+                    }
+                  }
+                }
+              },
+              "recurrence": {
+                "unique_features": 33,
+                "cases_with_features": 12,
+                "all_three_correct": 21,
+                "same_error_repeat_distribution": {
+                  "0": 24,
+                  "1": 3,
+                  "2": 5,
+                  "3": 1
+                },
+                "same_error_at_least_two": 6,
+                "cases_same_error_at_least_two": 5,
+                "by_direction": {
+                  "absent->not_documented": {
+                    "features_at_least_two": 3,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 3
+                  },
+                  "not_documented->absent": {
+                    "features_at_least_two": 1,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 1
+                  },
+                  "present->not_documented": {
+                    "features_at_least_two": 2,
+                    "features_all_three": 1,
+                    "cases_at_least_two": 2
+                  }
+                }
+              }
+            },
+            "feature_choice_score": {
+              "by_wording": {
+                "0": {
+                  "n": 33,
+                  "correct": 24,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 12,
+                      "correct": 8,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 4,
+                        "present": 8
+                      }
+                    },
+                    "absent": {
+                      "n": 5,
+                      "correct": 0,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 5
+                      }
+                    },
+                    "not_documented": {
+                      "n": 16,
+                      "correct": 16,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 16
+                      }
+                    }
+                  }
+                },
+                "1": {
+                  "n": 33,
+                  "correct": 20,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 12,
+                      "correct": 4,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 8,
+                        "present": 4
+                      }
+                    },
+                    "absent": {
+                      "n": 5,
+                      "correct": 0,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 5
+                      }
+                    },
+                    "not_documented": {
+                      "n": 16,
+                      "correct": 16,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 16
+                      }
+                    }
+                  }
+                },
+                "2": {
+                  "n": 33,
+                  "correct": 24,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 12,
+                      "correct": 8,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 4,
+                        "present": 8
+                      }
+                    },
+                    "absent": {
+                      "n": 5,
+                      "correct": 1,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "absent": 1,
+                        "not_documented": 4
+                      }
+                    },
+                    "not_documented": {
+                      "n": 16,
+                      "correct": 15,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 15,
+                        "present": 1
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "all_cards": {
+            "diagnosis_reference_score": {
+              "n": 12,
+              "correct": 11,
+              "invalid": 0,
+              "truncated": 0
+            },
+            "diagnosis_generated": {
+              "by_wording": {
+                "0": {
+                  "n": 12,
+                  "correct": 11,
+                  "invalid": 0,
+                  "truncated": 0
+                },
+                "1": {
+                  "n": 12,
+                  "correct": 11,
+                  "invalid": 0,
+                  "truncated": 0
+                },
+                "2": {
+                  "n": 12,
+                  "correct": 11,
+                  "invalid": 0,
+                  "truncated": 0
+                }
+              },
+              "cases": 12,
+              "all_three_correct": 11,
+              "same_answer_all_three": 12
+            },
+            "feature_generated": {
+              "by_wording": {
+                "0": {
+                  "n": 33,
+                  "correct": 26,
+                  "invalid": 1,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 12,
+                      "correct": 11,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 1,
+                        "present": 11
+                      }
+                    },
+                    "absent": {
+                      "n": 5,
+                      "correct": 1,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 4,
+                        "absent": 1
+                      }
+                    },
+                    "not_documented": {
+                      "n": 16,
+                      "correct": 14,
+                      "invalid": 1,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 14,
+                        "unanswered": 1,
+                        "absent": 1
+                      }
+                    }
+                  }
+                },
+                "1": {
+                  "n": 33,
+                  "correct": 24,
+                  "invalid": 4,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 12,
+                      "correct": 9,
+                      "invalid": 2,
+                      "truncated": 0,
+                      "predictions": {
+                        "unanswered": 2,
+                        "present": 9,
+                        "not_documented": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 5,
+                      "correct": 0,
+                      "invalid": 1,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 4,
+                        "unanswered": 1
+                      }
+                    },
+                    "not_documented": {
+                      "n": 16,
+                      "correct": 15,
+                      "invalid": 1,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 15,
+                        "unanswered": 1
+                      }
+                    }
+                  }
+                },
+                "2": {
+                  "n": 33,
+                  "correct": 30,
+                  "invalid": 1,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 12,
+                      "correct": 11,
+                      "invalid": 1,
+                      "truncated": 0,
+                      "predictions": {
+                        "unanswered": 1,
+                        "present": 11
+                      }
+                    },
+                    "absent": {
+                      "n": 5,
+                      "correct": 3,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 2,
+                        "absent": 3
+                      }
+                    },
+                    "not_documented": {
+                      "n": 16,
+                      "correct": 16,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 16
+                      }
+                    }
+                  }
+                }
+              },
+              "recurrence": {
+                "unique_features": 33,
+                "cases_with_features": 12,
+                "all_three_correct": 22,
+                "same_error_repeat_distribution": {
+                  "0": 25,
+                  "1": 4,
+                  "2": 3,
+                  "3": 1
+                },
+                "same_error_at_least_two": 4,
+                "cases_same_error_at_least_two": 4,
+                "by_direction": {
+                  "absent->not_documented": {
+                    "features_at_least_two": 4,
+                    "features_all_three": 1,
+                    "cases_at_least_two": 4
+                  },
+                  "not_documented->absent": {
+                    "features_at_least_two": 0,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 0
+                  },
+                  "present->not_documented": {
+                    "features_at_least_two": 0,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 0
+                  }
+                }
+              }
+            },
+            "feature_choice_score": {
+              "by_wording": {
+                "0": {
+                  "n": 33,
+                  "correct": 25,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 12,
+                      "correct": 9,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 3,
+                        "present": 9
+                      }
+                    },
+                    "absent": {
+                      "n": 5,
+                      "correct": 0,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 5
+                      }
+                    },
+                    "not_documented": {
+                      "n": 16,
+                      "correct": 16,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 16
+                      }
+                    }
+                  }
+                },
+                "1": {
+                  "n": 33,
+                  "correct": 23,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 12,
+                      "correct": 7,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 5,
+                        "present": 7
+                      }
+                    },
+                    "absent": {
+                      "n": 5,
+                      "correct": 0,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 5
+                      }
+                    },
+                    "not_documented": {
+                      "n": 16,
+                      "correct": 16,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 16
+                      }
+                    }
+                  }
+                },
+                "2": {
+                  "n": 33,
+                  "correct": 27,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 12,
+                      "correct": 11,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 1,
+                        "present": 11
+                      }
+                    },
+                    "absent": {
+                      "n": 5,
+                      "correct": 1,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "absent": 1,
+                        "not_documented": 4
+                      }
+                    },
+                    "not_documented": {
+                      "n": 16,
+                      "correct": 15,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 15,
+                        "present": 1
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "paired_card_changes": {
+            "features_with_same_new_error_at_least_two": 1,
+            "cases_with_same_new_error_at_least_two": 1
+          }
+        }
+      }
+    },
+    "joint_epoch10": {
+      "prediction_count": 16976,
+      "scopes": {
+        "all_277": {
+          "clean": {
+            "diagnosis_reference_score": {
+              "n": 277,
+              "correct": 195,
+              "invalid": 0,
+              "truncated": 0
+            },
+            "diagnosis_generated": {
+              "by_wording": {
+                "0": {
+                  "n": 277,
+                  "correct": 197,
+                  "invalid": 0,
+                  "truncated": 4
+                },
+                "1": {
+                  "n": 277,
+                  "correct": 198,
+                  "invalid": 0,
+                  "truncated": 3
+                },
+                "2": {
+                  "n": 277,
+                  "correct": 195,
+                  "invalid": 0,
+                  "truncated": 3
+                }
+              },
+              "cases": 277,
+              "all_three_correct": 195,
+              "same_answer_all_three": 272
+            },
+            "feature_generated": {
+              "by_wording": {
+                "0": {
+                  "n": 615,
+                  "correct": 440,
+                  "invalid": 135,
+                  "truncated": 11,
+                  "by_gold": {
+                    "present": {
+                      "n": 277,
+                      "correct": 264,
+                      "invalid": 11,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 264,
+                        "unanswered": 11,
+                        "absent": 1,
+                        "not_documented": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 62,
+                      "correct": 40,
+                      "invalid": 9,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 13,
+                        "absent": 40,
+                        "unanswered": 9
+                      }
+                    },
+                    "not_documented": {
+                      "n": 276,
+                      "correct": 136,
+                      "invalid": 115,
+                      "truncated": 11,
+                      "predictions": {
+                        "unanswered": 115,
+                        "not_documented": 136,
+                        "absent": 3,
+                        "present": 22
+                      }
+                    }
+                  }
+                },
+                "1": {
+                  "n": 615,
+                  "correct": 442,
+                  "invalid": 121,
+                  "truncated": 6,
+                  "by_gold": {
+                    "present": {
+                      "n": 277,
+                      "correct": 269,
+                      "invalid": 5,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 269,
+                        "not_documented": 1,
+                        "unanswered": 5,
+                        "absent": 2
+                      }
+                    },
+                    "absent": {
+                      "n": 62,
+                      "correct": 51,
+                      "invalid": 5,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 6,
+                        "absent": 51,
+                        "unanswered": 5
+                      }
+                    },
+                    "not_documented": {
+                      "n": 276,
+                      "correct": 122,
+                      "invalid": 111,
+                      "truncated": 6,
+                      "predictions": {
+                        "unanswered": 111,
+                        "not_documented": 122,
+                        "absent": 23,
+                        "present": 20
+                      }
+                    }
+                  }
+                },
+                "2": {
+                  "n": 615,
+                  "correct": 431,
+                  "invalid": 113,
+                  "truncated": 9,
+                  "by_gold": {
+                    "present": {
+                      "n": 277,
+                      "correct": 272,
+                      "invalid": 2,
+                      "truncated": 1,
+                      "predictions": {
+                        "present": 272,
+                        "unanswered": 2,
+                        "absent": 1,
+                        "not_documented": 2
+                      }
+                    },
+                    "absent": {
+                      "n": 62,
+                      "correct": 47,
+                      "invalid": 7,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 8,
+                        "absent": 47,
+                        "unanswered": 7
+                      }
+                    },
+                    "not_documented": {
+                      "n": 276,
+                      "correct": 112,
+                      "invalid": 104,
+                      "truncated": 8,
+                      "predictions": {
+                        "unanswered": 104,
+                        "not_documented": 112,
+                        "present": 57,
+                        "absent": 3
+                      }
+                    }
+                  }
+                }
+              },
+              "recurrence": {
+                "unique_features": 615,
+                "cases_with_features": 277,
+                "all_three_correct": 374,
+                "same_error_repeat_distribution": {
+                  "0": 509,
+                  "1": 69,
+                  "2": 24,
+                  "3": 13
+                },
+                "same_error_at_least_two": 37,
+                "cases_same_error_at_least_two": 37,
+                "by_direction": {
+                  "absent->not_documented": {
+                    "features_at_least_two": 5,
+                    "features_all_three": 3,
+                    "cases_at_least_two": 5
+                  },
+                  "not_documented->absent": {
+                    "features_at_least_two": 5,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 5
+                  },
+                  "not_documented->present": {
+                    "features_at_least_two": 27,
+                    "features_all_three": 10,
+                    "cases_at_least_two": 27
+                  },
+                  "present->absent": {
+                    "features_at_least_two": 0,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 0
+                  },
+                  "present->not_documented": {
+                    "features_at_least_two": 0,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 0
+                  }
+                }
+              }
+            },
+            "feature_choice_score": {
+              "by_wording": {
+                "0": {
+                  "n": 615,
+                  "correct": 570,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 277,
+                      "correct": 271,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "absent": 4,
+                        "present": 271,
+                        "not_documented": 2
+                      }
+                    },
+                    "absent": {
+                      "n": 62,
+                      "correct": 39,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 23,
+                        "absent": 39
+                      }
+                    },
+                    "not_documented": {
+                      "n": 276,
+                      "correct": 260,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 260,
+                        "present": 16
+                      }
+                    }
+                  }
+                },
+                "1": {
+                  "n": 615,
+                  "correct": 563,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 277,
+                      "correct": 261,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 261,
+                        "not_documented": 14,
+                        "absent": 2
+                      }
+                    },
+                    "absent": {
+                      "n": 62,
+                      "correct": 56,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 6,
+                        "absent": 56
+                      }
+                    },
+                    "not_documented": {
+                      "n": 276,
+                      "correct": 246,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 246,
+                        "absent": 22,
+                        "present": 8
+                      }
+                    }
+                  }
+                },
+                "2": {
+                  "n": 615,
+                  "correct": 533,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 277,
+                      "correct": 273,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 273,
+                        "absent": 1,
+                        "not_documented": 3
+                      }
+                    },
+                    "absent": {
+                      "n": 62,
+                      "correct": 42,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 19,
+                        "absent": 42,
+                        "present": 1
+                      }
+                    },
+                    "not_documented": {
+                      "n": 276,
+                      "correct": 218,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 218,
+                        "present": 57,
+                        "absent": 1
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "all_cards": {
+            "diagnosis_reference_score": {
+              "n": 277,
+              "correct": 204,
+              "invalid": 0,
+              "truncated": 0
+            },
+            "diagnosis_generated": {
+              "by_wording": {
+                "0": {
+                  "n": 277,
+                  "correct": 206,
+                  "invalid": 0,
+                  "truncated": 3
+                },
+                "1": {
+                  "n": 277,
+                  "correct": 205,
+                  "invalid": 0,
+                  "truncated": 2
+                },
+                "2": {
+                  "n": 277,
+                  "correct": 207,
+                  "invalid": 0,
+                  "truncated": 0
+                }
+              },
+              "cases": 277,
+              "all_three_correct": 205,
+              "same_answer_all_three": 275
+            },
+            "feature_generated": {
+              "by_wording": {
+                "0": {
+                  "n": 615,
+                  "correct": 484,
+                  "invalid": 74,
+                  "truncated": 6,
+                  "by_gold": {
+                    "present": {
+                      "n": 277,
+                      "correct": 272,
+                      "invalid": 3,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 272,
+                        "unanswered": 3,
+                        "absent": 2
+                      }
+                    },
+                    "absent": {
+                      "n": 62,
+                      "correct": 48,
+                      "invalid": 1,
+                      "truncated": 1,
+                      "predictions": {
+                        "not_documented": 13,
+                        "absent": 48,
+                        "unanswered": 1
+                      }
+                    },
+                    "not_documented": {
+                      "n": 276,
+                      "correct": 164,
+                      "invalid": 70,
+                      "truncated": 5,
+                      "predictions": {
+                        "not_documented": 164,
+                        "unanswered": 70,
+                        "present": 38,
+                        "absent": 4
+                      }
+                    }
+                  }
+                },
+                "1": {
+                  "n": 615,
+                  "correct": 496,
+                  "invalid": 60,
+                  "truncated": 4,
+                  "by_gold": {
+                    "present": {
+                      "n": 277,
+                      "correct": 271,
+                      "invalid": 2,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 271,
+                        "not_documented": 2,
+                        "unanswered": 2,
+                        "absent": 2
+                      }
+                    },
+                    "absent": {
+                      "n": 62,
+                      "correct": 58,
+                      "invalid": 1,
+                      "truncated": 0,
+                      "predictions": {
+                        "absent": 58,
+                        "not_documented": 3,
+                        "unanswered": 1
+                      }
+                    },
+                    "not_documented": {
+                      "n": 276,
+                      "correct": 167,
+                      "invalid": 57,
+                      "truncated": 4,
+                      "predictions": {
+                        "unanswered": 57,
+                        "absent": 29,
+                        "not_documented": 167,
+                        "present": 23
+                      }
+                    }
+                  }
+                },
+                "2": {
+                  "n": 615,
+                  "correct": 505,
+                  "invalid": 51,
+                  "truncated": 7,
+                  "by_gold": {
+                    "present": {
+                      "n": 277,
+                      "correct": 273,
+                      "invalid": 2,
+                      "truncated": 2,
+                      "predictions": {
+                        "present": 273,
+                        "unanswered": 2,
+                        "not_documented": 2
+                      }
+                    },
+                    "absent": {
+                      "n": 62,
+                      "correct": 55,
+                      "invalid": 2,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 5,
+                        "absent": 55,
+                        "unanswered": 2
+                      }
+                    },
+                    "not_documented": {
+                      "n": 276,
+                      "correct": 177,
+                      "invalid": 47,
+                      "truncated": 5,
+                      "predictions": {
+                        "unanswered": 47,
+                        "present": 48,
+                        "not_documented": 177,
+                        "absent": 4
+                      }
+                    }
+                  }
+                }
+              },
+              "recurrence": {
+                "unique_features": 615,
+                "cases_with_features": 277,
+                "all_three_correct": 437,
+                "same_error_repeat_distribution": {
+                  "0": 513,
+                  "1": 63,
+                  "2": 16,
+                  "3": 23
+                },
+                "same_error_at_least_two": 39,
+                "cases_same_error_at_least_two": 39,
+                "by_direction": {
+                  "absent->not_documented": {
+                    "features_at_least_two": 5,
+                    "features_all_three": 3,
+                    "cases_at_least_two": 5
+                  },
+                  "not_documented->absent": {
+                    "features_at_least_two": 5,
+                    "features_all_three": 1,
+                    "cases_at_least_two": 5
+                  },
+                  "not_documented->present": {
+                    "features_at_least_two": 29,
+                    "features_all_three": 19,
+                    "cases_at_least_two": 29
+                  },
+                  "present->absent": {
+                    "features_at_least_two": 0,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 0
+                  },
+                  "present->not_documented": {
+                    "features_at_least_two": 0,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 0
+                  }
+                }
+              }
+            },
+            "feature_choice_score": {
+              "by_wording": {
+                "0": {
+                  "n": 615,
+                  "correct": 572,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 277,
+                      "correct": 273,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 273,
+                        "absent": 3,
+                        "not_documented": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 62,
+                      "correct": 41,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 21,
+                        "absent": 41
+                      }
+                    },
+                    "not_documented": {
+                      "n": 276,
+                      "correct": 258,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 258,
+                        "present": 18
+                      }
+                    }
+                  }
+                },
+                "1": {
+                  "n": 615,
+                  "correct": 569,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 277,
+                      "correct": 268,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 268,
+                        "not_documented": 6,
+                        "absent": 3
+                      }
+                    },
+                    "absent": {
+                      "n": 62,
+                      "correct": 55,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 7,
+                        "absent": 55
+                      }
+                    },
+                    "not_documented": {
+                      "n": 276,
+                      "correct": 246,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 246,
+                        "absent": 20,
+                        "present": 10
+                      }
+                    }
+                  }
+                },
+                "2": {
+                  "n": 615,
+                  "correct": 540,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 277,
+                      "correct": 275,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 275,
+                        "not_documented": 2
+                      }
+                    },
+                    "absent": {
+                      "n": 62,
+                      "correct": 39,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 20,
+                        "absent": 39,
+                        "present": 3
+                      }
+                    },
+                    "not_documented": {
+                      "n": 276,
+                      "correct": 226,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 226,
+                        "present": 50
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "paired_card_changes": {
+            "features_with_same_new_error_at_least_two": 4,
+            "cases_with_same_new_error_at_least_two": 4
+          }
+        },
+        "text_without_missing_image": {
+          "clean": {
+            "diagnosis_reference_score": {
+              "n": 248,
+              "correct": 175,
+              "invalid": 0,
+              "truncated": 0
+            },
+            "diagnosis_generated": {
+              "by_wording": {
+                "0": {
+                  "n": 248,
+                  "correct": 176,
+                  "invalid": 0,
+                  "truncated": 4
+                },
+                "1": {
+                  "n": 248,
+                  "correct": 177,
+                  "invalid": 0,
+                  "truncated": 3
+                },
+                "2": {
+                  "n": 248,
+                  "correct": 174,
+                  "invalid": 0,
+                  "truncated": 3
+                }
+              },
+              "cases": 248,
+              "all_three_correct": 174,
+              "same_answer_all_three": 243
+            },
+            "feature_generated": {
+              "by_wording": {
+                "0": {
+                  "n": 549,
+                  "correct": 392,
+                  "invalid": 124,
+                  "truncated": 11,
+                  "by_gold": {
+                    "present": {
+                      "n": 248,
+                      "correct": 236,
+                      "invalid": 10,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 236,
+                        "unanswered": 10,
+                        "absent": 1,
+                        "not_documented": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 53,
+                      "correct": 35,
+                      "invalid": 8,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 10,
+                        "absent": 35,
+                        "unanswered": 8
+                      }
+                    },
+                    "not_documented": {
+                      "n": 248,
+                      "correct": 121,
+                      "invalid": 106,
+                      "truncated": 11,
+                      "predictions": {
+                        "unanswered": 106,
+                        "not_documented": 121,
+                        "absent": 3,
+                        "present": 18
+                      }
+                    }
+                  }
+                },
+                "1": {
+                  "n": 549,
+                  "correct": 391,
+                  "invalid": 112,
+                  "truncated": 6,
+                  "by_gold": {
+                    "present": {
+                      "n": 248,
+                      "correct": 240,
+                      "invalid": 5,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 240,
+                        "not_documented": 1,
+                        "unanswered": 5,
+                        "absent": 2
+                      }
+                    },
+                    "absent": {
+                      "n": 53,
+                      "correct": 45,
+                      "invalid": 5,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 3,
+                        "absent": 45,
+                        "unanswered": 5
+                      }
+                    },
+                    "not_documented": {
+                      "n": 248,
+                      "correct": 106,
+                      "invalid": 102,
+                      "truncated": 6,
+                      "predictions": {
+                        "unanswered": 102,
+                        "not_documented": 106,
+                        "absent": 23,
+                        "present": 17
+                      }
+                    }
+                  }
+                },
+                "2": {
+                  "n": 549,
+                  "correct": 383,
+                  "invalid": 105,
+                  "truncated": 8,
+                  "by_gold": {
+                    "present": {
+                      "n": 248,
+                      "correct": 243,
+                      "invalid": 2,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 243,
+                        "unanswered": 2,
+                        "absent": 1,
+                        "not_documented": 2
+                      }
+                    },
+                    "absent": {
+                      "n": 53,
+                      "correct": 40,
+                      "invalid": 6,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 7,
+                        "absent": 40,
+                        "unanswered": 6
+                      }
+                    },
+                    "not_documented": {
+                      "n": 248,
+                      "correct": 100,
+                      "invalid": 97,
+                      "truncated": 8,
+                      "predictions": {
+                        "unanswered": 97,
+                        "not_documented": 100,
+                        "present": 48,
+                        "absent": 3
+                      }
+                    }
+                  }
+                }
+              },
+              "recurrence": {
+                "unique_features": 549,
+                "cases_with_features": 248,
+                "all_three_correct": 331,
+                "same_error_repeat_distribution": {
+                  "0": 456,
+                  "1": 63,
+                  "2": 20,
+                  "3": 10
+                },
+                "same_error_at_least_two": 30,
+                "cases_same_error_at_least_two": 30,
+                "by_direction": {
+                  "absent->not_documented": {
+                    "features_at_least_two": 3,
+                    "features_all_three": 2,
+                    "cases_at_least_two": 3
+                  },
+                  "not_documented->absent": {
+                    "features_at_least_two": 5,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 5
+                  },
+                  "not_documented->present": {
+                    "features_at_least_two": 22,
+                    "features_all_three": 8,
+                    "cases_at_least_two": 22
+                  },
+                  "present->absent": {
+                    "features_at_least_two": 0,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 0
+                  },
+                  "present->not_documented": {
+                    "features_at_least_two": 0,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 0
+                  }
+                }
+              }
+            },
+            "feature_choice_score": {
+              "by_wording": {
+                "0": {
+                  "n": 549,
+                  "correct": 510,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 248,
+                      "correct": 242,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "absent": 4,
+                        "present": 242,
+                        "not_documented": 2
+                      }
+                    },
+                    "absent": {
+                      "n": 53,
+                      "correct": 34,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 19,
+                        "absent": 34
+                      }
+                    },
+                    "not_documented": {
+                      "n": 248,
+                      "correct": 234,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 234,
+                        "present": 14
+                      }
+                    }
+                  }
+                },
+                "1": {
+                  "n": 549,
+                  "correct": 503,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 248,
+                      "correct": 235,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 235,
+                        "not_documented": 11,
+                        "absent": 2
+                      }
+                    },
+                    "absent": {
+                      "n": 53,
+                      "correct": 49,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 4,
+                        "absent": 49
+                      }
+                    },
+                    "not_documented": {
+                      "n": 248,
+                      "correct": 219,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 219,
+                        "absent": 21,
+                        "present": 8
+                      }
+                    }
+                  }
+                },
+                "2": {
+                  "n": 549,
+                  "correct": 476,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 248,
+                      "correct": 244,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 244,
+                        "absent": 1,
+                        "not_documented": 3
+                      }
+                    },
+                    "absent": {
+                      "n": 53,
+                      "correct": 36,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 16,
+                        "absent": 36,
+                        "present": 1
+                      }
+                    },
+                    "not_documented": {
+                      "n": 248,
+                      "correct": 196,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 196,
+                        "present": 51,
+                        "absent": 1
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "all_cards": {
+            "diagnosis_reference_score": {
+              "n": 248,
+              "correct": 182,
+              "invalid": 0,
+              "truncated": 0
+            },
+            "diagnosis_generated": {
+              "by_wording": {
+                "0": {
+                  "n": 248,
+                  "correct": 183,
+                  "invalid": 0,
+                  "truncated": 3
+                },
+                "1": {
+                  "n": 248,
+                  "correct": 182,
+                  "invalid": 0,
+                  "truncated": 2
+                },
+                "2": {
+                  "n": 248,
+                  "correct": 183,
+                  "invalid": 0,
+                  "truncated": 0
+                }
+              },
+              "cases": 248,
+              "all_three_correct": 182,
+              "same_answer_all_three": 247
+            },
+            "feature_generated": {
+              "by_wording": {
+                "0": {
+                  "n": 549,
+                  "correct": 436,
+                  "invalid": 67,
+                  "truncated": 6,
+                  "by_gold": {
+                    "present": {
+                      "n": 248,
+                      "correct": 244,
+                      "invalid": 2,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 244,
+                        "unanswered": 2,
+                        "absent": 2
+                      }
+                    },
+                    "absent": {
+                      "n": 53,
+                      "correct": 43,
+                      "invalid": 1,
+                      "truncated": 1,
+                      "predictions": {
+                        "not_documented": 9,
+                        "absent": 43,
+                        "unanswered": 1
+                      }
+                    },
+                    "not_documented": {
+                      "n": 248,
+                      "correct": 149,
+                      "invalid": 64,
+                      "truncated": 5,
+                      "predictions": {
+                        "not_documented": 149,
+                        "unanswered": 64,
+                        "present": 31,
+                        "absent": 4
+                      }
+                    }
+                  }
+                },
+                "1": {
+                  "n": 549,
+                  "correct": 438,
+                  "invalid": 57,
+                  "truncated": 3,
+                  "by_gold": {
+                    "present": {
+                      "n": 248,
+                      "correct": 242,
+                      "invalid": 2,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 242,
+                        "not_documented": 2,
+                        "unanswered": 2,
+                        "absent": 2
+                      }
+                    },
+                    "absent": {
+                      "n": 53,
+                      "correct": 51,
+                      "invalid": 1,
+                      "truncated": 0,
+                      "predictions": {
+                        "absent": 51,
+                        "unanswered": 1,
+                        "not_documented": 1
+                      }
+                    },
+                    "not_documented": {
+                      "n": 248,
+                      "correct": 145,
+                      "invalid": 54,
+                      "truncated": 3,
+                      "predictions": {
+                        "unanswered": 54,
+                        "absent": 29,
+                        "not_documented": 145,
+                        "present": 20
+                      }
+                    }
+                  }
+                },
+                "2": {
+                  "n": 549,
+                  "correct": 452,
+                  "invalid": 49,
+                  "truncated": 6,
+                  "by_gold": {
+                    "present": {
+                      "n": 248,
+                      "correct": 244,
+                      "invalid": 2,
+                      "truncated": 1,
+                      "predictions": {
+                        "present": 244,
+                        "unanswered": 2,
+                        "not_documented": 2
+                      }
+                    },
+                    "absent": {
+                      "n": 53,
+                      "correct": 48,
+                      "invalid": 2,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 3,
+                        "absent": 48,
+                        "unanswered": 2
+                      }
+                    },
+                    "not_documented": {
+                      "n": 248,
+                      "correct": 160,
+                      "invalid": 45,
+                      "truncated": 5,
+                      "predictions": {
+                        "unanswered": 45,
+                        "present": 40,
+                        "not_documented": 160,
+                        "absent": 3
+                      }
+                    }
+                  }
+                }
+              },
+              "recurrence": {
+                "unique_features": 549,
+                "cases_with_features": 248,
+                "all_three_correct": 392,
+                "same_error_repeat_distribution": {
+                  "0": 461,
+                  "1": 57,
+                  "2": 13,
+                  "3": 18
+                },
+                "same_error_at_least_two": 31,
+                "cases_same_error_at_least_two": 31,
+                "by_direction": {
+                  "absent->not_documented": {
+                    "features_at_least_two": 3,
+                    "features_all_three": 1,
+                    "cases_at_least_two": 3
+                  },
+                  "not_documented->absent": {
+                    "features_at_least_two": 5,
+                    "features_all_three": 1,
+                    "cases_at_least_two": 5
+                  },
+                  "not_documented->present": {
+                    "features_at_least_two": 23,
+                    "features_all_three": 16,
+                    "cases_at_least_two": 23
+                  },
+                  "present->absent": {
+                    "features_at_least_two": 0,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 0
+                  },
+                  "present->not_documented": {
+                    "features_at_least_two": 0,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 0
+                  }
+                }
+              }
+            },
+            "feature_choice_score": {
+              "by_wording": {
+                "0": {
+                  "n": 549,
+                  "correct": 511,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 248,
+                      "correct": 244,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 244,
+                        "absent": 3,
+                        "not_documented": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 53,
+                      "correct": 35,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 18,
+                        "absent": 35
+                      }
+                    },
+                    "not_documented": {
+                      "n": 248,
+                      "correct": 232,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 232,
+                        "present": 16
+                      }
+                    }
+                  }
+                },
+                "1": {
+                  "n": 549,
+                  "correct": 508,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 248,
+                      "correct": 239,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 239,
+                        "not_documented": 6,
+                        "absent": 3
+                      }
+                    },
+                    "absent": {
+                      "n": 53,
+                      "correct": 48,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 5,
+                        "absent": 48
+                      }
+                    },
+                    "not_documented": {
+                      "n": 248,
+                      "correct": 221,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 221,
+                        "absent": 17,
+                        "present": 10
+                      }
+                    }
+                  }
+                },
+                "2": {
+                  "n": 549,
+                  "correct": 485,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 248,
+                      "correct": 246,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 246,
+                        "not_documented": 2
+                      }
+                    },
+                    "absent": {
+                      "n": 53,
+                      "correct": 34,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 16,
+                        "absent": 34,
+                        "present": 3
+                      }
+                    },
+                    "not_documented": {
+                      "n": 248,
+                      "correct": 205,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 205,
+                        "present": 43
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "paired_card_changes": {
+            "features_with_same_new_error_at_least_two": 2,
+            "cases_with_same_new_error_at_least_two": 2
+          }
+        },
+        "new_cases": {
+          "clean": {
+            "diagnosis_reference_score": {
+              "n": 265,
+              "correct": 184,
+              "invalid": 0,
+              "truncated": 0
+            },
+            "diagnosis_generated": {
+              "by_wording": {
+                "0": {
+                  "n": 265,
+                  "correct": 186,
+                  "invalid": 0,
+                  "truncated": 4
+                },
+                "1": {
+                  "n": 265,
+                  "correct": 187,
+                  "invalid": 0,
+                  "truncated": 3
+                },
+                "2": {
+                  "n": 265,
+                  "correct": 184,
+                  "invalid": 0,
+                  "truncated": 3
+                }
+              },
+              "cases": 265,
+              "all_three_correct": 184,
+              "same_answer_all_three": 260
+            },
+            "feature_generated": {
+              "by_wording": {
+                "0": {
+                  "n": 582,
+                  "correct": 419,
+                  "invalid": 129,
+                  "truncated": 11,
+                  "by_gold": {
+                    "present": {
+                      "n": 265,
+                      "correct": 253,
+                      "invalid": 11,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 253,
+                        "unanswered": 11,
+                        "absent": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 57,
+                      "correct": 38,
+                      "invalid": 8,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 11,
+                        "absent": 38,
+                        "unanswered": 8
+                      }
+                    },
+                    "not_documented": {
+                      "n": 260,
+                      "correct": 128,
+                      "invalid": 110,
+                      "truncated": 11,
+                      "predictions": {
+                        "unanswered": 110,
+                        "not_documented": 128,
+                        "absent": 2,
+                        "present": 20
+                      }
+                    }
+                  }
+                },
+                "1": {
+                  "n": 582,
+                  "correct": 419,
+                  "invalid": 114,
+                  "truncated": 5,
+                  "by_gold": {
+                    "present": {
+                      "n": 265,
+                      "correct": 258,
+                      "invalid": 5,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 258,
+                        "not_documented": 1,
+                        "unanswered": 5,
+                        "absent": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 57,
+                      "correct": 47,
+                      "invalid": 4,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 6,
+                        "absent": 47,
+                        "unanswered": 4
+                      }
+                    },
+                    "not_documented": {
+                      "n": 260,
+                      "correct": 114,
+                      "invalid": 105,
+                      "truncated": 5,
+                      "predictions": {
+                        "unanswered": 105,
+                        "not_documented": 114,
+                        "absent": 22,
+                        "present": 19
+                      }
+                    }
+                  }
+                },
+                "2": {
+                  "n": 582,
+                  "correct": 406,
+                  "invalid": 108,
+                  "truncated": 9,
+                  "by_gold": {
+                    "present": {
+                      "n": 265,
+                      "correct": 260,
+                      "invalid": 2,
+                      "truncated": 1,
+                      "predictions": {
+                        "present": 260,
+                        "unanswered": 2,
+                        "absent": 1,
+                        "not_documented": 2
+                      }
+                    },
+                    "absent": {
+                      "n": 57,
+                      "correct": 44,
+                      "invalid": 6,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 7,
+                        "absent": 44,
+                        "unanswered": 6
+                      }
+                    },
+                    "not_documented": {
+                      "n": 260,
+                      "correct": 102,
+                      "invalid": 100,
+                      "truncated": 8,
+                      "predictions": {
+                        "unanswered": 100,
+                        "not_documented": 102,
+                        "present": 55,
+                        "absent": 3
+                      }
+                    }
+                  }
+                }
+              },
+              "recurrence": {
+                "unique_features": 582,
+                "cases_with_features": 265,
+                "all_three_correct": 355,
+                "same_error_repeat_distribution": {
+                  "0": 483,
+                  "1": 65,
+                  "2": 22,
+                  "3": 12
+                },
+                "same_error_at_least_two": 34,
+                "cases_same_error_at_least_two": 34,
+                "by_direction": {
+                  "absent->not_documented": {
+                    "features_at_least_two": 4,
+                    "features_all_three": 3,
+                    "cases_at_least_two": 4
+                  },
+                  "not_documented->absent": {
+                    "features_at_least_two": 4,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 4
+                  },
+                  "not_documented->present": {
+                    "features_at_least_two": 26,
+                    "features_all_three": 9,
+                    "cases_at_least_two": 26
+                  },
+                  "present->absent": {
+                    "features_at_least_two": 0,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 0
+                  },
+                  "present->not_documented": {
+                    "features_at_least_two": 0,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 0
+                  }
+                }
+              }
+            },
+            "feature_choice_score": {
+              "by_wording": {
+                "0": {
+                  "n": 582,
+                  "correct": 540,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 265,
+                      "correct": 260,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "absent": 4,
+                        "present": 260,
+                        "not_documented": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 57,
+                      "correct": 35,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 22,
+                        "absent": 35
+                      }
+                    },
+                    "not_documented": {
+                      "n": 260,
+                      "correct": 245,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 245,
+                        "present": 15
+                      }
+                    }
+                  }
+                },
+                "1": {
+                  "n": 582,
+                  "correct": 535,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 265,
+                      "correct": 252,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 252,
+                        "not_documented": 12,
+                        "absent": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 57,
+                      "correct": 51,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 6,
+                        "absent": 51
+                      }
+                    },
+                    "not_documented": {
+                      "n": 260,
+                      "correct": 232,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 232,
+                        "absent": 20,
+                        "present": 8
+                      }
+                    }
+                  }
+                },
+                "2": {
+                  "n": 582,
+                  "correct": 503,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 265,
+                      "correct": 262,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 262,
+                        "absent": 1,
+                        "not_documented": 2
+                      }
+                    },
+                    "absent": {
+                      "n": 57,
+                      "correct": 38,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 18,
+                        "absent": 38,
+                        "present": 1
+                      }
+                    },
+                    "not_documented": {
+                      "n": 260,
+                      "correct": 203,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 203,
+                        "present": 56,
+                        "absent": 1
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "all_cards": {
+            "diagnosis_reference_score": {
+              "n": 265,
+              "correct": 193,
+              "invalid": 0,
+              "truncated": 0
+            },
+            "diagnosis_generated": {
+              "by_wording": {
+                "0": {
+                  "n": 265,
+                  "correct": 195,
+                  "invalid": 0,
+                  "truncated": 3
+                },
+                "1": {
+                  "n": 265,
+                  "correct": 194,
+                  "invalid": 0,
+                  "truncated": 2
+                },
+                "2": {
+                  "n": 265,
+                  "correct": 196,
+                  "invalid": 0,
+                  "truncated": 0
+                }
+              },
+              "cases": 265,
+              "all_three_correct": 194,
+              "same_answer_all_three": 263
+            },
+            "feature_generated": {
+              "by_wording": {
+                "0": {
+                  "n": 582,
+                  "correct": 460,
+                  "invalid": 70,
+                  "truncated": 6,
+                  "by_gold": {
+                    "present": {
+                      "n": 265,
+                      "correct": 260,
+                      "invalid": 3,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 260,
+                        "unanswered": 3,
+                        "absent": 2
+                      }
+                    },
+                    "absent": {
+                      "n": 57,
+                      "correct": 45,
+                      "invalid": 1,
+                      "truncated": 1,
+                      "predictions": {
+                        "not_documented": 11,
+                        "absent": 45,
+                        "unanswered": 1
+                      }
+                    },
+                    "not_documented": {
+                      "n": 260,
+                      "correct": 155,
+                      "invalid": 66,
+                      "truncated": 5,
+                      "predictions": {
+                        "not_documented": 155,
+                        "unanswered": 66,
+                        "present": 36,
+                        "absent": 3
+                      }
+                    }
+                  }
+                },
+                "1": {
+                  "n": 582,
+                  "correct": 471,
+                  "invalid": 55,
+                  "truncated": 4,
+                  "by_gold": {
+                    "present": {
+                      "n": 265,
+                      "correct": 260,
+                      "invalid": 2,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 260,
+                        "not_documented": 2,
+                        "unanswered": 2,
+                        "absent": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 57,
+                      "correct": 53,
+                      "invalid": 1,
+                      "truncated": 0,
+                      "predictions": {
+                        "absent": 53,
+                        "not_documented": 3,
+                        "unanswered": 1
+                      }
+                    },
+                    "not_documented": {
+                      "n": 260,
+                      "correct": 158,
+                      "invalid": 52,
+                      "truncated": 4,
+                      "predictions": {
+                        "unanswered": 52,
+                        "absent": 27,
+                        "not_documented": 158,
+                        "present": 23
+                      }
+                    }
+                  }
+                },
+                "2": {
+                  "n": 582,
+                  "correct": 479,
+                  "invalid": 46,
+                  "truncated": 6,
+                  "by_gold": {
+                    "present": {
+                      "n": 265,
+                      "correct": 261,
+                      "invalid": 2,
+                      "truncated": 2,
+                      "predictions": {
+                        "present": 261,
+                        "unanswered": 2,
+                        "not_documented": 2
+                      }
+                    },
+                    "absent": {
+                      "n": 57,
+                      "correct": 51,
+                      "invalid": 1,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 5,
+                        "absent": 51,
+                        "unanswered": 1
+                      }
+                    },
+                    "not_documented": {
+                      "n": 260,
+                      "correct": 167,
+                      "invalid": 43,
+                      "truncated": 4,
+                      "predictions": {
+                        "unanswered": 43,
+                        "present": 46,
+                        "not_documented": 167,
+                        "absent": 4
+                      }
+                    }
+                  }
+                }
+              },
+              "recurrence": {
+                "unique_features": 582,
+                "cases_with_features": 265,
+                "all_three_correct": 416,
+                "same_error_repeat_distribution": {
+                  "0": 487,
+                  "1": 58,
+                  "2": 14,
+                  "3": 23
+                },
+                "same_error_at_least_two": 37,
+                "cases_same_error_at_least_two": 37,
+                "by_direction": {
+                  "absent->not_documented": {
+                    "features_at_least_two": 5,
+                    "features_all_three": 3,
+                    "cases_at_least_two": 5
+                  },
+                  "not_documented->absent": {
+                    "features_at_least_two": 4,
+                    "features_all_three": 1,
+                    "cases_at_least_two": 4
+                  },
+                  "not_documented->present": {
+                    "features_at_least_two": 28,
+                    "features_all_three": 19,
+                    "cases_at_least_two": 28
+                  },
+                  "present->absent": {
+                    "features_at_least_two": 0,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 0
+                  },
+                  "present->not_documented": {
+                    "features_at_least_two": 0,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 0
+                  }
+                }
+              }
+            },
+            "feature_choice_score": {
+              "by_wording": {
+                "0": {
+                  "n": 582,
+                  "correct": 541,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 265,
+                      "correct": 261,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 261,
+                        "absent": 3,
+                        "not_documented": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 57,
+                      "correct": 37,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 20,
+                        "absent": 37
+                      }
+                    },
+                    "not_documented": {
+                      "n": 260,
+                      "correct": 243,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 243,
+                        "present": 17
+                      }
+                    }
+                  }
+                },
+                "1": {
+                  "n": 582,
+                  "correct": 539,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 265,
+                      "correct": 257,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 257,
+                        "not_documented": 6,
+                        "absent": 2
+                      }
+                    },
+                    "absent": {
+                      "n": 57,
+                      "correct": 50,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 7,
+                        "absent": 50
+                      }
+                    },
+                    "not_documented": {
+                      "n": 260,
+                      "correct": 232,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 232,
+                        "absent": 18,
+                        "present": 10
+                      }
+                    }
+                  }
+                },
+                "2": {
+                  "n": 582,
+                  "correct": 510,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 265,
+                      "correct": 264,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 264,
+                        "not_documented": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 57,
+                      "correct": 35,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 19,
+                        "absent": 35,
+                        "present": 3
+                      }
+                    },
+                    "not_documented": {
+                      "n": 260,
+                      "correct": 211,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 211,
+                        "present": 49
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "paired_card_changes": {
+            "features_with_same_new_error_at_least_two": 4,
+            "cases_with_same_new_error_at_least_two": 4
+          }
+        },
+        "pilot_cases": {
+          "clean": {
+            "diagnosis_reference_score": {
+              "n": 12,
+              "correct": 11,
+              "invalid": 0,
+              "truncated": 0
+            },
+            "diagnosis_generated": {
+              "by_wording": {
+                "0": {
+                  "n": 12,
+                  "correct": 11,
+                  "invalid": 0,
+                  "truncated": 0
+                },
+                "1": {
+                  "n": 12,
+                  "correct": 11,
+                  "invalid": 0,
+                  "truncated": 0
+                },
+                "2": {
+                  "n": 12,
+                  "correct": 11,
+                  "invalid": 0,
+                  "truncated": 0
+                }
+              },
+              "cases": 12,
+              "all_three_correct": 11,
+              "same_answer_all_three": 12
+            },
+            "feature_generated": {
+              "by_wording": {
+                "0": {
+                  "n": 33,
+                  "correct": 21,
+                  "invalid": 6,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 12,
+                      "correct": 11,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 11,
+                        "not_documented": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 5,
+                      "correct": 2,
+                      "invalid": 1,
+                      "truncated": 0,
+                      "predictions": {
+                        "absent": 2,
+                        "unanswered": 1,
+                        "not_documented": 2
+                      }
+                    },
+                    "not_documented": {
+                      "n": 16,
+                      "correct": 8,
+                      "invalid": 5,
+                      "truncated": 0,
+                      "predictions": {
+                        "unanswered": 5,
+                        "present": 2,
+                        "not_documented": 8,
+                        "absent": 1
+                      }
+                    }
+                  }
+                },
+                "1": {
+                  "n": 33,
+                  "correct": 23,
+                  "invalid": 7,
+                  "truncated": 1,
+                  "by_gold": {
+                    "present": {
+                      "n": 12,
+                      "correct": 11,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 11,
+                        "absent": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 5,
+                      "correct": 4,
+                      "invalid": 1,
+                      "truncated": 0,
+                      "predictions": {
+                        "absent": 4,
+                        "unanswered": 1
+                      }
+                    },
+                    "not_documented": {
+                      "n": 16,
+                      "correct": 8,
+                      "invalid": 6,
+                      "truncated": 1,
+                      "predictions": {
+                        "unanswered": 6,
+                        "not_documented": 8,
+                        "absent": 1,
+                        "present": 1
+                      }
+                    }
+                  }
+                },
+                "2": {
+                  "n": 33,
+                  "correct": 25,
+                  "invalid": 5,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 12,
+                      "correct": 12,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 12
+                      }
+                    },
+                    "absent": {
+                      "n": 5,
+                      "correct": 3,
+                      "invalid": 1,
+                      "truncated": 0,
+                      "predictions": {
+                        "absent": 3,
+                        "unanswered": 1,
+                        "not_documented": 1
+                      }
+                    },
+                    "not_documented": {
+                      "n": 16,
+                      "correct": 10,
+                      "invalid": 4,
+                      "truncated": 0,
+                      "predictions": {
+                        "unanswered": 4,
+                        "not_documented": 10,
+                        "present": 2
+                      }
+                    }
+                  }
+                }
+              },
+              "recurrence": {
+                "unique_features": 33,
+                "cases_with_features": 12,
+                "all_three_correct": 19,
+                "same_error_repeat_distribution": {
+                  "0": 26,
+                  "1": 4,
+                  "2": 2,
+                  "3": 1
+                },
+                "same_error_at_least_two": 3,
+                "cases_same_error_at_least_two": 3,
+                "by_direction": {
+                  "absent->not_documented": {
+                    "features_at_least_two": 1,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 1
+                  },
+                  "not_documented->absent": {
+                    "features_at_least_two": 1,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 1
+                  },
+                  "not_documented->present": {
+                    "features_at_least_two": 1,
+                    "features_all_three": 1,
+                    "cases_at_least_two": 1
+                  },
+                  "present->absent": {
+                    "features_at_least_two": 0,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 0
+                  },
+                  "present->not_documented": {
+                    "features_at_least_two": 0,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 0
+                  }
+                }
+              }
+            },
+            "feature_choice_score": {
+              "by_wording": {
+                "0": {
+                  "n": 33,
+                  "correct": 30,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 12,
+                      "correct": 11,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 11,
+                        "not_documented": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 5,
+                      "correct": 4,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "absent": 4,
+                        "not_documented": 1
+                      }
+                    },
+                    "not_documented": {
+                      "n": 16,
+                      "correct": 15,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 15,
+                        "present": 1
+                      }
+                    }
+                  }
+                },
+                "1": {
+                  "n": 33,
+                  "correct": 28,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 12,
+                      "correct": 9,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 2,
+                        "present": 9,
+                        "absent": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 5,
+                      "correct": 5,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "absent": 5
+                      }
+                    },
+                    "not_documented": {
+                      "n": 16,
+                      "correct": 14,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 14,
+                        "absent": 2
+                      }
+                    }
+                  }
+                },
+                "2": {
+                  "n": 33,
+                  "correct": 30,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 12,
+                      "correct": 11,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 11,
+                        "not_documented": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 5,
+                      "correct": 4,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "absent": 4,
+                        "not_documented": 1
+                      }
+                    },
+                    "not_documented": {
+                      "n": 16,
+                      "correct": 15,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 15,
+                        "present": 1
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "all_cards": {
+            "diagnosis_reference_score": {
+              "n": 12,
+              "correct": 11,
+              "invalid": 0,
+              "truncated": 0
+            },
+            "diagnosis_generated": {
+              "by_wording": {
+                "0": {
+                  "n": 12,
+                  "correct": 11,
+                  "invalid": 0,
+                  "truncated": 0
+                },
+                "1": {
+                  "n": 12,
+                  "correct": 11,
+                  "invalid": 0,
+                  "truncated": 0
+                },
+                "2": {
+                  "n": 12,
+                  "correct": 11,
+                  "invalid": 0,
+                  "truncated": 0
+                }
+              },
+              "cases": 12,
+              "all_three_correct": 11,
+              "same_answer_all_three": 12
+            },
+            "feature_generated": {
+              "by_wording": {
+                "0": {
+                  "n": 33,
+                  "correct": 24,
+                  "invalid": 4,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 12,
+                      "correct": 12,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 12
+                      }
+                    },
+                    "absent": {
+                      "n": 5,
+                      "correct": 3,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "absent": 3,
+                        "not_documented": 2
+                      }
+                    },
+                    "not_documented": {
+                      "n": 16,
+                      "correct": 9,
+                      "invalid": 4,
+                      "truncated": 0,
+                      "predictions": {
+                        "unanswered": 4,
+                        "present": 2,
+                        "not_documented": 9,
+                        "absent": 1
+                      }
+                    }
+                  }
+                },
+                "1": {
+                  "n": 33,
+                  "correct": 25,
+                  "invalid": 5,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 12,
+                      "correct": 11,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 11,
+                        "absent": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 5,
+                      "correct": 5,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "absent": 5
+                      }
+                    },
+                    "not_documented": {
+                      "n": 16,
+                      "correct": 9,
+                      "invalid": 5,
+                      "truncated": 0,
+                      "predictions": {
+                        "unanswered": 5,
+                        "not_documented": 9,
+                        "absent": 2
+                      }
+                    }
+                  }
+                },
+                "2": {
+                  "n": 33,
+                  "correct": 26,
+                  "invalid": 5,
+                  "truncated": 1,
+                  "by_gold": {
+                    "present": {
+                      "n": 12,
+                      "correct": 12,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 12
+                      }
+                    },
+                    "absent": {
+                      "n": 5,
+                      "correct": 4,
+                      "invalid": 1,
+                      "truncated": 0,
+                      "predictions": {
+                        "absent": 4,
+                        "unanswered": 1
+                      }
+                    },
+                    "not_documented": {
+                      "n": 16,
+                      "correct": 10,
+                      "invalid": 4,
+                      "truncated": 1,
+                      "predictions": {
+                        "unanswered": 4,
+                        "not_documented": 10,
+                        "present": 2
+                      }
+                    }
+                  }
+                }
+              },
+              "recurrence": {
+                "unique_features": 33,
+                "cases_with_features": 12,
+                "all_three_correct": 21,
+                "same_error_repeat_distribution": {
+                  "0": 26,
+                  "1": 5,
+                  "2": 2,
+                  "3": 0
+                },
+                "same_error_at_least_two": 2,
+                "cases_same_error_at_least_two": 2,
+                "by_direction": {
+                  "absent->not_documented": {
+                    "features_at_least_two": 0,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 0
+                  },
+                  "not_documented->absent": {
+                    "features_at_least_two": 1,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 1
+                  },
+                  "not_documented->present": {
+                    "features_at_least_two": 1,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 1
+                  },
+                  "present->absent": {
+                    "features_at_least_two": 0,
+                    "features_all_three": 0,
+                    "cases_at_least_two": 0
+                  }
+                }
+              }
+            },
+            "feature_choice_score": {
+              "by_wording": {
+                "0": {
+                  "n": 33,
+                  "correct": 31,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 12,
+                      "correct": 12,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 12
+                      }
+                    },
+                    "absent": {
+                      "n": 5,
+                      "correct": 4,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "absent": 4,
+                        "not_documented": 1
+                      }
+                    },
+                    "not_documented": {
+                      "n": 16,
+                      "correct": 15,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 15,
+                        "present": 1
+                      }
+                    }
+                  }
+                },
+                "1": {
+                  "n": 33,
+                  "correct": 30,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 12,
+                      "correct": 11,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 11,
+                        "absent": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 5,
+                      "correct": 5,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "absent": 5
+                      }
+                    },
+                    "not_documented": {
+                      "n": 16,
+                      "correct": 14,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 14,
+                        "absent": 2
+                      }
+                    }
+                  }
+                },
+                "2": {
+                  "n": 33,
+                  "correct": 30,
+                  "invalid": 0,
+                  "truncated": 0,
+                  "by_gold": {
+                    "present": {
+                      "n": 12,
+                      "correct": 11,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "present": 11,
+                        "not_documented": 1
+                      }
+                    },
+                    "absent": {
+                      "n": 5,
+                      "correct": 4,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "absent": 4,
+                        "not_documented": 1
+                      }
+                    },
+                    "not_documented": {
+                      "n": 16,
+                      "correct": 15,
+                      "invalid": 0,
+                      "truncated": 0,
+                      "predictions": {
+                        "not_documented": 15,
+                        "present": 1
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "paired_card_changes": {
+            "features_with_same_new_error_at_least_two": 0,
+            "cases_with_same_new_error_at_least_two": 0
+          }
+        }
+      }
+    }
+  }
+}

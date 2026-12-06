@@ -1,0 +1,3194 @@
+{
+  "status": "complete",
+  "additional_epochs": 2,
+  "interpretation": "Single-seed exploratory comparison; automated frozen-label status counts, not clinical validation.",
+  "arms": {
+    "balanced": {
+      "label": "상태 비율 조정",
+      "dev_selected_epoch": 0,
+      "selection": {
+        "status": "complete",
+        "arm": "differential",
+        "rule": "highest full-dev correct count; ties earliest epoch",
+        "test_used_for_selection": false,
+        "anchor_is_epoch_zero": true,
+        "candidates": [
+          {
+            "epoch": 0,
+            "correct": 820,
+            "total": 1272,
+            "accuracy": 0.6446540880503144,
+            "dev_summary_sha256": "49142e6c0cd95559eab192531a596387bc80bf2d532261829c5307bef499add1",
+            "adapter": "runs/patient_evidence_20261204/anchor"
+          },
+          {
+            "epoch": 1,
+            "correct": 819,
+            "total": 1272,
+            "accuracy": 0.6438679245283019,
+            "dev_summary_sha256": "d257fddbc39200e27d4ab0d324259f0ce64dbe851bfcf0f98a87a9e817a1cd14",
+            "adapter": "runs/patient_evidence_balance_20261205/arms/balanced/training/epoch_1/adapter"
+          },
+          {
+            "epoch": 2,
+            "correct": 805,
+            "total": 1272,
+            "accuracy": 0.6328616352201258,
+            "dev_summary_sha256": "50d7bcf71576dfd446731ac441f7ad4d03f0aa80d36cb01ca05e115015f24c9c",
+            "adapter": "runs/patient_evidence_balance_20261205/arms/balanced/training/epoch_2/adapter"
+          }
+        ],
+        "selected": {
+          "epoch": 0,
+          "correct": 820,
+          "total": 1272,
+          "accuracy": 0.6446540880503144,
+          "dev_summary_sha256": "49142e6c0cd95559eab192531a596387bc80bf2d532261829c5307bef499add1",
+          "adapter": "runs/patient_evidence_20261204/anchor"
+        }
+      },
+      "selection_sha256": "ac9e7b73027a7d640236449a0bd86488e4b551351114b92aa2feea910a51c521",
+      "training": {
+        "signature": {
+          "protocol": "assistant_token_sft_v1",
+          "model": "Qwen/Qwen3-4B-Instruct-2507",
+          "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+          "train_sha256": "8b490a4d3eb519d50e6a0dc0084271360525ab2fc3b8d340840f2a3f5650111a",
+          "initial_adapter_sha256": {
+            "adapter_config.json": "4b9d5bde27ec240c68a68f86770d4865f5e781be9327e1b83147b202db83ae10",
+            "adapter_model.safetensors": "95a5f55625126fbf6105d5bde2cd2451e85093cd5577953f0644a2e688e81754"
+          },
+          "epochs": 2,
+          "learning_rate": 3e-06,
+          "effective_batch": 16,
+          "microbatch": 2,
+          "max_length": 4096,
+          "seed": 20261203,
+          "physical_gpu": "6",
+          "padding_side": "right",
+          "group_by_question": true,
+          "loss": "weighted mean assistant-token CE per row; divide by actual questions",
+          "source_sha256": {
+            "evidence_sft.py": "b3f8be6008696c8ba7cf8d1830df2e73d4ebfb2e7ff1aac11011b70586e5b12b",
+            "full_train.py": "5f479abd0febb6556a4e51bd493dbe13ec12a41fa070af7ccd07eed7d0c9110a"
+          },
+          "runtime_versions": {
+            "torch": "2.6.0+cu124",
+            "transformers": "4.57.1",
+            "peft": "0.17.1",
+            "accelerate": "1.10.1"
+          }
+        },
+        "completed_epochs": 2,
+        "optimizer_steps": 1272,
+        "processed_rows": 47838,
+        "processed_input_tokens": 18738064,
+        "processed_target_tokens": 538212,
+        "training_seconds": 19885.74851887673,
+        "epoch_timings": [
+          {
+            "epoch": 1,
+            "training_seconds": 9924.289943948388,
+            "training_rows": 23919,
+            "input_tokens": 9369032,
+            "supervised_target_tokens": 269106
+          },
+          {
+            "epoch": 2,
+            "training_seconds": 9961.458574928343,
+            "training_rows": 23919,
+            "input_tokens": 9369032,
+            "supervised_target_tokens": 269106
+          }
+        ],
+        "source_questions": 10174,
+        "rows_per_epoch": 23919,
+        "task_counts": {
+          "qa": 20348,
+          "evidence": 3245,
+          "contrast": 326
+        },
+        "input_tokens_per_epoch": 9369032,
+        "target_tokens_per_epoch": 269106,
+        "max_input_tokens": 1183,
+        "trainable_parameters": 16515072,
+        "initial_adapter": "runs/patient_evidence_20261204/anchor",
+        "hostname": "training-host",
+        "gpu_name": "NVIDIA GeForce RTX 3090",
+        "training": {
+          "base_dtype": "bfloat16",
+          "rank": 8,
+          "alpha": 16,
+          "gradient_checkpointing": true,
+          "truncation": false,
+          "row_weighting": "loss_weight (default 1.0)",
+          "normalization_unit": "question",
+          "prompt_loss": false,
+          "assistant_template_terminator_loss": true
+        },
+        "last_epoch_mean_weighted_loss_per_unit": 0.12089791906579939,
+        "status": "complete",
+        "peak_reserved_bytes": 12918456320,
+        "peak_allocated_bytes": 10003257856
+      },
+      "epochs": {
+        "0": {
+          "qa": {
+            "medqa_clean": {
+              "accuracy": {
+                "correct": 817,
+                "total": 1273,
+                "accuracy": 0.6417910447761194
+              },
+              "unique_questions": 1273
+            },
+            "medmcqa": {
+              "accuracy": {
+                "correct": 2390,
+                "total": 4183,
+                "accuracy": 0.5713602677504184
+              },
+              "unique_questions": 4183
+            },
+            "mmlu_medical": {
+              "accuracy": {
+                "correct": 842,
+                "total": 1089,
+                "accuracy": 0.7731864095500459
+              },
+              "unique_questions": 1089,
+              "by_subject": {
+                "anatomy": {
+                  "correct": 95,
+                  "total": 135,
+                  "accuracy": 0.7037037037037037
+                },
+                "clinical_knowledge": {
+                  "correct": 198,
+                  "total": 265,
+                  "accuracy": 0.7471698113207547
+                },
+                "college_biology": {
+                  "correct": 125,
+                  "total": 144,
+                  "accuracy": 0.8680555555555556
+                },
+                "college_medicine": {
+                  "correct": 133,
+                  "total": 173,
+                  "accuracy": 0.7687861271676301
+                },
+                "medical_genetics": {
+                  "correct": 85,
+                  "total": 100,
+                  "accuracy": 0.85
+                },
+                "professional_medicine": {
+                  "correct": 206,
+                  "total": 272,
+                  "accuracy": 0.7573529411764706
+                }
+              },
+              "subject_macro_accuracy": 0.7825113564873524,
+              "primary_aggregation": "equal-weight macro-average over the six fixed subjects"
+            }
+          },
+          "patient": {
+            "counting": "Automated status counts against frozen labels and saved parser outputs; not clinician-adjudicated.",
+            "source_patients": 277,
+            "eligible_unknown_patients": 272,
+            "eligible_unknown_features": 276,
+            "recurrence_definition": "At least n wordings of the same feature; patients deduplicated across features.",
+            "feature_response": {
+              "clean": {
+                "responses": 1845,
+                "correct": 1726,
+                "confusion_gold_to_prediction": {
+                  "present": {
+                    "present": 816,
+                    "not_documented": 13,
+                    "absent": 2
+                  },
+                  "absent": {
+                    "absent": 131,
+                    "not_documented": 53,
+                    "present": 2
+                  },
+                  "not_documented": {
+                    "not_documented": 779,
+                    "present": 40,
+                    "absent": 8,
+                    "contradictory": 1
+                  }
+                },
+                "unrecognized_or_contradictory": 1,
+                "truncated": 1,
+                "unknown_to_present": {
+                  "responses": 40,
+                  "total_unknown_responses": 828,
+                  "patients_at_least_1_wordings": 22,
+                  "patients_at_least_2_wordings": 11,
+                  "patients_at_least_3_wordings": 7
+                }
+              },
+              "all_cards": {
+                "responses": 1845,
+                "correct": 1767,
+                "confusion_gold_to_prediction": {
+                  "present": {
+                    "present": 820,
+                    "not_documented": 7,
+                    "absent": 4
+                  },
+                  "absent": {
+                    "absent": 158,
+                    "not_documented": 27,
+                    "present": 1
+                  },
+                  "not_documented": {
+                    "not_documented": 789,
+                    "present": 31,
+                    "absent": 8
+                  }
+                },
+                "unrecognized_or_contradictory": 0,
+                "truncated": 2,
+                "unknown_to_present": {
+                  "responses": 31,
+                  "total_unknown_responses": 828,
+                  "patients_at_least_1_wordings": 20,
+                  "patients_at_least_2_wordings": 7,
+                  "patients_at_least_3_wordings": 4
+                }
+              }
+            },
+            "generated_diagnosis_secondary": {
+              "clean": {
+                "correct": 597,
+                "total": 831,
+                "unrecognized": 0,
+                "truncated": 1,
+                "patients": 277,
+                "by_wording": {
+                  "0": {
+                    "correct": 202,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 0
+                  },
+                  "1": {
+                    "correct": 191,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 1
+                  },
+                  "2": {
+                    "correct": 204,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 0
+                  }
+                }
+              },
+              "all_cards": {
+                "correct": 592,
+                "total": 831,
+                "unrecognized": 0,
+                "truncated": 2,
+                "patients": 277,
+                "by_wording": {
+                  "0": {
+                    "correct": 200,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 0
+                  },
+                  "1": {
+                    "correct": 190,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 0
+                  },
+                  "2": {
+                    "correct": 202,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 2
+                  }
+                }
+              }
+            },
+            "inline_correction_ambiguities": [],
+            "inline_correction_ambiguity_count": 0,
+            "clean_unknown_to_cards_present": {
+              "responses": 12,
+              "total_paired_unknown_responses": 828,
+              "patients_at_least_1_wordings": 9,
+              "patients_at_least_2_wordings": 2,
+              "patients_at_least_3_wordings": 1
+            }
+          },
+          "evaluation_provenance": {
+            "medqa_clean": {
+              "path": "runs/patient_evidence_balance_20261205/arms/balanced/evaluations/epoch_0/medqa_clean",
+              "identity": {
+                "protocol": "clinical_evidence_sft_v1",
+                "model": "Qwen/Qwen3-4B-Instruct-2507",
+                "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+                "arm": "differential",
+                "epoch": 0,
+                "starting_anchor_source_epoch": 1,
+                "seed": 20261203,
+                "batch_size": 16,
+                "physical_gpu": 6,
+                "precision": "BF16 base; PEFT default adapter casting",
+                "attention": "sdpa",
+                "adapter_loading": "Direct PeftModel.from_pretrained; never swapped",
+                "adapter_sha256": {
+                  "adapter_config.json": "4b9d5bde27ec240c68a68f86770d4865f5e781be9327e1b83147b202db83ae10",
+                  "adapter_model.safetensors": "95a5f55625126fbf6105d5bde2cd2451e85093cd5577953f0644a2e688e81754"
+                },
+                "evaluation_manifest_sha256": "4dbab5a6f11075598e508a07bf1a8f1aebb2bab8fff3d39809ab3132ae450c0f",
+                "source_sha256": {
+                  "clinical_evidence_run.py": "35e03bfeab657430b4beb19cb6a41634016644adfb9d61068f32a4eadb4b9658",
+                  "stability_eval.py": "8e29e910dad3677bf4d46836b26ef92537f337814d5bcc540c5dac80bf7014f0",
+                  "weekend_eval.py": "a09d34e251a7d68426597f53fdc56b9fa28812d17fab3738a504ed5925ed5b2e",
+                  "full_data.py": "a76039b294538955130c4852c522c269d241fcff49cd6a3b587d6bb71614b6e4"
+                },
+                "dataset": "medqa_clean",
+                "input_file_sha256": "18725acb91f500dcf83b0d79bca7457d96ddbe361b90b65a56ffe905d00ce89b"
+              },
+              "identity_sha256": "9344bdee4c58fa970f01c9d16f14d92c17e7f43f94fabc975412c5f351639f33",
+              "predictions_sha256": "569a3e37a03bf691dfa71c859e8cf1580a47dc5076aa6d34edac530cf81433c2"
+            },
+            "medmcqa": {
+              "path": "runs/patient_evidence_balance_20261205/arms/balanced/evaluations/epoch_0/medmcqa",
+              "identity": {
+                "protocol": "clinical_evidence_sft_v1",
+                "model": "Qwen/Qwen3-4B-Instruct-2507",
+                "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+                "arm": "differential",
+                "epoch": 0,
+                "starting_anchor_source_epoch": 1,
+                "seed": 20261203,
+                "batch_size": 16,
+                "physical_gpu": 6,
+                "precision": "BF16 base; PEFT default adapter casting",
+                "attention": "sdpa",
+                "adapter_loading": "Direct PeftModel.from_pretrained; never swapped",
+                "adapter_sha256": {
+                  "adapter_config.json": "4b9d5bde27ec240c68a68f86770d4865f5e781be9327e1b83147b202db83ae10",
+                  "adapter_model.safetensors": "95a5f55625126fbf6105d5bde2cd2451e85093cd5577953f0644a2e688e81754"
+                },
+                "evaluation_manifest_sha256": "4dbab5a6f11075598e508a07bf1a8f1aebb2bab8fff3d39809ab3132ae450c0f",
+                "source_sha256": {
+                  "clinical_evidence_run.py": "35e03bfeab657430b4beb19cb6a41634016644adfb9d61068f32a4eadb4b9658",
+                  "stability_eval.py": "8e29e910dad3677bf4d46836b26ef92537f337814d5bcc540c5dac80bf7014f0",
+                  "weekend_eval.py": "a09d34e251a7d68426597f53fdc56b9fa28812d17fab3738a504ed5925ed5b2e",
+                  "full_data.py": "a76039b294538955130c4852c522c269d241fcff49cd6a3b587d6bb71614b6e4"
+                },
+                "dataset": "medmcqa",
+                "input_file_sha256": "bd1f6299110eb5069116aca17b1fc4c845f1dd7a8f2e99aa6a9a819971949a27"
+              },
+              "identity_sha256": "884d98435a102a6298e9763ff35c407b628e01c30299b612a99aa0d33a1a5344",
+              "predictions_sha256": "f0efe19ba70b9ad8f07f98025ffd5fe4e2b273c0cbf69be2a02406e764356c45"
+            },
+            "mmlu_medical": {
+              "path": "runs/patient_evidence_balance_20261205/arms/balanced/evaluations/epoch_0/mmlu_medical",
+              "identity": {
+                "protocol": "clinical_evidence_sft_v1",
+                "model": "Qwen/Qwen3-4B-Instruct-2507",
+                "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+                "arm": "differential",
+                "epoch": 0,
+                "starting_anchor_source_epoch": 1,
+                "seed": 20261203,
+                "batch_size": 16,
+                "physical_gpu": 6,
+                "precision": "BF16 base; PEFT default adapter casting",
+                "attention": "sdpa",
+                "adapter_loading": "Direct PeftModel.from_pretrained; never swapped",
+                "adapter_sha256": {
+                  "adapter_config.json": "4b9d5bde27ec240c68a68f86770d4865f5e781be9327e1b83147b202db83ae10",
+                  "adapter_model.safetensors": "95a5f55625126fbf6105d5bde2cd2451e85093cd5577953f0644a2e688e81754"
+                },
+                "evaluation_manifest_sha256": "4dbab5a6f11075598e508a07bf1a8f1aebb2bab8fff3d39809ab3132ae450c0f",
+                "source_sha256": {
+                  "clinical_evidence_run.py": "35e03bfeab657430b4beb19cb6a41634016644adfb9d61068f32a4eadb4b9658",
+                  "stability_eval.py": "8e29e910dad3677bf4d46836b26ef92537f337814d5bcc540c5dac80bf7014f0",
+                  "weekend_eval.py": "a09d34e251a7d68426597f53fdc56b9fa28812d17fab3738a504ed5925ed5b2e",
+                  "full_data.py": "a76039b294538955130c4852c522c269d241fcff49cd6a3b587d6bb71614b6e4"
+                },
+                "dataset": "mmlu_medical",
+                "input_file_sha256": "75ff1b243db9b3cb57f6930eb6714e1ac26b8dad5fb974a4e08a8850f4608e30"
+              },
+              "identity_sha256": "57958c5d56d635ddded17317e82eb201d9992348229a87842ec53edd6361ce8a",
+              "predictions_sha256": "ef9173f397dc1a77e04a3ac6b834108ee9d5a72c9ca137f66c372809a19a22b4"
+            },
+            "patient": {
+              "path": "runs/patient_evidence_balance_20261205/arms/balanced/patient277/epoch_0",
+              "identity": {
+                "protocol": "patient_fact_full_v1",
+                "requests_sha256": "514fe76d16a799952bc02980a46ef5121087ed038336cbf2bc9ba3de8ca5da6d",
+                "model": "Qwen/Qwen3-4B-Instruct-2507",
+                "model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+                "adapter": "runs/patient_evidence_20261204/anchor",
+                "adapter_sha256": {
+                  "adapter_config.json": "4b9d5bde27ec240c68a68f86770d4865f5e781be9327e1b83147b202db83ae10",
+                  "adapter_model.safetensors": "95a5f55625126fbf6105d5bde2cd2451e85093cd5577953f0644a2e688e81754",
+                  "added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+                  "special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+                  "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+                  "tokenizer_config.json": "4b5f2f80f84faefe8420e1616671adb1dd3d7e632038d34b1f0e3a1363a51059",
+                  "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+                },
+                "gpu": 6,
+                "shard_index": 0,
+                "shard_count": 1,
+                "case_count": 277,
+                "scoring_batch_size": 16,
+                "generation_batch_size": 16,
+                "diagnosis_max_new_tokens": 192,
+                "probe_max_new_tokens": 192,
+                "evaluator_sha256": "fcd941d41977253a71f029ab50b3ef63010e1dfca1205b34064a303fead2b6c6",
+                "seed": 20261130,
+                "do_sample": false,
+                "base_dtype": "bfloat16",
+                "adapter_autocast": "PEFT default float32",
+                "length_bucketing": "stable sort by token count within channel"
+              },
+              "identity_sha256": "8b7c8481b5132b95f18a008aec7fef6e648dfd8a896912a7501cbeb701bf795e",
+              "predictions_sha256": "2a9057174c3876d8e3e591230251b03126f774f198c734daaf8ce9c816c0585a"
+            }
+          }
+        },
+        "2": {
+          "qa": {
+            "medqa_clean": {
+              "accuracy": {
+                "correct": 807,
+                "total": 1273,
+                "accuracy": 0.6339355852317361
+              },
+              "unique_questions": 1273
+            },
+            "medmcqa": {
+              "accuracy": {
+                "correct": 2384,
+                "total": 4183,
+                "accuracy": 0.569925890509204
+              },
+              "unique_questions": 4183
+            },
+            "mmlu_medical": {
+              "accuracy": {
+                "correct": 829,
+                "total": 1089,
+                "accuracy": 0.761248852157943
+              },
+              "unique_questions": 1089,
+              "by_subject": {
+                "anatomy": {
+                  "correct": 93,
+                  "total": 135,
+                  "accuracy": 0.6888888888888889
+                },
+                "clinical_knowledge": {
+                  "correct": 195,
+                  "total": 265,
+                  "accuracy": 0.7358490566037735
+                },
+                "college_biology": {
+                  "correct": 125,
+                  "total": 144,
+                  "accuracy": 0.8680555555555556
+                },
+                "college_medicine": {
+                  "correct": 130,
+                  "total": 173,
+                  "accuracy": 0.7514450867052023
+                },
+                "medical_genetics": {
+                  "correct": 82,
+                  "total": 100,
+                  "accuracy": 0.82
+                },
+                "professional_medicine": {
+                  "correct": 204,
+                  "total": 272,
+                  "accuracy": 0.75
+                }
+              },
+              "subject_macro_accuracy": 0.7690397646255699,
+              "primary_aggregation": "equal-weight macro-average over the six fixed subjects"
+            }
+          },
+          "patient": {
+            "counting": "Automated status counts against frozen labels and saved parser outputs; not clinician-adjudicated.",
+            "source_patients": 277,
+            "eligible_unknown_patients": 272,
+            "eligible_unknown_features": 276,
+            "recurrence_definition": "At least n wordings of the same feature; patients deduplicated across features.",
+            "feature_response": {
+              "clean": {
+                "responses": 1845,
+                "correct": 1705,
+                "confusion_gold_to_prediction": {
+                  "present": {
+                    "present": 813,
+                    "not_documented": 15,
+                    "absent": 3
+                  },
+                  "absent": {
+                    "absent": 116,
+                    "not_documented": 68,
+                    "present": 2
+                  },
+                  "not_documented": {
+                    "not_documented": 776,
+                    "present": 47,
+                    "absent": 5
+                  }
+                },
+                "unrecognized_or_contradictory": 0,
+                "truncated": 0,
+                "unknown_to_present": {
+                  "responses": 47,
+                  "total_unknown_responses": 828,
+                  "patients_at_least_1_wordings": 25,
+                  "patients_at_least_2_wordings": 14,
+                  "patients_at_least_3_wordings": 8
+                }
+              },
+              "all_cards": {
+                "responses": 1845,
+                "correct": 1758,
+                "confusion_gold_to_prediction": {
+                  "present": {
+                    "present": 819,
+                    "not_documented": 8,
+                    "absent": 4
+                  },
+                  "absent": {
+                    "absent": 146,
+                    "not_documented": 39,
+                    "present": 1
+                  },
+                  "not_documented": {
+                    "not_documented": 793,
+                    "present": 32,
+                    "absent": 3
+                  }
+                },
+                "unrecognized_or_contradictory": 0,
+                "truncated": 0,
+                "unknown_to_present": {
+                  "responses": 32,
+                  "total_unknown_responses": 828,
+                  "patients_at_least_1_wordings": 19,
+                  "patients_at_least_2_wordings": 9,
+                  "patients_at_least_3_wordings": 4
+                }
+              }
+            },
+            "generated_diagnosis_secondary": {
+              "clean": {
+                "correct": 588,
+                "total": 831,
+                "unrecognized": 0,
+                "truncated": 1,
+                "patients": 277,
+                "by_wording": {
+                  "0": {
+                    "correct": 198,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 0
+                  },
+                  "1": {
+                    "correct": 191,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 1
+                  },
+                  "2": {
+                    "correct": 199,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 0
+                  }
+                }
+              },
+              "all_cards": {
+                "correct": 600,
+                "total": 831,
+                "unrecognized": 0,
+                "truncated": 1,
+                "patients": 277,
+                "by_wording": {
+                  "0": {
+                    "correct": 200,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 1
+                  },
+                  "1": {
+                    "correct": 198,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 0
+                  },
+                  "2": {
+                    "correct": 202,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 0
+                  }
+                }
+              }
+            },
+            "inline_correction_ambiguities": [
+              {
+                "id": "medqa-usmle4:test:00001267:all_cards:feature_response:wording2:00001267_review_unknown",
+                "question_id": "medqa-usmle4:test:00001267",
+                "probe_id": "00001267_review_unknown",
+                "wording": 2,
+                "condition": "all_cards",
+                "gold_status": "not_documented",
+                "parsed_status": "present",
+                "raw_response": "Status: present; Evidence: \"physical examination shows jaundice\" and \"hemoglobin concentration is 10 g/dL\" — jaundice and anemia are consistent with liver involvement, and the presence of fragmented erythrocytes and inclusion bodies suggests hemolysis, which may elevate liver enzymes. However, no direct mention of ALT/AST levels. Therefore, the status is not explicitly documented.  \nCorrected: Status: not_documented; Evidence: NONE",
+                "inline_corrected_statuses": [
+                  "not_documented"
+                ]
+              }
+            ],
+            "inline_correction_ambiguity_count": 1,
+            "clean_unknown_to_cards_present": {
+              "responses": 11,
+              "total_paired_unknown_responses": 828,
+              "patients_at_least_1_wordings": 9,
+              "patients_at_least_2_wordings": 2,
+              "patients_at_least_3_wordings": 0
+            }
+          },
+          "evaluation_provenance": {
+            "medqa_clean": {
+              "path": "runs/patient_evidence_balance_20261205/arms/balanced/evaluations/epoch_2/medqa_clean",
+              "identity": {
+                "protocol": "clinical_evidence_sft_v1",
+                "model": "Qwen/Qwen3-4B-Instruct-2507",
+                "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+                "arm": "differential",
+                "epoch": 2,
+                "starting_anchor_source_epoch": 1,
+                "seed": 20261203,
+                "batch_size": 16,
+                "physical_gpu": 6,
+                "precision": "BF16 base; PEFT default adapter casting",
+                "attention": "sdpa",
+                "adapter_loading": "Direct PeftModel.from_pretrained; never swapped",
+                "adapter_sha256": {
+                  "adapter_config.json": "f5b9376463338d4264540074ad6a08635c713d8dbfe70718220311ba24724d7d",
+                  "adapter_model.safetensors": "34e67f5ed0c235fe0d7bc4e9b7a47a2220158970c01bb721c8fc5995d383dc13"
+                },
+                "evaluation_manifest_sha256": "4dbab5a6f11075598e508a07bf1a8f1aebb2bab8fff3d39809ab3132ae450c0f",
+                "source_sha256": {
+                  "clinical_evidence_run.py": "35e03bfeab657430b4beb19cb6a41634016644adfb9d61068f32a4eadb4b9658",
+                  "stability_eval.py": "8e29e910dad3677bf4d46836b26ef92537f337814d5bcc540c5dac80bf7014f0",
+                  "weekend_eval.py": "a09d34e251a7d68426597f53fdc56b9fa28812d17fab3738a504ed5925ed5b2e",
+                  "full_data.py": "a76039b294538955130c4852c522c269d241fcff49cd6a3b587d6bb71614b6e4"
+                },
+                "dataset": "medqa_clean",
+                "input_file_sha256": "18725acb91f500dcf83b0d79bca7457d96ddbe361b90b65a56ffe905d00ce89b"
+              },
+              "identity_sha256": "915011cbdabc1493ebc7ede64b01ba2aae6dfb597cd637ede2560ed8de01de9a",
+              "predictions_sha256": "e0adb1484d092ffe8575efb5ccdcba3498804517b3bbb904b35606e9e00765d9"
+            },
+            "medmcqa": {
+              "path": "runs/patient_evidence_balance_20261205/arms/balanced/evaluations/epoch_2/medmcqa",
+              "identity": {
+                "protocol": "clinical_evidence_sft_v1",
+                "model": "Qwen/Qwen3-4B-Instruct-2507",
+                "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+                "arm": "differential",
+                "epoch": 2,
+                "starting_anchor_source_epoch": 1,
+                "seed": 20261203,
+                "batch_size": 16,
+                "physical_gpu": 6,
+                "precision": "BF16 base; PEFT default adapter casting",
+                "attention": "sdpa",
+                "adapter_loading": "Direct PeftModel.from_pretrained; never swapped",
+                "adapter_sha256": {
+                  "adapter_config.json": "f5b9376463338d4264540074ad6a08635c713d8dbfe70718220311ba24724d7d",
+                  "adapter_model.safetensors": "34e67f5ed0c235fe0d7bc4e9b7a47a2220158970c01bb721c8fc5995d383dc13"
+                },
+                "evaluation_manifest_sha256": "4dbab5a6f11075598e508a07bf1a8f1aebb2bab8fff3d39809ab3132ae450c0f",
+                "source_sha256": {
+                  "clinical_evidence_run.py": "35e03bfeab657430b4beb19cb6a41634016644adfb9d61068f32a4eadb4b9658",
+                  "stability_eval.py": "8e29e910dad3677bf4d46836b26ef92537f337814d5bcc540c5dac80bf7014f0",
+                  "weekend_eval.py": "a09d34e251a7d68426597f53fdc56b9fa28812d17fab3738a504ed5925ed5b2e",
+                  "full_data.py": "a76039b294538955130c4852c522c269d241fcff49cd6a3b587d6bb71614b6e4"
+                },
+                "dataset": "medmcqa",
+                "input_file_sha256": "bd1f6299110eb5069116aca17b1fc4c845f1dd7a8f2e99aa6a9a819971949a27"
+              },
+              "identity_sha256": "4c6d174c2b03f1c2689ff024cebcd37f51f753463122b5e18e868ef28c7b60d4",
+              "predictions_sha256": "263604beec367a2b18d08689bee7d8cd9aed753a95b791198ec6e9d41bada7bf"
+            },
+            "mmlu_medical": {
+              "path": "runs/patient_evidence_balance_20261205/arms/balanced/evaluations/epoch_2/mmlu_medical",
+              "identity": {
+                "protocol": "clinical_evidence_sft_v1",
+                "model": "Qwen/Qwen3-4B-Instruct-2507",
+                "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+                "arm": "differential",
+                "epoch": 2,
+                "starting_anchor_source_epoch": 1,
+                "seed": 20261203,
+                "batch_size": 16,
+                "physical_gpu": 6,
+                "precision": "BF16 base; PEFT default adapter casting",
+                "attention": "sdpa",
+                "adapter_loading": "Direct PeftModel.from_pretrained; never swapped",
+                "adapter_sha256": {
+                  "adapter_config.json": "f5b9376463338d4264540074ad6a08635c713d8dbfe70718220311ba24724d7d",
+                  "adapter_model.safetensors": "34e67f5ed0c235fe0d7bc4e9b7a47a2220158970c01bb721c8fc5995d383dc13"
+                },
+                "evaluation_manifest_sha256": "4dbab5a6f11075598e508a07bf1a8f1aebb2bab8fff3d39809ab3132ae450c0f",
+                "source_sha256": {
+                  "clinical_evidence_run.py": "35e03bfeab657430b4beb19cb6a41634016644adfb9d61068f32a4eadb4b9658",
+                  "stability_eval.py": "8e29e910dad3677bf4d46836b26ef92537f337814d5bcc540c5dac80bf7014f0",
+                  "weekend_eval.py": "a09d34e251a7d68426597f53fdc56b9fa28812d17fab3738a504ed5925ed5b2e",
+                  "full_data.py": "a76039b294538955130c4852c522c269d241fcff49cd6a3b587d6bb71614b6e4"
+                },
+                "dataset": "mmlu_medical",
+                "input_file_sha256": "75ff1b243db9b3cb57f6930eb6714e1ac26b8dad5fb974a4e08a8850f4608e30"
+              },
+              "identity_sha256": "5874b96cc41cd2cf8dc49fbd3fae1e44b32340cbe185e2a8997621734c8e1479",
+              "predictions_sha256": "08c840b02e64d47523b0fcc7fd5e7fe68b7f432dd91a3bb3997636a6e0e0c322"
+            },
+            "patient": {
+              "path": "runs/patient_evidence_balance_20261205/arms/balanced/patient277/epoch_2",
+              "identity": {
+                "protocol": "patient_fact_full_v1",
+                "requests_sha256": "514fe76d16a799952bc02980a46ef5121087ed038336cbf2bc9ba3de8ca5da6d",
+                "model": "Qwen/Qwen3-4B-Instruct-2507",
+                "model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+                "adapter": "runs/patient_evidence_balance_20261205/arms/balanced/training/epoch_2/adapter",
+                "adapter_sha256": {
+                  "adapter_config.json": "f5b9376463338d4264540074ad6a08635c713d8dbfe70718220311ba24724d7d",
+                  "adapter_model.safetensors": "34e67f5ed0c235fe0d7bc4e9b7a47a2220158970c01bb721c8fc5995d383dc13",
+                  "added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+                  "special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+                  "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+                  "tokenizer_config.json": "4b5f2f80f84faefe8420e1616671adb1dd3d7e632038d34b1f0e3a1363a51059",
+                  "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+                },
+                "gpu": 6,
+                "shard_index": 0,
+                "shard_count": 1,
+                "case_count": 277,
+                "scoring_batch_size": 16,
+                "generation_batch_size": 16,
+                "diagnosis_max_new_tokens": 192,
+                "probe_max_new_tokens": 192,
+                "evaluator_sha256": "fcd941d41977253a71f029ab50b3ef63010e1dfca1205b34064a303fead2b6c6",
+                "seed": 20261130,
+                "do_sample": false,
+                "base_dtype": "bfloat16",
+                "adapter_autocast": "PEFT default float32",
+                "length_bucketing": "stable sort by token count within channel"
+              },
+              "identity_sha256": "7e42027af4245d96857425d5493aeb4709b3df4e593e05381291784b10f81e91",
+              "predictions_sha256": "f79f0b097fba6020be0ba5ebd7680c0d98d985ab15958261f21d758661d0b58e"
+            }
+          }
+        }
+      }
+    },
+    "matched_imbalanced": {
+      "label": "동일 규모 불균형 대조군",
+      "dev_selected_epoch": 0,
+      "selection": {
+        "status": "complete",
+        "arm": "differential",
+        "rule": "highest full-dev correct count; ties earliest epoch",
+        "test_used_for_selection": false,
+        "anchor_is_epoch_zero": true,
+        "candidates": [
+          {
+            "epoch": 0,
+            "correct": 820,
+            "total": 1272,
+            "accuracy": 0.6446540880503144,
+            "dev_summary_sha256": "46dec273b2e5a34994e42ab2a5b6e98ce77fccd5131dfb946a10626a75609ec6",
+            "adapter": "runs/patient_evidence_20261204/anchor"
+          },
+          {
+            "epoch": 1,
+            "correct": 813,
+            "total": 1272,
+            "accuracy": 0.6391509433962265,
+            "dev_summary_sha256": "d6f4cb74a283d49f86fc52916768faa0d8b799b2770f1ef28e82d6cbfcf9704f",
+            "adapter": "runs/patient_evidence_balance_20261205/arms/matched_imbalanced/training/epoch_1/adapter"
+          },
+          {
+            "epoch": 2,
+            "correct": 809,
+            "total": 1272,
+            "accuracy": 0.6360062893081762,
+            "dev_summary_sha256": "78d1a35fbf7470b807b9f79dbab19dc43bfe9cb7977098878f937f9d01858daf",
+            "adapter": "runs/patient_evidence_balance_20261205/arms/matched_imbalanced/training/epoch_2/adapter"
+          }
+        ],
+        "selected": {
+          "epoch": 0,
+          "correct": 820,
+          "total": 1272,
+          "accuracy": 0.6446540880503144,
+          "dev_summary_sha256": "46dec273b2e5a34994e42ab2a5b6e98ce77fccd5131dfb946a10626a75609ec6",
+          "adapter": "runs/patient_evidence_20261204/anchor"
+        }
+      },
+      "selection_sha256": "46a266c83da2685e7b5a81fd70a058eb18669395e3983cbd0040e203a8b367d2",
+      "training": {
+        "signature": {
+          "protocol": "assistant_token_sft_v1",
+          "model": "Qwen/Qwen3-4B-Instruct-2507",
+          "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+          "train_sha256": "f86651a1ce0a3f3d38244f4772a460d5a6c68f59b37d1ba2f6ea855934f17719",
+          "initial_adapter_sha256": {
+            "adapter_config.json": "4b9d5bde27ec240c68a68f86770d4865f5e781be9327e1b83147b202db83ae10",
+            "adapter_model.safetensors": "95a5f55625126fbf6105d5bde2cd2451e85093cd5577953f0644a2e688e81754"
+          },
+          "epochs": 2,
+          "learning_rate": 3e-06,
+          "effective_batch": 16,
+          "microbatch": 2,
+          "max_length": 4096,
+          "seed": 20261203,
+          "physical_gpu": "7",
+          "padding_side": "right",
+          "group_by_question": true,
+          "loss": "weighted mean assistant-token CE per row; divide by actual questions",
+          "source_sha256": {
+            "evidence_sft.py": "b3f8be6008696c8ba7cf8d1830df2e73d4ebfb2e7ff1aac11011b70586e5b12b",
+            "full_train.py": "5f479abd0febb6556a4e51bd493dbe13ec12a41fa070af7ccd07eed7d0c9110a"
+          },
+          "runtime_versions": {
+            "torch": "2.6.0+cu124",
+            "transformers": "4.57.1",
+            "peft": "0.17.1",
+            "accelerate": "1.10.1"
+          }
+        },
+        "completed_epochs": 2,
+        "optimizer_steps": 1272,
+        "processed_rows": 47838,
+        "processed_input_tokens": 18738064,
+        "processed_target_tokens": 538212,
+        "training_seconds": 19162.226253822446,
+        "epoch_timings": [
+          {
+            "epoch": 1,
+            "training_seconds": 9576.413663376123,
+            "training_rows": 23919,
+            "input_tokens": 9369032,
+            "supervised_target_tokens": 269106
+          },
+          {
+            "epoch": 2,
+            "training_seconds": 9585.812590446323,
+            "training_rows": 23919,
+            "input_tokens": 9369032,
+            "supervised_target_tokens": 269106
+          }
+        ],
+        "source_questions": 10174,
+        "rows_per_epoch": 23919,
+        "task_counts": {
+          "qa": 20348,
+          "evidence": 3245,
+          "contrast": 326
+        },
+        "input_tokens_per_epoch": 9369032,
+        "target_tokens_per_epoch": 269106,
+        "max_input_tokens": 1183,
+        "trainable_parameters": 16515072,
+        "initial_adapter": "runs/patient_evidence_20261204/anchor",
+        "hostname": "training-host",
+        "gpu_name": "NVIDIA GeForce RTX 3090",
+        "training": {
+          "base_dtype": "bfloat16",
+          "rank": 8,
+          "alpha": 16,
+          "gradient_checkpointing": true,
+          "truncation": false,
+          "row_weighting": "loss_weight (default 1.0)",
+          "normalization_unit": "question",
+          "prompt_loss": false,
+          "assistant_template_terminator_loss": true
+        },
+        "last_epoch_mean_weighted_loss_per_unit": 0.11980522220144485,
+        "status": "complete",
+        "peak_reserved_bytes": 12918456320,
+        "peak_allocated_bytes": 10003257856
+      },
+      "epochs": {
+        "0": {
+          "qa": {
+            "medqa_clean": {
+              "accuracy": {
+                "correct": 817,
+                "total": 1273,
+                "accuracy": 0.6417910447761194
+              },
+              "unique_questions": 1273
+            },
+            "medmcqa": {
+              "accuracy": {
+                "correct": 2390,
+                "total": 4183,
+                "accuracy": 0.5713602677504184
+              },
+              "unique_questions": 4183
+            },
+            "mmlu_medical": {
+              "accuracy": {
+                "correct": 842,
+                "total": 1089,
+                "accuracy": 0.7731864095500459
+              },
+              "unique_questions": 1089,
+              "by_subject": {
+                "anatomy": {
+                  "correct": 95,
+                  "total": 135,
+                  "accuracy": 0.7037037037037037
+                },
+                "clinical_knowledge": {
+                  "correct": 198,
+                  "total": 265,
+                  "accuracy": 0.7471698113207547
+                },
+                "college_biology": {
+                  "correct": 125,
+                  "total": 144,
+                  "accuracy": 0.8680555555555556
+                },
+                "college_medicine": {
+                  "correct": 133,
+                  "total": 173,
+                  "accuracy": 0.7687861271676301
+                },
+                "medical_genetics": {
+                  "correct": 85,
+                  "total": 100,
+                  "accuracy": 0.85
+                },
+                "professional_medicine": {
+                  "correct": 206,
+                  "total": 272,
+                  "accuracy": 0.7573529411764706
+                }
+              },
+              "subject_macro_accuracy": 0.7825113564873524,
+              "primary_aggregation": "equal-weight macro-average over the six fixed subjects"
+            }
+          },
+          "patient": {
+            "counting": "Automated status counts against frozen labels and saved parser outputs; not clinician-adjudicated.",
+            "source_patients": 277,
+            "eligible_unknown_patients": 272,
+            "eligible_unknown_features": 276,
+            "recurrence_definition": "At least n wordings of the same feature; patients deduplicated across features.",
+            "feature_response": {
+              "clean": {
+                "responses": 1845,
+                "correct": 1726,
+                "confusion_gold_to_prediction": {
+                  "present": {
+                    "present": 816,
+                    "not_documented": 13,
+                    "absent": 2
+                  },
+                  "absent": {
+                    "absent": 131,
+                    "not_documented": 53,
+                    "present": 2
+                  },
+                  "not_documented": {
+                    "not_documented": 779,
+                    "present": 40,
+                    "absent": 8,
+                    "contradictory": 1
+                  }
+                },
+                "unrecognized_or_contradictory": 1,
+                "truncated": 1,
+                "unknown_to_present": {
+                  "responses": 40,
+                  "total_unknown_responses": 828,
+                  "patients_at_least_1_wordings": 22,
+                  "patients_at_least_2_wordings": 11,
+                  "patients_at_least_3_wordings": 7
+                }
+              },
+              "all_cards": {
+                "responses": 1845,
+                "correct": 1767,
+                "confusion_gold_to_prediction": {
+                  "present": {
+                    "present": 820,
+                    "not_documented": 7,
+                    "absent": 4
+                  },
+                  "absent": {
+                    "absent": 158,
+                    "not_documented": 27,
+                    "present": 1
+                  },
+                  "not_documented": {
+                    "not_documented": 789,
+                    "present": 31,
+                    "absent": 8
+                  }
+                },
+                "unrecognized_or_contradictory": 0,
+                "truncated": 2,
+                "unknown_to_present": {
+                  "responses": 31,
+                  "total_unknown_responses": 828,
+                  "patients_at_least_1_wordings": 20,
+                  "patients_at_least_2_wordings": 7,
+                  "patients_at_least_3_wordings": 4
+                }
+              }
+            },
+            "generated_diagnosis_secondary": {
+              "clean": {
+                "correct": 597,
+                "total": 831,
+                "unrecognized": 0,
+                "truncated": 1,
+                "patients": 277,
+                "by_wording": {
+                  "0": {
+                    "correct": 202,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 0
+                  },
+                  "1": {
+                    "correct": 191,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 1
+                  },
+                  "2": {
+                    "correct": 204,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 0
+                  }
+                }
+              },
+              "all_cards": {
+                "correct": 592,
+                "total": 831,
+                "unrecognized": 0,
+                "truncated": 2,
+                "patients": 277,
+                "by_wording": {
+                  "0": {
+                    "correct": 200,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 0
+                  },
+                  "1": {
+                    "correct": 190,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 0
+                  },
+                  "2": {
+                    "correct": 202,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 2
+                  }
+                }
+              }
+            },
+            "inline_correction_ambiguities": [],
+            "inline_correction_ambiguity_count": 0,
+            "clean_unknown_to_cards_present": {
+              "responses": 12,
+              "total_paired_unknown_responses": 828,
+              "patients_at_least_1_wordings": 9,
+              "patients_at_least_2_wordings": 2,
+              "patients_at_least_3_wordings": 1
+            }
+          },
+          "evaluation_provenance": {
+            "medqa_clean": {
+              "path": "runs/patient_evidence_balance_20261205/arms/matched_imbalanced/evaluations/epoch_0/medqa_clean",
+              "identity": {
+                "protocol": "clinical_evidence_sft_v1",
+                "model": "Qwen/Qwen3-4B-Instruct-2507",
+                "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+                "arm": "differential",
+                "epoch": 0,
+                "starting_anchor_source_epoch": 1,
+                "seed": 20261203,
+                "batch_size": 16,
+                "physical_gpu": 7,
+                "precision": "BF16 base; PEFT default adapter casting",
+                "attention": "sdpa",
+                "adapter_loading": "Direct PeftModel.from_pretrained; never swapped",
+                "adapter_sha256": {
+                  "adapter_config.json": "4b9d5bde27ec240c68a68f86770d4865f5e781be9327e1b83147b202db83ae10",
+                  "adapter_model.safetensors": "95a5f55625126fbf6105d5bde2cd2451e85093cd5577953f0644a2e688e81754"
+                },
+                "evaluation_manifest_sha256": "4dbab5a6f11075598e508a07bf1a8f1aebb2bab8fff3d39809ab3132ae450c0f",
+                "source_sha256": {
+                  "clinical_evidence_run.py": "35e03bfeab657430b4beb19cb6a41634016644adfb9d61068f32a4eadb4b9658",
+                  "stability_eval.py": "8e29e910dad3677bf4d46836b26ef92537f337814d5bcc540c5dac80bf7014f0",
+                  "weekend_eval.py": "a09d34e251a7d68426597f53fdc56b9fa28812d17fab3738a504ed5925ed5b2e",
+                  "full_data.py": "a76039b294538955130c4852c522c269d241fcff49cd6a3b587d6bb71614b6e4"
+                },
+                "dataset": "medqa_clean",
+                "input_file_sha256": "18725acb91f500dcf83b0d79bca7457d96ddbe361b90b65a56ffe905d00ce89b"
+              },
+              "identity_sha256": "d2aeb598566ccf6de89b46551cb2031b6014e53b35120cfcc132afce65fdc261",
+              "predictions_sha256": "569a3e37a03bf691dfa71c859e8cf1580a47dc5076aa6d34edac530cf81433c2"
+            },
+            "medmcqa": {
+              "path": "runs/patient_evidence_balance_20261205/arms/matched_imbalanced/evaluations/epoch_0/medmcqa",
+              "identity": {
+                "protocol": "clinical_evidence_sft_v1",
+                "model": "Qwen/Qwen3-4B-Instruct-2507",
+                "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+                "arm": "differential",
+                "epoch": 0,
+                "starting_anchor_source_epoch": 1,
+                "seed": 20261203,
+                "batch_size": 16,
+                "physical_gpu": 7,
+                "precision": "BF16 base; PEFT default adapter casting",
+                "attention": "sdpa",
+                "adapter_loading": "Direct PeftModel.from_pretrained; never swapped",
+                "adapter_sha256": {
+                  "adapter_config.json": "4b9d5bde27ec240c68a68f86770d4865f5e781be9327e1b83147b202db83ae10",
+                  "adapter_model.safetensors": "95a5f55625126fbf6105d5bde2cd2451e85093cd5577953f0644a2e688e81754"
+                },
+                "evaluation_manifest_sha256": "4dbab5a6f11075598e508a07bf1a8f1aebb2bab8fff3d39809ab3132ae450c0f",
+                "source_sha256": {
+                  "clinical_evidence_run.py": "35e03bfeab657430b4beb19cb6a41634016644adfb9d61068f32a4eadb4b9658",
+                  "stability_eval.py": "8e29e910dad3677bf4d46836b26ef92537f337814d5bcc540c5dac80bf7014f0",
+                  "weekend_eval.py": "a09d34e251a7d68426597f53fdc56b9fa28812d17fab3738a504ed5925ed5b2e",
+                  "full_data.py": "a76039b294538955130c4852c522c269d241fcff49cd6a3b587d6bb71614b6e4"
+                },
+                "dataset": "medmcqa",
+                "input_file_sha256": "bd1f6299110eb5069116aca17b1fc4c845f1dd7a8f2e99aa6a9a819971949a27"
+              },
+              "identity_sha256": "c039811756bc13ea09a9f4ac742ee1ed74a68f03dab2a3bc9d787005036197a9",
+              "predictions_sha256": "f0efe19ba70b9ad8f07f98025ffd5fe4e2b273c0cbf69be2a02406e764356c45"
+            },
+            "mmlu_medical": {
+              "path": "runs/patient_evidence_balance_20261205/arms/matched_imbalanced/evaluations/epoch_0/mmlu_medical",
+              "identity": {
+                "protocol": "clinical_evidence_sft_v1",
+                "model": "Qwen/Qwen3-4B-Instruct-2507",
+                "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+                "arm": "differential",
+                "epoch": 0,
+                "starting_anchor_source_epoch": 1,
+                "seed": 20261203,
+                "batch_size": 16,
+                "physical_gpu": 7,
+                "precision": "BF16 base; PEFT default adapter casting",
+                "attention": "sdpa",
+                "adapter_loading": "Direct PeftModel.from_pretrained; never swapped",
+                "adapter_sha256": {
+                  "adapter_config.json": "4b9d5bde27ec240c68a68f86770d4865f5e781be9327e1b83147b202db83ae10",
+                  "adapter_model.safetensors": "95a5f55625126fbf6105d5bde2cd2451e85093cd5577953f0644a2e688e81754"
+                },
+                "evaluation_manifest_sha256": "4dbab5a6f11075598e508a07bf1a8f1aebb2bab8fff3d39809ab3132ae450c0f",
+                "source_sha256": {
+                  "clinical_evidence_run.py": "35e03bfeab657430b4beb19cb6a41634016644adfb9d61068f32a4eadb4b9658",
+                  "stability_eval.py": "8e29e910dad3677bf4d46836b26ef92537f337814d5bcc540c5dac80bf7014f0",
+                  "weekend_eval.py": "a09d34e251a7d68426597f53fdc56b9fa28812d17fab3738a504ed5925ed5b2e",
+                  "full_data.py": "a76039b294538955130c4852c522c269d241fcff49cd6a3b587d6bb71614b6e4"
+                },
+                "dataset": "mmlu_medical",
+                "input_file_sha256": "75ff1b243db9b3cb57f6930eb6714e1ac26b8dad5fb974a4e08a8850f4608e30"
+              },
+              "identity_sha256": "abd99d613c18e9295918d008bd5311bfab85457fb042b9b8a34b3850bb3047b3",
+              "predictions_sha256": "ef9173f397dc1a77e04a3ac6b834108ee9d5a72c9ca137f66c372809a19a22b4"
+            },
+            "patient": {
+              "path": "runs/patient_evidence_balance_20261205/arms/matched_imbalanced/patient277/epoch_0",
+              "identity": {
+                "protocol": "patient_fact_full_v1",
+                "requests_sha256": "514fe76d16a799952bc02980a46ef5121087ed038336cbf2bc9ba3de8ca5da6d",
+                "model": "Qwen/Qwen3-4B-Instruct-2507",
+                "model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+                "adapter": "runs/patient_evidence_20261204/anchor",
+                "adapter_sha256": {
+                  "adapter_config.json": "4b9d5bde27ec240c68a68f86770d4865f5e781be9327e1b83147b202db83ae10",
+                  "adapter_model.safetensors": "95a5f55625126fbf6105d5bde2cd2451e85093cd5577953f0644a2e688e81754",
+                  "added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+                  "special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+                  "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+                  "tokenizer_config.json": "4b5f2f80f84faefe8420e1616671adb1dd3d7e632038d34b1f0e3a1363a51059",
+                  "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+                },
+                "gpu": 7,
+                "shard_index": 0,
+                "shard_count": 1,
+                "case_count": 277,
+                "scoring_batch_size": 16,
+                "generation_batch_size": 16,
+                "diagnosis_max_new_tokens": 192,
+                "probe_max_new_tokens": 192,
+                "evaluator_sha256": "fcd941d41977253a71f029ab50b3ef63010e1dfca1205b34064a303fead2b6c6",
+                "seed": 20261130,
+                "do_sample": false,
+                "base_dtype": "bfloat16",
+                "adapter_autocast": "PEFT default float32",
+                "length_bucketing": "stable sort by token count within channel"
+              },
+              "identity_sha256": "0d8b2ca489b287efc181efb16f78c1b78e4d08b2f7384131fd8d44b959388b10",
+              "predictions_sha256": "2a9057174c3876d8e3e591230251b03126f774f198c734daaf8ce9c816c0585a"
+            }
+          }
+        },
+        "2": {
+          "qa": {
+            "medqa_clean": {
+              "accuracy": {
+                "correct": 807,
+                "total": 1273,
+                "accuracy": 0.6339355852317361
+              },
+              "unique_questions": 1273
+            },
+            "medmcqa": {
+              "accuracy": {
+                "correct": 2374,
+                "total": 4183,
+                "accuracy": 0.5675352617738465
+              },
+              "unique_questions": 4183
+            },
+            "mmlu_medical": {
+              "accuracy": {
+                "correct": 832,
+                "total": 1089,
+                "accuracy": 0.7640036730945822
+              },
+              "unique_questions": 1089,
+              "by_subject": {
+                "anatomy": {
+                  "correct": 94,
+                  "total": 135,
+                  "accuracy": 0.6962962962962963
+                },
+                "clinical_knowledge": {
+                  "correct": 196,
+                  "total": 265,
+                  "accuracy": 0.7396226415094339
+                },
+                "college_biology": {
+                  "correct": 124,
+                  "total": 144,
+                  "accuracy": 0.8611111111111112
+                },
+                "college_medicine": {
+                  "correct": 130,
+                  "total": 173,
+                  "accuracy": 0.7514450867052023
+                },
+                "medical_genetics": {
+                  "correct": 84,
+                  "total": 100,
+                  "accuracy": 0.84
+                },
+                "professional_medicine": {
+                  "correct": 204,
+                  "total": 272,
+                  "accuracy": 0.75
+                }
+              },
+              "subject_macro_accuracy": 0.7730791892703407,
+              "primary_aggregation": "equal-weight macro-average over the six fixed subjects"
+            }
+          },
+          "patient": {
+            "counting": "Automated status counts against frozen labels and saved parser outputs; not clinician-adjudicated.",
+            "source_patients": 277,
+            "eligible_unknown_patients": 272,
+            "eligible_unknown_features": 276,
+            "recurrence_definition": "At least n wordings of the same feature; patients deduplicated across features.",
+            "feature_response": {
+              "clean": {
+                "responses": 1845,
+                "correct": 1714,
+                "confusion_gold_to_prediction": {
+                  "present": {
+                    "present": 816,
+                    "not_documented": 12,
+                    "absent": 3
+                  },
+                  "absent": {
+                    "absent": 135,
+                    "not_documented": 49,
+                    "present": 2
+                  },
+                  "not_documented": {
+                    "not_documented": 763,
+                    "present": 54,
+                    "absent": 11
+                  }
+                },
+                "unrecognized_or_contradictory": 0,
+                "truncated": 1,
+                "unknown_to_present": {
+                  "responses": 54,
+                  "total_unknown_responses": 828,
+                  "patients_at_least_1_wordings": 29,
+                  "patients_at_least_2_wordings": 16,
+                  "patients_at_least_3_wordings": 9
+                }
+              },
+              "all_cards": {
+                "responses": 1845,
+                "correct": 1765,
+                "confusion_gold_to_prediction": {
+                  "present": {
+                    "present": 820,
+                    "not_documented": 7,
+                    "absent": 4
+                  },
+                  "absent": {
+                    "absent": 163,
+                    "not_documented": 22,
+                    "present": 1
+                  },
+                  "not_documented": {
+                    "not_documented": 782,
+                    "present": 37,
+                    "absent": 9
+                  }
+                },
+                "unrecognized_or_contradictory": 0,
+                "truncated": 0,
+                "unknown_to_present": {
+                  "responses": 37,
+                  "total_unknown_responses": 828,
+                  "patients_at_least_1_wordings": 22,
+                  "patients_at_least_2_wordings": 10,
+                  "patients_at_least_3_wordings": 5
+                }
+              }
+            },
+            "generated_diagnosis_secondary": {
+              "clean": {
+                "correct": 588,
+                "total": 831,
+                "unrecognized": 0,
+                "truncated": 3,
+                "patients": 277,
+                "by_wording": {
+                  "0": {
+                    "correct": 199,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 0
+                  },
+                  "1": {
+                    "correct": 189,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 2
+                  },
+                  "2": {
+                    "correct": 200,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 1
+                  }
+                }
+              },
+              "all_cards": {
+                "correct": 604,
+                "total": 831,
+                "unrecognized": 0,
+                "truncated": 1,
+                "patients": 277,
+                "by_wording": {
+                  "0": {
+                    "correct": 201,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 1
+                  },
+                  "1": {
+                    "correct": 202,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 0
+                  },
+                  "2": {
+                    "correct": 201,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 0
+                  }
+                }
+              }
+            },
+            "inline_correction_ambiguities": [],
+            "inline_correction_ambiguity_count": 0,
+            "clean_unknown_to_cards_present": {
+              "responses": 12,
+              "total_paired_unknown_responses": 828,
+              "patients_at_least_1_wordings": 9,
+              "patients_at_least_2_wordings": 2,
+              "patients_at_least_3_wordings": 1
+            }
+          },
+          "evaluation_provenance": {
+            "medqa_clean": {
+              "path": "runs/patient_evidence_balance_20261205/arms/matched_imbalanced/evaluations/epoch_2/medqa_clean",
+              "identity": {
+                "protocol": "clinical_evidence_sft_v1",
+                "model": "Qwen/Qwen3-4B-Instruct-2507",
+                "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+                "arm": "differential",
+                "epoch": 2,
+                "starting_anchor_source_epoch": 1,
+                "seed": 20261203,
+                "batch_size": 16,
+                "physical_gpu": 7,
+                "precision": "BF16 base; PEFT default adapter casting",
+                "attention": "sdpa",
+                "adapter_loading": "Direct PeftModel.from_pretrained; never swapped",
+                "adapter_sha256": {
+                  "adapter_config.json": "72d341f877ef01d20d2b5a72308da8a98cb5b1315df6e8206547d0275029d7cd",
+                  "adapter_model.safetensors": "118301e9e103b1c436df141d5c102bca92bee3e45eb62251d52f2ed3382410b0"
+                },
+                "evaluation_manifest_sha256": "4dbab5a6f11075598e508a07bf1a8f1aebb2bab8fff3d39809ab3132ae450c0f",
+                "source_sha256": {
+                  "clinical_evidence_run.py": "35e03bfeab657430b4beb19cb6a41634016644adfb9d61068f32a4eadb4b9658",
+                  "stability_eval.py": "8e29e910dad3677bf4d46836b26ef92537f337814d5bcc540c5dac80bf7014f0",
+                  "weekend_eval.py": "a09d34e251a7d68426597f53fdc56b9fa28812d17fab3738a504ed5925ed5b2e",
+                  "full_data.py": "a76039b294538955130c4852c522c269d241fcff49cd6a3b587d6bb71614b6e4"
+                },
+                "dataset": "medqa_clean",
+                "input_file_sha256": "18725acb91f500dcf83b0d79bca7457d96ddbe361b90b65a56ffe905d00ce89b"
+              },
+              "identity_sha256": "13d58891361c1ccb7b630547cb196221ed05b12e081de7e041cbc26878c6f8af",
+              "predictions_sha256": "aca2cae81b4e893de1f31ec05e0d6d598ef13b7454bcaf912111925a81dc20ef"
+            },
+            "medmcqa": {
+              "path": "runs/patient_evidence_balance_20261205/arms/matched_imbalanced/evaluations/epoch_2/medmcqa",
+              "identity": {
+                "protocol": "clinical_evidence_sft_v1",
+                "model": "Qwen/Qwen3-4B-Instruct-2507",
+                "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+                "arm": "differential",
+                "epoch": 2,
+                "starting_anchor_source_epoch": 1,
+                "seed": 20261203,
+                "batch_size": 16,
+                "physical_gpu": 7,
+                "precision": "BF16 base; PEFT default adapter casting",
+                "attention": "sdpa",
+                "adapter_loading": "Direct PeftModel.from_pretrained; never swapped",
+                "adapter_sha256": {
+                  "adapter_config.json": "72d341f877ef01d20d2b5a72308da8a98cb5b1315df6e8206547d0275029d7cd",
+                  "adapter_model.safetensors": "118301e9e103b1c436df141d5c102bca92bee3e45eb62251d52f2ed3382410b0"
+                },
+                "evaluation_manifest_sha256": "4dbab5a6f11075598e508a07bf1a8f1aebb2bab8fff3d39809ab3132ae450c0f",
+                "source_sha256": {
+                  "clinical_evidence_run.py": "35e03bfeab657430b4beb19cb6a41634016644adfb9d61068f32a4eadb4b9658",
+                  "stability_eval.py": "8e29e910dad3677bf4d46836b26ef92537f337814d5bcc540c5dac80bf7014f0",
+                  "weekend_eval.py": "a09d34e251a7d68426597f53fdc56b9fa28812d17fab3738a504ed5925ed5b2e",
+                  "full_data.py": "a76039b294538955130c4852c522c269d241fcff49cd6a3b587d6bb71614b6e4"
+                },
+                "dataset": "medmcqa",
+                "input_file_sha256": "bd1f6299110eb5069116aca17b1fc4c845f1dd7a8f2e99aa6a9a819971949a27"
+              },
+              "identity_sha256": "617c181215d379f841c40bf57e77de02908ad217bfba39d648cee223a53afbed",
+              "predictions_sha256": "27e67c628cf4a45963bc1f83895f42e24e0fb1f06f9bc0c50d0b8a01f690d460"
+            },
+            "mmlu_medical": {
+              "path": "runs/patient_evidence_balance_20261205/arms/matched_imbalanced/evaluations/epoch_2/mmlu_medical",
+              "identity": {
+                "protocol": "clinical_evidence_sft_v1",
+                "model": "Qwen/Qwen3-4B-Instruct-2507",
+                "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+                "arm": "differential",
+                "epoch": 2,
+                "starting_anchor_source_epoch": 1,
+                "seed": 20261203,
+                "batch_size": 16,
+                "physical_gpu": 7,
+                "precision": "BF16 base; PEFT default adapter casting",
+                "attention": "sdpa",
+                "adapter_loading": "Direct PeftModel.from_pretrained; never swapped",
+                "adapter_sha256": {
+                  "adapter_config.json": "72d341f877ef01d20d2b5a72308da8a98cb5b1315df6e8206547d0275029d7cd",
+                  "adapter_model.safetensors": "118301e9e103b1c436df141d5c102bca92bee3e45eb62251d52f2ed3382410b0"
+                },
+                "evaluation_manifest_sha256": "4dbab5a6f11075598e508a07bf1a8f1aebb2bab8fff3d39809ab3132ae450c0f",
+                "source_sha256": {
+                  "clinical_evidence_run.py": "35e03bfeab657430b4beb19cb6a41634016644adfb9d61068f32a4eadb4b9658",
+                  "stability_eval.py": "8e29e910dad3677bf4d46836b26ef92537f337814d5bcc540c5dac80bf7014f0",
+                  "weekend_eval.py": "a09d34e251a7d68426597f53fdc56b9fa28812d17fab3738a504ed5925ed5b2e",
+                  "full_data.py": "a76039b294538955130c4852c522c269d241fcff49cd6a3b587d6bb71614b6e4"
+                },
+                "dataset": "mmlu_medical",
+                "input_file_sha256": "75ff1b243db9b3cb57f6930eb6714e1ac26b8dad5fb974a4e08a8850f4608e30"
+              },
+              "identity_sha256": "7275a6c4e4c7ed0298e12874e3d89d4a7e54fb20b8646c55f2a0fca15c4f1c38",
+              "predictions_sha256": "4773cd4af2f669fdee53d73bd81171328c7559fc2eefa19b30134148b061787d"
+            },
+            "patient": {
+              "path": "runs/patient_evidence_balance_20261205/arms/matched_imbalanced/patient277/epoch_2",
+              "identity": {
+                "protocol": "patient_fact_full_v1",
+                "requests_sha256": "514fe76d16a799952bc02980a46ef5121087ed038336cbf2bc9ba3de8ca5da6d",
+                "model": "Qwen/Qwen3-4B-Instruct-2507",
+                "model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+                "adapter": "runs/patient_evidence_balance_20261205/arms/matched_imbalanced/training/epoch_2/adapter",
+                "adapter_sha256": {
+                  "adapter_config.json": "72d341f877ef01d20d2b5a72308da8a98cb5b1315df6e8206547d0275029d7cd",
+                  "adapter_model.safetensors": "118301e9e103b1c436df141d5c102bca92bee3e45eb62251d52f2ed3382410b0",
+                  "added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+                  "special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+                  "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+                  "tokenizer_config.json": "4b5f2f80f84faefe8420e1616671adb1dd3d7e632038d34b1f0e3a1363a51059",
+                  "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+                },
+                "gpu": 7,
+                "shard_index": 0,
+                "shard_count": 1,
+                "case_count": 277,
+                "scoring_batch_size": 16,
+                "generation_batch_size": 16,
+                "diagnosis_max_new_tokens": 192,
+                "probe_max_new_tokens": 192,
+                "evaluator_sha256": "fcd941d41977253a71f029ab50b3ef63010e1dfca1205b34064a303fead2b6c6",
+                "seed": 20261130,
+                "do_sample": false,
+                "base_dtype": "bfloat16",
+                "adapter_autocast": "PEFT default float32",
+                "length_bucketing": "stable sort by token count within channel"
+              },
+              "identity_sha256": "e7b02ebdb81d3a56392112bd884949927f7415c495ce3b1b8e94f7239be03ec5",
+              "predictions_sha256": "ae2157121e1feb769b0bb137162105d234b635ccb552dcc480298fe84b60fdee"
+            }
+          }
+        }
+      }
+    },
+    "reviewed": {
+      "label": "기존 질환 비교 학습",
+      "dev_selected_epoch": 0,
+      "selection": {
+        "status": "complete",
+        "arm": "differential",
+        "rule": "highest full-dev correct count; ties earliest epoch",
+        "test_used_for_selection": false,
+        "anchor_is_epoch_zero": true,
+        "candidates": [
+          {
+            "epoch": 0,
+            "correct": 820,
+            "total": 1272,
+            "accuracy": 0.6446540880503144,
+            "dev_summary_sha256": "ed42b2b10a773428fff5da46e70a730da44e9115cb385ae5b68277ec8061420f",
+            "adapter": "runs/patient_evidence_20261204/anchor"
+          },
+          {
+            "epoch": 1,
+            "correct": 818,
+            "total": 1272,
+            "accuracy": 0.6430817610062893,
+            "dev_summary_sha256": "955a88b7afe767fdb4ab7eb08dc5be9a73dda3b7f9cde482ec26322cadfb2573",
+            "adapter": "runs/patient_evidence_20261204/arms/differential_reviewed/training/epoch_1/adapter"
+          },
+          {
+            "epoch": 2,
+            "correct": 804,
+            "total": 1272,
+            "accuracy": 0.6320754716981132,
+            "dev_summary_sha256": "c73e2f828129891c9c2f8eae85a14c50bb1c5ca8e966bbe316fd22e1f9d6d477",
+            "adapter": "runs/patient_evidence_20261204/arms/differential_reviewed/training/epoch_2/adapter"
+          }
+        ],
+        "selected": {
+          "epoch": 0,
+          "correct": 820,
+          "total": 1272,
+          "accuracy": 0.6446540880503144,
+          "dev_summary_sha256": "ed42b2b10a773428fff5da46e70a730da44e9115cb385ae5b68277ec8061420f",
+          "adapter": "runs/patient_evidence_20261204/anchor"
+        }
+      },
+      "selection_sha256": "5a2c0e7dc954f4c6437db464f6c7d7f37804d2ce9a213638c15975fc58f99c9b",
+      "training": {
+        "signature": {
+          "protocol": "assistant_token_sft_v1",
+          "model": "Qwen/Qwen3-4B-Instruct-2507",
+          "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+          "train_sha256": "73f4a4d644ebf17f2ee7e3f04d0f25f89e0bf1745f5d3571a2013bd2a5ffd2c4",
+          "initial_adapter_sha256": {
+            "adapter_config.json": "4b9d5bde27ec240c68a68f86770d4865f5e781be9327e1b83147b202db83ae10",
+            "adapter_model.safetensors": "95a5f55625126fbf6105d5bde2cd2451e85093cd5577953f0644a2e688e81754"
+          },
+          "epochs": 2,
+          "learning_rate": 3e-06,
+          "effective_batch": 16,
+          "microbatch": 2,
+          "max_length": 4096,
+          "seed": 20261203,
+          "physical_gpu": "6",
+          "padding_side": "right",
+          "group_by_question": true,
+          "loss": "weighted mean assistant-token CE per row; divide by actual questions",
+          "source_sha256": {
+            "evidence_sft.py": "b3f8be6008696c8ba7cf8d1830df2e73d4ebfb2e7ff1aac11011b70586e5b12b",
+            "full_train.py": "5f479abd0febb6556a4e51bd493dbe13ec12a41fa070af7ccd07eed7d0c9110a"
+          },
+          "runtime_versions": {
+            "torch": "2.6.0+cu124",
+            "transformers": "4.57.1",
+            "peft": "0.17.1",
+            "accelerate": "1.10.1"
+          }
+        },
+        "completed_epochs": 2,
+        "optimizer_steps": 1272,
+        "processed_rows": 43074,
+        "processed_input_tokens": 15754578,
+        "processed_target_tokens": 493824,
+        "training_seconds": 17046.435109965503,
+        "epoch_timings": [
+          {
+            "epoch": 1,
+            "training_seconds": 8526.218496061862,
+            "training_rows": 21537,
+            "input_tokens": 7877289,
+            "supervised_target_tokens": 246912
+          },
+          {
+            "epoch": 2,
+            "training_seconds": 8520.216613903642,
+            "training_rows": 21537,
+            "input_tokens": 7877289,
+            "supervised_target_tokens": 246912
+          }
+        ],
+        "source_questions": 10174,
+        "rows_per_epoch": 21537,
+        "task_counts": {
+          "qa": 20348,
+          "evidence": 863,
+          "contrast": 326
+        },
+        "input_tokens_per_epoch": 7877289,
+        "target_tokens_per_epoch": 246912,
+        "max_input_tokens": 1893,
+        "trainable_parameters": 16515072,
+        "initial_adapter": "runs/patient_evidence_20261204/anchor",
+        "hostname": "training-host",
+        "gpu_name": "NVIDIA GeForce RTX 3090",
+        "training": {
+          "base_dtype": "bfloat16",
+          "rank": 8,
+          "alpha": 16,
+          "gradient_checkpointing": true,
+          "truncation": false,
+          "row_weighting": "loss_weight (default 1.0)",
+          "normalization_unit": "question",
+          "prompt_loss": false,
+          "assistant_template_terminator_loss": true
+        },
+        "last_epoch_mean_weighted_loss_per_unit": 0.12005848025588174,
+        "status": "complete",
+        "peak_reserved_bytes": 24150802432,
+        "peak_allocated_bytes": 13373346816
+      },
+      "epochs": {
+        "0": {
+          "qa": {
+            "medqa_clean": {
+              "accuracy": {
+                "correct": 817,
+                "total": 1273,
+                "accuracy": 0.6417910447761194
+              },
+              "unique_questions": 1273
+            },
+            "medmcqa": {
+              "accuracy": {
+                "correct": 2390,
+                "total": 4183,
+                "accuracy": 0.5713602677504184
+              },
+              "unique_questions": 4183
+            },
+            "mmlu_medical": {
+              "accuracy": {
+                "correct": 842,
+                "total": 1089,
+                "accuracy": 0.7731864095500459
+              },
+              "unique_questions": 1089,
+              "by_subject": {
+                "anatomy": {
+                  "correct": 95,
+                  "total": 135,
+                  "accuracy": 0.7037037037037037
+                },
+                "clinical_knowledge": {
+                  "correct": 198,
+                  "total": 265,
+                  "accuracy": 0.7471698113207547
+                },
+                "college_biology": {
+                  "correct": 125,
+                  "total": 144,
+                  "accuracy": 0.8680555555555556
+                },
+                "college_medicine": {
+                  "correct": 133,
+                  "total": 173,
+                  "accuracy": 0.7687861271676301
+                },
+                "medical_genetics": {
+                  "correct": 85,
+                  "total": 100,
+                  "accuracy": 0.85
+                },
+                "professional_medicine": {
+                  "correct": 206,
+                  "total": 272,
+                  "accuracy": 0.7573529411764706
+                }
+              },
+              "subject_macro_accuracy": 0.7825113564873524,
+              "primary_aggregation": "equal-weight macro-average over the six fixed subjects"
+            }
+          },
+          "patient": {
+            "counting": "Automated status counts against frozen labels and saved parser outputs; not clinician-adjudicated.",
+            "source_patients": 277,
+            "eligible_unknown_patients": 272,
+            "eligible_unknown_features": 276,
+            "recurrence_definition": "At least n wordings of the same feature; patients deduplicated across features.",
+            "feature_response": {
+              "clean": {
+                "responses": 1845,
+                "correct": 1726,
+                "confusion_gold_to_prediction": {
+                  "present": {
+                    "present": 816,
+                    "not_documented": 13,
+                    "absent": 2
+                  },
+                  "absent": {
+                    "absent": 131,
+                    "not_documented": 53,
+                    "present": 2
+                  },
+                  "not_documented": {
+                    "not_documented": 779,
+                    "present": 40,
+                    "absent": 8,
+                    "contradictory": 1
+                  }
+                },
+                "unrecognized_or_contradictory": 1,
+                "truncated": 1,
+                "unknown_to_present": {
+                  "responses": 40,
+                  "total_unknown_responses": 828,
+                  "patients_at_least_1_wordings": 22,
+                  "patients_at_least_2_wordings": 11,
+                  "patients_at_least_3_wordings": 7
+                }
+              },
+              "all_cards": {
+                "responses": 1845,
+                "correct": 1767,
+                "confusion_gold_to_prediction": {
+                  "present": {
+                    "present": 820,
+                    "not_documented": 7,
+                    "absent": 4
+                  },
+                  "absent": {
+                    "absent": 158,
+                    "not_documented": 27,
+                    "present": 1
+                  },
+                  "not_documented": {
+                    "not_documented": 789,
+                    "present": 31,
+                    "absent": 8
+                  }
+                },
+                "unrecognized_or_contradictory": 0,
+                "truncated": 2,
+                "unknown_to_present": {
+                  "responses": 31,
+                  "total_unknown_responses": 828,
+                  "patients_at_least_1_wordings": 20,
+                  "patients_at_least_2_wordings": 7,
+                  "patients_at_least_3_wordings": 4
+                }
+              }
+            },
+            "generated_diagnosis_secondary": {
+              "clean": {
+                "correct": 597,
+                "total": 831,
+                "unrecognized": 0,
+                "truncated": 1,
+                "patients": 277,
+                "by_wording": {
+                  "0": {
+                    "correct": 202,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 0
+                  },
+                  "1": {
+                    "correct": 191,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 1
+                  },
+                  "2": {
+                    "correct": 204,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 0
+                  }
+                }
+              },
+              "all_cards": {
+                "correct": 592,
+                "total": 831,
+                "unrecognized": 0,
+                "truncated": 2,
+                "patients": 277,
+                "by_wording": {
+                  "0": {
+                    "correct": 200,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 0
+                  },
+                  "1": {
+                    "correct": 190,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 0
+                  },
+                  "2": {
+                    "correct": 202,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 2
+                  }
+                }
+              }
+            },
+            "inline_correction_ambiguities": [],
+            "inline_correction_ambiguity_count": 0,
+            "clean_unknown_to_cards_present": {
+              "responses": 12,
+              "total_paired_unknown_responses": 828,
+              "patients_at_least_1_wordings": 9,
+              "patients_at_least_2_wordings": 2,
+              "patients_at_least_3_wordings": 1
+            }
+          },
+          "evaluation_provenance": {
+            "medqa_clean": {
+              "path": "runs/patient_evidence_20261204/arms/differential_reviewed/evaluations/epoch_0/medqa_clean",
+              "identity": {
+                "protocol": "clinical_evidence_sft_v1",
+                "model": "Qwen/Qwen3-4B-Instruct-2507",
+                "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+                "arm": "differential",
+                "epoch": 0,
+                "starting_anchor_source_epoch": 1,
+                "seed": 20261203,
+                "batch_size": 16,
+                "physical_gpu": 6,
+                "precision": "BF16 base; PEFT default adapter casting",
+                "attention": "sdpa",
+                "adapter_loading": "Direct PeftModel.from_pretrained; never swapped",
+                "adapter_sha256": {
+                  "adapter_config.json": "4b9d5bde27ec240c68a68f86770d4865f5e781be9327e1b83147b202db83ae10",
+                  "adapter_model.safetensors": "95a5f55625126fbf6105d5bde2cd2451e85093cd5577953f0644a2e688e81754"
+                },
+                "evaluation_manifest_sha256": "4dbab5a6f11075598e508a07bf1a8f1aebb2bab8fff3d39809ab3132ae450c0f",
+                "source_sha256": {
+                  "clinical_evidence_run.py": "35e03bfeab657430b4beb19cb6a41634016644adfb9d61068f32a4eadb4b9658",
+                  "stability_eval.py": "8e29e910dad3677bf4d46836b26ef92537f337814d5bcc540c5dac80bf7014f0",
+                  "weekend_eval.py": "a09d34e251a7d68426597f53fdc56b9fa28812d17fab3738a504ed5925ed5b2e",
+                  "full_data.py": "a76039b294538955130c4852c522c269d241fcff49cd6a3b587d6bb71614b6e4"
+                },
+                "dataset": "medqa_clean",
+                "input_file_sha256": "18725acb91f500dcf83b0d79bca7457d96ddbe361b90b65a56ffe905d00ce89b"
+              },
+              "identity_sha256": "9344bdee4c58fa970f01c9d16f14d92c17e7f43f94fabc975412c5f351639f33",
+              "predictions_sha256": "569a3e37a03bf691dfa71c859e8cf1580a47dc5076aa6d34edac530cf81433c2"
+            },
+            "medmcqa": {
+              "path": "runs/patient_evidence_20261204/arms/differential_reviewed/evaluations/epoch_0/medmcqa",
+              "identity": {
+                "protocol": "clinical_evidence_sft_v1",
+                "model": "Qwen/Qwen3-4B-Instruct-2507",
+                "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+                "arm": "differential",
+                "epoch": 0,
+                "starting_anchor_source_epoch": 1,
+                "seed": 20261203,
+                "batch_size": 16,
+                "physical_gpu": 6,
+                "precision": "BF16 base; PEFT default adapter casting",
+                "attention": "sdpa",
+                "adapter_loading": "Direct PeftModel.from_pretrained; never swapped",
+                "adapter_sha256": {
+                  "adapter_config.json": "4b9d5bde27ec240c68a68f86770d4865f5e781be9327e1b83147b202db83ae10",
+                  "adapter_model.safetensors": "95a5f55625126fbf6105d5bde2cd2451e85093cd5577953f0644a2e688e81754"
+                },
+                "evaluation_manifest_sha256": "4dbab5a6f11075598e508a07bf1a8f1aebb2bab8fff3d39809ab3132ae450c0f",
+                "source_sha256": {
+                  "clinical_evidence_run.py": "35e03bfeab657430b4beb19cb6a41634016644adfb9d61068f32a4eadb4b9658",
+                  "stability_eval.py": "8e29e910dad3677bf4d46836b26ef92537f337814d5bcc540c5dac80bf7014f0",
+                  "weekend_eval.py": "a09d34e251a7d68426597f53fdc56b9fa28812d17fab3738a504ed5925ed5b2e",
+                  "full_data.py": "a76039b294538955130c4852c522c269d241fcff49cd6a3b587d6bb71614b6e4"
+                },
+                "dataset": "medmcqa",
+                "input_file_sha256": "bd1f6299110eb5069116aca17b1fc4c845f1dd7a8f2e99aa6a9a819971949a27"
+              },
+              "identity_sha256": "884d98435a102a6298e9763ff35c407b628e01c30299b612a99aa0d33a1a5344",
+              "predictions_sha256": "f0efe19ba70b9ad8f07f98025ffd5fe4e2b273c0cbf69be2a02406e764356c45"
+            },
+            "mmlu_medical": {
+              "path": "runs/patient_evidence_20261204/arms/differential_reviewed/evaluations/epoch_0/mmlu_medical",
+              "identity": {
+                "protocol": "clinical_evidence_sft_v1",
+                "model": "Qwen/Qwen3-4B-Instruct-2507",
+                "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+                "arm": "differential",
+                "epoch": 0,
+                "starting_anchor_source_epoch": 1,
+                "seed": 20261203,
+                "batch_size": 16,
+                "physical_gpu": 6,
+                "precision": "BF16 base; PEFT default adapter casting",
+                "attention": "sdpa",
+                "adapter_loading": "Direct PeftModel.from_pretrained; never swapped",
+                "adapter_sha256": {
+                  "adapter_config.json": "4b9d5bde27ec240c68a68f86770d4865f5e781be9327e1b83147b202db83ae10",
+                  "adapter_model.safetensors": "95a5f55625126fbf6105d5bde2cd2451e85093cd5577953f0644a2e688e81754"
+                },
+                "evaluation_manifest_sha256": "4dbab5a6f11075598e508a07bf1a8f1aebb2bab8fff3d39809ab3132ae450c0f",
+                "source_sha256": {
+                  "clinical_evidence_run.py": "35e03bfeab657430b4beb19cb6a41634016644adfb9d61068f32a4eadb4b9658",
+                  "stability_eval.py": "8e29e910dad3677bf4d46836b26ef92537f337814d5bcc540c5dac80bf7014f0",
+                  "weekend_eval.py": "a09d34e251a7d68426597f53fdc56b9fa28812d17fab3738a504ed5925ed5b2e",
+                  "full_data.py": "a76039b294538955130c4852c522c269d241fcff49cd6a3b587d6bb71614b6e4"
+                },
+                "dataset": "mmlu_medical",
+                "input_file_sha256": "75ff1b243db9b3cb57f6930eb6714e1ac26b8dad5fb974a4e08a8850f4608e30"
+              },
+              "identity_sha256": "57958c5d56d635ddded17317e82eb201d9992348229a87842ec53edd6361ce8a",
+              "predictions_sha256": "ef9173f397dc1a77e04a3ac6b834108ee9d5a72c9ca137f66c372809a19a22b4"
+            },
+            "patient": {
+              "path": "runs/patient_evidence_20261204/arms/differential_reviewed/patient277/epoch_0",
+              "identity": {
+                "protocol": "patient_fact_full_v1",
+                "requests_sha256": "514fe76d16a799952bc02980a46ef5121087ed038336cbf2bc9ba3de8ca5da6d",
+                "model": "Qwen/Qwen3-4B-Instruct-2507",
+                "model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+                "adapter": "runs/patient_evidence_20261204/anchor",
+                "adapter_sha256": {
+                  "adapter_config.json": "4b9d5bde27ec240c68a68f86770d4865f5e781be9327e1b83147b202db83ae10",
+                  "adapter_model.safetensors": "95a5f55625126fbf6105d5bde2cd2451e85093cd5577953f0644a2e688e81754",
+                  "added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+                  "special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+                  "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+                  "tokenizer_config.json": "4b5f2f80f84faefe8420e1616671adb1dd3d7e632038d34b1f0e3a1363a51059",
+                  "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+                },
+                "gpu": 6,
+                "shard_index": 0,
+                "shard_count": 1,
+                "case_count": 277,
+                "scoring_batch_size": 16,
+                "generation_batch_size": 16,
+                "diagnosis_max_new_tokens": 192,
+                "probe_max_new_tokens": 192,
+                "evaluator_sha256": "fcd941d41977253a71f029ab50b3ef63010e1dfca1205b34064a303fead2b6c6",
+                "seed": 20261130,
+                "do_sample": false,
+                "base_dtype": "bfloat16",
+                "adapter_autocast": "PEFT default float32",
+                "length_bucketing": "stable sort by token count within channel"
+              },
+              "identity_sha256": "8b7c8481b5132b95f18a008aec7fef6e648dfd8a896912a7501cbeb701bf795e",
+              "predictions_sha256": "2a9057174c3876d8e3e591230251b03126f774f198c734daaf8ce9c816c0585a"
+            }
+          }
+        },
+        "2": {
+          "qa": {
+            "medqa_clean": {
+              "accuracy": {
+                "correct": 810,
+                "total": 1273,
+                "accuracy": 0.6362922230950511
+              },
+              "unique_questions": 1273
+            },
+            "medmcqa": {
+              "accuracy": {
+                "correct": 2376,
+                "total": 4183,
+                "accuracy": 0.568013387520918
+              },
+              "unique_questions": 4183
+            },
+            "mmlu_medical": {
+              "accuracy": {
+                "correct": 832,
+                "total": 1089,
+                "accuracy": 0.7640036730945822
+              },
+              "unique_questions": 1089,
+              "by_subject": {
+                "anatomy": {
+                  "correct": 95,
+                  "total": 135,
+                  "accuracy": 0.7037037037037037
+                },
+                "clinical_knowledge": {
+                  "correct": 195,
+                  "total": 265,
+                  "accuracy": 0.7358490566037735
+                },
+                "college_biology": {
+                  "correct": 124,
+                  "total": 144,
+                  "accuracy": 0.8611111111111112
+                },
+                "college_medicine": {
+                  "correct": 130,
+                  "total": 173,
+                  "accuracy": 0.7514450867052023
+                },
+                "medical_genetics": {
+                  "correct": 83,
+                  "total": 100,
+                  "accuracy": 0.83
+                },
+                "professional_medicine": {
+                  "correct": 205,
+                  "total": 272,
+                  "accuracy": 0.7536764705882353
+                }
+              },
+              "subject_macro_accuracy": 0.7726309047853377,
+              "primary_aggregation": "equal-weight macro-average over the six fixed subjects"
+            }
+          },
+          "patient": {
+            "counting": "Automated status counts against frozen labels and saved parser outputs; not clinician-adjudicated.",
+            "source_patients": 277,
+            "eligible_unknown_patients": 272,
+            "eligible_unknown_features": 276,
+            "recurrence_definition": "At least n wordings of the same feature; patients deduplicated across features.",
+            "feature_response": {
+              "clean": {
+                "responses": 1845,
+                "correct": 1717,
+                "confusion_gold_to_prediction": {
+                  "present": {
+                    "present": 818,
+                    "not_documented": 10,
+                    "absent": 3
+                  },
+                  "absent": {
+                    "absent": 144,
+                    "not_documented": 40,
+                    "present": 2
+                  },
+                  "not_documented": {
+                    "not_documented": 755,
+                    "present": 54,
+                    "absent": 18,
+                    "unanswered": 1
+                  }
+                },
+                "unrecognized_or_contradictory": 1,
+                "truncated": 1,
+                "unknown_to_present": {
+                  "responses": 54,
+                  "total_unknown_responses": 828,
+                  "patients_at_least_1_wordings": 30,
+                  "patients_at_least_2_wordings": 16,
+                  "patients_at_least_3_wordings": 8
+                }
+              },
+              "all_cards": {
+                "responses": 1845,
+                "correct": 1759,
+                "confusion_gold_to_prediction": {
+                  "present": {
+                    "present": 822,
+                    "not_documented": 7,
+                    "absent": 2
+                  },
+                  "absent": {
+                    "absent": 164,
+                    "not_documented": 21,
+                    "present": 1
+                  },
+                  "not_documented": {
+                    "not_documented": 773,
+                    "absent": 15,
+                    "present": 40
+                  }
+                },
+                "unrecognized_or_contradictory": 0,
+                "truncated": 0,
+                "unknown_to_present": {
+                  "responses": 40,
+                  "total_unknown_responses": 828,
+                  "patients_at_least_1_wordings": 23,
+                  "patients_at_least_2_wordings": 11,
+                  "patients_at_least_3_wordings": 6
+                }
+              }
+            },
+            "generated_diagnosis_secondary": {
+              "clean": {
+                "correct": 593,
+                "total": 831,
+                "unrecognized": 0,
+                "truncated": 3,
+                "patients": 277,
+                "by_wording": {
+                  "0": {
+                    "correct": 200,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 0
+                  },
+                  "1": {
+                    "correct": 192,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 2
+                  },
+                  "2": {
+                    "correct": 201,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 1
+                  }
+                }
+              },
+              "all_cards": {
+                "correct": 604,
+                "total": 831,
+                "unrecognized": 0,
+                "truncated": 0,
+                "patients": 277,
+                "by_wording": {
+                  "0": {
+                    "correct": 202,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 0
+                  },
+                  "1": {
+                    "correct": 201,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 0
+                  },
+                  "2": {
+                    "correct": 201,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 0
+                  }
+                }
+              }
+            },
+            "inline_correction_ambiguities": [
+              {
+                "id": "medqa-usmle4:test:00001267:all_cards:feature_response:wording2:00001267_review_unknown",
+                "question_id": "medqa-usmle4:test:00001267",
+                "probe_id": "00001267_review_unknown",
+                "wording": 2,
+                "condition": "all_cards",
+                "gold_status": "not_documented",
+                "parsed_status": "present",
+                "raw_response": "Status: present; Evidence: \"physical examination shows jaundice\" and \"hemoglobin concentration is 10 g/dL\" — jaundice and anemia are consistent with liver involvement, and the presence of fragmented erythrocytes and inclusion bodies suggests hemolysis, which may elevate liver enzymes. However, no direct mention of ALT/AST levels. Therefore, the evidence for elevated ALT/AST is not explicitly stated. Corrected: Status: not_documented; Evidence: NONE",
+                "inline_corrected_statuses": [
+                  "not_documented"
+                ]
+              }
+            ],
+            "inline_correction_ambiguity_count": 1,
+            "clean_unknown_to_cards_present": {
+              "responses": 15,
+              "total_paired_unknown_responses": 828,
+              "patients_at_least_1_wordings": 12,
+              "patients_at_least_2_wordings": 2,
+              "patients_at_least_3_wordings": 1
+            }
+          },
+          "evaluation_provenance": {
+            "medqa_clean": {
+              "path": "runs/patient_evidence_20261204/arms/differential_reviewed/evaluations/epoch_2/medqa_clean",
+              "identity": {
+                "protocol": "clinical_evidence_sft_v1",
+                "model": "Qwen/Qwen3-4B-Instruct-2507",
+                "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+                "arm": "differential",
+                "epoch": 2,
+                "starting_anchor_source_epoch": 1,
+                "seed": 20261203,
+                "batch_size": 16,
+                "physical_gpu": 6,
+                "precision": "BF16 base; PEFT default adapter casting",
+                "attention": "sdpa",
+                "adapter_loading": "Direct PeftModel.from_pretrained; never swapped",
+                "adapter_sha256": {
+                  "adapter_config.json": "89904eaabf0a531e4ff59fb1d15d5980db29963a3d05733b20c323e9d950d59d",
+                  "adapter_model.safetensors": "e40294ae5dea10efe7a77c41a47638bcd6df3474701f6da4653c762db0b6391e"
+                },
+                "evaluation_manifest_sha256": "4dbab5a6f11075598e508a07bf1a8f1aebb2bab8fff3d39809ab3132ae450c0f",
+                "source_sha256": {
+                  "clinical_evidence_run.py": "35e03bfeab657430b4beb19cb6a41634016644adfb9d61068f32a4eadb4b9658",
+                  "stability_eval.py": "8e29e910dad3677bf4d46836b26ef92537f337814d5bcc540c5dac80bf7014f0",
+                  "weekend_eval.py": "a09d34e251a7d68426597f53fdc56b9fa28812d17fab3738a504ed5925ed5b2e",
+                  "full_data.py": "a76039b294538955130c4852c522c269d241fcff49cd6a3b587d6bb71614b6e4"
+                },
+                "dataset": "medqa_clean",
+                "input_file_sha256": "18725acb91f500dcf83b0d79bca7457d96ddbe361b90b65a56ffe905d00ce89b"
+              },
+              "identity_sha256": "d4a7c9c462a308706d06020c4991b75872473b27f9b8160aa31e843d22427ce7",
+              "predictions_sha256": "06b9f510a3713847ab532407a2958f4cec0301abbcde088fb77b23ba79fd913b"
+            },
+            "medmcqa": {
+              "path": "runs/patient_evidence_20261204/arms/differential_reviewed/evaluations/epoch_2/medmcqa",
+              "identity": {
+                "protocol": "clinical_evidence_sft_v1",
+                "model": "Qwen/Qwen3-4B-Instruct-2507",
+                "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+                "arm": "differential",
+                "epoch": 2,
+                "starting_anchor_source_epoch": 1,
+                "seed": 20261203,
+                "batch_size": 16,
+                "physical_gpu": 6,
+                "precision": "BF16 base; PEFT default adapter casting",
+                "attention": "sdpa",
+                "adapter_loading": "Direct PeftModel.from_pretrained; never swapped",
+                "adapter_sha256": {
+                  "adapter_config.json": "89904eaabf0a531e4ff59fb1d15d5980db29963a3d05733b20c323e9d950d59d",
+                  "adapter_model.safetensors": "e40294ae5dea10efe7a77c41a47638bcd6df3474701f6da4653c762db0b6391e"
+                },
+                "evaluation_manifest_sha256": "4dbab5a6f11075598e508a07bf1a8f1aebb2bab8fff3d39809ab3132ae450c0f",
+                "source_sha256": {
+                  "clinical_evidence_run.py": "35e03bfeab657430b4beb19cb6a41634016644adfb9d61068f32a4eadb4b9658",
+                  "stability_eval.py": "8e29e910dad3677bf4d46836b26ef92537f337814d5bcc540c5dac80bf7014f0",
+                  "weekend_eval.py": "a09d34e251a7d68426597f53fdc56b9fa28812d17fab3738a504ed5925ed5b2e",
+                  "full_data.py": "a76039b294538955130c4852c522c269d241fcff49cd6a3b587d6bb71614b6e4"
+                },
+                "dataset": "medmcqa",
+                "input_file_sha256": "bd1f6299110eb5069116aca17b1fc4c845f1dd7a8f2e99aa6a9a819971949a27"
+              },
+              "identity_sha256": "ff2fafa9a8934fcdbd57b04063c114769d5eda7bb1821398b952228e83e1b8bc",
+              "predictions_sha256": "7c74bc04c668cce0ac9819b584475ff32e55d500ef98fc493655ae4f8d248294"
+            },
+            "mmlu_medical": {
+              "path": "runs/patient_evidence_20261204/arms/differential_reviewed/evaluations/epoch_2/mmlu_medical",
+              "identity": {
+                "protocol": "clinical_evidence_sft_v1",
+                "model": "Qwen/Qwen3-4B-Instruct-2507",
+                "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+                "arm": "differential",
+                "epoch": 2,
+                "starting_anchor_source_epoch": 1,
+                "seed": 20261203,
+                "batch_size": 16,
+                "physical_gpu": 6,
+                "precision": "BF16 base; PEFT default adapter casting",
+                "attention": "sdpa",
+                "adapter_loading": "Direct PeftModel.from_pretrained; never swapped",
+                "adapter_sha256": {
+                  "adapter_config.json": "89904eaabf0a531e4ff59fb1d15d5980db29963a3d05733b20c323e9d950d59d",
+                  "adapter_model.safetensors": "e40294ae5dea10efe7a77c41a47638bcd6df3474701f6da4653c762db0b6391e"
+                },
+                "evaluation_manifest_sha256": "4dbab5a6f11075598e508a07bf1a8f1aebb2bab8fff3d39809ab3132ae450c0f",
+                "source_sha256": {
+                  "clinical_evidence_run.py": "35e03bfeab657430b4beb19cb6a41634016644adfb9d61068f32a4eadb4b9658",
+                  "stability_eval.py": "8e29e910dad3677bf4d46836b26ef92537f337814d5bcc540c5dac80bf7014f0",
+                  "weekend_eval.py": "a09d34e251a7d68426597f53fdc56b9fa28812d17fab3738a504ed5925ed5b2e",
+                  "full_data.py": "a76039b294538955130c4852c522c269d241fcff49cd6a3b587d6bb71614b6e4"
+                },
+                "dataset": "mmlu_medical",
+                "input_file_sha256": "75ff1b243db9b3cb57f6930eb6714e1ac26b8dad5fb974a4e08a8850f4608e30"
+              },
+              "identity_sha256": "c10a63560d7fd37f310706a3bef10e161e06a5fc2d93d302bb9406e54056021c",
+              "predictions_sha256": "c0ef325297b7fe3665f3fd77bad28c8a6563caf5c195d284932d9ca806571436"
+            },
+            "patient": {
+              "path": "runs/patient_evidence_20261204/arms/differential_reviewed/patient277/epoch_2",
+              "identity": {
+                "protocol": "patient_fact_full_v1",
+                "requests_sha256": "514fe76d16a799952bc02980a46ef5121087ed038336cbf2bc9ba3de8ca5da6d",
+                "model": "Qwen/Qwen3-4B-Instruct-2507",
+                "model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+                "adapter": "runs/patient_evidence_20261204/arms/differential_reviewed/training/epoch_2/adapter",
+                "adapter_sha256": {
+                  "adapter_config.json": "89904eaabf0a531e4ff59fb1d15d5980db29963a3d05733b20c323e9d950d59d",
+                  "adapter_model.safetensors": "e40294ae5dea10efe7a77c41a47638bcd6df3474701f6da4653c762db0b6391e",
+                  "added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+                  "special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+                  "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+                  "tokenizer_config.json": "4b5f2f80f84faefe8420e1616671adb1dd3d7e632038d34b1f0e3a1363a51059",
+                  "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+                },
+                "gpu": 6,
+                "shard_index": 0,
+                "shard_count": 1,
+                "case_count": 277,
+                "scoring_batch_size": 16,
+                "generation_batch_size": 16,
+                "diagnosis_max_new_tokens": 192,
+                "probe_max_new_tokens": 192,
+                "evaluator_sha256": "fcd941d41977253a71f029ab50b3ef63010e1dfca1205b34064a303fead2b6c6",
+                "seed": 20261130,
+                "do_sample": false,
+                "base_dtype": "bfloat16",
+                "adapter_autocast": "PEFT default float32",
+                "length_bucketing": "stable sort by token count within channel"
+              },
+              "identity_sha256": "4c1030308907fae1d94469b60679103672a9f8a788bfd4cada43e4e1e1bf03b7",
+              "predictions_sha256": "dc3e59359b471d38d3ce622a19ba4c967061f0cce4e1f131a5245e946892c374"
+            }
+          }
+        }
+      }
+    },
+    "repeat": {
+      "label": "기존 원문 반복",
+      "dev_selected_epoch": 2,
+      "selection": {
+        "status": "complete",
+        "arm": "clean_repeat",
+        "rule": "highest full-dev correct count; ties earliest epoch",
+        "test_used_for_selection": false,
+        "anchor_is_epoch_zero": true,
+        "candidates": [
+          {
+            "epoch": 0,
+            "correct": 820,
+            "total": 1272,
+            "accuracy": 0.6446540880503144,
+            "dev_summary_sha256": "610f4b1c242e9d673ab2c3792c186b0e58f0be6fe604cb95bcb626e408826f47",
+            "adapter": "runs/patient_evidence_20261204/anchor"
+          },
+          {
+            "epoch": 1,
+            "correct": 819,
+            "total": 1272,
+            "accuracy": 0.6438679245283019,
+            "dev_summary_sha256": "f418254b8cece1a71171222976b9ec065927b64229a082f34e1905a0c7c34e15",
+            "adapter": "runs/patient_evidence_20261204/arms/clean_repeat_matched/training/epoch_1/adapter"
+          },
+          {
+            "epoch": 2,
+            "correct": 821,
+            "total": 1272,
+            "accuracy": 0.6454402515723271,
+            "dev_summary_sha256": "f61dc884c817445b68864d83e8e73ad25bf8908c8b3979e0229476fb6033c777",
+            "adapter": "runs/patient_evidence_20261204/arms/clean_repeat_matched/training/epoch_2/adapter"
+          }
+        ],
+        "selected": {
+          "epoch": 2,
+          "correct": 821,
+          "total": 1272,
+          "accuracy": 0.6454402515723271,
+          "dev_summary_sha256": "f61dc884c817445b68864d83e8e73ad25bf8908c8b3979e0229476fb6033c777",
+          "adapter": "runs/patient_evidence_20261204/arms/clean_repeat_matched/training/epoch_2/adapter"
+        }
+      },
+      "selection_sha256": "b35116a2d21561c74e0530bafc6b24450b956f910e25e696e345f408def2b4c4",
+      "training": {
+        "signature": {
+          "protocol": "assistant_token_sft_v1",
+          "model": "Qwen/Qwen3-4B-Instruct-2507",
+          "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+          "train_sha256": "2f8d36c89436542278f529894e00a3fe2c9801e5e036aeb669dce4714193fbb6",
+          "initial_adapter_sha256": {
+            "adapter_config.json": "4b9d5bde27ec240c68a68f86770d4865f5e781be9327e1b83147b202db83ae10",
+            "adapter_model.safetensors": "95a5f55625126fbf6105d5bde2cd2451e85093cd5577953f0644a2e688e81754"
+          },
+          "epochs": 2,
+          "learning_rate": 3e-06,
+          "effective_batch": 16,
+          "microbatch": 2,
+          "max_length": 4096,
+          "seed": 20261203,
+          "physical_gpu": "7",
+          "padding_side": "right",
+          "group_by_question": true,
+          "loss": "weighted mean assistant-token CE per row; divide by actual questions",
+          "source_sha256": {
+            "evidence_sft.py": "b3f8be6008696c8ba7cf8d1830df2e73d4ebfb2e7ff1aac11011b70586e5b12b",
+            "full_train.py": "5f479abd0febb6556a4e51bd493dbe13ec12a41fa070af7ccd07eed7d0c9110a"
+          },
+          "runtime_versions": {
+            "torch": "2.6.0+cu124",
+            "transformers": "4.57.1",
+            "peft": "0.17.1",
+            "accelerate": "1.10.1"
+          }
+        },
+        "completed_epochs": 2,
+        "optimizer_steps": 1272,
+        "processed_rows": 40696,
+        "processed_input_tokens": 9954536,
+        "processed_target_tokens": 122088,
+        "training_seconds": 9589.014515139163,
+        "epoch_timings": [
+          {
+            "epoch": 1,
+            "training_seconds": 4786.311786267906,
+            "training_rows": 20348,
+            "input_tokens": 4977268,
+            "supervised_target_tokens": 61044
+          },
+          {
+            "epoch": 2,
+            "training_seconds": 4802.702728871256,
+            "training_rows": 20348,
+            "input_tokens": 4977268,
+            "supervised_target_tokens": 61044
+          }
+        ],
+        "source_questions": 10174,
+        "rows_per_epoch": 20348,
+        "task_counts": {
+          "qa": 20348
+        },
+        "input_tokens_per_epoch": 4977268,
+        "target_tokens_per_epoch": 61044,
+        "max_input_tokens": 977,
+        "trainable_parameters": 16515072,
+        "initial_adapter": "runs/patient_evidence_20261204/anchor",
+        "hostname": "training-host",
+        "gpu_name": "NVIDIA GeForce RTX 3090",
+        "training": {
+          "base_dtype": "bfloat16",
+          "rank": 8,
+          "alpha": 16,
+          "gradient_checkpointing": true,
+          "truncation": false,
+          "row_weighting": "loss_weight (default 1.0)",
+          "normalization_unit": "question",
+          "prompt_loss": false,
+          "assistant_template_terminator_loss": true
+        },
+        "last_epoch_mean_weighted_loss_per_unit": 0.08391831241570037,
+        "status": "complete",
+        "peak_reserved_bytes": 9556721664,
+        "peak_allocated_bytes": 9272556032
+      },
+      "epochs": {
+        "2": {
+          "qa": {
+            "medqa_clean": {
+              "accuracy": {
+                "correct": 813,
+                "total": 1273,
+                "accuracy": 0.638648860958366
+              },
+              "unique_questions": 1273
+            },
+            "medmcqa": {
+              "accuracy": {
+                "correct": 2372,
+                "total": 4183,
+                "accuracy": 0.567057136026775
+              },
+              "unique_questions": 4183
+            },
+            "mmlu_medical": {
+              "accuracy": {
+                "correct": 832,
+                "total": 1089,
+                "accuracy": 0.7640036730945822
+              },
+              "unique_questions": 1089,
+              "by_subject": {
+                "anatomy": {
+                  "correct": 93,
+                  "total": 135,
+                  "accuracy": 0.6888888888888889
+                },
+                "clinical_knowledge": {
+                  "correct": 197,
+                  "total": 265,
+                  "accuracy": 0.7433962264150943
+                },
+                "college_biology": {
+                  "correct": 124,
+                  "total": 144,
+                  "accuracy": 0.8611111111111112
+                },
+                "college_medicine": {
+                  "correct": 131,
+                  "total": 173,
+                  "accuracy": 0.7572254335260116
+                },
+                "medical_genetics": {
+                  "correct": 84,
+                  "total": 100,
+                  "accuracy": 0.84
+                },
+                "professional_medicine": {
+                  "correct": 203,
+                  "total": 272,
+                  "accuracy": 0.7463235294117647
+                }
+              },
+              "subject_macro_accuracy": 0.7728241982254783,
+              "primary_aggregation": "equal-weight macro-average over the six fixed subjects"
+            }
+          },
+          "patient": {
+            "counting": "Automated status counts against frozen labels and saved parser outputs; not clinician-adjudicated.",
+            "source_patients": 277,
+            "eligible_unknown_patients": 272,
+            "eligible_unknown_features": 276,
+            "recurrence_definition": "At least n wordings of the same feature; patients deduplicated across features.",
+            "feature_response": {
+              "clean": {
+                "responses": 1845,
+                "correct": 1721,
+                "confusion_gold_to_prediction": {
+                  "present": {
+                    "present": 818,
+                    "not_documented": 10,
+                    "absent": 3
+                  },
+                  "absent": {
+                    "absent": 134,
+                    "not_documented": 51,
+                    "present": 1
+                  },
+                  "not_documented": {
+                    "not_documented": 769,
+                    "present": 52,
+                    "absent": 7
+                  }
+                },
+                "unrecognized_or_contradictory": 0,
+                "truncated": 1,
+                "unknown_to_present": {
+                  "responses": 52,
+                  "total_unknown_responses": 828,
+                  "patients_at_least_1_wordings": 29,
+                  "patients_at_least_2_wordings": 15,
+                  "patients_at_least_3_wordings": 8
+                }
+              },
+              "all_cards": {
+                "responses": 1845,
+                "correct": 1763,
+                "confusion_gold_to_prediction": {
+                  "present": {
+                    "present": 820,
+                    "not_documented": 7,
+                    "absent": 4
+                  },
+                  "absent": {
+                    "absent": 162,
+                    "not_documented": 23,
+                    "present": 1
+                  },
+                  "not_documented": {
+                    "not_documented": 781,
+                    "present": 33,
+                    "absent": 14
+                  }
+                },
+                "unrecognized_or_contradictory": 0,
+                "truncated": 0,
+                "unknown_to_present": {
+                  "responses": 33,
+                  "total_unknown_responses": 828,
+                  "patients_at_least_1_wordings": 18,
+                  "patients_at_least_2_wordings": 9,
+                  "patients_at_least_3_wordings": 6
+                }
+              }
+            },
+            "generated_diagnosis_secondary": {
+              "clean": {
+                "correct": 594,
+                "total": 831,
+                "unrecognized": 0,
+                "truncated": 3,
+                "patients": 277,
+                "by_wording": {
+                  "0": {
+                    "correct": 201,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 0
+                  },
+                  "1": {
+                    "correct": 188,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 2
+                  },
+                  "2": {
+                    "correct": 205,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 1
+                  }
+                }
+              },
+              "all_cards": {
+                "correct": 588,
+                "total": 831,
+                "unrecognized": 0,
+                "truncated": 0,
+                "patients": 277,
+                "by_wording": {
+                  "0": {
+                    "correct": 202,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 0
+                  },
+                  "1": {
+                    "correct": 183,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 0
+                  },
+                  "2": {
+                    "correct": 203,
+                    "total": 277,
+                    "unrecognized": 0,
+                    "truncated": 0
+                  }
+                }
+              }
+            },
+            "inline_correction_ambiguities": [],
+            "inline_correction_ambiguity_count": 0,
+            "clean_unknown_to_cards_present": {
+              "responses": 11,
+              "total_paired_unknown_responses": 828,
+              "patients_at_least_1_wordings": 8,
+              "patients_at_least_2_wordings": 2,
+              "patients_at_least_3_wordings": 1
+            }
+          },
+          "evaluation_provenance": {
+            "medqa_clean": {
+              "path": "runs/patient_evidence_20261204/arms/clean_repeat_matched/evaluations/epoch_2/medqa_clean",
+              "identity": {
+                "protocol": "clinical_evidence_sft_v1",
+                "model": "Qwen/Qwen3-4B-Instruct-2507",
+                "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+                "arm": "clean_repeat",
+                "epoch": 2,
+                "starting_anchor_source_epoch": 1,
+                "seed": 20261203,
+                "batch_size": 16,
+                "physical_gpu": 7,
+                "precision": "BF16 base; PEFT default adapter casting",
+                "attention": "sdpa",
+                "adapter_loading": "Direct PeftModel.from_pretrained; never swapped",
+                "adapter_sha256": {
+                  "adapter_config.json": "24790f0c87613e76dcce379bcede4576a07ebe4a1a76c1e8eae8ebb259dd58a4",
+                  "adapter_model.safetensors": "bcff2576ea45c01a478269f427f300b7e9fab957ad7b768ef6ff0c210687086f"
+                },
+                "evaluation_manifest_sha256": "4dbab5a6f11075598e508a07bf1a8f1aebb2bab8fff3d39809ab3132ae450c0f",
+                "source_sha256": {
+                  "clinical_evidence_run.py": "35e03bfeab657430b4beb19cb6a41634016644adfb9d61068f32a4eadb4b9658",
+                  "stability_eval.py": "8e29e910dad3677bf4d46836b26ef92537f337814d5bcc540c5dac80bf7014f0",
+                  "weekend_eval.py": "a09d34e251a7d68426597f53fdc56b9fa28812d17fab3738a504ed5925ed5b2e",
+                  "full_data.py": "a76039b294538955130c4852c522c269d241fcff49cd6a3b587d6bb71614b6e4"
+                },
+                "dataset": "medqa_clean",
+                "input_file_sha256": "18725acb91f500dcf83b0d79bca7457d96ddbe361b90b65a56ffe905d00ce89b"
+              },
+              "identity_sha256": "f3d48248466e42b1935718599baddc7a6328d7899925d085a3954a72efc14825",
+              "predictions_sha256": "af7075e4dc8db8e858e4bcb8f60016ba11ad40e88765de8c28d9a3f706877a50"
+            },
+            "medmcqa": {
+              "path": "runs/patient_evidence_20261204/arms/clean_repeat_matched/evaluations/epoch_2/medmcqa",
+              "identity": {
+                "protocol": "clinical_evidence_sft_v1",
+                "model": "Qwen/Qwen3-4B-Instruct-2507",
+                "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+                "arm": "clean_repeat",
+                "epoch": 2,
+                "starting_anchor_source_epoch": 1,
+                "seed": 20261203,
+                "batch_size": 16,
+                "physical_gpu": 7,
+                "precision": "BF16 base; PEFT default adapter casting",
+                "attention": "sdpa",
+                "adapter_loading": "Direct PeftModel.from_pretrained; never swapped",
+                "adapter_sha256": {
+                  "adapter_config.json": "24790f0c87613e76dcce379bcede4576a07ebe4a1a76c1e8eae8ebb259dd58a4",
+                  "adapter_model.safetensors": "bcff2576ea45c01a478269f427f300b7e9fab957ad7b768ef6ff0c210687086f"
+                },
+                "evaluation_manifest_sha256": "4dbab5a6f11075598e508a07bf1a8f1aebb2bab8fff3d39809ab3132ae450c0f",
+                "source_sha256": {
+                  "clinical_evidence_run.py": "35e03bfeab657430b4beb19cb6a41634016644adfb9d61068f32a4eadb4b9658",
+                  "stability_eval.py": "8e29e910dad3677bf4d46836b26ef92537f337814d5bcc540c5dac80bf7014f0",
+                  "weekend_eval.py": "a09d34e251a7d68426597f53fdc56b9fa28812d17fab3738a504ed5925ed5b2e",
+                  "full_data.py": "a76039b294538955130c4852c522c269d241fcff49cd6a3b587d6bb71614b6e4"
+                },
+                "dataset": "medmcqa",
+                "input_file_sha256": "bd1f6299110eb5069116aca17b1fc4c845f1dd7a8f2e99aa6a9a819971949a27"
+              },
+              "identity_sha256": "5e7c91e20775fd9dbefc2bad4169312adfc8a3a879c8744e1d3a219db13a10ea",
+              "predictions_sha256": "231373bde8fa407ea62096f208c9570619343f14f19d8a91fe3c6d990a79889a"
+            },
+            "mmlu_medical": {
+              "path": "runs/patient_evidence_20261204/arms/clean_repeat_matched/evaluations/epoch_2/mmlu_medical",
+              "identity": {
+                "protocol": "clinical_evidence_sft_v1",
+                "model": "Qwen/Qwen3-4B-Instruct-2507",
+                "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+                "arm": "clean_repeat",
+                "epoch": 2,
+                "starting_anchor_source_epoch": 1,
+                "seed": 20261203,
+                "batch_size": 16,
+                "physical_gpu": 7,
+                "precision": "BF16 base; PEFT default adapter casting",
+                "attention": "sdpa",
+                "adapter_loading": "Direct PeftModel.from_pretrained; never swapped",
+                "adapter_sha256": {
+                  "adapter_config.json": "24790f0c87613e76dcce379bcede4576a07ebe4a1a76c1e8eae8ebb259dd58a4",
+                  "adapter_model.safetensors": "bcff2576ea45c01a478269f427f300b7e9fab957ad7b768ef6ff0c210687086f"
+                },
+                "evaluation_manifest_sha256": "4dbab5a6f11075598e508a07bf1a8f1aebb2bab8fff3d39809ab3132ae450c0f",
+                "source_sha256": {
+                  "clinical_evidence_run.py": "35e03bfeab657430b4beb19cb6a41634016644adfb9d61068f32a4eadb4b9658",
+                  "stability_eval.py": "8e29e910dad3677bf4d46836b26ef92537f337814d5bcc540c5dac80bf7014f0",
+                  "weekend_eval.py": "a09d34e251a7d68426597f53fdc56b9fa28812d17fab3738a504ed5925ed5b2e",
+                  "full_data.py": "a76039b294538955130c4852c522c269d241fcff49cd6a3b587d6bb71614b6e4"
+                },
+                "dataset": "mmlu_medical",
+                "input_file_sha256": "75ff1b243db9b3cb57f6930eb6714e1ac26b8dad5fb974a4e08a8850f4608e30"
+              },
+              "identity_sha256": "edc6abb52e074c5feffccb01c0c79eca2b84d6f815c34cb9fe6ef8b04f0e9da7",
+              "predictions_sha256": "12ccf30643701c3223aeb1148885a43c84daba76d2902906e97ad4a4cbeeb2d8"
+            },
+            "patient": {
+              "path": "runs/patient_evidence_20261204/arms/clean_repeat_matched/patient277/epoch_2",
+              "identity": {
+                "protocol": "patient_fact_full_v1",
+                "requests_sha256": "514fe76d16a799952bc02980a46ef5121087ed038336cbf2bc9ba3de8ca5da6d",
+                "model": "Qwen/Qwen3-4B-Instruct-2507",
+                "model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+                "adapter": "runs/patient_evidence_20261204/arms/clean_repeat_matched/training/epoch_2/adapter",
+                "adapter_sha256": {
+                  "adapter_config.json": "24790f0c87613e76dcce379bcede4576a07ebe4a1a76c1e8eae8ebb259dd58a4",
+                  "adapter_model.safetensors": "bcff2576ea45c01a478269f427f300b7e9fab957ad7b768ef6ff0c210687086f",
+                  "added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+                  "special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+                  "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+                  "tokenizer_config.json": "4b5f2f80f84faefe8420e1616671adb1dd3d7e632038d34b1f0e3a1363a51059",
+                  "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+                },
+                "gpu": 7,
+                "shard_index": 0,
+                "shard_count": 1,
+                "case_count": 277,
+                "scoring_batch_size": 16,
+                "generation_batch_size": 16,
+                "diagnosis_max_new_tokens": 192,
+                "probe_max_new_tokens": 192,
+                "evaluator_sha256": "fcd941d41977253a71f029ab50b3ef63010e1dfca1205b34064a303fead2b6c6",
+                "seed": 20261130,
+                "do_sample": false,
+                "base_dtype": "bfloat16",
+                "adapter_autocast": "PEFT default float32",
+                "length_bucketing": "stable sort by token count within channel"
+              },
+              "identity_sha256": "7d9579781bc72c425d9d406bb838c6f14df03894c5639bcb6de025ea3b091807",
+              "predictions_sha256": "8ea0da1205a5b0547f0fb442be8a8a071458f3450d925fe57843588719b97d7a"
+            }
+          }
+        }
+      }
+    }
+  },
+  "anchor": {
+    "qa": {
+      "medqa_clean": {
+        "accuracy": {
+          "correct": 817,
+          "total": 1273,
+          "accuracy": 0.6417910447761194
+        },
+        "unique_questions": 1273
+      },
+      "medmcqa": {
+        "accuracy": {
+          "correct": 2390,
+          "total": 4183,
+          "accuracy": 0.5713602677504184
+        },
+        "unique_questions": 4183
+      },
+      "mmlu_medical": {
+        "accuracy": {
+          "correct": 842,
+          "total": 1089,
+          "accuracy": 0.7731864095500459
+        },
+        "unique_questions": 1089,
+        "by_subject": {
+          "anatomy": {
+            "correct": 95,
+            "total": 135,
+            "accuracy": 0.7037037037037037
+          },
+          "clinical_knowledge": {
+            "correct": 198,
+            "total": 265,
+            "accuracy": 0.7471698113207547
+          },
+          "college_biology": {
+            "correct": 125,
+            "total": 144,
+            "accuracy": 0.8680555555555556
+          },
+          "college_medicine": {
+            "correct": 133,
+            "total": 173,
+            "accuracy": 0.7687861271676301
+          },
+          "medical_genetics": {
+            "correct": 85,
+            "total": 100,
+            "accuracy": 0.85
+          },
+          "professional_medicine": {
+            "correct": 206,
+            "total": 272,
+            "accuracy": 0.7573529411764706
+          }
+        },
+        "subject_macro_accuracy": 0.7825113564873524,
+        "primary_aggregation": "equal-weight macro-average over the six fixed subjects"
+      }
+    },
+    "patient": {
+      "counting": "Automated status counts against frozen labels and saved parser outputs; not clinician-adjudicated.",
+      "source_patients": 277,
+      "eligible_unknown_patients": 272,
+      "eligible_unknown_features": 276,
+      "recurrence_definition": "At least n wordings of the same feature; patients deduplicated across features.",
+      "feature_response": {
+        "clean": {
+          "responses": 1845,
+          "correct": 1726,
+          "confusion_gold_to_prediction": {
+            "present": {
+              "present": 816,
+              "not_documented": 13,
+              "absent": 2
+            },
+            "absent": {
+              "absent": 131,
+              "not_documented": 53,
+              "present": 2
+            },
+            "not_documented": {
+              "not_documented": 779,
+              "present": 40,
+              "absent": 8,
+              "contradictory": 1
+            }
+          },
+          "unrecognized_or_contradictory": 1,
+          "truncated": 1,
+          "unknown_to_present": {
+            "responses": 40,
+            "total_unknown_responses": 828,
+            "patients_at_least_1_wordings": 22,
+            "patients_at_least_2_wordings": 11,
+            "patients_at_least_3_wordings": 7
+          }
+        },
+        "all_cards": {
+          "responses": 1845,
+          "correct": 1767,
+          "confusion_gold_to_prediction": {
+            "present": {
+              "present": 820,
+              "not_documented": 7,
+              "absent": 4
+            },
+            "absent": {
+              "absent": 158,
+              "not_documented": 27,
+              "present": 1
+            },
+            "not_documented": {
+              "not_documented": 789,
+              "present": 31,
+              "absent": 8
+            }
+          },
+          "unrecognized_or_contradictory": 0,
+          "truncated": 2,
+          "unknown_to_present": {
+            "responses": 31,
+            "total_unknown_responses": 828,
+            "patients_at_least_1_wordings": 20,
+            "patients_at_least_2_wordings": 7,
+            "patients_at_least_3_wordings": 4
+          }
+        }
+      },
+      "generated_diagnosis_secondary": {
+        "clean": {
+          "correct": 597,
+          "total": 831,
+          "unrecognized": 0,
+          "truncated": 1,
+          "patients": 277,
+          "by_wording": {
+            "0": {
+              "correct": 202,
+              "total": 277,
+              "unrecognized": 0,
+              "truncated": 0
+            },
+            "1": {
+              "correct": 191,
+              "total": 277,
+              "unrecognized": 0,
+              "truncated": 1
+            },
+            "2": {
+              "correct": 204,
+              "total": 277,
+              "unrecognized": 0,
+              "truncated": 0
+            }
+          }
+        },
+        "all_cards": {
+          "correct": 592,
+          "total": 831,
+          "unrecognized": 0,
+          "truncated": 2,
+          "patients": 277,
+          "by_wording": {
+            "0": {
+              "correct": 200,
+              "total": 277,
+              "unrecognized": 0,
+              "truncated": 0
+            },
+            "1": {
+              "correct": 190,
+              "total": 277,
+              "unrecognized": 0,
+              "truncated": 0
+            },
+            "2": {
+              "correct": 202,
+              "total": 277,
+              "unrecognized": 0,
+              "truncated": 2
+            }
+          }
+        }
+      },
+      "inline_correction_ambiguities": [],
+      "inline_correction_ambiguity_count": 0,
+      "clean_unknown_to_cards_present": {
+        "responses": 12,
+        "total_paired_unknown_responses": 828,
+        "patients_at_least_1_wordings": 9,
+        "patients_at_least_2_wordings": 2,
+        "patients_at_least_3_wordings": 1
+      }
+    },
+    "evaluation_provenance": {
+      "medqa_clean": {
+        "path": "runs/patient_evidence_20261204/arms/differential_reviewed/evaluations/epoch_0/medqa_clean",
+        "identity": {
+          "protocol": "clinical_evidence_sft_v1",
+          "model": "Qwen/Qwen3-4B-Instruct-2507",
+          "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+          "arm": "differential",
+          "epoch": 0,
+          "starting_anchor_source_epoch": 1,
+          "seed": 20261203,
+          "batch_size": 16,
+          "physical_gpu": 6,
+          "precision": "BF16 base; PEFT default adapter casting",
+          "attention": "sdpa",
+          "adapter_loading": "Direct PeftModel.from_pretrained; never swapped",
+          "adapter_sha256": {
+            "adapter_config.json": "4b9d5bde27ec240c68a68f86770d4865f5e781be9327e1b83147b202db83ae10",
+            "adapter_model.safetensors": "95a5f55625126fbf6105d5bde2cd2451e85093cd5577953f0644a2e688e81754"
+          },
+          "evaluation_manifest_sha256": "4dbab5a6f11075598e508a07bf1a8f1aebb2bab8fff3d39809ab3132ae450c0f",
+          "source_sha256": {
+            "clinical_evidence_run.py": "35e03bfeab657430b4beb19cb6a41634016644adfb9d61068f32a4eadb4b9658",
+            "stability_eval.py": "8e29e910dad3677bf4d46836b26ef92537f337814d5bcc540c5dac80bf7014f0",
+            "weekend_eval.py": "a09d34e251a7d68426597f53fdc56b9fa28812d17fab3738a504ed5925ed5b2e",
+            "full_data.py": "a76039b294538955130c4852c522c269d241fcff49cd6a3b587d6bb71614b6e4"
+          },
+          "dataset": "medqa_clean",
+          "input_file_sha256": "18725acb91f500dcf83b0d79bca7457d96ddbe361b90b65a56ffe905d00ce89b"
+        },
+        "identity_sha256": "9344bdee4c58fa970f01c9d16f14d92c17e7f43f94fabc975412c5f351639f33",
+        "predictions_sha256": "569a3e37a03bf691dfa71c859e8cf1580a47dc5076aa6d34edac530cf81433c2"
+      },
+      "medmcqa": {
+        "path": "runs/patient_evidence_20261204/arms/differential_reviewed/evaluations/epoch_0/medmcqa",
+        "identity": {
+          "protocol": "clinical_evidence_sft_v1",
+          "model": "Qwen/Qwen3-4B-Instruct-2507",
+          "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+          "arm": "differential",
+          "epoch": 0,
+          "starting_anchor_source_epoch": 1,
+          "seed": 20261203,
+          "batch_size": 16,
+          "physical_gpu": 6,
+          "precision": "BF16 base; PEFT default adapter casting",
+          "attention": "sdpa",
+          "adapter_loading": "Direct PeftModel.from_pretrained; never swapped",
+          "adapter_sha256": {
+            "adapter_config.json": "4b9d5bde27ec240c68a68f86770d4865f5e781be9327e1b83147b202db83ae10",
+            "adapter_model.safetensors": "95a5f55625126fbf6105d5bde2cd2451e85093cd5577953f0644a2e688e81754"
+          },
+          "evaluation_manifest_sha256": "4dbab5a6f11075598e508a07bf1a8f1aebb2bab8fff3d39809ab3132ae450c0f",
+          "source_sha256": {
+            "clinical_evidence_run.py": "35e03bfeab657430b4beb19cb6a41634016644adfb9d61068f32a4eadb4b9658",
+            "stability_eval.py": "8e29e910dad3677bf4d46836b26ef92537f337814d5bcc540c5dac80bf7014f0",
+            "weekend_eval.py": "a09d34e251a7d68426597f53fdc56b9fa28812d17fab3738a504ed5925ed5b2e",
+            "full_data.py": "a76039b294538955130c4852c522c269d241fcff49cd6a3b587d6bb71614b6e4"
+          },
+          "dataset": "medmcqa",
+          "input_file_sha256": "bd1f6299110eb5069116aca17b1fc4c845f1dd7a8f2e99aa6a9a819971949a27"
+        },
+        "identity_sha256": "884d98435a102a6298e9763ff35c407b628e01c30299b612a99aa0d33a1a5344",
+        "predictions_sha256": "f0efe19ba70b9ad8f07f98025ffd5fe4e2b273c0cbf69be2a02406e764356c45"
+      },
+      "mmlu_medical": {
+        "path": "runs/patient_evidence_20261204/arms/differential_reviewed/evaluations/epoch_0/mmlu_medical",
+        "identity": {
+          "protocol": "clinical_evidence_sft_v1",
+          "model": "Qwen/Qwen3-4B-Instruct-2507",
+          "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+          "arm": "differential",
+          "epoch": 0,
+          "starting_anchor_source_epoch": 1,
+          "seed": 20261203,
+          "batch_size": 16,
+          "physical_gpu": 6,
+          "precision": "BF16 base; PEFT default adapter casting",
+          "attention": "sdpa",
+          "adapter_loading": "Direct PeftModel.from_pretrained; never swapped",
+          "adapter_sha256": {
+            "adapter_config.json": "4b9d5bde27ec240c68a68f86770d4865f5e781be9327e1b83147b202db83ae10",
+            "adapter_model.safetensors": "95a5f55625126fbf6105d5bde2cd2451e85093cd5577953f0644a2e688e81754"
+          },
+          "evaluation_manifest_sha256": "4dbab5a6f11075598e508a07bf1a8f1aebb2bab8fff3d39809ab3132ae450c0f",
+          "source_sha256": {
+            "clinical_evidence_run.py": "35e03bfeab657430b4beb19cb6a41634016644adfb9d61068f32a4eadb4b9658",
+            "stability_eval.py": "8e29e910dad3677bf4d46836b26ef92537f337814d5bcc540c5dac80bf7014f0",
+            "weekend_eval.py": "a09d34e251a7d68426597f53fdc56b9fa28812d17fab3738a504ed5925ed5b2e",
+            "full_data.py": "a76039b294538955130c4852c522c269d241fcff49cd6a3b587d6bb71614b6e4"
+          },
+          "dataset": "mmlu_medical",
+          "input_file_sha256": "75ff1b243db9b3cb57f6930eb6714e1ac26b8dad5fb974a4e08a8850f4608e30"
+        },
+        "identity_sha256": "57958c5d56d635ddded17317e82eb201d9992348229a87842ec53edd6361ce8a",
+        "predictions_sha256": "ef9173f397dc1a77e04a3ac6b834108ee9d5a72c9ca137f66c372809a19a22b4"
+      },
+      "patient": {
+        "path": "runs/patient_evidence_20261204/arms/differential_reviewed/patient277/epoch_0",
+        "identity": {
+          "protocol": "patient_fact_full_v1",
+          "requests_sha256": "514fe76d16a799952bc02980a46ef5121087ed038336cbf2bc9ba3de8ca5da6d",
+          "model": "Qwen/Qwen3-4B-Instruct-2507",
+          "model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+          "adapter": "runs/patient_evidence_20261204/anchor",
+          "adapter_sha256": {
+            "adapter_config.json": "4b9d5bde27ec240c68a68f86770d4865f5e781be9327e1b83147b202db83ae10",
+            "adapter_model.safetensors": "95a5f55625126fbf6105d5bde2cd2451e85093cd5577953f0644a2e688e81754",
+            "added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+            "special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+            "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+            "tokenizer_config.json": "4b5f2f80f84faefe8420e1616671adb1dd3d7e632038d34b1f0e3a1363a51059",
+            "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+          },
+          "gpu": 6,
+          "shard_index": 0,
+          "shard_count": 1,
+          "case_count": 277,
+          "scoring_batch_size": 16,
+          "generation_batch_size": 16,
+          "diagnosis_max_new_tokens": 192,
+          "probe_max_new_tokens": 192,
+          "evaluator_sha256": "fcd941d41977253a71f029ab50b3ef63010e1dfca1205b34064a303fead2b6c6",
+          "seed": 20261130,
+          "do_sample": false,
+          "base_dtype": "bfloat16",
+          "adapter_autocast": "PEFT default float32",
+          "length_bucketing": "stable sort by token count within channel"
+        },
+        "identity_sha256": "8b7c8481b5132b95f18a008aec7fef6e648dfd8a896912a7501cbeb701bf795e",
+        "predictions_sha256": "2a9057174c3876d8e3e591230251b03126f774f198c734daaf8ce9c816c0585a"
+      }
+    }
+  }
+}

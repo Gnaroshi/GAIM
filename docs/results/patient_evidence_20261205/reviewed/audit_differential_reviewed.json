@@ -1,0 +1,10 @@
+{
+  "status": "approved",
+  "reviewer": "root_primary_source_review; contrast_medical_review_b; contrast_medical_review_c; contrast_training_impl; independent protocol reviewer reviewed_contrast_protocol_gate",
+  "train_sha256": "73f4a4d644ebf17f2ee7e3f04d0f25f89e0bf1745f5d3571a2013bd2a5ffd2c4",
+  "review_source": "runs/patient_evidence_20261204/contrast_review/reviews_final.json",
+  "scope": "Reference-supported AI review of all230candidates;163accepted,67excluded. Not clinician validation. Preserve fullQA and test separation.",
+  "clinical_validation": "source_reviewed_AI_labels_not_clinician_validated",
+  "data_manifest_sha256": "332ef87e86dd0c4302d302f7276981fe68b603ebcc55cca4b29388c7be4860fd",
+  "approved_at": "2026-12-04T05:53:52.323427+00:00"
+}

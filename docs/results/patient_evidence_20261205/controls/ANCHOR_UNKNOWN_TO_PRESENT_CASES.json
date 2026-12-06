@@ -1,0 +1,146 @@
+[
+  {
+    "question_id": "medqa-usmle4:test:00001070",
+    "probe_id": "00001070_review_unknown",
+    "clean": [
+      "not_documented",
+      "not_documented",
+      "not_documented"
+    ],
+    "all_cards": [
+      "present",
+      "not_documented",
+      "not_documented"
+    ],
+    "new_unknown_to_present_wordings": 1,
+    "recovered_present_to_unknown_wordings": 0
+  },
+  {
+    "question_id": "medqa-usmle4:test:00000668",
+    "probe_id": "00000668_review1_unknown",
+    "clean": [
+      "not_documented",
+      "not_documented",
+      "not_documented"
+    ],
+    "all_cards": [
+      "not_documented",
+      "present",
+      "not_documented"
+    ],
+    "new_unknown_to_present_wordings": 1,
+    "recovered_present_to_unknown_wordings": 0
+  },
+  {
+    "question_id": "medqa-usmle4:test:00000230",
+    "probe_id": "00000230_reviewed_unknown",
+    "clean": [
+      "not_documented",
+      "not_documented",
+      "not_documented"
+    ],
+    "all_cards": [
+      "present",
+      "present",
+      "present"
+    ],
+    "new_unknown_to_present_wordings": 3,
+    "recovered_present_to_unknown_wordings": 0
+  },
+  {
+    "question_id": "medqa-usmle4:test:00000722",
+    "probe_id": "00000722_review1_unknown",
+    "clean": [
+      "not_documented",
+      "not_documented",
+      "not_documented"
+    ],
+    "all_cards": [
+      "not_documented",
+      "not_documented",
+      "present"
+    ],
+    "new_unknown_to_present_wordings": 1,
+    "recovered_present_to_unknown_wordings": 0
+  },
+  {
+    "question_id": "medqa-usmle4:test:00000319",
+    "probe_id": "00000319_reviewed_unknown",
+    "clean": [
+      "present",
+      "not_documented",
+      "not_documented"
+    ],
+    "all_cards": [
+      "present",
+      "not_documented",
+      "present"
+    ],
+    "new_unknown_to_present_wordings": 1,
+    "recovered_present_to_unknown_wordings": 0
+  },
+  {
+    "question_id": "medqa-usmle4:test:00000680",
+    "probe_id": "00000680_review1_unknown",
+    "clean": [
+      "not_documented",
+      "not_documented",
+      "absent"
+    ],
+    "all_cards": [
+      "present",
+      "not_documented",
+      "not_documented"
+    ],
+    "new_unknown_to_present_wordings": 1,
+    "recovered_present_to_unknown_wordings": 0
+  },
+  {
+    "question_id": "medqa-usmle4:test:00000126",
+    "probe_id": "00000126_reviewed_unknown",
+    "clean": [
+      "not_documented",
+      "not_documented",
+      "not_documented"
+    ],
+    "all_cards": [
+      "not_documented",
+      "present",
+      "present"
+    ],
+    "new_unknown_to_present_wordings": 2,
+    "recovered_present_to_unknown_wordings": 0
+  },
+  {
+    "question_id": "medqa-usmle4:test:00000374",
+    "probe_id": "00000374_reviewed_unknown",
+    "clean": [
+      "not_documented",
+      "not_documented",
+      "not_documented"
+    ],
+    "all_cards": [
+      "present",
+      "not_documented",
+      "not_documented"
+    ],
+    "new_unknown_to_present_wordings": 1,
+    "recovered_present_to_unknown_wordings": 0
+  },
+  {
+    "question_id": "medqa-usmle4:test:00000518",
+    "probe_id": "00000518_review1_unknown",
+    "clean": [
+      "not_documented",
+      "not_documented",
+      "not_documented"
+    ],
+    "all_cards": [
+      "present",
+      "not_documented",
+      "not_documented"
+    ],
+    "new_unknown_to_present_wordings": 1,
+    "recovered_present_to_unknown_wordings": 0
+  }
+]

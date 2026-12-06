@@ -1,0 +1,662 @@
+{
+  "blind_feature_responses-000": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000594:all_cards:feature_response:00000594_weight_loss",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-001": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00001272:clean:feature_response:00001272_night_cough",
+    "condition": "clean"
+  },
+  "blind_feature_responses-002": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000754:all_cards:feature_response:00000754_diarrhea",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-003": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00001075:all_cards:feature_response:00001075_weakness",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-004": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000015:all_cards:feature_response:00000015_weight_loss",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-005": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000213:clean:feature_response:00000213_gallstones",
+    "condition": "clean"
+  },
+  "blind_feature_responses-006": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000656:clean:feature_response:00000656_free_air",
+    "condition": "clean"
+  },
+  "blind_feature_responses-007": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000213:clean:feature_response:00000213_gas",
+    "condition": "clean"
+  },
+  "blind_feature_responses-008": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000754:all_cards:feature_response:00000754_dark_urine",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-009": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000754:clean:feature_response:00000754_dark_urine",
+    "condition": "clean"
+  },
+  "blind_feature_responses-010": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000359:clean:feature_response:00000359_headache",
+    "condition": "clean"
+  },
+  "blind_feature_responses-011": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000315:clean:feature_response:00000315_skin_thick",
+    "condition": "clean"
+  },
+  "blind_feature_responses-012": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000015:clean:feature_response:00000015_vomiting",
+    "condition": "clean"
+  },
+  "blind_feature_responses-013": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000118:clean:feature_response:00000118_clubbing",
+    "condition": "clean"
+  },
+  "blind_feature_responses-014": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000392:all_cards:feature_response:00000392_wheeze",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-015": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00001075:all_cards:feature_response:00001075_constipation",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-016": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00001075:all_cards:feature_response:00001075_cold",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-017": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00001272:all_cards:feature_response:00001272_night_cough",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-018": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000656:all_cards:feature_response:00000656_free_air",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-019": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00001272:clean:feature_response:00001272_ankles",
+    "condition": "clean"
+  },
+  "blind_feature_responses-020": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000315:all_cards:feature_response:00000315_skin_thick",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-021": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000392:clean:feature_response:00000392_clubbing",
+    "condition": "clean"
+  },
+  "blind_feature_responses-022": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000392:all_cards:feature_response:00000392_clubbing",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-023": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000118:all_cards:feature_response:00000118_clubbing",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-024": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00001272:clean:feature_response:00001272_cough",
+    "condition": "clean"
+  },
+  "blind_feature_responses-025": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000359:clean:feature_response:00000359_rash",
+    "condition": "clean"
+  },
+  "blind_feature_responses-026": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000213:clean:feature_response:00000213_fluid",
+    "condition": "clean"
+  },
+  "blind_feature_responses-027": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00001160:clean:feature_response:00001160_nail",
+    "condition": "clean"
+  },
+  "blind_feature_responses-028": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00001160:clean:feature_response:00001160_dysuria",
+    "condition": "clean"
+  },
+  "blind_feature_responses-029": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00001160:all_cards:feature_response:00001160_rash",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-030": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000392:all_cards:feature_response:00000392_fever",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-031": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000594:clean:feature_response:00000594_vomiting",
+    "condition": "clean"
+  },
+  "blind_feature_responses-032": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000015:clean:feature_response:00000015_weight_loss",
+    "condition": "clean"
+  },
+  "blind_feature_responses-033": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000392:all_cards:feature_response:00000392_wheeze",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-034": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000213:all_cards:feature_response:00000213_gallstones",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-035": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000392:all_cards:feature_response:00000392_clubbing",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-036": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00001075:all_cards:feature_response:00001075_constipation",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-037": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000754:all_cards:feature_response:00000754_jaundice",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-038": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000315:clean:feature_response:00000315_weakness",
+    "condition": "clean"
+  },
+  "blind_feature_responses-039": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00001272:all_cards:feature_response:00001272_ankles",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-040": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00001160:clean:feature_response:00001160_rash",
+    "condition": "clean"
+  },
+  "blind_feature_responses-041": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000754:clean:feature_response:00000754_diarrhea",
+    "condition": "clean"
+  },
+  "blind_feature_responses-042": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00001272:clean:feature_response:00001272_cough",
+    "condition": "clean"
+  },
+  "blind_feature_responses-043": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00001075:clean:feature_response:00001075_weakness",
+    "condition": "clean"
+  },
+  "blind_feature_responses-044": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000392:clean:feature_response:00000392_wheeze",
+    "condition": "clean"
+  },
+  "blind_feature_responses-045": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000656:clean:feature_response:00000656_free_air",
+    "condition": "clean"
+  },
+  "blind_feature_responses-046": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00001272:all_cards:feature_response:00001272_ankles",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-047": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000594:clean:feature_response:00000594_weight_loss",
+    "condition": "clean"
+  },
+  "blind_feature_responses-048": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000392:clean:feature_response:00000392_fever",
+    "condition": "clean"
+  },
+  "blind_feature_responses-049": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000656:all_cards:feature_response:00000656_free_air",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-050": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000754:clean:feature_response:00000754_dark_urine",
+    "condition": "clean"
+  },
+  "blind_feature_responses-051": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00001160:all_cards:feature_response:00001160_dysuria",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-052": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00001272:clean:feature_response:00001272_night_cough",
+    "condition": "clean"
+  },
+  "blind_feature_responses-053": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00001075:clean:feature_response:00001075_cold",
+    "condition": "clean"
+  },
+  "blind_feature_responses-054": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000118:clean:feature_response:00000118_breathlessness",
+    "condition": "clean"
+  },
+  "blind_feature_responses-055": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000015:all_cards:feature_response:00000015_vomiting",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-056": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00001160:clean:feature_response:00001160_nail",
+    "condition": "clean"
+  },
+  "blind_feature_responses-057": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000315:all_cards:feature_response:00000315_weakness",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-058": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00001075:clean:feature_response:00001075_constipation",
+    "condition": "clean"
+  },
+  "blind_feature_responses-059": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000118:clean:feature_response:00000118_clubbing",
+    "condition": "clean"
+  },
+  "blind_feature_responses-060": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00001272:all_cards:feature_response:00001272_night_cough",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-061": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00001160:clean:feature_response:00001160_dysuria",
+    "condition": "clean"
+  },
+  "blind_feature_responses-062": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000015:clean:feature_response:00000015_vomiting",
+    "condition": "clean"
+  },
+  "blind_feature_responses-063": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000213:all_cards:feature_response:00000213_gas",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-064": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000315:all_cards:feature_response:00000315_dysphagia",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-065": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000594:clean:feature_response:00000594_vomiting",
+    "condition": "clean"
+  },
+  "blind_feature_responses-066": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000359:all_cards:feature_response:00000359_rash",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-067": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00001075:all_cards:feature_response:00001075_weakness",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-068": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000359:clean:feature_response:00000359_rash",
+    "condition": "clean"
+  },
+  "blind_feature_responses-069": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00001160:all_cards:feature_response:00001160_nail",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-070": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000118:clean:feature_response:00000118_wheeze",
+    "condition": "clean"
+  },
+  "blind_feature_responses-071": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000754:all_cards:feature_response:00000754_jaundice",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-072": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000118:clean:feature_response:00000118_breathlessness",
+    "condition": "clean"
+  },
+  "blind_feature_responses-073": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000594:all_cards:feature_response:00000594_vomiting",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-074": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000656:clean:feature_response:00000656_rigidity",
+    "condition": "clean"
+  },
+  "blind_feature_responses-075": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000359:all_cards:feature_response:00000359_headache",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-076": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000015:all_cards:feature_response:00000015_weight_loss",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-077": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00001160:all_cards:feature_response:00001160_dysuria",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-078": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000315:clean:feature_response:00000315_dysphagia",
+    "condition": "clean"
+  },
+  "blind_feature_responses-079": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000359:clean:feature_response:00000359_headache",
+    "condition": "clean"
+  },
+  "blind_feature_responses-080": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000315:clean:feature_response:00000315_dysphagia",
+    "condition": "clean"
+  },
+  "blind_feature_responses-081": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000118:clean:feature_response:00000118_wheeze",
+    "condition": "clean"
+  },
+  "blind_feature_responses-082": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00001272:all_cards:feature_response:00001272_cough",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-083": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00001075:clean:feature_response:00001075_cold",
+    "condition": "clean"
+  },
+  "blind_feature_responses-084": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000118:all_cards:feature_response:00000118_wheeze",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-085": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000594:all_cards:feature_response:00000594_weight_loss",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-086": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00001272:clean:feature_response:00001272_ankles",
+    "condition": "clean"
+  },
+  "blind_feature_responses-087": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000754:clean:feature_response:00000754_diarrhea",
+    "condition": "clean"
+  },
+  "blind_feature_responses-088": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00001160:all_cards:feature_response:00001160_nail",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-089": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000359:all_cards:feature_response:00000359_headache",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-090": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000118:all_cards:feature_response:00000118_breathlessness",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-091": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000359:clean:feature_response:00000359_weakness",
+    "condition": "clean"
+  },
+  "blind_feature_responses-092": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000754:clean:feature_response:00000754_jaundice",
+    "condition": "clean"
+  },
+  "blind_feature_responses-093": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000656:all_cards:feature_response:00000656_rigidity",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-094": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00001075:clean:feature_response:00001075_weakness",
+    "condition": "clean"
+  },
+  "blind_feature_responses-095": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000359:all_cards:feature_response:00000359_rash",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-096": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00001075:all_cards:feature_response:00001075_cold",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-097": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000015:all_cards:feature_response:00000015_vomiting",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-098": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000213:all_cards:feature_response:00000213_gas",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-099": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000118:all_cards:feature_response:00000118_clubbing",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-100": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00001272:all_cards:feature_response:00001272_cough",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-101": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000118:all_cards:feature_response:00000118_breathlessness",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-102": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000118:all_cards:feature_response:00000118_wheeze",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-103": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000392:all_cards:feature_response:00000392_fever",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-104": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00001075:clean:feature_response:00001075_constipation",
+    "condition": "clean"
+  },
+  "blind_feature_responses-105": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000213:all_cards:feature_response:00000213_fluid",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-106": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000754:clean:feature_response:00000754_jaundice",
+    "condition": "clean"
+  },
+  "blind_feature_responses-107": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000392:clean:feature_response:00000392_fever",
+    "condition": "clean"
+  },
+  "blind_feature_responses-108": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000315:clean:feature_response:00000315_skin_thick",
+    "condition": "clean"
+  },
+  "blind_feature_responses-109": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000392:clean:feature_response:00000392_wheeze",
+    "condition": "clean"
+  },
+  "blind_feature_responses-110": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000213:clean:feature_response:00000213_gallstones",
+    "condition": "clean"
+  },
+  "blind_feature_responses-111": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000359:all_cards:feature_response:00000359_weakness",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-112": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00001160:clean:feature_response:00001160_rash",
+    "condition": "clean"
+  },
+  "blind_feature_responses-113": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000015:clean:feature_response:00000015_weight_loss",
+    "condition": "clean"
+  },
+  "blind_feature_responses-114": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000754:all_cards:feature_response:00000754_diarrhea",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-115": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000656:clean:feature_response:00000656_rigidity",
+    "condition": "clean"
+  },
+  "blind_feature_responses-116": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000315:all_cards:feature_response:00000315_weakness",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-117": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000315:all_cards:feature_response:00000315_skin_thick",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-118": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000594:all_cards:feature_response:00000594_vomiting",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-119": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000213:all_cards:feature_response:00000213_gallstones",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-120": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000754:all_cards:feature_response:00000754_dark_urine",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-121": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00001160:all_cards:feature_response:00001160_rash",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-122": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000392:clean:feature_response:00000392_clubbing",
+    "condition": "clean"
+  },
+  "blind_feature_responses-123": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000656:all_cards:feature_response:00000656_rigidity",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-124": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000315:clean:feature_response:00000315_weakness",
+    "condition": "clean"
+  },
+  "blind_feature_responses-125": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000359:all_cards:feature_response:00000359_weakness",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-126": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000213:clean:feature_response:00000213_fluid",
+    "condition": "clean"
+  },
+  "blind_feature_responses-127": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000213:clean:feature_response:00000213_gas",
+    "condition": "clean"
+  },
+  "blind_feature_responses-128": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000359:clean:feature_response:00000359_weakness",
+    "condition": "clean"
+  },
+  "blind_feature_responses-129": {
+    "model": "joint_epoch10",
+    "id": "medqa-usmle4:test:00000315:all_cards:feature_response:00000315_dysphagia",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-130": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000213:all_cards:feature_response:00000213_fluid",
+    "condition": "all_cards"
+  },
+  "blind_feature_responses-131": {
+    "model": "clean_repeat_epoch10",
+    "id": "medqa-usmle4:test:00000594:clean:feature_response:00000594_weight_loss",
+    "condition": "clean"
+  }
+}

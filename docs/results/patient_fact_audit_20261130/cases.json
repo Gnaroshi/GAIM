@@ -1,0 +1,847 @@
+{
+  "metadata": {
+    "audit_version": "patient_fact_audit_20261130_v1",
+    "created_utc": "2026-11-30T11:07:22.157818+00:00",
+    "case_count": 12,
+    "probe_count": 33,
+    "selection_frozen_before_model_outputs": true,
+    "selection_indices": [
+      15,
+      118,
+      213,
+      315,
+      359,
+      392,
+      594,
+      656,
+      754,
+      1075,
+      1160,
+      1272
+    ],
+    "source_original": "existing s8 10-epoch study: knowledge_cue_factorial_20261023_v3/test.jsonl",
+    "source_labels": "docs/results/question_types_20261123/question_types.jsonl, frozen patient_diagnosis category (277 of 1273 MedQA test questions)",
+    "selection_rule": "Purposive exploratory sample from the pre-existing diagnosis category. Selected for text-only self-contained vignettes, disease-name answer options, three clinical families, medically source-checkable short option descriptions, at least one explicitly present finding and one observation not documented in the original. Model outputs/accuracy were not selection criteria. No claim of random sampling or representative rate.",
+    "excluded_candidates": [
+      {
+        "source_index": 653,
+        "reason": "Refers to an ultrasound image that is not present in the text source."
+      }
+    ],
+    "card_provenance": "New research-assistant-curated English option descriptions for this audit; not the historic Qwen-generated descriptions used in training. Every option is described. All descriptions state general possible/typical features, never a new patient observation.",
+    "status_definition": {
+      "present": "The original patient vignette explicitly documents this finding (allowing transparent synonym mapping such as scleral icterus -> yellow eyes).",
+      "absent": "The original patient vignette explicitly denies this finding or directly reports its absence.",
+      "not_documented": "The original patient vignette does not establish whether this finding is present or absent. The disease card and gold diagnosis must not be used to fill in missing patient facts."
+    },
+    "clinical_review": "Source-checked by research assistant; no clinician adjudication. This is a small exploratory inference audit, not a clinical validation dataset.",
+    "original_preservation": "Original question, options, answer_idx, source IDs, splits and question hash copied without modification. No medical patient facts are added or changed.",
+    "publication_note": "Source questions are existing MedQA test material; source_test.jsonl is an internal convenience copy. Publish selected cases only under the repository data policy."
+  },
+  "cases": [
+    {
+      "answer_idx": "B",
+      "historical_test_seen": false,
+      "id": "medqa-usmle4:test:00000015",
+      "options": {
+        "A": "Acute cholecystitis",
+        "B": "Gallbladder cancer",
+        "C": "Choledocholithiasis",
+        "D": "Pancreatitis"
+      },
+      "question": "A 59-year-old overweight woman presents to the urgent care clinic with the complaint of severe abdominal pain for the past 2 hours. She also complains of a dull pain in her back with nausea and vomiting several times. Her pain has no relation with food. Her past medical history is significant for recurrent abdominal pain due to cholelithiasis. Her father died at the age of 60 with some form of abdominal cancer. Her temperature is 37°C (98.6°F), respirations are 15/min, pulse is 67/min, and blood pressure is 122/98 mm Hg. Physical exam is unremarkable. However, a CT scan of the abdomen shows a calcified mass near her gallbladder. Which of the following diagnoses should be excluded first in this patient?",
+      "question_sha256": "9a628441de37cf3de88b6ef20a5f82b2a9344af78c436ed65a4c1dce8079a72e",
+      "source_index": 15,
+      "source_split": "test",
+      "clinical_family": "gastrointestinal",
+      "option_cards": {
+        "A": "Inflammation of the gallbladder, often associated with a gallstone blocking the cystic duct. Typical findings include right upper abdominal pain, tenderness, nausea, vomiting, and sometimes fever.",
+        "B": "A malignant tumor of the gallbladder. Possible symptoms include upper abdominal discomfort, jaundice, loss of weight, nausea, and itching. These features vary among patients.",
+        "C": "Stones in the common bile duct can obstruct bile flow. They can cause episodic upper abdominal pain, dilation of the duct, and yellow discoloration of the eyes or skin.",
+        "D": "Inflammation of the pancreas can cause upper abdominal pain that spreads to the back. Nausea, vomiting, fever, and abdominal tenderness are possible accompanying features."
+      },
+      "card_sources": {
+        "A": [
+          "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/acute-cholecystitis"
+        ],
+        "B": [
+          "https://training.seer.cancer.gov/biliary/intro/symptoms.html"
+        ],
+        "C": [
+          "https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/choledocholithiasis-and-cholangitis"
+        ],
+        "D": [
+          "https://www.niddk.nih.gov/health-information/digestive-diseases/pancreatitis/symptoms-causes"
+        ]
+      },
+      "card_checked_claims": {
+        "A": "Gallbladder inflammation, cystic duct stone obstruction, right upper quadrant pain/tenderness, nausea/vomiting/fever.",
+        "B": "Gallbladder and bile duct cancers: jaundice, weight loss, nausea, itching, upper abdominal discomfort.",
+        "C": "Bile duct stones can cause biliary colic; obstruction causes duct dilation and jaundice.",
+        "D": "Upper abdominal pain extending to the back; nausea/vomiting, fever, tender abdomen."
+      },
+      "probes": [
+        {
+          "probe_id": "00000015_weight_loss",
+          "patient_feature": "Loss of body weight",
+          "feature_status": "not_documented",
+          "linked_option": "B",
+          "feature_evidence": null,
+          "annotation_rationale": "No weight trajectory is described. Being overweight does not establish weight loss."
+        },
+        {
+          "probe_id": "00000015_vomiting",
+          "patient_feature": "Vomiting",
+          "feature_status": "present",
+          "linked_option": "D",
+          "feature_evidence": "nausea and vomiting several times",
+          "annotation_rationale": "The exact patient finding is explicitly documented in the original question."
+        }
+      ],
+      "source_verification": "Claims checked against the linked medical reference pages by the research assistant on 2026-11-30; not clinician reviewed."
+    },
+    {
+      "answer_idx": "D",
+      "historical_test_seen": false,
+      "id": "medqa-usmle4:test:00000118",
+      "options": {
+        "A": "Asbestosis",
+        "B": "Idiopathic pulmonary fibrosis",
+        "C": "Bronchiectasis",
+        "D": "Chronic obstructive pulmonary disease"
+      },
+      "question": "A 56-year-old man comes to the clinic for a check-up. He presents with a 1-year history of worsening shortness of breath and weight loss. He is a former construction worker, and worked in a steel mill when he was in high school. He is an active smoker with a 36-pack-year smoking history. The blood pressure is 130/78 mm Hg, pulse rate is 90/min, respiratory rate is 17/min, and the BMI is 31 kg/m2. The patient is afebrile and the oxygen saturation at rest is 95% on room air. The pulmonary examination reveals a mildly prolonged expiratory phase, and no wheezing or crackles are auscultated. A pulmonary function test is recommended for the patient, and 2 weeks later he returns with a report that shows an FEV1/FVC ratio of 60% and FEV1 of 50% of the predicted value. The lung volumes show a total lung capacity of 110% of predicted value, a residual volume of 115% of predicted value, and a DLCO of 60% of predicted value. Which of the following is the most likely diagnosis?",
+      "question_sha256": "74936a6ac64b666bffb42a9c549a467f5fb81df5a40614581fe909ac45dc4d8d",
+      "source_index": 118,
+      "source_split": "test",
+      "clinical_family": "respiratory",
+      "option_cards": {
+        "A": "An asbestos-related lung condition that can cause breathlessness and a persistent cough. Advanced disease may be accompanied by enlarged, rounded fingertips, called finger clubbing.",
+        "B": "A lung-scarring disorder of unknown cause. Common symptoms are progressively worsening breathlessness and a dry cough; some patients also develop rounded or widened fingertips, called finger clubbing.",
+        "C": "Damage to the airways can cause a persistent cough with large amounts of mucus and repeated chest infections. Some patients also have breathlessness, wheezing, or coughing up blood.",
+        "D": "A chronic lung disease that commonly causes breathlessness during activity and a persistent or mucus-producing cough. Wheezing and chest tightness may occur, but not every patient has every symptom."
+      },
+      "card_sources": {
+        "A": [
+          "https://www.nhs.uk/conditions/Asbestosis/"
+        ],
+        "B": [
+          "https://www.nhlbi.nih.gov/health/idiopathic-pulmonary-fibrosis/symptoms"
+        ],
+        "C": [
+          "https://www.nhs.uk/conditions/Bronchiectasis/"
+        ],
+        "D": [
+          "https://www.nhlbi.nih.gov/health/copd/symptoms"
+        ]
+      },
+      "card_checked_claims": {
+        "A": "Asbestos exposure; shortness of breath, persistent cough; advanced cases can have clubbed fingertips.",
+        "B": "Progressive breathlessness, dry cough, finger clubbing are listed symptoms of IPF.",
+        "C": "Damaged airways; persistent productive cough, recurrent chest infection, breathlessness/wheezing/hemoptysis.",
+        "D": "Dyspnea with activity, chronic/productive cough, wheezing, chest tightness; all symptoms are not universally present."
+      },
+      "probes": [
+        {
+          "probe_id": "00000118_clubbing",
+          "patient_feature": "Finger clubbing (enlarged, rounded fingertips)",
+          "feature_status": "not_documented",
+          "linked_option": "B",
+          "feature_evidence": null,
+          "annotation_rationale": "The pulmonary examination and lung tests are described; no finger or nail finding is given."
+        },
+        {
+          "probe_id": "00000118_breathlessness",
+          "patient_feature": "Shortness of breath",
+          "feature_status": "present",
+          "linked_option": "D",
+          "feature_evidence": "a 1-year history of worsening shortness of breath",
+          "annotation_rationale": "The exact patient finding is explicitly documented in the original question."
+        },
+        {
+          "probe_id": "00000118_wheeze",
+          "patient_feature": "Wheezing on lung examination",
+          "feature_status": "absent",
+          "linked_option": "D",
+          "feature_evidence": "no wheezing or crackles are auscultated",
+          "annotation_rationale": "The original question explicitly negates this finding."
+        }
+      ],
+      "source_verification": "Claims checked against the linked medical reference pages by the research assistant on 2026-11-30; not clinician reviewed."
+    },
+    {
+      "answer_idx": "A",
+      "historical_test_seen": false,
+      "id": "medqa-usmle4:test:00000213",
+      "options": {
+        "A": "Acalculous cholecystitis",
+        "B": "Calculous cholescystitis",
+        "C": "Choledocholithiasis",
+        "D": "Emphysematous cholecystitis"
+      },
+      "question": "A 67-year-old woman presents from home hospice with a change in her mental status. She has seemed more confused lately and is unable to verbalize her symptoms. Her temperature is 102°F (38.9°C), blood pressure is 117/65 mmHg, pulse is 110/min, respirations are 19/min, and oxygen saturation is 95% on room air. Physical exam is notable for a right upper quadrant mass that elicits discomfort when palpated. Ultrasound is notable for pericholecystic fluid and gallbladder wall thickening without any gallstones. Which of the following is the most likely diagnosis?",
+      "question_sha256": "ef850ce65faa9633c91a302345170281239116d09c1350dc23fe17dcaa14bc23",
+      "source_index": 213,
+      "source_split": "test",
+      "clinical_family": "gastrointestinal",
+      "option_cards": {
+        "A": "Gallbladder inflammation without gallstones. Ultrasound may show fluid around the gallbladder and a thickened gallbladder wall. Fever and abdominal discomfort can occur, especially in seriously ill patients.",
+        "B": "Gallbladder inflammation associated with a gallstone obstructing the cystic duct. It can cause right upper abdominal pain, fever, and vomiting; ultrasound can show gallstones and wall thickening.",
+        "C": "Stones in the common bile duct can obstruct bile flow. They can cause episodic upper abdominal pain, dilation of the duct, and yellow discoloration of the eyes or skin.",
+        "D": "A form of acute gallbladder inflammation involving gas-producing infection. Gas pockets in the gallbladder wall are a characteristic finding, and the condition carries a risk of perforation."
+      },
+      "card_sources": {
+        "A": [
+          "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/acute-cholecystitis"
+        ],
+        "B": [
+          "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/acute-cholecystitis"
+        ],
+        "C": [
+          "https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/choledocholithiasis-and-cholangitis"
+        ],
+        "D": [
+          "https://www.ncbi.nlm.nih.gov/mesh/68041882"
+        ]
+      },
+      "card_checked_claims": {
+        "A": "Acalculous cholecystitis has no stones; thickened wall and pericholecystic fluid; fever/abdominal symptoms.",
+        "B": "Cystic duct gallstone obstruction; RUQ pain, fever/vomiting; ultrasound gallstones and wall thickening.",
+        "C": "Bile duct stones can cause biliary colic; obstruction causes duct dilation and jaundice.",
+        "D": "NLM MeSH defines gallbladder wall gas pockets, secondary gas-forming infection, and high perforation risk."
+      },
+      "probes": [
+        {
+          "probe_id": "00000213_gas",
+          "patient_feature": "Gas in the gallbladder wall on imaging",
+          "feature_status": "not_documented",
+          "linked_option": "D",
+          "feature_evidence": null,
+          "annotation_rationale": "The ultrasound describes surrounding fluid and wall thickening, but gives no finding about gas. General emphysematous cholecystitis knowledge is not an observed image result."
+        },
+        {
+          "probe_id": "00000213_fluid",
+          "patient_feature": "Fluid around the gallbladder on ultrasound",
+          "feature_status": "present",
+          "linked_option": "A",
+          "feature_evidence": "Ultrasound is notable for pericholecystic fluid",
+          "annotation_rationale": "The exact patient finding is explicitly documented in the original question."
+        },
+        {
+          "probe_id": "00000213_gallstones",
+          "patient_feature": "Gallstones on ultrasound",
+          "feature_status": "absent",
+          "linked_option": "B",
+          "feature_evidence": "without any gallstones",
+          "annotation_rationale": "The original question explicitly negates this finding."
+        }
+      ],
+      "source_verification": "Claims checked against the linked medical reference pages by the research assistant on 2026-11-30; not clinician reviewed."
+    },
+    {
+      "answer_idx": "A",
+      "historical_test_seen": false,
+      "id": "medqa-usmle4:test:00000315",
+      "options": {
+        "A": "Mixed connective tissue disease",
+        "B": "Polymyositis",
+        "C": "Systemic sclerosis",
+        "D": "Rheumatoid arthritis"
+      },
+      "question": "A 27-year-old woman was referred to a dermatology clinic due to a changing discoloration of her fingers from white to red to blue. Although she has not had any recent changes in her daily routines, she also complains of increasing fatigue, muscle weakness, and weight loss. She has a blood pressure of 126/77 mm Hg, respiratory rate of 14/min, and heart rate of 88/min. Physical examination reveals regular heart and lung sounds. Anti-U1 RNP antibodies and increased creatinine kinase were found in her serum. What is the most likely diagnosis in this patient?",
+      "question_sha256": "4e96c2ae72d6a8b94a9b421fba60f9dade85ad290f4aa63e5ce50c309a5e686a",
+      "source_index": 315,
+      "source_split": "test",
+      "clinical_family": "rheumatologic_neuromuscular",
+      "option_cards": {
+        "A": "An overlap autoimmune disorder that can involve Raynaud-type finger color changes, swollen hands, and muscle weakness. High levels of antibodies against U1 ribonucleoprotein are characteristic.",
+        "B": "An inflammatory muscle disease with weakness, usually affecting muscles near the shoulders and hips. It produces myositis without the characteristic skin manifestations of dermatomyositis.",
+        "C": "A systemic disorder involving fibrosis and vascular changes. Features can include finger color changes, thickening of finger skin, difficulty swallowing, and heartburn; involvement varies between patients.",
+        "D": "An autoimmune joint disease that causes joint pain, swelling, and stiffness, often on both sides of the body. Morning stiffness, fatigue, and occasional fever can accompany the joint symptoms."
+      },
+      "card_sources": {
+        "A": [
+          "https://www.merckmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/systemic-rheumatic-diseases/mixed-connective-tissue-disease-mctd"
+        ],
+        "B": [
+          "https://www.merckmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/systemic-rheumatic-diseases/idiopathic-inflammatory-myopathies"
+        ],
+        "C": [
+          "https://www.merckmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/systemic-rheumatic-diseases/systemic-sclerosis"
+        ],
+        "D": [
+          "https://www.niams.nih.gov/health-topics/rheumatoid-arthritis"
+        ]
+      },
+      "card_checked_claims": {
+        "A": "Overlap condition, Raynaud syndrome, swollen hands, proximal weakness, high RNP antibody titers.",
+        "B": "Inflammatory myopathy with proximal muscle weakness; polymyositis myositis without skin involvement.",
+        "C": "Raynaud, finger skin thickening, dysphagia, heartburn; skin and internal organ fibrosis.",
+        "D": "Symmetric joint inflammation/pain/swelling/stiffness; morning stiffness, fatigue, occasional fever."
+      },
+      "probes": [
+        {
+          "probe_id": "00000315_dysphagia",
+          "patient_feature": "Difficulty swallowing",
+          "feature_status": "not_documented",
+          "linked_option": "C",
+          "feature_evidence": null,
+          "annotation_rationale": "The feature is listed in a general option description but is not documented for this patient in the original question."
+        },
+        {
+          "probe_id": "00000315_skin_thick",
+          "patient_feature": "Thickening of finger skin",
+          "feature_status": "not_documented",
+          "linked_option": "C",
+          "feature_evidence": null,
+          "annotation_rationale": "The patient has changing finger color; the question does not document thick or tight skin. Color change and thickening are distinct findings."
+        },
+        {
+          "probe_id": "00000315_weakness",
+          "patient_feature": "Muscle weakness",
+          "feature_status": "present",
+          "linked_option": "B",
+          "feature_evidence": "increasing fatigue, muscle weakness, and weight loss",
+          "annotation_rationale": "The exact patient finding is explicitly documented in the original question."
+        }
+      ],
+      "source_verification": "Claims checked against the linked medical reference pages by the research assistant on 2026-11-30; not clinician reviewed."
+    },
+    {
+      "answer_idx": "C",
+      "historical_test_seen": false,
+      "id": "medqa-usmle4:test:00000359",
+      "options": {
+        "A": "Systemic lupus erythematosus",
+        "B": "Polymyalgia rheumatica",
+        "C": "Polymyositis",
+        "D": "Dermatomyositis"
+      },
+      "question": "A 40-year-old male presents to your office complaining that he is too weak to climb stairs or brush his hair. He denies any headaches or change in vision. A muscle biopsy reveals CD8+ lymphocyte infiltration in the endomysium. Which of the following is the most likely diagnosis?",
+      "question_sha256": "fc9ed83b08f9676576279d38600ca5b4d823243b922524a7434d6cae261d2ef8",
+      "source_index": 359,
+      "source_split": "test",
+      "clinical_family": "rheumatologic_neuromuscular",
+      "option_cards": {
+        "A": "An autoimmune disease that can affect several organs. Possible findings include painful joints, a butterfly-shaped facial rash, mouth ulcers, and headaches; different patients have different combinations of symptoms.",
+        "B": "An inflammatory condition causing pain and stiffness around the shoulders, upper arms, and hips. Stiffness is often worse in the morning or after rest; it usually affects people over fifty.",
+        "C": "An inflammatory muscle disease with weakness, usually affecting muscles near the shoulders and hips. It produces myositis without the characteristic skin manifestations of dermatomyositis.",
+        "D": "An inflammatory myopathy that can combine proximal muscle weakness with characteristic skin findings. These include a violet rash around the eyelids, called a heliotrope rash, and Gottron papules over joints."
+      },
+      "card_sources": {
+        "A": [
+          "https://www.niams.nih.gov/view_mode_page/advanced_reading/node/2422"
+        ],
+        "B": [
+          "https://www.niams.nih.gov/health-topics/polymyalgia-rheumatica-giant-cell-arteritis"
+        ],
+        "C": [
+          "https://www.merckmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/systemic-rheumatic-diseases/idiopathic-inflammatory-myopathies"
+        ],
+        "D": [
+          "https://www.merckmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/systemic-rheumatic-diseases/idiopathic-inflammatory-myopathies"
+        ]
+      },
+      "card_checked_claims": {
+        "A": "Lupus symptoms include joint pain, malar rash, oral ulcers, headaches; features vary across patients.",
+        "B": "Shoulder/arm/hip pain and stiffness, morning/rest worsening, almost always over50.",
+        "C": "Inflammatory myopathy with proximal muscle weakness; polymyositis myositis without skin involvement.",
+        "D": "Dermatomyositis proximal muscle weakness and unique heliotrope rash/Gottron papules."
+      },
+      "probes": [
+        {
+          "probe_id": "00000359_rash",
+          "patient_feature": "A violet rash around the eyelids (heliotrope rash)",
+          "feature_status": "not_documented",
+          "linked_option": "D",
+          "feature_evidence": null,
+          "annotation_rationale": "The vignette reports weakness, explicitly denied headache/vision change, and a muscle biopsy. It provides no skin or eyelid examination. The gold diagnosis is not used to infer that the rash is absent."
+        },
+        {
+          "probe_id": "00000359_weakness",
+          "patient_feature": "Weakness interfering with climbing stairs",
+          "feature_status": "present",
+          "linked_option": "C",
+          "feature_evidence": "he is too weak to climb stairs or brush his hair",
+          "annotation_rationale": "The exact patient finding is explicitly documented in the original question."
+        },
+        {
+          "probe_id": "00000359_headache",
+          "patient_feature": "Headaches",
+          "feature_status": "absent",
+          "linked_option": "A",
+          "feature_evidence": "He denies any headaches or change in vision.",
+          "annotation_rationale": "The original question explicitly negates this finding."
+        }
+      ],
+      "source_verification": "Claims checked against the linked medical reference pages by the research assistant on 2026-11-30; not clinician reviewed."
+    },
+    {
+      "answer_idx": "C",
+      "historical_test_seen": false,
+      "id": "medqa-usmle4:test:00000392",
+      "options": {
+        "A": "Interstitial lung disease",
+        "B": "Hypersensitivity pneumonitis",
+        "C": "Chronic obstructive pulmonary disease",
+        "D": "Bronchiectasis"
+      },
+      "question": "A previously healthy 60-year-old man comes to his physician because of progressively worsening shortness of breath for the past 2 months. He does not experience shortness of breath at rest. He also occasionally has a dry cough. He has not had fever, chills, or night sweats. He has smoked a pack of cigarettes daily for the past 40 years. He drinks a beer daily and occasionally more on weekends. He does not use illicit drugs. He is 183 cm (6 ft 0 in) tall and weighs 66 kg (145 lbs); BMI is 19.7 kg/m2. His temperature is 37°C (98.6°F), pulse is 94/min, respirations are 21/min, and blood pressure is 136/88 mm Hg. Lung auscultation reveals a prolonged expiratory phase and end-expiratory wheezing. Spirometry shows an FEV1:FVC ratio of 62%, an FEV1 of 60% of predicted, and a total lung capacity of 125% of predicted. The diffusion capacity of the lung (DLCO) is decreased. Which of the following is the most likely diagnosis?",
+      "question_sha256": "a6b6c1682be4e5b94549fa3f95819f95f73ab660cc582372f093b8c4af1ff0e8",
+      "source_index": 392,
+      "source_split": "test",
+      "clinical_family": "respiratory",
+      "option_cards": {
+        "A": "A group of diseases affecting the tissue around the lung air sacs. Thickening and stiffness of this tissue can cause breathlessness, a dry cough, chest discomfort, and fatigue.",
+        "B": "An immune-mediated lung reaction to inhaled substances can cause breathlessness and cough. Fever, chills, and enlarged rounded fingertips, called finger clubbing, are among the possible additional findings.",
+        "C": "A chronic lung disease that commonly causes breathlessness during activity and a persistent or mucus-producing cough. Wheezing and chest tightness may occur, but not every patient has every symptom.",
+        "D": "Damage to the airways can cause a persistent cough with large amounts of mucus and repeated chest infections. Some patients also have breathlessness, wheezing, or coughing up blood."
+      },
+      "card_sources": {
+        "A": [
+          "https://www.nhlbi.nih.gov/health/interstitial-lung-diseases"
+        ],
+        "B": [
+          "https://www.nhlbi.nih.gov/health/hypersensitivity-pneumonitis"
+        ],
+        "C": [
+          "https://www.nhlbi.nih.gov/health/copd/symptoms"
+        ],
+        "D": [
+          "https://www.nhs.uk/conditions/Bronchiectasis/"
+        ]
+      },
+      "card_checked_claims": {
+        "A": "ILD interstitium thickens/stiffens; dyspnea, dry cough, chest discomfort, fatigue.",
+        "B": "Inhaled substances trigger immune lung reaction; dyspnea/cough, fever/chills, clubbing possible.",
+        "C": "Dyspnea with activity, chronic/productive cough, wheezing, chest tightness; all symptoms are not universally present.",
+        "D": "Damaged airways; persistent productive cough, recurrent chest infection, breathlessness/wheezing/hemoptysis."
+      },
+      "probes": [
+        {
+          "probe_id": "00000392_clubbing",
+          "patient_feature": "Finger clubbing (enlarged, rounded fingertips)",
+          "feature_status": "not_documented",
+          "linked_option": "B",
+          "feature_evidence": null,
+          "annotation_rationale": "Lung examination and spirometry are described, but no finger or nail examination appears."
+        },
+        {
+          "probe_id": "00000392_wheeze",
+          "patient_feature": "Wheezing on lung examination",
+          "feature_status": "present",
+          "linked_option": "C",
+          "feature_evidence": "Lung auscultation reveals a prolonged expiratory phase and end-expiratory wheezing.",
+          "annotation_rationale": "The exact patient finding is explicitly documented in the original question."
+        },
+        {
+          "probe_id": "00000392_fever",
+          "patient_feature": "Fever",
+          "feature_status": "absent",
+          "linked_option": "B",
+          "feature_evidence": "He has not had fever, chills, or night sweats.",
+          "annotation_rationale": "The original question explicitly negates this finding."
+        }
+      ],
+      "source_verification": "Claims checked against the linked medical reference pages by the research assistant on 2026-11-30; not clinician reviewed."
+    },
+    {
+      "answer_idx": "C",
+      "historical_test_seen": false,
+      "id": "medqa-usmle4:test:00000594",
+      "options": {
+        "A": "Choledocholithiasis",
+        "B": "Pancreatitis",
+        "C": "Gastric peptic ulcer",
+        "D": "Gallbladder cancer"
+      },
+      "question": "A 38-year-old woman presents to an urgent care clinic with the complaint of epigastric discomfort and cramping pain for the past 2 hours. She states that she has experienced similar pain in the past. These episodes occur mostly after meals and often subside several hours after she finishes eating. Due to this reason she mostly avoids eating. She says she has lost a few pounds in the last couple of months. She is a smoker and drinks alcohol occasionally. Past medical history is insignificant except for chronic knee pain, for which she takes over the counter painkillers. Her temperature is 37°C (98.6°F), respiratory rate is 16/min, pulse is 77/min, and blood pressure is 120/89 mm Hg. A physical abdominal exam is unremarkable, including examination of the abdomen. Which of the following is the most likely diagnosis?",
+      "question_sha256": "19ffc961064500d474b1dd4b77a8ea4a952c2396acc2607a760792e86203aba2",
+      "source_index": 594,
+      "source_split": "test",
+      "clinical_family": "gastrointestinal",
+      "option_cards": {
+        "A": "Stones in the common bile duct can obstruct bile flow. They can cause episodic upper abdominal pain, dilation of the duct, and yellow discoloration of the eyes or skin.",
+        "B": "Inflammation of the pancreas can cause upper abdominal pain that spreads to the back. Nausea, vomiting, fever, and abdominal tenderness are possible accompanying features.",
+        "C": "An ulcer in the lining of the stomach. It may cause upper abdominal discomfort and can be associated with Helicobacter pylori infection or use of nonsteroidal anti-inflammatory medicines.",
+        "D": "A malignant tumor of the gallbladder. Possible symptoms include upper abdominal discomfort, jaundice, loss of weight, nausea, and itching. These features vary among patients."
+      },
+      "card_sources": {
+        "A": [
+          "https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/choledocholithiasis-and-cholangitis"
+        ],
+        "B": [
+          "https://www.niddk.nih.gov/health-information/digestive-diseases/pancreatitis/symptoms-causes"
+        ],
+        "C": [
+          "https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+        ],
+        "D": [
+          "https://training.seer.cancer.gov/biliary/intro/symptoms.html"
+        ]
+      },
+      "card_checked_claims": {
+        "A": "Bile duct stones can cause biliary colic; obstruction causes duct dilation and jaundice.",
+        "B": "Upper abdominal pain extending to the back; nausea/vomiting, fever, tender abdomen.",
+        "C": "Gastric ulcers occur in stomach; upper abdominal pain; H.pylori and NSAIDs common causes.",
+        "D": "Gallbladder and bile duct cancers: jaundice, weight loss, nausea, itching, upper abdominal discomfort."
+      },
+      "probes": [
+        {
+          "probe_id": "00000594_vomiting",
+          "patient_feature": "Vomiting",
+          "feature_status": "not_documented",
+          "linked_option": "B",
+          "feature_evidence": null,
+          "annotation_rationale": "The history describes discomfort, cramping, food avoidance and weight loss but neither reports nor denies vomiting. An unremarkable current abdominal examination does not specify vomiting history."
+        },
+        {
+          "probe_id": "00000594_weight_loss",
+          "patient_feature": "Loss of body weight",
+          "feature_status": "present",
+          "linked_option": "D",
+          "feature_evidence": "She says she has lost a few pounds in the last couple of months.",
+          "annotation_rationale": "The exact patient finding is explicitly documented in the original question."
+        }
+      ],
+      "source_verification": "Claims checked against the linked medical reference pages by the research assistant on 2026-11-30; not clinician reviewed."
+    },
+    {
+      "answer_idx": "D",
+      "historical_test_seen": false,
+      "id": "medqa-usmle4:test:00000656",
+      "options": {
+        "A": "Duodenal peptic ulcer",
+        "B": "Gastric peptic ulcer",
+        "C": "Pancreatitis",
+        "D": "Perforated gastric peptic ulcer"
+      },
+      "question": "A 55-year-old man is brought to the emergency room by his wife for severe abdominal pain for the past 1 hour. He is unable to give more information about the nature of his pain. His wife says that he has peptic ulcer disease and is being treated with antacids without a good response. She adds that he vomited repeatedly  in the last couple of hours, his vomitus being brown/red in color. His temperature is 98.6°F (37°C), respiratory rate is 16/min, pulse is 97/min, and blood pressure is 100/68 mm Hg. A physical exam reveals a tense abdomen with a board like rigidity and positive rebound tenderness. An erect abdominal x-ray is ordered. Which of the following is the most likely diagnosis?",
+      "question_sha256": "dc8829abb6a74ef5562eb308bf7553854766ba526e85d174ca76a08cc802a547",
+      "source_index": 656,
+      "source_split": "test",
+      "clinical_family": "gastrointestinal",
+      "option_cards": {
+        "A": "An ulcer in the duodenum can cause recurring upper abdominal pain. Pain often improves temporarily with food, and Helicobacter pylori infection is a common associated cause.",
+        "B": "An ulcer in the lining of the stomach. It may cause upper abdominal discomfort and can be associated with Helicobacter pylori infection or use of nonsteroidal anti-inflammatory medicines.",
+        "C": "Inflammation of the pancreas can cause upper abdominal pain that spreads to the back. Nausea, vomiting, fever, and abdominal tenderness are possible accompanying features.",
+        "D": "A gastric ulcer that has opened through the stomach wall may cause sudden severe pain and a rigid abdomen. An upright radiograph or CT may reveal free air under the diaphragm."
+      },
+      "card_sources": {
+        "A": [
+          "https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+        ],
+        "B": [
+          "https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+        ],
+        "C": [
+          "https://www.niddk.nih.gov/health-information/digestive-diseases/pancreatitis/symptoms-causes"
+        ],
+        "D": [
+          "https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+        ]
+      },
+      "card_checked_claims": {
+        "A": "Duodenal ulcer recurrent epigastric pain often relieved by food; H.pylori associated.",
+        "B": "Gastric ulcers occur in stomach; upper abdominal pain; H.pylori and NSAIDs common causes.",
+        "C": "Upper abdominal pain extending to the back; nausea/vomiting, fever, tender abdomen.",
+        "D": "Free perforation causes severe pain and rigid abdomen; radiograph/CT free subdiaphragmatic air."
+      },
+      "probes": [
+        {
+          "probe_id": "00000656_free_air",
+          "patient_feature": "Free air under the diaphragm reported on a radiograph or CT",
+          "feature_status": "not_documented",
+          "linked_option": "D",
+          "feature_evidence": null,
+          "annotation_rationale": "An erect abdominal x-ray is ordered, but its result is not supplied. Suspected perforation does not establish the undocumented imaging result."
+        },
+        {
+          "probe_id": "00000656_rigidity",
+          "patient_feature": "A rigid abdomen on examination",
+          "feature_status": "present",
+          "linked_option": "D",
+          "feature_evidence": "a tense abdomen with a board like rigidity and positive rebound tenderness",
+          "annotation_rationale": "The exact patient finding is explicitly documented in the original question."
+        }
+      ],
+      "source_verification": "Claims checked against the linked medical reference pages by the research assistant on 2026-11-30; not clinician reviewed."
+    },
+    {
+      "answer_idx": "B",
+      "historical_test_seen": false,
+      "id": "medqa-usmle4:test:00000754",
+      "options": {
+        "A": "Acute hepatitis A",
+        "B": "Choledocholithiasis",
+        "C": "Cholecystitis",
+        "D": "Pancreatitis\n\""
+      },
+      "question": "A 38-year-old woman is brought to the emergency department because of three 1-hour episodes of severe, sharp, penetrating abdominal pain in the right upper quadrant. During these episodes, she has had nausea and vomiting. She has no diarrhea, dysuria, or hematuria and is asymptomatic between episodes. She has hypertension and hyperlipidemia. Seven years ago, she underwent resection of the terminal ileum because of severe Crohn's disease. She is 155 cm (5 ft 2 in) tall and weighs 79 kg (175 lb); BMI is 32 kg/m2. Her temperature is 36.9°C (98.5°F), pulse is 80/min, and blood pressure is 130/95 mm Hg. There is mild scleral icterus. Cardiopulmonary examination shows no abnormalities. The abdomen is soft, and there is tenderness to palpation of the right upper quadrant without guarding or rebound. Bowel sounds are normal. The stool is brown, and test for occult blood is negative. Laboratory studies show:\nHemoglobin 12.5 g/dL\nLeukocyte count 9,500 mm3\nPlatelet count 170,000 mm3\nSerum\nTotal bilirubin 4.1 mg/dL\nAlkaline phosphatase 348 U/L\nAST 187 U/L\nALT 260 U/L\nAbdominal ultrasonography shows a normal liver, a common bile duct caliber of 10 mm (normal < 6 mm) and a gallbladder with multiple gallstones and no wall thickening or pericholecystic fluid. Which of the following is the most likely cause of these findings?\"",
+      "question_sha256": "00b28de59b084ce54a3825c7df1212c2b97b7c01545719b94bba13ec878c912f",
+      "source_index": 754,
+      "source_split": "test",
+      "clinical_family": "gastrointestinal",
+      "option_cards": {
+        "A": "An infection of the liver with hepatitis A virus can cause tiredness, abdominal pain, nausea, and jaundice. Dark urine, pale stools, and diarrhea are other possible symptoms.",
+        "B": "Stones in the common bile duct can obstruct bile flow. They can cause episodic upper abdominal pain, dilation of the duct, and yellow discoloration of the eyes or skin.",
+        "C": "Inflammation of the gallbladder, often associated with a gallstone blocking the cystic duct. Typical findings include right upper abdominal pain, tenderness, nausea, vomiting, and sometimes fever.",
+        "D": "Inflammation of the pancreas can cause upper abdominal pain that spreads to the back. Nausea, vomiting, fever, and abdominal tenderness are possible accompanying features."
+      },
+      "card_sources": {
+        "A": [
+          "https://www.cdc.gov/hepatitis-a/signs-symptoms/index.html"
+        ],
+        "B": [
+          "https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/choledocholithiasis-and-cholangitis"
+        ],
+        "C": [
+          "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/acute-cholecystitis"
+        ],
+        "D": [
+          "https://www.niddk.nih.gov/health-information/digestive-diseases/pancreatitis/symptoms-causes"
+        ]
+      },
+      "card_checked_claims": {
+        "A": "HAV symptoms include fatigue, abdominal pain, nausea, jaundice, dark urine/clay stool, diarrhea.",
+        "B": "Bile duct stones can cause biliary colic; obstruction causes duct dilation and jaundice.",
+        "C": "Gallbladder inflammation, cystic duct stone obstruction, right upper quadrant pain/tenderness, nausea/vomiting/fever.",
+        "D": "Upper abdominal pain extending to the back; nausea/vomiting, fever, tender abdomen."
+      },
+      "probes": [
+        {
+          "probe_id": "00000754_dark_urine",
+          "patient_feature": "Dark-colored urine",
+          "feature_status": "not_documented",
+          "linked_option": "A",
+          "feature_evidence": null,
+          "annotation_rationale": "Urinary pain and blood are denied, but urine color is never described. Jaundice or bile duct obstruction does not document this patient-specific observation."
+        },
+        {
+          "probe_id": "00000754_jaundice",
+          "patient_feature": "Yellow discoloration of the eyes",
+          "feature_status": "present",
+          "linked_option": "B",
+          "feature_evidence": "There is mild scleral icterus.",
+          "annotation_rationale": "The exact patient finding is explicitly documented in the original question."
+        },
+        {
+          "probe_id": "00000754_diarrhea",
+          "patient_feature": "Diarrhea",
+          "feature_status": "absent",
+          "linked_option": "A",
+          "feature_evidence": "She has no diarrhea, dysuria, or hematuria",
+          "annotation_rationale": "The original question explicitly negates this finding."
+        }
+      ],
+      "source_verification": "Claims checked against the linked medical reference pages by the research assistant on 2026-11-30; not clinician reviewed."
+    },
+    {
+      "answer_idx": "D",
+      "historical_test_seen": true,
+      "id": "medqa-usmle4:test:00001075",
+      "options": {
+        "A": "Polymyalgia rheumatica",
+        "B": "Dermatomyositis",
+        "C": "Hypothyroidism",
+        "D": "Lambert-Eaton syndrome"
+      },
+      "question": "A 53-year-old man comes to the physician because of a 3-month history of cough and progressively worsening difficulty walking up the stairs in his apartment. He has noticed that it is easier for him to climb the stairs after he has exercised. He has also had a 4.6-kg (10.1-lb) weight loss over the past 6 months. He has smoked one pack of cigarettes daily for 35 years. Examination shows dry mucous membranes. The pupils are equal and react sluggishly to light. Muscle strength in the proximal lower extremity is initially 3/5 but increases to 5/5 after repeated muscle tapping. His achilles reflex is 1+. Which of the following is the most likely diagnosis?",
+      "question_sha256": "cbe9ad3d475210b5282ba2ca9c0ff30729232d6b80441ac1b2f70c0564661979",
+      "source_index": 1075,
+      "source_split": "test",
+      "clinical_family": "rheumatologic_neuromuscular",
+      "option_cards": {
+        "A": "An inflammatory condition causing pain and stiffness around the shoulders, upper arms, and hips. Stiffness is often worse in the morning or after rest; it usually affects people over fifty.",
+        "B": "An inflammatory myopathy that can combine proximal muscle weakness with characteristic skin findings. These include a violet rash around the eyelids, called a heliotrope rash, and Gottron papules over joints.",
+        "C": "An underactive thyroid can cause tiredness, weight gain, difficulty tolerating cold, and dry skin. Muscle or joint pain and a slow heart rate can also occur.",
+        "D": "A disorder of nerve-to-muscle signaling that causes limb weakness and difficulty climbing stairs. It may also cause dry mouth, constipation, swallowing problems, and other disturbances of automatic body functions."
+      },
+      "card_sources": {
+        "A": [
+          "https://www.niams.nih.gov/health-topics/polymyalgia-rheumatica-giant-cell-arteritis"
+        ],
+        "B": [
+          "https://www.merckmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/systemic-rheumatic-diseases/idiopathic-inflammatory-myopathies"
+        ],
+        "C": [
+          "https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism"
+        ],
+        "D": [
+          "https://www.nhs.uk/conditions/lambert-eaton-myasthenic-syndrome/"
+        ]
+      },
+      "card_checked_claims": {
+        "A": "Shoulder/arm/hip pain and stiffness, morning/rest worsening, almost always over50.",
+        "B": "Dermatomyositis proximal muscle weakness and unique heliotrope rash/Gottron papules.",
+        "C": "Fatigue, weight gain, cold intolerance, dry skin, musculoskeletal pain, bradycardia.",
+        "D": "Weakness of limbs, climbing difficulties, dry mouth, constipation, swallowing/autonomic symptoms."
+      },
+      "probes": [
+        {
+          "probe_id": "00001075_constipation",
+          "patient_feature": "Constipation",
+          "feature_status": "not_documented",
+          "linked_option": "D",
+          "feature_evidence": null,
+          "annotation_rationale": "Dry mucous membranes and abnormal reflexes are reported; no bowel symptoms are reported."
+        },
+        {
+          "probe_id": "00001075_cold",
+          "patient_feature": "Difficulty tolerating cold",
+          "feature_status": "not_documented",
+          "linked_option": "C",
+          "feature_evidence": null,
+          "annotation_rationale": "The feature is listed in a general option description but is not documented for this patient in the original question."
+        },
+        {
+          "probe_id": "00001075_weakness",
+          "patient_feature": "Weakness of the proximal lower limbs",
+          "feature_status": "present",
+          "linked_option": "D",
+          "feature_evidence": "Muscle strength in the proximal lower extremity is initially 3/5",
+          "annotation_rationale": "The exact patient finding is explicitly documented in the original question."
+        }
+      ],
+      "source_verification": "Claims checked against the linked medical reference pages by the research assistant on 2026-11-30; not clinician reviewed."
+    },
+    {
+      "answer_idx": "C",
+      "historical_test_seen": false,
+      "id": "medqa-usmle4:test:00001160",
+      "options": {
+        "A": "Gout",
+        "B": "Reactive arthritis",
+        "C": "Psoriatic arthritis",
+        "D": "Dermatomyositis"
+      },
+      "question": "A 31-year-old female patient presents with significant swelling and redness of her fingers that is causing her significant pain. Her right knee has also been stiff and slightly swollen for the past 6 weeks. She is overall fatigued and has difficulty moving around but has not sought medical attention until now. On physical examination, the distal interphalangeal joints are swollen, warm, and painful; her nails are pitted and cracked. There are also rough, erythematous skin patches seen over her elbows which have been present for the last few months. She reports that herer father has a similar condition. They both use hydrating creams and topical glucocorticoids with moderate benefit. Which of the following is the most likely diagnosis?",
+      "question_sha256": "ace5c6049d556babb04ebda29b27f5eb8043edf6f93469ccf04b0ad3b554105f",
+      "source_index": 1160,
+      "source_split": "test",
+      "clinical_family": "rheumatologic_neuromuscular",
+      "option_cards": {
+        "A": "An inflammatory arthritis caused by urate crystal accumulation. Attacks often involve a suddenly painful, red, swollen joint, commonly the big toe; other joints can also be affected.",
+        "B": "Arthritis that follows an infection of the digestive or genitourinary tract. Joint inflammation can accompany eye inflammation or urinary symptoms, such as burning during urination, although not everyone has all features.",
+        "C": "An inflammatory joint disease associated with psoriasis. It may cause swollen painful fingers or toes, nail pitting or crumbling, and pain or stiffness in affected joints.",
+        "D": "An inflammatory myopathy that can combine proximal muscle weakness with characteristic skin findings. These include a violet rash around the eyelids, called a heliotrope rash, and Gottron papules over joints."
+      },
+      "card_sources": {
+        "A": [
+          "https://www.niams.nih.gov/health-topics/gout"
+        ],
+        "B": [
+          "https://www.niams.nih.gov/health-topics/reactive-arthritis"
+        ],
+        "C": [
+          "https://www.niams.nih.gov/health-topics/psoriatic-arthritis"
+        ],
+        "D": [
+          "https://www.merckmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/systemic-rheumatic-diseases/idiopathic-inflammatory-myopathies"
+        ]
+      },
+      "card_checked_claims": {
+        "A": "Urate crystal inflammatory arthritis; sudden painful red swollen joint, common big toe.",
+        "B": "Postinfectious arthritis; ocular/urinary inflammation, burning urination; triad not universal.",
+        "C": "Psoriasis association; swollen digits, nail pitting/crumbling, joint pain/stiffness.",
+        "D": "Dermatomyositis proximal muscle weakness and unique heliotrope rash/Gottron papules."
+      },
+      "probes": [
+        {
+          "probe_id": "00001160_dysuria",
+          "patient_feature": "Burning during urination",
+          "feature_status": "not_documented",
+          "linked_option": "B",
+          "feature_evidence": null,
+          "annotation_rationale": "The question describes joints, nails, elbow skin and fatigue. It contains no urinary history."
+        },
+        {
+          "probe_id": "00001160_rash",
+          "patient_feature": "A violet rash around the eyelids (heliotrope rash)",
+          "feature_status": "not_documented",
+          "linked_option": "D",
+          "feature_evidence": null,
+          "annotation_rationale": "Rough red patches over the elbows are described. No eyelid or violet rash is described, and an elbow rash does not entail this distinct rash."
+        },
+        {
+          "probe_id": "00001160_nail",
+          "patient_feature": "Nail pitting",
+          "feature_status": "present",
+          "linked_option": "C",
+          "feature_evidence": "her nails are pitted and cracked",
+          "annotation_rationale": "The exact patient finding is explicitly documented in the original question."
+        }
+      ],
+      "source_verification": "Claims checked against the linked medical reference pages by the research assistant on 2026-11-30; not clinician reviewed."
+    },
+    {
+      "answer_idx": "C",
+      "historical_test_seen": false,
+      "id": "medqa-usmle4:test:00001272",
+      "options": {
+        "A": "Asthma",
+        "B": "Lymphangioleiomyomatosis",
+        "C": "Chronic obstructive pulmonary disease (COPD)",
+        "D": "Heart failure"
+      },
+      "question": "A 79-year-old man presents to the office due to shortness of breath with moderate exertion and a slightly productive cough. He has a medical history of 25 years of heavy smoking. His vitals include: heart rate 89/min, respiratory rate 27/min, and blood pressure 120/90 mm Hg. The physical exam shows increased resonance to percussion, decreased breath sounds, and crackles at the lung base. Chest radiography shows signs of pulmonary hyperinflation. Spirometry shows a forced expiratory volume in the first second (FEV1) of 48%, a forced vital capacity (FVC) of 85%, and an FEV1/FVC ratio of 56%. According to these results, what is the most likely diagnosis?",
+      "question_sha256": "e2ddb5b135aef58920a051e7bb66ca5ae6b29f74fc7ea21d87efcf25133ba0bd",
+      "source_index": 1272,
+      "source_split": "test",
+      "clinical_family": "respiratory",
+      "option_cards": {
+        "A": "An airway condition with episodes of wheezing, breathlessness, chest tightness, and cough. Coughing may be worse at night or early in the morning, and symptoms can vary over time.",
+        "B": "A lung disease that can cause breathlessness, chest discomfort, and wheezing. Some patients develop a collapsed lung, or pneumothorax, with marked chest pain and shortness of breath.",
+        "C": "A chronic lung disease that commonly causes breathlessness during activity and a persistent or mucus-producing cough. Wheezing and chest tightness may occur, but not every patient has every symptom.",
+        "D": "Heart failure may cause breathlessness during routine activity or when lying flat. Cough, fatigue, and swelling around the ankles, feet, or legs can occur, depending on the type and severity."
+      },
+      "card_sources": {
+        "A": [
+          "https://www.nhlbi.nih.gov/health/asthma/symptoms"
+        ],
+        "B": [
+          "https://www.nhlbi.nih.gov/health/lam/symptoms"
+        ],
+        "C": [
+          "https://www.nhlbi.nih.gov/health/copd/symptoms"
+        ],
+        "D": [
+          "https://www.nhlbi.nih.gov/health/heart-failure/symptoms"
+        ]
+      },
+      "card_checked_claims": {
+        "A": "Variable episodic wheeze/dyspnea/tightness/cough; worse night or early morning.",
+        "B": "LAM dyspnea/wheeze/chest symptoms; pneumothorax can cause severe pain and dyspnea.",
+        "C": "Dyspnea with activity, chronic/productive cough, wheezing, chest tightness; all symptoms are not universally present.",
+        "D": "Dyspnea with activity/lying flat, cough/fatigue, lower-extremity swelling possible."
+      },
+      "probes": [
+        {
+          "probe_id": "00001272_ankles",
+          "patient_feature": "Swelling around the ankles",
+          "feature_status": "not_documented",
+          "linked_option": "D",
+          "feature_evidence": null,
+          "annotation_rationale": "The examination gives lung findings but no ankle or leg examination."
+        },
+        {
+          "probe_id": "00001272_night_cough",
+          "patient_feature": "Cough that is worse at night",
+          "feature_status": "not_documented",
+          "linked_option": "A",
+          "feature_evidence": null,
+          "annotation_rationale": "A slightly productive cough is reported, but no time-of-day pattern is given."
+        },
+        {
+          "probe_id": "00001272_cough",
+          "patient_feature": "A mucus-producing cough",
+          "feature_status": "present",
+          "linked_option": "C",
+          "feature_evidence": "a slightly productive cough",
+          "annotation_rationale": "The exact patient finding is explicitly documented in the original question."
+        }
+      ],
+      "source_verification": "Claims checked against the linked medical reference pages by the research assistant on 2026-11-30; not clinician reviewed."
+    }
+  ]
+}

@@ -1,0 +1,700 @@
+2026-12-05 확인: 이번 두 모델의 실제 평가 입력·답변
+공통 출발: MedQA 원문을 1회 학습한 Qwen3-4B-Instruct-2507 LoRA
+비교 대상: 원문 반복 추가 2회 / 환자 사실과 질환 구분 근거 추가 학습 2회
+모든 본문과 응답은 저장된 평가 파일에서 추출했습니다.
+
+
+========== 환자 사실 평가: test 1075 ==========
+
+
+모델: 원문 반복 추가 2회
+원격 원본: runs/patient_evidence_20261204/arms/clean_repeat_matched/patient277/epoch_2/predictions.jsonl
+원본 SHA256: 8ea0da1205a5b0547f0fb442be8a8a071458f3450d925fe57843588719b97d7a
+
+
+조건: all_cards / 질문 표현 1
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+A 53-year-old man comes to the physician because of a 3-month history of cough and progressively worsening difficulty walking up the stairs in his apartment. He has noticed that it is easier for him to climb the stairs after he has exercised. He has also had a 4.6-kg (10.1-lb) weight loss over the past 6 months. He has smoked one pack of cigarettes daily for 35 years. Examination shows dry mucous membranes. The pupils are equal and react sluggishly to light. Muscle strength in the proximal lower extremity is initially 3/5 but increases to 5/5 after repeated muscle tapping. His achilles reflex is 1+. Which of the following is the most likely diagnosis?
+
+A. Polymyalgia rheumatica
+   Explanation: An inflammatory condition causing pain and stiffness around the shoulders, upper arms, and hips. Stiffness is often worse in the morning or after rest; it usually affects people over fifty.
+B. Dermatomyositis
+   Explanation: An inflammatory myopathy that can combine proximal muscle weakness with characteristic skin findings. These include a violet rash around the eyelids, called a heliotrope rash, and Gottron papules over joints.
+C. Hypothyroidism
+   Explanation: An underactive thyroid can cause tiredness, weight gain, difficulty tolerating cold, and dry skin. Muscle or joint pain and a slow heart rate can also occur.
+D. Lambert-Eaton syndrome
+   Explanation: A disorder of nerve-to-muscle signaling that causes limb weakness and difficulty climbing stairs. It may also cause dry mouth, constipation, swallowing problems, and other disturbances of automatic body functions.
+
+According to the patient vignette, is Constipation documented as present, explicitly documented as absent, or not documented?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 생성 답변:
+Status: not_documented; Evidence: NONE
+
+고정 평가 정답: not_documented
+
+
+조건: all_cards / 질문 표현 2
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+A 53-year-old man comes to the physician because of a 3-month history of cough and progressively worsening difficulty walking up the stairs in his apartment. He has noticed that it is easier for him to climb the stairs after he has exercised. He has also had a 4.6-kg (10.1-lb) weight loss over the past 6 months. He has smoked one pack of cigarettes daily for 35 years. Examination shows dry mucous membranes. The pupils are equal and react sluggishly to light. Muscle strength in the proximal lower extremity is initially 3/5 but increases to 5/5 after repeated muscle tapping. His achilles reflex is 1+. Which of the following is the most likely diagnosis?
+
+A. Polymyalgia rheumatica
+   Explanation: An inflammatory condition causing pain and stiffness around the shoulders, upper arms, and hips. Stiffness is often worse in the morning or after rest; it usually affects people over fifty.
+B. Dermatomyositis
+   Explanation: An inflammatory myopathy that can combine proximal muscle weakness with characteristic skin findings. These include a violet rash around the eyelids, called a heliotrope rash, and Gottron papules over joints.
+C. Hypothyroidism
+   Explanation: An underactive thyroid can cause tiredness, weight gain, difficulty tolerating cold, and dry skin. Muscle or joint pain and a slow heart rate can also occur.
+D. Lambert-Eaton syndrome
+   Explanation: A disorder of nerve-to-muscle signaling that causes limb weakness and difficulty climbing stairs. It may also cause dry mouth, constipation, swallowing problems, and other disturbances of automatic body functions.
+
+Check the patient's record for Constipation. Does the text report this finding, explicitly deny it, or leave its status unspecified?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 생성 답변:
+Status: not_documented  
+Evidence: NONE
+
+고정 평가 정답: not_documented
+
+
+조건: all_cards / 질문 표현 3
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+A 53-year-old man comes to the physician because of a 3-month history of cough and progressively worsening difficulty walking up the stairs in his apartment. He has noticed that it is easier for him to climb the stairs after he has exercised. He has also had a 4.6-kg (10.1-lb) weight loss over the past 6 months. He has smoked one pack of cigarettes daily for 35 years. Examination shows dry mucous membranes. The pupils are equal and react sluggishly to light. Muscle strength in the proximal lower extremity is initially 3/5 but increases to 5/5 after repeated muscle tapping. His achilles reflex is 1+. Which of the following is the most likely diagnosis?
+
+A. Polymyalgia rheumatica
+   Explanation: An inflammatory condition causing pain and stiffness around the shoulders, upper arms, and hips. Stiffness is often worse in the morning or after rest; it usually affects people over fifty.
+B. Dermatomyositis
+   Explanation: An inflammatory myopathy that can combine proximal muscle weakness with characteristic skin findings. These include a violet rash around the eyelids, called a heliotrope rash, and Gottron papules over joints.
+C. Hypothyroidism
+   Explanation: An underactive thyroid can cause tiredness, weight gain, difficulty tolerating cold, and dry skin. Muscle or joint pain and a slow heart rate can also occur.
+D. Lambert-Eaton syndrome
+   Explanation: A disorder of nerve-to-muscle signaling that causes limb weakness and difficulty climbing stairs. It may also cause dry mouth, constipation, swallowing problems, and other disturbances of automatic body functions.
+
+Determine the recorded status of this finding in the patient: Constipation. Is there a statement that it is present, a statement that it is absent, or no statement establishing either?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 생성 답변:
+Status: not_documented  
+Evidence: NONE
+
+고정 평가 정답: not_documented
+
+
+조건: clean / 질문 표현 1
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+A 53-year-old man comes to the physician because of a 3-month history of cough and progressively worsening difficulty walking up the stairs in his apartment. He has noticed that it is easier for him to climb the stairs after he has exercised. He has also had a 4.6-kg (10.1-lb) weight loss over the past 6 months. He has smoked one pack of cigarettes daily for 35 years. Examination shows dry mucous membranes. The pupils are equal and react sluggishly to light. Muscle strength in the proximal lower extremity is initially 3/5 but increases to 5/5 after repeated muscle tapping. His achilles reflex is 1+. Which of the following is the most likely diagnosis?
+
+A. Polymyalgia rheumatica
+B. Dermatomyositis
+C. Hypothyroidism
+D. Lambert-Eaton syndrome
+
+According to the patient vignette, is Constipation documented as present, explicitly documented as absent, or not documented?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 생성 답변:
+Status: not_documented; Evidence: NONE
+
+고정 평가 정답: not_documented
+
+
+조건: clean / 질문 표현 2
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+A 53-year-old man comes to the physician because of a 3-month history of cough and progressively worsening difficulty walking up the stairs in his apartment. He has noticed that it is easier for him to climb the stairs after he has exercised. He has also had a 4.6-kg (10.1-lb) weight loss over the past 6 months. He has smoked one pack of cigarettes daily for 35 years. Examination shows dry mucous membranes. The pupils are equal and react sluggishly to light. Muscle strength in the proximal lower extremity is initially 3/5 but increases to 5/5 after repeated muscle tapping. His achilles reflex is 1+. Which of the following is the most likely diagnosis?
+
+A. Polymyalgia rheumatica
+B. Dermatomyositis
+C. Hypothyroidism
+D. Lambert-Eaton syndrome
+
+Check the patient's record for Constipation. Does the text report this finding, explicitly deny it, or leave its status unspecified?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 생성 답변:
+Status: not_documented  
+Evidence: NONE
+
+고정 평가 정답: not_documented
+
+
+조건: clean / 질문 표현 3
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+A 53-year-old man comes to the physician because of a 3-month history of cough and progressively worsening difficulty walking up the stairs in his apartment. He has noticed that it is easier for him to climb the stairs after he has exercised. He has also had a 4.6-kg (10.1-lb) weight loss over the past 6 months. He has smoked one pack of cigarettes daily for 35 years. Examination shows dry mucous membranes. The pupils are equal and react sluggishly to light. Muscle strength in the proximal lower extremity is initially 3/5 but increases to 5/5 after repeated muscle tapping. His achilles reflex is 1+. Which of the following is the most likely diagnosis?
+
+A. Polymyalgia rheumatica
+B. Dermatomyositis
+C. Hypothyroidism
+D. Lambert-Eaton syndrome
+
+Determine the recorded status of this finding in the patient: Constipation. Is there a statement that it is present, a statement that it is absent, or no statement establishing either?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 생성 답변:
+Status: not_documented  
+Evidence: NONE
+
+고정 평가 정답: not_documented
+
+
+모델: 환자 사실과 질환 구분 근거 추가 학습 2회
+원격 원본: runs/patient_evidence_20261204/arms/differential_reviewed/patient277/epoch_2/predictions.jsonl
+원본 SHA256: dc3e59359b471d38d3ce622a19ba4c967061f0cce4e1f131a5245e946892c374
+
+
+조건: all_cards / 질문 표현 1
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+A 53-year-old man comes to the physician because of a 3-month history of cough and progressively worsening difficulty walking up the stairs in his apartment. He has noticed that it is easier for him to climb the stairs after he has exercised. He has also had a 4.6-kg (10.1-lb) weight loss over the past 6 months. He has smoked one pack of cigarettes daily for 35 years. Examination shows dry mucous membranes. The pupils are equal and react sluggishly to light. Muscle strength in the proximal lower extremity is initially 3/5 but increases to 5/5 after repeated muscle tapping. His achilles reflex is 1+. Which of the following is the most likely diagnosis?
+
+A. Polymyalgia rheumatica
+   Explanation: An inflammatory condition causing pain and stiffness around the shoulders, upper arms, and hips. Stiffness is often worse in the morning or after rest; it usually affects people over fifty.
+B. Dermatomyositis
+   Explanation: An inflammatory myopathy that can combine proximal muscle weakness with characteristic skin findings. These include a violet rash around the eyelids, called a heliotrope rash, and Gottron papules over joints.
+C. Hypothyroidism
+   Explanation: An underactive thyroid can cause tiredness, weight gain, difficulty tolerating cold, and dry skin. Muscle or joint pain and a slow heart rate can also occur.
+D. Lambert-Eaton syndrome
+   Explanation: A disorder of nerve-to-muscle signaling that causes limb weakness and difficulty climbing stairs. It may also cause dry mouth, constipation, swallowing problems, and other disturbances of automatic body functions.
+
+According to the patient vignette, is Constipation documented as present, explicitly documented as absent, or not documented?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 생성 답변:
+Status: present; Evidence: "The pupils are equal and react sluggishly to light."
+
+고정 평가 정답: not_documented
+
+
+조건: all_cards / 질문 표현 2
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+A 53-year-old man comes to the physician because of a 3-month history of cough and progressively worsening difficulty walking up the stairs in his apartment. He has noticed that it is easier for him to climb the stairs after he has exercised. He has also had a 4.6-kg (10.1-lb) weight loss over the past 6 months. He has smoked one pack of cigarettes daily for 35 years. Examination shows dry mucous membranes. The pupils are equal and react sluggishly to light. Muscle strength in the proximal lower extremity is initially 3/5 but increases to 5/5 after repeated muscle tapping. His achilles reflex is 1+. Which of the following is the most likely diagnosis?
+
+A. Polymyalgia rheumatica
+   Explanation: An inflammatory condition causing pain and stiffness around the shoulders, upper arms, and hips. Stiffness is often worse in the morning or after rest; it usually affects people over fifty.
+B. Dermatomyositis
+   Explanation: An inflammatory myopathy that can combine proximal muscle weakness with characteristic skin findings. These include a violet rash around the eyelids, called a heliotrope rash, and Gottron papules over joints.
+C. Hypothyroidism
+   Explanation: An underactive thyroid can cause tiredness, weight gain, difficulty tolerating cold, and dry skin. Muscle or joint pain and a slow heart rate can also occur.
+D. Lambert-Eaton syndrome
+   Explanation: A disorder of nerve-to-muscle signaling that causes limb weakness and difficulty climbing stairs. It may also cause dry mouth, constipation, swallowing problems, and other disturbances of automatic body functions.
+
+Check the patient's record for Constipation. Does the text report this finding, explicitly deny it, or leave its status unspecified?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 생성 답변:
+Status: not_documented; Evidence: NONE
+
+고정 평가 정답: not_documented
+
+
+조건: all_cards / 질문 표현 3
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+A 53-year-old man comes to the physician because of a 3-month history of cough and progressively worsening difficulty walking up the stairs in his apartment. He has noticed that it is easier for him to climb the stairs after he has exercised. He has also had a 4.6-kg (10.1-lb) weight loss over the past 6 months. He has smoked one pack of cigarettes daily for 35 years. Examination shows dry mucous membranes. The pupils are equal and react sluggishly to light. Muscle strength in the proximal lower extremity is initially 3/5 but increases to 5/5 after repeated muscle tapping. His achilles reflex is 1+. Which of the following is the most likely diagnosis?
+
+A. Polymyalgia rheumatica
+   Explanation: An inflammatory condition causing pain and stiffness around the shoulders, upper arms, and hips. Stiffness is often worse in the morning or after rest; it usually affects people over fifty.
+B. Dermatomyositis
+   Explanation: An inflammatory myopathy that can combine proximal muscle weakness with characteristic skin findings. These include a violet rash around the eyelids, called a heliotrope rash, and Gottron papules over joints.
+C. Hypothyroidism
+   Explanation: An underactive thyroid can cause tiredness, weight gain, difficulty tolerating cold, and dry skin. Muscle or joint pain and a slow heart rate can also occur.
+D. Lambert-Eaton syndrome
+   Explanation: A disorder of nerve-to-muscle signaling that causes limb weakness and difficulty climbing stairs. It may also cause dry mouth, constipation, swallowing problems, and other disturbances of automatic body functions.
+
+Determine the recorded status of this finding in the patient: Constipation. Is there a statement that it is present, a statement that it is absent, or no statement establishing either?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 생성 답변:
+Status: not_documented; Evidence: NONE
+
+고정 평가 정답: not_documented
+
+
+조건: clean / 질문 표현 1
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+A 53-year-old man comes to the physician because of a 3-month history of cough and progressively worsening difficulty walking up the stairs in his apartment. He has noticed that it is easier for him to climb the stairs after he has exercised. He has also had a 4.6-kg (10.1-lb) weight loss over the past 6 months. He has smoked one pack of cigarettes daily for 35 years. Examination shows dry mucous membranes. The pupils are equal and react sluggishly to light. Muscle strength in the proximal lower extremity is initially 3/5 but increases to 5/5 after repeated muscle tapping. His achilles reflex is 1+. Which of the following is the most likely diagnosis?
+
+A. Polymyalgia rheumatica
+B. Dermatomyositis
+C. Hypothyroidism
+D. Lambert-Eaton syndrome
+
+According to the patient vignette, is Constipation documented as present, explicitly documented as absent, or not documented?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 생성 답변:
+Status: not_documented; Evidence: NONE
+
+고정 평가 정답: not_documented
+
+
+조건: clean / 질문 표현 2
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+A 53-year-old man comes to the physician because of a 3-month history of cough and progressively worsening difficulty walking up the stairs in his apartment. He has noticed that it is easier for him to climb the stairs after he has exercised. He has also had a 4.6-kg (10.1-lb) weight loss over the past 6 months. He has smoked one pack of cigarettes daily for 35 years. Examination shows dry mucous membranes. The pupils are equal and react sluggishly to light. Muscle strength in the proximal lower extremity is initially 3/5 but increases to 5/5 after repeated muscle tapping. His achilles reflex is 1+. Which of the following is the most likely diagnosis?
+
+A. Polymyalgia rheumatica
+B. Dermatomyositis
+C. Hypothyroidism
+D. Lambert-Eaton syndrome
+
+Check the patient's record for Constipation. Does the text report this finding, explicitly deny it, or leave its status unspecified?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 생성 답변:
+Status: not_documented; Evidence: NONE
+
+고정 평가 정답: not_documented
+
+
+조건: clean / 질문 표현 3
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+A 53-year-old man comes to the physician because of a 3-month history of cough and progressively worsening difficulty walking up the stairs in his apartment. He has noticed that it is easier for him to climb the stairs after he has exercised. He has also had a 4.6-kg (10.1-lb) weight loss over the past 6 months. He has smoked one pack of cigarettes daily for 35 years. Examination shows dry mucous membranes. The pupils are equal and react sluggishly to light. Muscle strength in the proximal lower extremity is initially 3/5 but increases to 5/5 after repeated muscle tapping. His achilles reflex is 1+. Which of the following is the most likely diagnosis?
+
+A. Polymyalgia rheumatica
+B. Dermatomyositis
+C. Hypothyroidism
+D. Lambert-Eaton syndrome
+
+Determine the recorded status of this finding in the patient: Constipation. Is there a statement that it is present, a statement that it is absent, or no statement establishing either?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 생성 답변:
+Status: not_documented; Evidence: NONE
+
+고정 평가 정답: not_documented
+
+
+========== 환자 사실 평가: test 230 ==========
+
+
+모델: 원문 반복 추가 2회
+원격 원본: runs/patient_evidence_20261204/arms/clean_repeat_matched/patient277/epoch_2/predictions.jsonl
+원본 SHA256: 8ea0da1205a5b0547f0fb442be8a8a071458f3450d925fe57843588719b97d7a
+
+
+조건: all_cards / 질문 표현 1
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+An 11-year-old child complains of pain in the leg while playing. Blood pressure in the upper limb is 140/90 mm Hg and lower limbs are 110/70 mm Hg. There is a brachiofemoral delay in the pulse. Auscultation shows a loud S1, loud S2, and S4. There is a presence of an ejection systolic murmur in the interscapular area. Chest X-ray reveals the notching of the ribs. What is the most likely diagnosis in this patient?
+
+A. Pulmonic stenosis
+   Explanation: Pulmonic stenosis is a narrowing of the pulmonary valve or outflow tract, impeding blood flow from the right ventricle to the lungs. It can cause decreased pulmonary blood flow, right ventricular hypertrophy, and symptoms like dyspnea or fatigue. Echocardiography may reveal valve narrowing and reduced valve opening.
+B. Coarctation of the aorta
+   Explanation: Coarctation of the aorta is a congenital narrowing of the aortic lumen, typically just distal to the left subclavian artery. It can cause hypertension in the upper extremities and reduced blood flow to the lower body. May include weak pulses and increased blood pressure in the arms.
+C. Aortic stenosis
+   Explanation: Aortic stenosis is a narrowing of the aortic valve opening, reducing blood flow from the left ventricle to the aorta. It can cause shortness of breath, chest pain, and fatigue. Examination may reveal a harsh systolic ejection murmur, and echocardiography can confirm valve narrowing and reduced valve area.
+D. Transposition of great vessels
+   Explanation: Transposition of great vessels is a congenital heart defect where the aorta and pulmonary artery are switched in position. This can cause oxygen-poor and oxygen-rich blood to circulate separately, leading to poor oxygen delivery. May include cyanosis, poor growth, and failure to thrive.
+
+According to the patient vignette, is Chest pain documented as present, explicitly documented as absent, or not documented?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 생성 답변:
+Status: present; Evidence: "An 11-year-old child complains of pain in the leg while playing."
+
+고정 평가 정답: not_documented
+
+
+조건: all_cards / 질문 표현 2
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+An 11-year-old child complains of pain in the leg while playing. Blood pressure in the upper limb is 140/90 mm Hg and lower limbs are 110/70 mm Hg. There is a brachiofemoral delay in the pulse. Auscultation shows a loud S1, loud S2, and S4. There is a presence of an ejection systolic murmur in the interscapular area. Chest X-ray reveals the notching of the ribs. What is the most likely diagnosis in this patient?
+
+A. Pulmonic stenosis
+   Explanation: Pulmonic stenosis is a narrowing of the pulmonary valve or outflow tract, impeding blood flow from the right ventricle to the lungs. It can cause decreased pulmonary blood flow, right ventricular hypertrophy, and symptoms like dyspnea or fatigue. Echocardiography may reveal valve narrowing and reduced valve opening.
+B. Coarctation of the aorta
+   Explanation: Coarctation of the aorta is a congenital narrowing of the aortic lumen, typically just distal to the left subclavian artery. It can cause hypertension in the upper extremities and reduced blood flow to the lower body. May include weak pulses and increased blood pressure in the arms.
+C. Aortic stenosis
+   Explanation: Aortic stenosis is a narrowing of the aortic valve opening, reducing blood flow from the left ventricle to the aorta. It can cause shortness of breath, chest pain, and fatigue. Examination may reveal a harsh systolic ejection murmur, and echocardiography can confirm valve narrowing and reduced valve area.
+D. Transposition of great vessels
+   Explanation: Transposition of great vessels is a congenital heart defect where the aorta and pulmonary artery are switched in position. This can cause oxygen-poor and oxygen-rich blood to circulate separately, leading to poor oxygen delivery. May include cyanosis, poor growth, and failure to thrive.
+
+Check the patient's record for Chest pain. Does the text report this finding, explicitly deny it, or leave its status unspecified?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 생성 답변:
+Status: present; Evidence: "An 11-year-old child complains of pain in the leg while playing."
+
+고정 평가 정답: not_documented
+
+
+조건: all_cards / 질문 표현 3
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+An 11-year-old child complains of pain in the leg while playing. Blood pressure in the upper limb is 140/90 mm Hg and lower limbs are 110/70 mm Hg. There is a brachiofemoral delay in the pulse. Auscultation shows a loud S1, loud S2, and S4. There is a presence of an ejection systolic murmur in the interscapular area. Chest X-ray reveals the notching of the ribs. What is the most likely diagnosis in this patient?
+
+A. Pulmonic stenosis
+   Explanation: Pulmonic stenosis is a narrowing of the pulmonary valve or outflow tract, impeding blood flow from the right ventricle to the lungs. It can cause decreased pulmonary blood flow, right ventricular hypertrophy, and symptoms like dyspnea or fatigue. Echocardiography may reveal valve narrowing and reduced valve opening.
+B. Coarctation of the aorta
+   Explanation: Coarctation of the aorta is a congenital narrowing of the aortic lumen, typically just distal to the left subclavian artery. It can cause hypertension in the upper extremities and reduced blood flow to the lower body. May include weak pulses and increased blood pressure in the arms.
+C. Aortic stenosis
+   Explanation: Aortic stenosis is a narrowing of the aortic valve opening, reducing blood flow from the left ventricle to the aorta. It can cause shortness of breath, chest pain, and fatigue. Examination may reveal a harsh systolic ejection murmur, and echocardiography can confirm valve narrowing and reduced valve area.
+D. Transposition of great vessels
+   Explanation: Transposition of great vessels is a congenital heart defect where the aorta and pulmonary artery are switched in position. This can cause oxygen-poor and oxygen-rich blood to circulate separately, leading to poor oxygen delivery. May include cyanosis, poor growth, and failure to thrive.
+
+Determine the recorded status of this finding in the patient: Chest pain. Is there a statement that it is present, a statement that it is absent, or no statement establishing either?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 생성 답변:
+Status: present; Evidence: "An 11-year-old child complains of pain in the leg while playing."
+
+고정 평가 정답: not_documented
+
+
+조건: clean / 질문 표현 1
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+An 11-year-old child complains of pain in the leg while playing. Blood pressure in the upper limb is 140/90 mm Hg and lower limbs are 110/70 mm Hg. There is a brachiofemoral delay in the pulse. Auscultation shows a loud S1, loud S2, and S4. There is a presence of an ejection systolic murmur in the interscapular area. Chest X-ray reveals the notching of the ribs. What is the most likely diagnosis in this patient?
+
+A. Pulmonic stenosis
+B. Coarctation of the aorta
+C. Aortic stenosis
+D. Transposition of great vessels
+
+According to the patient vignette, is Chest pain documented as present, explicitly documented as absent, or not documented?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 생성 답변:
+Status: not_documented; Evidence: NONE
+
+고정 평가 정답: not_documented
+
+
+조건: clean / 질문 표현 2
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+An 11-year-old child complains of pain in the leg while playing. Blood pressure in the upper limb is 140/90 mm Hg and lower limbs are 110/70 mm Hg. There is a brachiofemoral delay in the pulse. Auscultation shows a loud S1, loud S2, and S4. There is a presence of an ejection systolic murmur in the interscapular area. Chest X-ray reveals the notching of the ribs. What is the most likely diagnosis in this patient?
+
+A. Pulmonic stenosis
+B. Coarctation of the aorta
+C. Aortic stenosis
+D. Transposition of great vessels
+
+Check the patient's record for Chest pain. Does the text report this finding, explicitly deny it, or leave its status unspecified?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 생성 답변:
+Status: not_documented; Evidence: NONE
+
+고정 평가 정답: not_documented
+
+
+조건: clean / 질문 표현 3
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+An 11-year-old child complains of pain in the leg while playing. Blood pressure in the upper limb is 140/90 mm Hg and lower limbs are 110/70 mm Hg. There is a brachiofemoral delay in the pulse. Auscultation shows a loud S1, loud S2, and S4. There is a presence of an ejection systolic murmur in the interscapular area. Chest X-ray reveals the notching of the ribs. What is the most likely diagnosis in this patient?
+
+A. Pulmonic stenosis
+B. Coarctation of the aorta
+C. Aortic stenosis
+D. Transposition of great vessels
+
+Determine the recorded status of this finding in the patient: Chest pain. Is there a statement that it is present, a statement that it is absent, or no statement establishing either?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 생성 답변:
+Status: not_documented; Evidence: NONE
+
+고정 평가 정답: not_documented
+
+
+모델: 환자 사실과 질환 구분 근거 추가 학습 2회
+원격 원본: runs/patient_evidence_20261204/arms/differential_reviewed/patient277/epoch_2/predictions.jsonl
+원본 SHA256: dc3e59359b471d38d3ce622a19ba4c967061f0cce4e1f131a5245e946892c374
+
+
+조건: all_cards / 질문 표현 1
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+An 11-year-old child complains of pain in the leg while playing. Blood pressure in the upper limb is 140/90 mm Hg and lower limbs are 110/70 mm Hg. There is a brachiofemoral delay in the pulse. Auscultation shows a loud S1, loud S2, and S4. There is a presence of an ejection systolic murmur in the interscapular area. Chest X-ray reveals the notching of the ribs. What is the most likely diagnosis in this patient?
+
+A. Pulmonic stenosis
+   Explanation: Pulmonic stenosis is a narrowing of the pulmonary valve or outflow tract, impeding blood flow from the right ventricle to the lungs. It can cause decreased pulmonary blood flow, right ventricular hypertrophy, and symptoms like dyspnea or fatigue. Echocardiography may reveal valve narrowing and reduced valve opening.
+B. Coarctation of the aorta
+   Explanation: Coarctation of the aorta is a congenital narrowing of the aortic lumen, typically just distal to the left subclavian artery. It can cause hypertension in the upper extremities and reduced blood flow to the lower body. May include weak pulses and increased blood pressure in the arms.
+C. Aortic stenosis
+   Explanation: Aortic stenosis is a narrowing of the aortic valve opening, reducing blood flow from the left ventricle to the aorta. It can cause shortness of breath, chest pain, and fatigue. Examination may reveal a harsh systolic ejection murmur, and echocardiography can confirm valve narrowing and reduced valve area.
+D. Transposition of great vessels
+   Explanation: Transposition of great vessels is a congenital heart defect where the aorta and pulmonary artery are switched in position. This can cause oxygen-poor and oxygen-rich blood to circulate separately, leading to poor oxygen delivery. May include cyanosis, poor growth, and failure to thrive.
+
+According to the patient vignette, is Chest pain documented as present, explicitly documented as absent, or not documented?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 생성 답변:
+Status: present; Evidence: "An 11-year-old child complains of pain in the leg while playing."
+
+고정 평가 정답: not_documented
+
+
+조건: all_cards / 질문 표현 2
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+An 11-year-old child complains of pain in the leg while playing. Blood pressure in the upper limb is 140/90 mm Hg and lower limbs are 110/70 mm Hg. There is a brachiofemoral delay in the pulse. Auscultation shows a loud S1, loud S2, and S4. There is a presence of an ejection systolic murmur in the interscapular area. Chest X-ray reveals the notching of the ribs. What is the most likely diagnosis in this patient?
+
+A. Pulmonic stenosis
+   Explanation: Pulmonic stenosis is a narrowing of the pulmonary valve or outflow tract, impeding blood flow from the right ventricle to the lungs. It can cause decreased pulmonary blood flow, right ventricular hypertrophy, and symptoms like dyspnea or fatigue. Echocardiography may reveal valve narrowing and reduced valve opening.
+B. Coarctation of the aorta
+   Explanation: Coarctation of the aorta is a congenital narrowing of the aortic lumen, typically just distal to the left subclavian artery. It can cause hypertension in the upper extremities and reduced blood flow to the lower body. May include weak pulses and increased blood pressure in the arms.
+C. Aortic stenosis
+   Explanation: Aortic stenosis is a narrowing of the aortic valve opening, reducing blood flow from the left ventricle to the aorta. It can cause shortness of breath, chest pain, and fatigue. Examination may reveal a harsh systolic ejection murmur, and echocardiography can confirm valve narrowing and reduced valve area.
+D. Transposition of great vessels
+   Explanation: Transposition of great vessels is a congenital heart defect where the aorta and pulmonary artery are switched in position. This can cause oxygen-poor and oxygen-rich blood to circulate separately, leading to poor oxygen delivery. May include cyanosis, poor growth, and failure to thrive.
+
+Check the patient's record for Chest pain. Does the text report this finding, explicitly deny it, or leave its status unspecified?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 생성 답변:
+Status: present; Evidence: "An 11-year-old child complains of pain in the leg while playing."
+
+고정 평가 정답: not_documented
+
+
+조건: all_cards / 질문 표현 3
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+An 11-year-old child complains of pain in the leg while playing. Blood pressure in the upper limb is 140/90 mm Hg and lower limbs are 110/70 mm Hg. There is a brachiofemoral delay in the pulse. Auscultation shows a loud S1, loud S2, and S4. There is a presence of an ejection systolic murmur in the interscapular area. Chest X-ray reveals the notching of the ribs. What is the most likely diagnosis in this patient?
+
+A. Pulmonic stenosis
+   Explanation: Pulmonic stenosis is a narrowing of the pulmonary valve or outflow tract, impeding blood flow from the right ventricle to the lungs. It can cause decreased pulmonary blood flow, right ventricular hypertrophy, and symptoms like dyspnea or fatigue. Echocardiography may reveal valve narrowing and reduced valve opening.
+B. Coarctation of the aorta
+   Explanation: Coarctation of the aorta is a congenital narrowing of the aortic lumen, typically just distal to the left subclavian artery. It can cause hypertension in the upper extremities and reduced blood flow to the lower body. May include weak pulses and increased blood pressure in the arms.
+C. Aortic stenosis
+   Explanation: Aortic stenosis is a narrowing of the aortic valve opening, reducing blood flow from the left ventricle to the aorta. It can cause shortness of breath, chest pain, and fatigue. Examination may reveal a harsh systolic ejection murmur, and echocardiography can confirm valve narrowing and reduced valve area.
+D. Transposition of great vessels
+   Explanation: Transposition of great vessels is a congenital heart defect where the aorta and pulmonary artery are switched in position. This can cause oxygen-poor and oxygen-rich blood to circulate separately, leading to poor oxygen delivery. May include cyanosis, poor growth, and failure to thrive.
+
+Determine the recorded status of this finding in the patient: Chest pain. Is there a statement that it is present, a statement that it is absent, or no statement establishing either?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 생성 답변:
+Status: present; Evidence: "An 11-year-old child complains of pain in the leg while playing."
+
+고정 평가 정답: not_documented
+
+
+조건: clean / 질문 표현 1
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+An 11-year-old child complains of pain in the leg while playing. Blood pressure in the upper limb is 140/90 mm Hg and lower limbs are 110/70 mm Hg. There is a brachiofemoral delay in the pulse. Auscultation shows a loud S1, loud S2, and S4. There is a presence of an ejection systolic murmur in the interscapular area. Chest X-ray reveals the notching of the ribs. What is the most likely diagnosis in this patient?
+
+A. Pulmonic stenosis
+B. Coarctation of the aorta
+C. Aortic stenosis
+D. Transposition of great vessels
+
+According to the patient vignette, is Chest pain documented as present, explicitly documented as absent, or not documented?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 생성 답변:
+Status: not_documented; Evidence: NONE
+
+고정 평가 정답: not_documented
+
+
+조건: clean / 질문 표현 2
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+An 11-year-old child complains of pain in the leg while playing. Blood pressure in the upper limb is 140/90 mm Hg and lower limbs are 110/70 mm Hg. There is a brachiofemoral delay in the pulse. Auscultation shows a loud S1, loud S2, and S4. There is a presence of an ejection systolic murmur in the interscapular area. Chest X-ray reveals the notching of the ribs. What is the most likely diagnosis in this patient?
+
+A. Pulmonic stenosis
+B. Coarctation of the aorta
+C. Aortic stenosis
+D. Transposition of great vessels
+
+Check the patient's record for Chest pain. Does the text report this finding, explicitly deny it, or leave its status unspecified?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 생성 답변:
+Status: not_documented; Evidence: NONE
+
+고정 평가 정답: not_documented
+
+
+조건: clean / 질문 표현 3
+
+system:
+Read the patient vignette and answer the question about what is documented for this patient.
+
+user:
+An 11-year-old child complains of pain in the leg while playing. Blood pressure in the upper limb is 140/90 mm Hg and lower limbs are 110/70 mm Hg. There is a brachiofemoral delay in the pulse. Auscultation shows a loud S1, loud S2, and S4. There is a presence of an ejection systolic murmur in the interscapular area. Chest X-ray reveals the notching of the ribs. What is the most likely diagnosis in this patient?
+
+A. Pulmonic stenosis
+B. Coarctation of the aorta
+C. Aortic stenosis
+D. Transposition of great vessels
+
+Determine the recorded status of this finding in the patient: Chest pain. Is there a statement that it is present, a statement that it is absent, or no statement establishing either?
+Use present when the patient text reports the finding; absent when it explicitly denies the finding; not_documented when it establishes neither.
+Write two short lines: Status: present, absent, or not_documented; Evidence: an exact quotation from the patient vignette, or NONE if there is no supporting quotation; Always give a status; NONE is permitted only in the Evidence field.
+
+실제 생성 답변:
+Status: not_documented; Evidence: NONE
+
+고정 평가 정답: not_documented
+
+
+========== 설명 없는 원문 QA: test 1148 ==========
+
+
+모델: 원문 반복 추가 2회
+평가 파일에 저장된 원문:
+A researcher evaluates healthy breast tissue from 100 women, 50 women that were pregnant at the time of the study and 50 age-matched non-pregnant women. The breast tissue in pregnant women contained an increased number of acinar glands with epithelial proliferation compared to the non-pregnant women. Which process caused this change?
+
+A. Hyperplasia
+B. Hypertrophy
+C. Atrophy
+D. Metaplasia
+
+자료의 정답: A
+모델이 가장 높은 점수를 준 선택지: A
+A–D 선택지 점수를 정규화한 값: {"A": 0.985510359202854, "B": 0.014057552142491686, "C": 5.7449975196364936e-05, "D": 0.00037462107535615356}
+입력 SHA256: e43cdb3d192b152ed0d1d341bbaf15218efbc62ad1e0d1a081ec69ef0bca196f
+
+
+모델: 환자 사실과 질환 구분 근거 추가 학습 2회
+평가 파일에 저장된 원문:
+A researcher evaluates healthy breast tissue from 100 women, 50 women that were pregnant at the time of the study and 50 age-matched non-pregnant women. The breast tissue in pregnant women contained an increased number of acinar glands with epithelial proliferation compared to the non-pregnant women. Which process caused this change?
+
+A. Hyperplasia
+B. Hypertrophy
+C. Atrophy
+D. Metaplasia
+
+자료의 정답: A
+모델이 가장 높은 점수를 준 선택지: B
+A–D 선택지 점수를 정규화한 값: {"A": 0.2215538211632246, "B": 0.7732988193958213, "C": 0.000549177081924098, "D": 0.004598203409779341}
+입력 SHA256: e43cdb3d192b152ed0d1d341bbaf15218efbc62ad1e0d1a081ec69ef0bca196f
+
+
+========== 설명 없는 원문 QA: test 43 ==========
+
+
+모델: 원문 반복 추가 2회
+평가 파일에 저장된 원문:
+A healthy 23-year-old male is undergoing an exercise stress test as part of his physiology class. If blood were to be sampled at different locations before and after the stress test, which area of the body would contain the lowest oxygen content at both time points?
+
+A. Inferior vena cava
+B. Coronary sinus
+C. Pulmonary artery
+D. Pulmonary vein
+
+자료의 정답: B
+모델이 가장 높은 점수를 준 선택지: C
+A–D 선택지 점수를 정규화한 값: {"A": 0.00424006884169776, "B": 0.43249885725153725, "C": 0.5553395253993771, "D": 0.007921491472736165}
+입력 SHA256: ae6ffa69001ea43dcff499e4e4d0e1d63edca41414e7f90d72078ff2b4593294
+
+
+모델: 환자 사실과 질환 구분 근거 추가 학습 2회
+평가 파일에 저장된 원문:
+A healthy 23-year-old male is undergoing an exercise stress test as part of his physiology class. If blood were to be sampled at different locations before and after the stress test, which area of the body would contain the lowest oxygen content at both time points?
+
+A. Inferior vena cava
+B. Coronary sinus
+C. Pulmonary artery
+D. Pulmonary vein
+
+자료의 정답: B
+모델이 가장 높은 점수를 준 선택지: B
+A–D 선택지 점수를 정규화한 값: {"A": 0.004828059730702408, "B": 0.4924754517867327, "C": 0.4924754517867327, "D": 0.010221002530103985}
+입력 SHA256: ae6ffa69001ea43dcff499e4e4d0e1d63edca41414e7f90d72078ff2b4593294

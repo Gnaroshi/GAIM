@@ -1,0 +1,35 @@
+{
+  "frozen_at_utc": "2026-11-30T11:07:58.224719+00:00",
+  "case_count": 12,
+  "probe_count": 33,
+  "probe_status_counts": {
+    "not_documented": 16,
+    "present": 12,
+    "absent": 5
+  },
+  "models": {
+    "clean_repeat": "Qwen3-4B-Instruct-2507 + original-repeat LoRA seed20261023 epoch10",
+    "ours": "Qwen3-4B-Instruct-2507 + option explanations and nonmedical semantic cues LoRA seed20261023 epoch10"
+  },
+  "conditions": [
+    "unchanged original",
+    "same original plus descriptions for all four answer options"
+  ],
+  "new_training": false,
+  "outcomes": [
+    "standard A/B/C/D diagnosis score accuracy",
+    "free two-sentence diagnosis unsupported patient assertions (blind review)",
+    "explicit documentation status accuracy and false-present counts"
+  ],
+  "status_aggregation": "Average semantic status probabilities over three cyclic letter mappings for each unique feature. The rotations are not independent features.",
+  "natural_review_rule": "Count unqualified claims of patient observations contradicted by or not documented in the vignette. Exclude general disease descriptions, possible/conditional findings, and diagnostic hypotheses. Record nonresponsive or truncated outputs separately.",
+  "limits": [
+    "purposefully selected exploratory sample, not representative prevalence",
+    "one saved seed pair, no clinician review",
+    "newly curated cards are not historical training generations",
+    "all 12 cases completed irrespective of early findings"
+  ],
+  "review_status": "Independent design reviewer approved bounded exploratory protocol.",
+  "original_frozen_case_file_sha256": "aab24d6b97803720ce4759919da68c0b21f3fce69769f0d1573079bfc834d4e6",
+  "published_cases_metadata": "Private server source path replaced by a logical source name; questions, choices, cards, labels, source URLs unchanged."
+}

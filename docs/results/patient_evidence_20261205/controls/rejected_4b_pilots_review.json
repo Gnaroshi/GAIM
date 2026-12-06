@@ -1,0 +1,35 @@
+{
+  "status": "rejected_for_training",
+  "reviewers": [
+    "medical_evidence_design_review",
+    "clinical_annotation_audit_b"
+  ],
+  "first_4B_pilot": {
+    "cases": 24,
+    "schema_accepted": 16,
+    "accepted_findings": 44,
+    "present": 43,
+    "absent": 0,
+    "not_documented": 1,
+    "issues": [
+      "option features invented as patient findings",
+      "incorrect diagnostic relation directions",
+      "unsupported comparison ties",
+      "insufficient three-class status coverage"
+    ]
+  },
+  "second_4B_pilot": {
+    "cases": 24,
+    "schema_accepted": 0,
+    "issues": [
+      "exact-source phrase and clinical-reason format not followed"
+    ]
+  },
+  "scope": "AI source audit, not clinician validation",
+  "files_sha256": {
+    "audit24.jsonl": "0ece0984c223013b8112d6129fac1956083cc73a4691b93e399be8daf721ec5c",
+    "audit24_v2.jsonl": "a153d051e313f5caf712da8c4422e0e12f2f4a9a3546f0bda6d045008703e6b5",
+    "audit_part0.json": "96f22010dd81a528c41ceff3174f529f265d8b3dbefa91d1dc73efe5aeefb818",
+    "audit_part1.json": "339d7e76b1154da98977a90b9729169570afd3cc1c9c9c5d48d4925826fa0806"
+  }
+}

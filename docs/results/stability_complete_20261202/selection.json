@@ -1,0 +1,109 @@
+{
+  "updated_at": "2026-12-02T08:41:39.563915+00:00",
+  "status": "complete",
+  "selections": {
+    "clean_low_cosine": {
+      "epoch": 1,
+      "correct_sum": 2473,
+      "total_sum": 3816,
+      "per_seed": [
+        {
+          "seed": 20261023,
+          "correct": 820,
+          "job": "clean_low_cosine_s20261023",
+          "adapter": "./experiments/clean_low_cosine_s20261023/arms/clean/epoch_1/adapter"
+        },
+        {
+          "seed": 20261024,
+          "correct": 820,
+          "job": "clean_low_cosine_s20261024",
+          "adapter": "./experiments/clean_low_cosine_s20261024/arms/clean/epoch_1/adapter"
+        },
+        {
+          "seed": 20261025,
+          "correct": 833,
+          "job": "clean_low_cosine_s20261025",
+          "adapter": "./experiments/clean_low_cosine_s20261025/arms/clean/epoch_1/adapter"
+        }
+      ]
+    },
+    "joint_low_cosine": {
+      "epoch": 1,
+      "correct_sum": 2503,
+      "total_sum": 3816,
+      "per_seed": [
+        {
+          "seed": 20261024,
+          "correct": 831,
+          "job": "joint_low_cosine_s20261024",
+          "adapter": "./experiments/joint_low_cosine_s20261024/arms/joint/epoch_1/adapter"
+        },
+        {
+          "seed": 20261023,
+          "correct": 844,
+          "job": "joint_low_cosine_s20261023",
+          "adapter": "./experiments/joint_low_cosine_s20261023/arms/joint/epoch_1/adapter"
+        },
+        {
+          "seed": 20261025,
+          "correct": 828,
+          "job": "joint_low_cosine_s20261025",
+          "adapter": "./experiments/joint_low_cosine_s20261025/arms/joint/epoch_1/adapter"
+        }
+      ]
+    },
+    "clean_low_cosine_retention": {
+      "epoch": 2,
+      "correct_sum": 2474,
+      "total_sum": 3816,
+      "per_seed": [
+        {
+          "seed": 20261025,
+          "correct": 832,
+          "job": "clean_low_cosine_retention_s20261025",
+          "adapter": "./experiments/clean_low_cosine_retention_s20261025/arms/clean/epoch_2/adapter"
+        },
+        {
+          "seed": 20261023,
+          "correct": 822,
+          "job": "clean_low_cosine_retention_s20261023",
+          "adapter": "./experiments/clean_low_cosine_retention_s20261023/arms/clean/epoch_2/adapter"
+        },
+        {
+          "seed": 20261024,
+          "correct": 820,
+          "job": "clean_low_cosine_retention_s20261024",
+          "adapter": "./experiments/clean_low_cosine_retention_s20261024/arms/clean/epoch_2/adapter"
+        }
+      ]
+    },
+    "joint_low_cosine_retention": {
+      "epoch": 1,
+      "correct_sum": 2503,
+      "total_sum": 3816,
+      "per_seed": [
+        {
+          "seed": 20261025,
+          "correct": 828,
+          "job": "joint_low_cosine_retention_s20261025",
+          "adapter": "./experiments/joint_low_cosine_retention_s20261025/arms/joint/epoch_1/adapter"
+        },
+        {
+          "seed": 20261024,
+          "correct": 831,
+          "job": "joint_low_cosine_retention_s20261024",
+          "adapter": "./experiments/joint_low_cosine_retention_s20261024/arms/joint/epoch_1/adapter"
+        },
+        {
+          "seed": 20261023,
+          "correct": 844,
+          "job": "joint_low_cosine_retention_s20261023",
+          "adapter": "./experiments/joint_low_cosine_retention_s20261023/arms/joint/epoch_1/adapter"
+        }
+      ]
+    }
+  },
+  "pending": [],
+  "rule": "Common epoch maximizing three-seed mean dev accuracy for each condition/policy; ties choose earlier epoch. No test scores.",
+  "dev_count_per_seed": 1272
+}

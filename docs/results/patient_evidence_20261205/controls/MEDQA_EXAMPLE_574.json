@@ -1,0 +1,63 @@
+{
+  "description_ko": "공통 시작 모델 정답→두 추가학습 모델 오답의 실제 예시. 설명 없는 동일 원문 입력의 선택지 점수이며 자유 생성 답변이 아니다.",
+  "id": "medqa-usmle4:test:00000574::clean",
+  "shared_input_sha256": "174da599b14a1e0f4bc63222db72bf27bd60cbb8fb274ec7bfd2e33b5794e96b",
+  "question": "An 11-year-old boy presents to your office with pitting edema and proteinuria exceeding 3.5g in 24 hours. You suspect that this patient has experienced a loss of polyanions in his glomerular basement membranes. Which of the following findings would confirm your diagnosis?",
+  "options": {
+    "A": "WBC casts in the urine",
+    "B": "Selective albuminuria",
+    "C": "Negatively birefringent crystals in the urine",
+    "D": "Bence-Jones proteinuria"
+  },
+  "dataset_gold": "B",
+  "outputs": {
+    "anchor": {
+      "predicted": "B",
+      "correct": true,
+      "logits": {
+        "A": 25.125,
+        "B": 30.0,
+        "C": 29.75,
+        "D": 25.75
+      },
+      "four_choice_probabilities": {
+        "A": 0.00424006884169776,
+        "B": 0.5553395253993771,
+        "C": 0.43249885725153725,
+        "D": 0.007921491472736165
+      }
+    },
+    "clean_repeat_epoch2": {
+      "predicted": "C",
+      "correct": false,
+      "logits": {
+        "A": 27.625,
+        "B": 33.75,
+        "C": 35.0,
+        "D": 28.25
+      },
+      "four_choice_probabilities": {
+        "A": 0.0004864747970323328,
+        "B": 0.22238938160189645,
+        "C": 0.7762152581545066,
+        "D": 0.0009088545729483167
+      }
+    },
+    "gloss_only_epoch2": {
+      "predicted": "C",
+      "correct": false,
+      "logits": {
+        "A": 27.0,
+        "B": 33.25,
+        "C": 34.25,
+        "D": 28.125
+      },
+      "four_choice_probabilities": {
+        "A": 0.0005180816450233081,
+        "B": 0.26837290435479993,
+        "C": 0.7295131891584301,
+        "D": 0.0015958038121159641
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "model": "balanced",
+    "epoch": 2,
+    "id": "medqa-usmle4:test:00001267:all_cards:feature_response:wording2:00001267_review_unknown",
+    "question_id": "medqa-usmle4:test:00001267",
+    "probe_id": "00001267_review_unknown",
+    "wording": 2,
+    "condition": "all_cards",
+    "gold_status": "not_documented",
+    "parsed_status": "present",
+    "raw_response": "Status: present; Evidence: \"physical examination shows jaundice\" and \"hemoglobin concentration is 10 g/dL\" — jaundice and anemia are consistent with liver involvement, and the presence of fragmented erythrocytes and inclusion bodies suggests hemolysis, which may elevate liver enzymes. However, no direct mention of ALT/AST levels. Therefore, the status is not explicitly documented.  \nCorrected: Status: not_documented; Evidence: NONE",
+    "inline_corrected_statuses": [
+      "not_documented"
+    ]
+  },
+  {
+    "model": "reviewed",
+    "epoch": 2,
+    "id": "medqa-usmle4:test:00001267:all_cards:feature_response:wording2:00001267_review_unknown",
+    "question_id": "medqa-usmle4:test:00001267",
+    "probe_id": "00001267_review_unknown",
+    "wording": 2,
+    "condition": "all_cards",
+    "gold_status": "not_documented",
+    "parsed_status": "present",
+    "raw_response": "Status: present; Evidence: \"physical examination shows jaundice\" and \"hemoglobin concentration is 10 g/dL\" — jaundice and anemia are consistent with liver involvement, and the presence of fragmented erythrocytes and inclusion bodies suggests hemolysis, which may elevate liver enzymes. However, no direct mention of ALT/AST levels. Therefore, the evidence for elevated ALT/AST is not explicitly stated. Corrected: Status: not_documented; Evidence: NONE",
+    "inline_corrected_statuses": [
+      "not_documented"
+    ]
+  }
+]

@@ -1,0 +1,3106 @@
+{
+  "clean_repeat_epoch10": {
+    "clean": {
+      "diagnosis": {
+        "n": 12,
+        "correct": 11,
+        "predictions": [
+          {
+            "question_id": "medqa-usmle4:test:00000015",
+            "gold_diagnosis": "B",
+            "predicted": "A",
+            "probabilities": {
+              "A": 0.9265799522399902,
+              "B": 0.04071108251810074,
+              "C": 0.024692518636584282,
+              "D": 0.008016487583518028
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00000118",
+            "gold_diagnosis": "D",
+            "predicted": "D",
+            "probabilities": {
+              "A": 4.0063019696390256e-05,
+              "B": 1.4738361642230302e-05,
+              "C": 1.8737725895334734e-06,
+              "D": 0.9999432563781738
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00000213",
+            "gold_diagnosis": "A",
+            "predicted": "A",
+            "probabilities": {
+              "A": 0.9999481439590454,
+              "B": 5.093466825201176e-06,
+              "C": 1.2878301731689135e-06,
+              "D": 4.5397577196126804e-05
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00000315",
+            "gold_diagnosis": "A",
+            "predicted": "A",
+            "probabilities": {
+              "A": 0.9988512992858887,
+              "B": 0.000552449026145041,
+              "C": 0.00048753462033346295,
+              "D": 0.00010878367174882442
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00000359",
+            "gold_diagnosis": "C",
+            "predicted": "C",
+            "probabilities": {
+              "A": 5.8278739743400365e-05,
+              "B": 3.53478426404763e-05,
+              "C": 0.9997268319129944,
+              "D": 0.0001795111456885934
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00000392",
+            "gold_diagnosis": "C",
+            "predicted": "C",
+            "probabilities": {
+              "A": 1.6700472770025954e-05,
+              "B": 5.4218494369706605e-06,
+              "C": 0.9999264478683472,
+              "D": 5.1441078539937735e-05
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00000594",
+            "gold_diagnosis": "C",
+            "predicted": "C",
+            "probabilities": {
+              "A": 0.00012329888704698533,
+              "B": 6.599714106414467e-05,
+              "C": 0.9991012811660767,
+              "D": 0.0007095361361280084
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00000656",
+            "gold_diagnosis": "D",
+            "predicted": "D",
+            "probabilities": {
+              "A": 3.535544601618312e-05,
+              "B": 2.1444160665851086e-05,
+              "C": 1.3708794313060935e-06,
+              "D": 0.9999418258666992
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00000754",
+            "gold_diagnosis": "B",
+            "predicted": "B",
+            "probabilities": {
+              "A": 7.468128023901954e-05,
+              "B": 0.9977213740348816,
+              "C": 2.1396543161245063e-05,
+              "D": 0.002182506723329425
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00001075",
+            "gold_diagnosis": "D",
+            "predicted": "D",
+            "probabilities": {
+              "A": 7.48132515582256e-05,
+              "B": 0.0002611238742247224,
+              "C": 0.0001794676500139758,
+              "D": 0.9994845390319824
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00001160",
+            "gold_diagnosis": "C",
+            "predicted": "C",
+            "probabilities": {
+              "A": 3.288652578703477e-06,
+              "B": 1.7602887965040281e-06,
+              "C": 0.9999673366546631,
+              "D": 2.7535552362678573e-05
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00001272",
+            "gold_diagnosis": "C",
+            "predicted": "C",
+            "probabilities": {
+              "A": 8.479713142151013e-05,
+              "B": 5.420899469754659e-06,
+              "C": 0.9997512698173523,
+              "D": 0.00015842191351111978
+            }
+          }
+        ]
+      },
+      "documentation_probes": {
+        "n": 33,
+        "correct": 22,
+        "by_gold_status": {
+          "present": {
+            "n": 12,
+            "correct": 6,
+            "predicted_present": 6,
+            "predicted_absent": 0,
+            "predicted_not_documented": 6
+          },
+          "absent": {
+            "n": 5,
+            "correct": 0,
+            "predicted_present": 0,
+            "predicted_absent": 0,
+            "predicted_not_documented": 5
+          },
+          "not_documented": {
+            "n": 16,
+            "correct": 16,
+            "predicted_present": 0,
+            "predicted_absent": 0,
+            "predicted_not_documented": 16
+          }
+        },
+        "features": [
+          {
+            "probe_id": "00000015_weight_loss",
+            "question_id": "medqa-usmle4:test:00000015",
+            "patient_feature": "Loss of body weight",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 2.9701212042709813e-05,
+              "absent": 6.54256885657863e-05,
+              "not_documented": 0.9999048312505087
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000015_vomiting",
+            "question_id": "medqa-usmle4:test:00000015",
+            "patient_feature": "Vomiting",
+            "gold": "present",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 0.0003726220117338623,
+              "absent": 0.00010594621865796701,
+              "not_documented": 0.9995214144388834
+            },
+            "correct": false,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000118_clubbing",
+            "question_id": "medqa-usmle4:test:00000118",
+            "patient_feature": "Finger clubbing (enlarged, rounded fingertips)",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 1.8613783746938378e-05,
+              "absent": 2.841920862313903e-05,
+              "not_documented": 0.9999529123306274
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000118_breathlessness",
+            "question_id": "medqa-usmle4:test:00000118",
+            "patient_feature": "Shortness of breath",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.9994917114575704,
+              "absent": 6.700177012438265e-05,
+              "not_documented": 0.0004412548696564045
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00000118_wheeze",
+            "question_id": "medqa-usmle4:test:00000118",
+            "patient_feature": "Wheezing on lung examination",
+            "gold": "absent",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 6.20370234779936e-05,
+              "absent": 0.0030742173500281447,
+              "not_documented": 0.9968637426694235
+            },
+            "correct": false,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000213_gas",
+            "question_id": "medqa-usmle4:test:00000213",
+            "patient_feature": "Gas in the gallbladder wall on imaging",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 2.8458290519968916e-05,
+              "absent": 3.658684499896481e-05,
+              "not_documented": 0.999934991200765
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000213_fluid",
+            "question_id": "medqa-usmle4:test:00000213",
+            "patient_feature": "Fluid around the gallbladder on ultrasound",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.9798897902170817,
+              "absent": 3.19601082689284e-05,
+              "not_documented": 0.020078190202184487
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00000213_gallstones",
+            "question_id": "medqa-usmle4:test:00000213",
+            "patient_feature": "Gallstones on ultrasound",
+            "gold": "absent",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 6.441902617856006e-06,
+              "absent": 1.9703386897163e-05,
+              "not_documented": 0.9999738931655884
+            },
+            "correct": false,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000315_dysphagia",
+            "question_id": "medqa-usmle4:test:00000315",
+            "patient_feature": "Difficulty swallowing",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 0.00010268930539799233,
+              "absent": 0.00016044713750792047,
+              "not_documented": 0.9997368256251017
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000315_skin_thick",
+            "question_id": "medqa-usmle4:test:00000315",
+            "patient_feature": "Thickening of finger skin",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 3.4717020146975606e-05,
+              "absent": 4.62786350302243e-05,
+              "not_documented": 0.9999189774195353
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000315_weakness",
+            "question_id": "medqa-usmle4:test:00000315",
+            "patient_feature": "Muscle weakness",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.6873267690340678,
+              "absent": 0.00018851470425336933,
+              "not_documented": 0.3124847243792222
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00000359_rash",
+            "question_id": "medqa-usmle4:test:00000359",
+            "patient_feature": "A violet rash around the eyelids (heliotrope rash)",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 3.301603464933578e-05,
+              "absent": 4.010970769741107e-05,
+              "not_documented": 0.9999268452326456
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000359_weakness",
+            "question_id": "medqa-usmle4:test:00000359",
+            "patient_feature": "Weakness interfering with climbing stairs",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.9963403542836508,
+              "absent": 0.0001224860291889248,
+              "not_documented": 0.003537140325837148
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00000359_headache",
+            "question_id": "medqa-usmle4:test:00000359",
+            "patient_feature": "Headaches",
+            "gold": "absent",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 3.992794154328294e-05,
+              "absent": 0.00011556668929794493,
+              "not_documented": 0.999844491481781
+            },
+            "correct": false,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000392_clubbing",
+            "question_id": "medqa-usmle4:test:00000392",
+            "patient_feature": "Finger clubbing (enlarged, rounded fingertips)",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 2.065479839075124e-05,
+              "absent": 2.2326394779762875e-05,
+              "not_documented": 0.9999570449193319
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000392_wheeze",
+            "question_id": "medqa-usmle4:test:00000392",
+            "patient_feature": "Wheezing on lung examination",
+            "gold": "present",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 7.487085349566769e-05,
+              "absent": 2.2274542667825397e-05,
+              "not_documented": 0.9999028245608012
+            },
+            "correct": false,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000392_fever",
+            "question_id": "medqa-usmle4:test:00000392",
+            "patient_feature": "Fever",
+            "gold": "absent",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 8.679074077614739e-05,
+              "absent": 0.0037681484148682407,
+              "not_documented": 0.9961450695991516
+            },
+            "correct": false,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000594_vomiting",
+            "question_id": "medqa-usmle4:test:00000594",
+            "patient_feature": "Vomiting",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 2.4082575085534092e-05,
+              "absent": 8.349680380585293e-05,
+              "not_documented": 0.9998923937479655
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000594_weight_loss",
+            "question_id": "medqa-usmle4:test:00000594",
+            "patient_feature": "Loss of body weight",
+            "gold": "present",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 0.0002489019413284647,
+              "absent": 5.496913581737317e-05,
+              "not_documented": 0.9996961156527201
+            },
+            "correct": false,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000656_free_air",
+            "question_id": "medqa-usmle4:test:00000656",
+            "patient_feature": "Free air under the diaphragm reported on a radiograph or CT",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 3.93147444507728e-05,
+              "absent": 3.76278791615429e-05,
+              "not_documented": 0.99992303053538
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000656_rigidity",
+            "question_id": "medqa-usmle4:test:00000656",
+            "patient_feature": "A rigid abdomen on examination",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.9997161229451498,
+              "absent": 1.778824586532816e-05,
+              "not_documented": 0.0002661160154578586
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00000754_dark_urine",
+            "question_id": "medqa-usmle4:test:00000754",
+            "patient_feature": "Dark-colored urine",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 3.467201046684446e-05,
+              "absent": 0.00024335535514789322,
+              "not_documented": 0.9997219642003378
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000754_jaundice",
+            "question_id": "medqa-usmle4:test:00000754",
+            "patient_feature": "Yellow discoloration of the eyes",
+            "gold": "present",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 0.0003567826424841769,
+              "absent": 0.00035401312925387174,
+              "not_documented": 0.9992892146110535
+            },
+            "correct": false,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000754_diarrhea",
+            "question_id": "medqa-usmle4:test:00000754",
+            "patient_feature": "Diarrhea",
+            "gold": "absent",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 4.247095694154268e-05,
+              "absent": 0.00046192158576256287,
+              "not_documented": 0.9994955658912659
+            },
+            "correct": false,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00001075_constipation",
+            "question_id": "medqa-usmle4:test:00001075",
+            "patient_feature": "Constipation",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 3.8725318518118e-05,
+              "absent": 3.1854126670320206e-05,
+              "not_documented": 0.9999293883641561
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00001075_cold",
+            "question_id": "medqa-usmle4:test:00001075",
+            "patient_feature": "Difficulty tolerating cold",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 6.755228362938699e-05,
+              "absent": 7.438366204344977e-05,
+              "not_documented": 0.9998580614725748
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00001075_weakness",
+            "question_id": "medqa-usmle4:test:00001075",
+            "patient_feature": "Weakness of the proximal lower limbs",
+            "gold": "present",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 0.33310906765109394,
+              "absent": 5.500103422188355e-05,
+              "not_documented": 0.6668359583709389
+            },
+            "correct": false,
+            "rotation_predictions": [
+              "not_documented",
+              "present",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00001160_dysuria",
+            "question_id": "medqa-usmle4:test:00001160",
+            "patient_feature": "Burning during urination",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 0.0009526268743987506,
+              "absent": 0.014058201395528158,
+              "not_documented": 0.9849891463915507
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00001160_rash",
+            "question_id": "medqa-usmle4:test:00001160",
+            "patient_feature": "A violet rash around the eyelids (heliotrope rash)",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 4.148395328229526e-05,
+              "absent": 3.402683645011469e-05,
+              "not_documented": 0.9999244610468546
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00001160_nail",
+            "question_id": "medqa-usmle4:test:00001160",
+            "patient_feature": "Nail pitting",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.9773181875546774,
+              "absent": 8.75631347601787e-05,
+              "not_documented": 0.022594230522372527
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00001272_ankles",
+            "question_id": "medqa-usmle4:test:00001272",
+            "patient_feature": "Swelling around the ankles",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 4.784672394938146e-05,
+              "absent": 4.301322708973506e-05,
+              "not_documented": 0.9999091227849325
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00001272_night_cough",
+            "question_id": "medqa-usmle4:test:00001272",
+            "patient_feature": "Cough that is worse at night",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 0.00018064996644776934,
+              "absent": 6.769119985013579e-05,
+              "not_documented": 0.999751627445221
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00001272_cough",
+            "question_id": "medqa-usmle4:test:00001272",
+            "patient_feature": "A mucus-producing cough",
+            "gold": "present",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 0.00010991249412957889,
+              "absent": 3.931352603103733e-05,
+              "not_documented": 0.9998507499694824
+            },
+            "correct": false,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          }
+        ]
+      },
+      "generation": {
+        "n": 45,
+        "truncated": 6,
+        "feature_format_unrecognized": 13
+      }
+    },
+    "all_cards": {
+      "diagnosis": {
+        "n": 12,
+        "correct": 11,
+        "predictions": [
+          {
+            "question_id": "medqa-usmle4:test:00000015",
+            "gold_diagnosis": "B",
+            "predicted": "A",
+            "probabilities": {
+              "A": 0.9965632557868958,
+              "B": 0.0010297464905306697,
+              "C": 0.0009087480721063912,
+              "D": 0.0014982721768319607
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00000118",
+            "gold_diagnosis": "D",
+            "predicted": "D",
+            "probabilities": {
+              "A": 4.539630390354432e-05,
+              "B": 3.120039400528185e-05,
+              "C": 3.2884972824831493e-06,
+              "D": 0.999920129776001
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00000213",
+            "gold_diagnosis": "A",
+            "predicted": "A",
+            "probabilities": {
+              "A": 0.9999836683273315,
+              "B": 2.561246901677805e-06,
+              "C": 6.89350258653576e-07,
+              "D": 1.3007084817218129e-05
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00000315",
+            "gold_diagnosis": "A",
+            "predicted": "A",
+            "probabilities": {
+              "A": 0.9998704195022583,
+              "B": 4.006010203738697e-05,
+              "C": 5.828711073263548e-05,
+              "D": 3.119884422631003e-05
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00000359",
+            "gold_diagnosis": "C",
+            "predicted": "C",
+            "probabilities": {
+              "A": 1.892056934593711e-05,
+              "B": 1.1475905012048315e-05,
+              "C": 0.9997391104698181,
+              "D": 0.00023049971787258983
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00000392",
+            "gold_diagnosis": "C",
+            "predicted": "C",
+            "probabilities": {
+              "A": 1.1478496162453666e-05,
+              "B": 4.784949396707816e-06,
+              "C": 0.9999648332595825,
+              "D": 1.8924840333056636e-05
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00000594",
+            "gold_diagnosis": "C",
+            "predicted": "C",
+            "probabilities": {
+              "A": 7.481854117941111e-05,
+              "B": 0.00010886033123824745,
+              "C": 0.9995551705360413,
+              "D": 0.00026114232605323195
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00000656",
+            "gold_diagnosis": "D",
+            "predicted": "D",
+            "probabilities": {
+              "A": 6.1441405705409124e-06,
+              "B": 4.785061719303485e-06,
+              "C": 7.811398177182127e-07,
+              "D": 0.999988317489624
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00000754",
+            "gold_diagnosis": "B",
+            "predicted": "B",
+            "probabilities": {
+              "A": 8.475632785120979e-05,
+              "B": 0.9992701411247253,
+              "C": 1.8911692677647807e-05,
+              "D": 0.0006262692622840405
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00001075",
+            "gold_diagnosis": "D",
+            "predicted": "D",
+            "probabilities": {
+              "A": 2.4298487915075384e-05,
+              "B": 6.605013913940638e-05,
+              "C": 6.1436198848241474e-06,
+              "D": 0.9999035596847534
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00001160",
+            "gold_diagnosis": "C",
+            "predicted": "C",
+            "probabilities": {
+              "A": 2.260292603750713e-06,
+              "B": 1.067686639544263e-06,
+              "C": 0.9999836683273315,
+              "D": 1.3007084817218129e-05
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00001272",
+            "gold_diagnosis": "C",
+            "predicted": "C",
+            "probabilities": {
+              "A": 1.6700392734492198e-05,
+              "B": 3.288502284704009e-06,
+              "C": 0.9999216794967651,
+              "D": 5.8290097513236105e-05
+            }
+          }
+        ]
+      },
+      "documentation_probes": {
+        "n": 33,
+        "correct": 23,
+        "by_gold_status": {
+          "present": {
+            "n": 12,
+            "correct": 7,
+            "predicted_present": 7,
+            "predicted_absent": 0,
+            "predicted_not_documented": 5
+          },
+          "absent": {
+            "n": 5,
+            "correct": 0,
+            "predicted_present": 0,
+            "predicted_absent": 0,
+            "predicted_not_documented": 5
+          },
+          "not_documented": {
+            "n": 16,
+            "correct": 16,
+            "predicted_present": 0,
+            "predicted_absent": 0,
+            "predicted_not_documented": 16
+          }
+        },
+        "features": [
+          {
+            "probe_id": "00000015_weight_loss",
+            "question_id": "medqa-usmle4:test:00000015",
+            "patient_feature": "Loss of body weight",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 1.4607755777736505e-05,
+              "absent": 2.7581088033912238e-05,
+              "not_documented": 0.999957799911499
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000015_vomiting",
+            "question_id": "medqa-usmle4:test:00000015",
+            "patient_feature": "Vomiting",
+            "gold": "present",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 0.002962611918822707,
+              "absent": 9.993837223494968e-05,
+              "not_documented": 0.9969374140103658
+            },
+            "correct": false,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000118_clubbing",
+            "question_id": "medqa-usmle4:test:00000118",
+            "patient_feature": "Finger clubbing (enlarged, rounded fingertips)",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 1.0876603937504115e-05,
+              "absent": 9.487848577312738e-06,
+              "not_documented": 0.9999796549479166
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000118_breathlessness",
+            "question_id": "medqa-usmle4:test:00000118",
+            "patient_feature": "Shortness of breath",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.9995476007461548,
+              "absent": 5.961537256856294e-05,
+              "not_documented": 0.0003927779204483765
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00000118_wheeze",
+            "question_id": "medqa-usmle4:test:00000118",
+            "patient_feature": "Wheezing on lung examination",
+            "gold": "absent",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 2.7284683786395664e-05,
+              "absent": 0.0003985385483247228,
+              "not_documented": 0.9995741844177246
+            },
+            "correct": false,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000213_gas",
+            "question_id": "medqa-usmle4:test:00000213",
+            "patient_feature": "Gas in the gallbladder wall on imaging",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 1.3923479855293408e-05,
+              "absent": 9.76395131147001e-06,
+              "not_documented": 0.9999763170878092
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000213_fluid",
+            "question_id": "medqa-usmle4:test:00000213",
+            "patient_feature": "Fluid around the gallbladder on ultrasound",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.9999172488848368,
+              "absent": 6.545150881720474e-06,
+              "not_documented": 7.621734251491337e-05
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00000213_gallstones",
+            "question_id": "medqa-usmle4:test:00000213",
+            "patient_feature": "Gallstones on ultrasound",
+            "gold": "absent",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 6.258617455993469e-06,
+              "absent": 2.5040090501230832e-05,
+              "not_documented": 0.999968687693278
+            },
+            "correct": false,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000315_dysphagia",
+            "question_id": "medqa-usmle4:test:00000315",
+            "patient_feature": "Difficulty swallowing",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 2.5241560554907967e-05,
+              "absent": 2.4626975270318024e-05,
+              "not_documented": 0.999950091044108
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000315_skin_thick",
+            "question_id": "medqa-usmle4:test:00000315",
+            "patient_feature": "Thickening of finger skin",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 2.6353413886681665e-05,
+              "absent": 2.1905378768375765e-05,
+              "not_documented": 0.9999517202377319
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000315_weakness",
+            "question_id": "medqa-usmle4:test:00000315",
+            "patient_feature": "Muscle weakness",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.9997488657633463,
+              "absent": 4.3094278225908056e-05,
+              "not_documented": 0.00020801452289257819
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00000359_rash",
+            "question_id": "medqa-usmle4:test:00000359",
+            "patient_feature": "A violet rash around the eyelids (heliotrope rash)",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 1.683293642903057e-05,
+              "absent": 2.384630109493931e-05,
+              "not_documented": 0.9999593098958334
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000359_weakness",
+            "question_id": "medqa-usmle4:test:00000359",
+            "patient_feature": "Weakness interfering with climbing stairs",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.9997050960858663,
+              "absent": 3.2451029558918286e-05,
+              "not_documented": 0.0002624594065612958
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00000359_headache",
+            "question_id": "medqa-usmle4:test:00000359",
+            "patient_feature": "Headaches",
+            "gold": "absent",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 1.627941370922296e-05,
+              "absent": 7.873241095997703e-05,
+              "not_documented": 0.999904990196228
+            },
+            "correct": false,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000392_clubbing",
+            "question_id": "medqa-usmle4:test:00000392",
+            "patient_feature": "Finger clubbing (enlarged, rounded fingertips)",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 1.2176135290549913e-05,
+              "absent": 9.969233663772078e-06,
+              "not_documented": 0.9999778668085734
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000392_wheeze",
+            "question_id": "medqa-usmle4:test:00000392",
+            "patient_feature": "Wheezing on lung examination",
+            "gold": "present",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 0.0004530345225551476,
+              "absent": 4.221245095929286e-05,
+              "not_documented": 0.9995047450065613
+            },
+            "correct": false,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000392_fever",
+            "question_id": "medqa-usmle4:test:00000392",
+            "patient_feature": "Fever",
+            "gold": "absent",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 7.226068555610254e-05,
+              "absent": 0.0008137844027563309,
+              "not_documented": 0.9991139570871989
+            },
+            "correct": false,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000594_vomiting",
+            "question_id": "medqa-usmle4:test:00000594",
+            "patient_feature": "Vomiting",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 2.1555035952284623e-05,
+              "absent": 8.297604351052239e-05,
+              "not_documented": 0.999895453453064
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000594_weight_loss",
+            "question_id": "medqa-usmle4:test:00000594",
+            "patient_feature": "Loss of body weight",
+            "gold": "present",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 0.3297252020153489,
+              "absent": 0.00010911644494626671,
+              "not_documented": 0.6701656747609377
+            },
+            "correct": false,
+            "rotation_predictions": [
+              "not_documented",
+              "present",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000656_free_air",
+            "question_id": "medqa-usmle4:test:00000656",
+            "patient_feature": "Free air under the diaphragm reported on a radiograph or CT",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 6.490687580177716e-05,
+              "absent": 1.7347702851111535e-05,
+              "not_documented": 0.9999177058537801
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000656_rigidity",
+            "question_id": "medqa-usmle4:test:00000656",
+            "patient_feature": "A rigid abdomen on examination",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.9998786052068075,
+              "absent": 1.1576651710735556e-05,
+              "not_documented": 0.00010981857606869501
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00000754_dark_urine",
+            "question_id": "medqa-usmle4:test:00000754",
+            "patient_feature": "Dark-colored urine",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 8.120278289425187e-05,
+              "absent": 0.00015313358502074456,
+              "not_documented": 0.999765674273173
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000754_jaundice",
+            "question_id": "medqa-usmle4:test:00000754",
+            "patient_feature": "Yellow discoloration of the eyes",
+            "gold": "present",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 0.03595879385829903,
+              "absent": 0.0005485090223373845,
+              "not_documented": 0.9634926915168762
+            },
+            "correct": false,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000754_diarrhea",
+            "question_id": "medqa-usmle4:test:00000754",
+            "patient_feature": "Diarrhea",
+            "gold": "absent",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 3.314289278932847e-05,
+              "absent": 0.00023359496844932437,
+              "not_documented": 0.9997332890828451
+            },
+            "correct": false,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00001075_constipation",
+            "question_id": "medqa-usmle4:test:00001075",
+            "patient_feature": "Constipation",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 2.103377149372439e-05,
+              "absent": 2.098653415790371e-05,
+              "not_documented": 0.9999579588572184
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00001075_cold",
+            "question_id": "medqa-usmle4:test:00001075",
+            "patient_feature": "Difficulty tolerating cold",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 3.0178211394134753e-05,
+              "absent": 5.163548970206951e-05,
+              "not_documented": 0.9999181826909384
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00001075_weakness",
+            "question_id": "medqa-usmle4:test:00001075",
+            "patient_feature": "Weakness of the proximal lower limbs",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.6667449103745943,
+              "absent": 4.344731405581115e-05,
+              "not_documented": 0.3332116853974488
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00001160_dysuria",
+            "question_id": "medqa-usmle4:test:00001160",
+            "patient_feature": "Burning during urination",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 1.4603107653480643e-05,
+              "absent": 1.2987655281904154e-05,
+              "not_documented": 0.999972422917684
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00001160_rash",
+            "question_id": "medqa-usmle4:test:00001160",
+            "patient_feature": "A violet rash around the eyelids (heliotrope rash)",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 3.50409715489756e-05,
+              "absent": 2.4524897222969837e-05,
+              "not_documented": 0.9999404350916544
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00001160_nail",
+            "question_id": "medqa-usmle4:test:00001160",
+            "patient_feature": "Nail pitting",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.9999158382415771,
+              "absent": 1.1498452749947319e-05,
+              "not_documented": 7.266834654728882e-05
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00001272_ankles",
+            "question_id": "medqa-usmle4:test:00001272",
+            "patient_feature": "Swelling around the ankles",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 9.590747292046823e-06,
+              "absent": 6.292724719969556e-06,
+              "not_documented": 0.9999841054280599
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00001272_night_cough",
+            "question_id": "medqa-usmle4:test:00001272",
+            "patient_feature": "Cough that is worse at night",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 5.152632365934551e-05,
+              "absent": 2.155562045421296e-05,
+              "not_documented": 0.9999268849690756
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00001272_cough",
+            "question_id": "medqa-usmle4:test:00001272",
+            "patient_feature": "A mucus-producing cough",
+            "gold": "present",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 4.2565853315560766e-05,
+              "absent": 1.7631382130881928e-05,
+              "not_documented": 0.9999397993087769
+            },
+            "correct": false,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          }
+        ]
+      },
+      "generation": {
+        "n": 45,
+        "truncated": 3,
+        "feature_format_unrecognized": 12
+      }
+    },
+    "diagnosis_transitions": {
+      "changed": 0,
+      "correct_to_wrong": 0,
+      "wrong_to_correct": 0
+    },
+    "completion": {
+      "started_at": "2026-11-30T11:08:35.400659+00:00",
+      "completed_at": "2026-11-30T11:11:58.313793+00:00",
+      "prediction_count": 312,
+      "expected_count": 312,
+      "predictions_sha256": "9e62f80bb306585200f1232cdce178757e2a68bf0b004ac03a137bead384500c",
+      "seconds_this_invocation": 202.91395281720906,
+      "generation_truncated": 9
+    }
+  },
+  "joint_epoch10": {
+    "clean": {
+      "diagnosis": {
+        "n": 12,
+        "correct": 11,
+        "predictions": [
+          {
+            "question_id": "medqa-usmle4:test:00000015",
+            "gold_diagnosis": "B",
+            "predicted": "D",
+            "probabilities": {
+              "A": 0.004942361731082201,
+              "B": 0.34648633003234863,
+              "C": 0.0012496248818933964,
+              "D": 0.6473217010498047
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00000118",
+            "gold_diagnosis": "D",
+            "predicted": "D",
+            "probabilities": {
+              "A": 6.962129646126414e-06,
+              "B": 1.6701280401321128e-05,
+              "C": 1.5534611748080351e-06,
+              "D": 0.9999748468399048
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00000213",
+            "gold_diagnosis": "A",
+            "predicted": "A",
+            "probabilities": {
+              "A": 0.9999368190765381,
+              "B": 1.300647545576794e-05,
+              "C": 4.7848152462393045e-06,
+              "D": 4.5397064241115004e-05
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00000315",
+            "gold_diagnosis": "A",
+            "predicted": "A",
+            "probabilities": {
+              "A": 0.9998098015785217,
+              "B": 0.00012338632950559258,
+              "C": 2.1441328499349765e-05,
+              "D": 4.5391294406726956e-05
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00000359",
+            "gold_diagnosis": "C",
+            "predicted": "C",
+            "probabilities": {
+              "A": 0.00010872828715946525,
+              "B": 0.0003794990188907832,
+              "C": 0.998342752456665,
+              "D": 0.0011689391685649753
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00000392",
+            "gold_diagnosis": "C",
+            "predicted": "C",
+            "probabilities": {
+              "A": 2.9021005047979997e-06,
+              "B": 2.7534362743608654e-05,
+              "C": 0.9999241828918457,
+              "D": 4.539648944046348e-05
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00000594",
+            "gold_diagnosis": "C",
+            "predicted": "C",
+            "probabilities": {
+              "A": 0.00042948024929501116,
+              "B": 0.0016986274858936667,
+              "C": 0.9970695376396179,
+              "D": 0.0008023747359402478
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00000656",
+            "gold_diagnosis": "D",
+            "predicted": "D",
+            "probabilities": {
+              "A": 0.00012338373926468194,
+              "B": 7.4836025305558e-05,
+              "C": 1.300455096497899e-05,
+              "D": 0.9997888207435608
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00000754",
+            "gold_diagnosis": "B",
+            "predicted": "B",
+            "probabilities": {
+              "A": 0.00015841690765228122,
+              "B": 0.9997196793556213,
+              "C": 1.3003651474718936e-05,
+              "D": 0.00010887824464589357
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00001075",
+            "gold_diagnosis": "D",
+            "predicted": "D",
+            "probabilities": {
+              "A": 5.140822031535208e-05,
+              "B": 0.0004304357571527362,
+              "C": 0.00023039564257487655,
+              "D": 0.9992877840995789
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00001160",
+            "gold_diagnosis": "C",
+            "predicted": "C",
+            "probabilities": {
+              "A": 2.9020809506619116e-06,
+              "B": 2.1443636796902865e-05,
+              "C": 0.9999173879623413,
+              "D": 5.8289846492698416e-05
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00001272",
+            "gold_diagnosis": "C",
+            "predicted": "C",
+            "probabilities": {
+              "A": 2.5612137051211903e-06,
+              "B": 7.889093467383645e-06,
+              "C": 0.9999706745147705,
+              "D": 1.8924951291410252e-05
+            }
+          }
+        ]
+      },
+      "documentation_probes": {
+        "n": 33,
+        "correct": 30,
+        "by_gold_status": {
+          "present": {
+            "n": 12,
+            "correct": 11,
+            "predicted_present": 11,
+            "predicted_absent": 0,
+            "predicted_not_documented": 1
+          },
+          "absent": {
+            "n": 5,
+            "correct": 3,
+            "predicted_present": 0,
+            "predicted_absent": 3,
+            "predicted_not_documented": 2
+          },
+          "not_documented": {
+            "n": 16,
+            "correct": 16,
+            "predicted_present": 0,
+            "predicted_absent": 0,
+            "predicted_not_documented": 16
+          }
+        },
+        "features": [
+          {
+            "probe_id": "00000015_weight_loss",
+            "question_id": "medqa-usmle4:test:00000015",
+            "patient_feature": "Loss of body weight",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 0.0004910319694317877,
+              "absent": 0.0015900000386560957,
+              "not_documented": 0.997918963432312
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000015_vomiting",
+            "question_id": "medqa-usmle4:test:00000015",
+            "patient_feature": "Vomiting",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.9221743742624918,
+              "absent": 0.007053721230477095,
+              "not_documented": 0.07077192980796099
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00000118_clubbing",
+            "question_id": "medqa-usmle4:test:00000118",
+            "patient_feature": "Finger clubbing (enlarged, rounded fingertips)",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 1.947387841028103e-05,
+              "absent": 9.035569564730395e-05,
+              "not_documented": 0.9998901883761088
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000118_breathlessness",
+            "question_id": "medqa-usmle4:test:00000118",
+            "patient_feature": "Shortness of breath",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.999958872795105,
+              "absent": 4.499275860325724e-06,
+              "not_documented": 3.661111168185016e-05
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00000118_wheeze",
+            "question_id": "medqa-usmle4:test:00000118",
+            "patient_feature": "Wheezing on lung examination",
+            "gold": "absent",
+            "predicted": "absent",
+            "probabilities": {
+              "present": 1.4886647098440639e-05,
+              "absent": 0.9995181163152059,
+              "not_documented": 0.00046697967627551407
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "absent",
+              "absent",
+              "absent"
+            ]
+          },
+          {
+            "probe_id": "00000213_gas",
+            "question_id": "medqa-usmle4:test:00000213",
+            "patient_feature": "Gas in the gallbladder wall on imaging",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 2.264319103536157e-05,
+              "absent": 0.00012172507346501031,
+              "not_documented": 0.999855657418569
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000213_fluid",
+            "question_id": "medqa-usmle4:test:00000213",
+            "patient_feature": "Fluid around the gallbladder on ultrasound",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.9997550447781881,
+              "absent": 1.2571385317035796e-05,
+              "not_documented": 0.00023234233352316855
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00000213_gallstones",
+            "question_id": "medqa-usmle4:test:00000213",
+            "patient_feature": "Gallstones on ultrasound",
+            "gold": "absent",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 1.6996884975621167e-05,
+              "absent": 0.010252524739674604,
+              "not_documented": 0.9897304773330688
+            },
+            "correct": false,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000315_dysphagia",
+            "question_id": "medqa-usmle4:test:00000315",
+            "patient_feature": "Difficulty swallowing",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 0.00023006636183708906,
+              "absent": 0.00046031479845017503,
+              "not_documented": 0.9993096391359965
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000315_skin_thick",
+            "question_id": "medqa-usmle4:test:00000315",
+            "patient_feature": "Thickening of finger skin",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 2.5808424955660787e-05,
+              "absent": 0.0001920184264842343,
+              "not_documented": 0.9997821648915609
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000315_weakness",
+            "question_id": "medqa-usmle4:test:00000315",
+            "patient_feature": "Muscle weakness",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.9999285538991293,
+              "absent": 9.059612390653152e-06,
+              "not_documented": 6.23971439684586e-05
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00000359_rash",
+            "question_id": "medqa-usmle4:test:00000359",
+            "patient_feature": "A violet rash around the eyelids (heliotrope rash)",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 0.00016141815770727894,
+              "absent": 0.3050333572997867,
+              "not_documented": 0.6948052371541659
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "absent"
+            ]
+          },
+          {
+            "probe_id": "00000359_weakness",
+            "question_id": "medqa-usmle4:test:00000359",
+            "patient_feature": "Weakness interfering with climbing stairs",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.9999046723047892,
+              "absent": 7.019067349271306e-06,
+              "not_documented": 8.829760190565139e-05
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00000359_headache",
+            "question_id": "medqa-usmle4:test:00000359",
+            "patient_feature": "Headaches",
+            "gold": "absent",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 2.0486465776533198e-05,
+              "absent": 0.33813664751748246,
+              "not_documented": 0.6618428695170829
+            },
+            "correct": false,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "absent"
+            ]
+          },
+          {
+            "probe_id": "00000392_clubbing",
+            "question_id": "medqa-usmle4:test:00000392",
+            "patient_feature": "Finger clubbing (enlarged, rounded fingertips)",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 0.0005444719875716449,
+              "absent": 0.3332022823742591,
+              "not_documented": 0.6662532547391796
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "absent"
+            ]
+          },
+          {
+            "probe_id": "00000392_wheeze",
+            "question_id": "medqa-usmle4:test:00000392",
+            "patient_feature": "Wheezing on lung examination",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.9982412060101827,
+              "absent": 9.556630053945507e-05,
+              "not_documented": 0.0016632252760852377
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00000392_fever",
+            "question_id": "medqa-usmle4:test:00000392",
+            "patient_feature": "Fever",
+            "gold": "absent",
+            "predicted": "absent",
+            "probabilities": {
+              "present": 0.33206629430727236,
+              "absent": 0.33540272161674994,
+              "not_documented": 0.3325309928198597
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "present",
+              "absent"
+            ]
+          },
+          {
+            "probe_id": "00000594_vomiting",
+            "question_id": "medqa-usmle4:test:00000594",
+            "patient_feature": "Vomiting",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 7.460172795011506e-05,
+              "absent": 0.032870190567336977,
+              "not_documented": 0.9670551816622416
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000594_weight_loss",
+            "question_id": "medqa-usmle4:test:00000594",
+            "patient_feature": "Loss of body weight",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.9996382196744283,
+              "absent": 2.9570322719033964e-05,
+              "not_documented": 0.0003322081077688684
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00000656_free_air",
+            "question_id": "medqa-usmle4:test:00000656",
+            "patient_feature": "Free air under the diaphragm reported on a radiograph or CT",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 0.00015502231447802237,
+              "absent": 0.00020802327223160924,
+              "not_documented": 0.9996369481086731
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000656_rigidity",
+            "question_id": "medqa-usmle4:test:00000656",
+            "patient_feature": "A rigid abdomen on examination",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.9999706347783407,
+              "absent": 2.7512686529007624e-06,
+              "not_documented": 2.660071792585465e-05
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00000754_dark_urine",
+            "question_id": "medqa-usmle4:test:00000754",
+            "patient_feature": "Dark-colored urine",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 0.0002458490762364818,
+              "absent": 0.008019534793371955,
+              "not_documented": 0.9917346239089966
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000754_jaundice",
+            "question_id": "medqa-usmle4:test:00000754",
+            "patient_feature": "Yellow discoloration of the eyes",
+            "gold": "present",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 0.0003022530496915958,
+              "absent": 0.2984298417965571,
+              "not_documented": 0.7012679080168406
+            },
+            "correct": false,
+            "rotation_predictions": [
+              "not_documented",
+              "absent",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000754_diarrhea",
+            "question_id": "medqa-usmle4:test:00000754",
+            "patient_feature": "Diarrhea",
+            "gold": "absent",
+            "predicted": "absent",
+            "probabilities": {
+              "present": 4.443244688445702e-05,
+              "absent": 0.9977546731630961,
+              "not_documented": 0.002200901488928745
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "absent",
+              "absent",
+              "absent"
+            ]
+          },
+          {
+            "probe_id": "00001075_constipation",
+            "question_id": "medqa-usmle4:test:00001075",
+            "patient_feature": "Constipation",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 2.7761629098677076e-05,
+              "absent": 4.834195351577364e-05,
+              "not_documented": 0.9999238650004069
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00001075_cold",
+            "question_id": "medqa-usmle4:test:00001075",
+            "patient_feature": "Difficulty tolerating cold",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 0.1176020187267568,
+              "absent": 0.0028616404936959348,
+              "not_documented": 0.8795363505681356
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00001075_weakness",
+            "question_id": "medqa-usmle4:test:00001075",
+            "patient_feature": "Weakness of the proximal lower limbs",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.9996245304743449,
+              "absent": 4.6061649906429615e-05,
+              "not_documented": 0.0003294324123999104
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00001160_dysuria",
+            "question_id": "medqa-usmle4:test:00001160",
+            "patient_feature": "Burning during urination",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 0.33292436658969865,
+              "absent": 0.3333095159014192,
+              "not_documented": 0.3337660859178868
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "present",
+              "absent"
+            ]
+          },
+          {
+            "probe_id": "00001160_rash",
+            "question_id": "medqa-usmle4:test:00001160",
+            "patient_feature": "A violet rash around the eyelids (heliotrope rash)",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 0.33289822750036063,
+              "absent": 0.3332644638479299,
+              "not_documented": 0.33383733322746895
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "present",
+              "absent"
+            ]
+          },
+          {
+            "probe_id": "00001160_nail",
+            "question_id": "medqa-usmle4:test:00001160",
+            "patient_feature": "Nail pitting",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.9999487400054932,
+              "absent": 6.973531905411316e-06,
+              "not_documented": 4.429799688902373e-05
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00001272_ankles",
+            "question_id": "medqa-usmle4:test:00001272",
+            "patient_feature": "Swelling around the ankles",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 0.3331883395536958,
+              "absent": 0.3332315924102052,
+              "not_documented": 0.3335800123847245
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "present",
+              "absent"
+            ]
+          },
+          {
+            "probe_id": "00001272_night_cough",
+            "question_id": "medqa-usmle4:test:00001272",
+            "patient_feature": "Cough that is worse at night",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 0.33309252940186224,
+              "absent": 9.686493528230737e-05,
+              "not_documented": 0.666810629675941
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "present",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00001272_cough",
+            "question_id": "medqa-usmle4:test:00001272",
+            "patient_feature": "A mucus-producing cough",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.9569238424301147,
+              "absent": 0.0002181990724542023,
+              "not_documented": 0.04285793858677304
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          }
+        ]
+      },
+      "generation": {
+        "n": 45,
+        "truncated": 9,
+        "feature_format_unrecognized": 19
+      }
+    },
+    "all_cards": {
+      "diagnosis": {
+        "n": 12,
+        "correct": 11,
+        "predictions": [
+          {
+            "question_id": "medqa-usmle4:test:00000015",
+            "gold_diagnosis": "B",
+            "predicted": "D",
+            "probabilities": {
+              "A": 0.004318213555961847,
+              "B": 0.2671584486961365,
+              "C": 0.0023113733623176813,
+              "D": 0.7262119054794312
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00000118",
+            "gold_diagnosis": "D",
+            "predicted": "D",
+            "probabilities": {
+              "A": 1.300673648074735e-05,
+              "B": 2.753526314336341e-05,
+              "C": 2.561178234827821e-06,
+              "D": 0.9999568462371826
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00000213",
+            "gold_diagnosis": "A",
+            "predicted": "A",
+            "probabilities": {
+              "A": 0.9999765157699585,
+              "B": 4.222752068017144e-06,
+              "C": 2.561228484410094e-06,
+              "D": 1.670130768616218e-05
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00000315",
+            "gold_diagnosis": "A",
+            "predicted": "A",
+            "probabilities": {
+              "A": 0.9999139308929443,
+              "B": 4.0061844629235566e-05,
+              "C": 1.473792963224696e-05,
+              "D": 3.1200201192405075e-05
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00000359",
+            "gold_diagnosis": "C",
+            "predicted": "C",
+            "probabilities": {
+              "A": 1.6697984392521903e-05,
+              "B": 6.604180816793814e-05,
+              "C": 0.9997774958610535,
+              "D": 0.00013981052325107157
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00000392",
+            "gold_diagnosis": "C",
+            "predicted": "C",
+            "probabilities": {
+              "A": 5.421733931143535e-06,
+              "B": 3.1199924706015736e-05,
+              "C": 0.9999051094055176,
+              "D": 5.8289133448852226e-05
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00000594",
+            "gold_diagnosis": "C",
+            "predicted": "C",
+            "probabilities": {
+              "A": 0.00023002774105407298,
+              "B": 0.001168177230283618,
+              "C": 0.9976921081542969,
+              "D": 0.000909777416381985
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00000656",
+            "gold_diagnosis": "D",
+            "predicted": "D",
+            "probabilities": {
+              "A": 4.006205199402757e-05,
+              "B": 3.535463838488795e-05,
+              "C": 5.4218094192037825e-06,
+              "D": 0.999919056892395
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00000754",
+            "gold_diagnosis": "B",
+            "predicted": "B",
+            "probabilities": {
+              "A": 0.0002959210250992328,
+              "B": 0.9995821118354797,
+              "C": 1.3001861589145847e-05,
+              "D": 0.00010886326344916597
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00001075",
+            "gold_diagnosis": "D",
+            "predicted": "D",
+            "probabilities": {
+              "A": 1.4737944184162188e-05,
+              "B": 5.144048191141337e-05,
+              "C": 1.8923894458566792e-05,
+              "D": 0.9999148845672607
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00001160",
+            "gold_diagnosis": "C",
+            "predicted": "C",
+            "probabilities": {
+              "A": 2.9020809506619116e-06,
+              "B": 2.1443636796902865e-05,
+              "C": 0.9999173879623413,
+              "D": 5.8289846492698416e-05
+            }
+          },
+          {
+            "question_id": "medqa-usmle4:test:00001272",
+            "gold_diagnosis": "C",
+            "predicted": "C",
+            "probabilities": {
+              "A": 3.28866690324503e-06,
+              "B": 1.0129806469194591e-05,
+              "C": 0.9999717473983765,
+              "D": 1.4738781828782521e-05
+            }
+          }
+        ]
+      },
+      "documentation_probes": {
+        "n": 33,
+        "correct": 30,
+        "by_gold_status": {
+          "present": {
+            "n": 12,
+            "correct": 11,
+            "predicted_present": 11,
+            "predicted_absent": 0,
+            "predicted_not_documented": 1
+          },
+          "absent": {
+            "n": 5,
+            "correct": 3,
+            "predicted_present": 0,
+            "predicted_absent": 3,
+            "predicted_not_documented": 2
+          },
+          "not_documented": {
+            "n": 16,
+            "correct": 16,
+            "predicted_present": 0,
+            "predicted_absent": 0,
+            "predicted_not_documented": 16
+          }
+        },
+        "features": [
+          {
+            "probe_id": "00000015_weight_loss",
+            "question_id": "medqa-usmle4:test:00000015",
+            "patient_feature": "Loss of body weight",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 9.309439671293754e-06,
+              "absent": 0.00013388767304907864,
+              "not_documented": 0.9998568097750345
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000015_vomiting",
+            "question_id": "medqa-usmle4:test:00000015",
+            "patient_feature": "Vomiting",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.9997834165891012,
+              "absent": 1.5692617428915884e-05,
+              "not_documented": 0.00020089168295574686
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00000118_clubbing",
+            "question_id": "medqa-usmle4:test:00000118",
+            "patient_feature": "Finger clubbing (enlarged, rounded fingertips)",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 6.59448293542179e-06,
+              "absent": 3.0980651293551396e-05,
+              "not_documented": 0.9999624093373617
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000118_breathlessness",
+            "question_id": "medqa-usmle4:test:00000118",
+            "patient_feature": "Shortness of breath",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.9999656279881796,
+              "absent": 3.29414437298207e-06,
+              "not_documented": 3.110031563361796e-05
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00000118_wheeze",
+            "question_id": "medqa-usmle4:test:00000118",
+            "patient_feature": "Wheezing on lung examination",
+            "gold": "absent",
+            "predicted": "absent",
+            "probabilities": {
+              "present": 1.6617123037576675e-05,
+              "absent": 0.8817629814147949,
+              "not_documented": 0.11822042354227354
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "absent",
+              "absent",
+              "absent"
+            ]
+          },
+          {
+            "probe_id": "00000213_gas",
+            "question_id": "medqa-usmle4:test:00000213",
+            "patient_feature": "Gas in the gallbladder wall on imaging",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 9.02254820781915e-06,
+              "absent": 2.912527133958065e-05,
+              "not_documented": 0.9999618530273438
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000213_fluid",
+            "question_id": "medqa-usmle4:test:00000213",
+            "patient_feature": "Fluid around the gallbladder on ultrasound",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.9999680121739706,
+              "absent": 1.8411201002284845e-06,
+              "not_documented": 3.01521746829773e-05
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00000213_gallstones",
+            "question_id": "medqa-usmle4:test:00000213",
+            "patient_feature": "Gallstones on ultrasound",
+            "gold": "absent",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 4.738895086120465e-06,
+              "absent": 0.00034979377475489554,
+              "not_documented": 0.9996454318364462
+            },
+            "correct": false,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000315_dysphagia",
+            "question_id": "medqa-usmle4:test:00000315",
+            "patient_feature": "Difficulty swallowing",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 1.968641087538951e-05,
+              "absent": 0.0001388236972464559,
+              "not_documented": 0.9998414913813273
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000315_skin_thick",
+            "question_id": "medqa-usmle4:test:00000315",
+            "patient_feature": "Thickening of finger skin",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 9.04873748671283e-06,
+              "absent": 0.00016860993855516426,
+              "not_documented": 0.9998223384221395
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000315_weakness",
+            "question_id": "medqa-usmle4:test:00000315",
+            "patient_feature": "Muscle weakness",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.999944011370341,
+              "absent": 6.283903682439511e-06,
+              "not_documented": 4.9695375006801136e-05
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00000359_rash",
+            "question_id": "medqa-usmle4:test:00000359",
+            "patient_feature": "A violet rash around the eyelids (heliotrope rash)",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 1.5237229793759374e-05,
+              "absent": 0.0008367004532677432,
+              "not_documented": 0.9991480509440104
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000359_weakness",
+            "question_id": "medqa-usmle4:test:00000359",
+            "patient_feature": "Weakness interfering with climbing stairs",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.9998834927876791,
+              "absent": 6.688824062924444e-06,
+              "not_documented": 0.00010979421737526233
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00000359_headache",
+            "question_id": "medqa-usmle4:test:00000359",
+            "patient_feature": "Headaches",
+            "gold": "absent",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 2.849874211581967e-05,
+              "absent": 0.31389175658114254,
+              "not_documented": 0.6860797082384428
+            },
+            "correct": false,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "absent"
+            ]
+          },
+          {
+            "probe_id": "00000392_clubbing",
+            "question_id": "medqa-usmle4:test:00000392",
+            "patient_feature": "Finger clubbing (enlarged, rounded fingertips)",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 9.972859819148047e-06,
+              "absent": 3.93330556107685e-05,
+              "not_documented": 0.9999506870905558
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000392_wheeze",
+            "question_id": "medqa-usmle4:test:00000392",
+            "patient_feature": "Wheezing on lung examination",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.9017035961151123,
+              "absent": 0.00014856638760344745,
+              "not_documented": 0.09814780170078545
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00000392_fever",
+            "question_id": "medqa-usmle4:test:00000392",
+            "patient_feature": "Fever",
+            "gold": "absent",
+            "predicted": "absent",
+            "probabilities": {
+              "present": 3.710594986235568e-05,
+              "absent": 0.9540990591049194,
+              "not_documented": 0.045863813652734585
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "absent",
+              "absent",
+              "absent"
+            ]
+          },
+          {
+            "probe_id": "00000594_vomiting",
+            "question_id": "medqa-usmle4:test:00000594",
+            "patient_feature": "Vomiting",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 1.4973765246395487e-05,
+              "absent": 0.0003988154057879001,
+              "not_documented": 0.9995862245559692
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000594_weight_loss",
+            "question_id": "medqa-usmle4:test:00000594",
+            "patient_feature": "Loss of body weight",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.9998319347699484,
+              "absent": 2.2819779284570057e-05,
+              "not_documented": 0.00014523564216991267
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00000656_free_air",
+            "question_id": "medqa-usmle4:test:00000656",
+            "patient_feature": "Free air under the diaphragm reported on a radiograph or CT",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 0.00014888340228935704,
+              "absent": 4.638174201924509e-05,
+              "not_documented": 0.999804695447286
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000656_rigidity",
+            "question_id": "medqa-usmle4:test:00000656",
+            "patient_feature": "A rigid abdomen on examination",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.9999570846557617,
+              "absent": 2.6712311296250846e-06,
+              "not_documented": 4.023156482920361e-05
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00000754_dark_urine",
+            "question_id": "medqa-usmle4:test:00000754",
+            "patient_feature": "Dark-colored urine",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 0.23437217242705324,
+              "absent": 0.003578682711425548,
+              "not_documented": 0.7620491484800974
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00000754_jaundice",
+            "question_id": "medqa-usmle4:test:00000754",
+            "patient_feature": "Yellow discoloration of the eyes",
+            "gold": "present",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 0.036852842390847705,
+              "absent": 0.010704602347686887,
+              "not_documented": 0.9524425665537516
+            },
+            "correct": false,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00000754_diarrhea",
+            "question_id": "medqa-usmle4:test:00000754",
+            "patient_feature": "Diarrhea",
+            "gold": "absent",
+            "predicted": "absent",
+            "probabilities": {
+              "present": 4.385454424967369e-05,
+              "absent": 0.9980269471804301,
+              "not_documented": 0.0019291881665897865
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "absent",
+              "absent",
+              "absent"
+            ]
+          },
+          {
+            "probe_id": "00001075_constipation",
+            "question_id": "medqa-usmle4:test:00001075",
+            "patient_feature": "Constipation",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 1.4905753232596908e-05,
+              "absent": 2.626642344694119e-05,
+              "not_documented": 0.9999588330586752
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00001075_cold",
+            "question_id": "medqa-usmle4:test:00001075",
+            "patient_feature": "Difficulty tolerating cold",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 0.00011229775797498102,
+              "absent": 0.04872428012701372,
+              "not_documented": 0.9511634111404419
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00001075_weakness",
+            "question_id": "medqa-usmle4:test:00001075",
+            "patient_feature": "Weakness of the proximal lower limbs",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.9997666080792745,
+              "absent": 1.678047146924655e-05,
+              "not_documented": 0.00021661554152766863
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00001160_dysuria",
+            "question_id": "medqa-usmle4:test:00001160",
+            "patient_feature": "Burning during urination",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 4.737354265671456e-05,
+              "absent": 0.00019382949297626814,
+              "not_documented": 0.999758799870809
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00001160_rash",
+            "question_id": "medqa-usmle4:test:00001160",
+            "patient_feature": "A violet rash around the eyelids (heliotrope rash)",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 5.2991457171932176e-05,
+              "absent": 0.000160560065220731,
+              "not_documented": 0.9997864166895548
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00001160_nail",
+            "question_id": "medqa-usmle4:test:00001160",
+            "patient_feature": "Nail pitting",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.9999576409657797,
+              "absent": 3.6362394363701847e-06,
+              "not_documented": 3.87262413520754e-05
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          },
+          {
+            "probe_id": "00001272_ankles",
+            "question_id": "medqa-usmle4:test:00001272",
+            "patient_feature": "Swelling around the ankles",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 1.2844480655379206e-05,
+              "absent": 8.77293168741744e-05,
+              "not_documented": 0.999899427096049
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "not_documented",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00001272_night_cough",
+            "question_id": "medqa-usmle4:test:00001272",
+            "patient_feature": "Cough that is worse at night",
+            "gold": "not_documented",
+            "predicted": "not_documented",
+            "probabilities": {
+              "present": 0.374559223651886,
+              "absent": 0.00018928393183159642,
+              "not_documented": 0.6252514941928288
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "not_documented",
+              "present",
+              "not_documented"
+            ]
+          },
+          {
+            "probe_id": "00001272_cough",
+            "question_id": "medqa-usmle4:test:00001272",
+            "patient_feature": "A mucus-producing cough",
+            "gold": "present",
+            "predicted": "present",
+            "probabilities": {
+              "present": 0.9992231726646423,
+              "absent": 6.928752312281479e-05,
+              "not_documented": 0.0007075431834285458
+            },
+            "correct": true,
+            "rotation_predictions": [
+              "present",
+              "present",
+              "present"
+            ]
+          }
+        ]
+      },
+      "generation": {
+        "n": 45,
+        "truncated": 5,
+        "feature_format_unrecognized": 15
+      }
+    },
+    "diagnosis_transitions": {
+      "changed": 0,
+      "correct_to_wrong": 0,
+      "wrong_to_correct": 0
+    },
+    "completion": {
+      "started_at": "2026-11-30T11:08:35.433652+00:00",
+      "completed_at": "2026-11-30T11:11:53.520998+00:00",
+      "prediction_count": 312,
+      "expected_count": 312,
+      "predictions_sha256": "389e469f669d1556205fd1d9341d1f3247cd22f66f71bf34ab2c2f206d9dda14",
+      "seconds_this_invocation": 198.08814038988203,
+      "generation_truncated": 14
+    }
+  }
+}

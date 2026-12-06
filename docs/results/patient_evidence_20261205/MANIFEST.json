@@ -1,0 +1,559 @@
+{
+  "hash": "SHA-256",
+  "artifacts": {
+    "fact/cases_reviewed.json.gz": {
+      "source": "patient_fact_full_20261130_bundle/patient_fact_full_20261130/cases_reviewed.json",
+      "source_sha256": "741b8f09ac7486324cdb081fa41dac91158c7d194f31e9433389fe20896a9279",
+      "published_sha256": "9cfc7e4bdf0a2e90756bf4139a98d37f1cc4b047fb71607c2379c1ba6287a78e",
+      "publication": "original contents"
+    },
+    "fact/protocol.json": {
+      "source": "patient_fact_full_20261130_bundle/patient_fact_full_20261130/inputs/protocol.json",
+      "source_sha256": "44855f56938bec1537cf8c15373edb2b159cba73a7c4a1d5110acee52b5263d1",
+      "published_sha256": "1cd07d6ca9d273c1d1478d5522f94bd885699256d430d41467fd75913120441e",
+      "publication": "publication copy (see README)"
+    },
+    "fact/FULL_SUMMARY.json": {
+      "source": "patient_fact_full_20261130_bundle/patient_fact_full_20261130/FULL_SUMMARY.json",
+      "source_sha256": "083476ea364b6ff5cb01ff8f03f73ac0aec0f0f36b2e1cb4f213e2755ba449ae",
+      "published_sha256": "083476ea364b6ff5cb01ff8f03f73ac0aec0f0f36b2e1cb4f213e2755ba449ae",
+      "publication": "original contents"
+    },
+    "fact/verified_metrics.json": {
+      "source": "2026-12-02 independent analysis/verified_metrics.json",
+      "source_sha256": "c1c952d55f7c4a8b3f8b3a24d68f20880bee301014989768bd10f11531187d97",
+      "published_sha256": "c1c952d55f7c4a8b3f8b3a24d68f20880bee301014989768bd10f11531187d97",
+      "publication": "original contents"
+    },
+    "fact/adjudicated_new_error_candidates.json": {
+      "source": "2026-12-02 independent analysis/adjudicated_new_error_candidates.json",
+      "source_sha256": "5de6593ecb75e07159ab3f4a490bd3ec559854faaa924964f67e0c880f0c4fee",
+      "published_sha256": "5de6593ecb75e07159ab3f4a490bd3ec559854faaa924964f67e0c880f0c4fee",
+      "publication": "original contents"
+    },
+    "fact/REVIEW_FREEZE_SUMMARY.json": {
+      "source": "2026-11-30 preparation/REVIEW_FREEZE_SUMMARY.json",
+      "source_sha256": "935ad3cad3f4691ced962b82c8079c9e830bbe0d462acea549b74e2fa99259c0",
+      "published_sha256": "935ad3cad3f4691ced962b82c8079c9e830bbe0d462acea549b74e2fa99259c0",
+      "publication": "original contents"
+    },
+    "fact/deployed_patient_fact_full_data.py": {
+      "source": "patient_fact_full_20261130_bundle/sources/gaim/patient_fact_full_data.py",
+      "source_sha256": "61329ba37e600735f3224d756b7bba671d8a917950436b064a567eb20cb42154",
+      "published_sha256": "61329ba37e600735f3224d756b7bba671d8a917950436b064a567eb20cb42154",
+      "publication": "original contents"
+    },
+    "inputs/dev.jsonl.gz": {
+      "source": "patient_evidence_20261204/data/dev.jsonl",
+      "source_sha256": "16e7d613f4559fc070a60f0dceedd48c739587a140079f15830fc85038611a1d",
+      "published_sha256": "757227352ea58615438b5423c58e6abf6b56cd4c394ff04d5a69cd45cf45f52e",
+      "publication": "original contents"
+    },
+    "inputs/medqa_clean.jsonl.gz": {
+      "source": "patient_evidence_20261204/data/medqa_clean.jsonl",
+      "source_sha256": "18725acb91f500dcf83b0d79bca7457d96ddbe361b90b65a56ffe905d00ce89b",
+      "published_sha256": "5ce06e839d049bead85551348f1f0d30a548bebe8ae931a1167dbf8e425ec31e",
+      "publication": "original contents"
+    },
+    "inputs/evaluation_manifest.json": {
+      "source": "patient_evidence_20261204/data/manifest.json",
+      "source_sha256": "4dbab5a6f11075598e508a07bf1a8f1aebb2bab8fff3d39809ab3132ae450c0f",
+      "published_sha256": "4dbab5a6f11075598e508a07bf1a8f1aebb2bab8fff3d39809ab3132ae450c0f",
+      "publication": "original contents"
+    },
+    "inputs/source_train.jsonl.gz": {
+      "source": "patient_evidence_20261204/compiled_literal/source_train.jsonl",
+      "source_sha256": "504b1331d2250cb59a2fe8c20da10ed9cc531c469e9f9c4903abfdafad8cb19c",
+      "published_sha256": "54bd8c24ae517a2cc6c84ded0062be70c809dc177a49e23b4a9adfbe94709e03",
+      "publication": "original contents"
+    },
+    "inputs/raw_proposals.jsonl.gz": {
+      "source": "patient_evidence_20261204/compiled_literal/raw_proposals.jsonl",
+      "source_sha256": "c654f18662aa783316138c52a62ce74741a48380d96eeb6ab72a9fbda93b97e9",
+      "published_sha256": "8c42880ef867c7c1764174331fe08c6912a4c2777ddfe63c888a1f177bfb75ae",
+      "publication": "original contents"
+    },
+    "inputs/raw_statuses.jsonl.gz": {
+      "source": "patient_evidence_20261204/compiled_literal/raw_statuses.jsonl",
+      "source_sha256": "6446caab6ad695905c8dc09f39730e470e566bbf7562c66c90cc71ec5086dc1b",
+      "published_sha256": "142f197f163b890dfccaf526d4ff9a55227062e59057785c5793361cb072fe47",
+      "publication": "original contents"
+    },
+    "inputs/review_corrections.json": {
+      "source": "patient_evidence_20261204/compiled_literal/review_corrections.json",
+      "source_sha256": "6de96f8657d4261595937995dbc0ede9aba42a4602f4395c5189aba326ee7e0d",
+      "published_sha256": "6de96f8657d4261595937995dbc0ede9aba42a4602f4395c5189aba326ee7e0d",
+      "publication": "original contents"
+    },
+    "inputs/review_candidates.jsonl.gz": {
+      "source": "patient_evidence_20261204/compiled_reviewed/review_candidates.jsonl",
+      "source_sha256": "217e8793e0a9f6b5498b5d5f5a6804f2b31dc4b44864dd312f54e66f0882aff8",
+      "published_sha256": "cb0828fc92ba9091f3686f3a4d84c7d494c48ec8169ad144298cd4a198d5fdb5",
+      "publication": "original contents"
+    },
+    "inputs/reviews.json": {
+      "source": "patient_evidence_20261204/compiled_reviewed/reviews.json",
+      "source_sha256": "4a2249fb30506cbea79c4db6009387b047436450dcfe567ec5b268e8db070d69",
+      "published_sha256": "4a2249fb30506cbea79c4db6009387b047436450dcfe567ec5b268e8db070d69",
+      "publication": "original contents"
+    },
+    "inputs/reviewed_absent64.jsonl": {
+      "source": "patient_evidence_balance_20261205/reviews/reviewed_absent64.jsonl",
+      "source_sha256": "9887706b5cc88cf9445fc41095937c061e12dd7fbc522398bb2d9efc255f2d14",
+      "published_sha256": "9887706b5cc88cf9445fc41095937c061e12dd7fbc522398bb2d9efc255f2d14",
+      "publication": "original contents"
+    },
+    "inputs/reviewed_unknown.jsonl": {
+      "source": "patient_evidence_balance_20261205/reviews/reviewed_unknown.jsonl",
+      "source_sha256": "ff3c33080a496a9892ba4ce8e963b72e2c956fbf28f4d3d5cf51387fef4b124c",
+      "published_sha256": "ff3c33080a496a9892ba4ce8e963b72e2c956fbf28f4d3d5cf51387fef4b124c",
+      "publication": "original contents"
+    },
+    "inputs/old_rare_review.json": {
+      "source": "patient_evidence_balance_20261205/reviews/old_rare_review.json",
+      "source_sha256": "c522505784203571c4d3c5daaca2e57d03969166105fb5f127bd8ff3dc880301",
+      "published_sha256": "c522505784203571c4d3c5daaca2e57d03969166105fb5f127bd8ff3dc880301",
+      "publication": "original contents"
+    },
+    "balance/manifest.json": {
+      "source": "patient_evidence_balance_20261205/compiled/manifest.json",
+      "source_sha256": "8e60574e24b51301544432167978fe42b2e745cd6a06c1aa2e9bbb6ca27bfe69",
+      "published_sha256": "8e60574e24b51301544432167978fe42b2e745cd6a06c1aa2e9bbb6ca27bfe69",
+      "publication": "original contents"
+    },
+    "balance/audit_balanced.json": {
+      "source": "patient_evidence_balance_20261205/audit_balanced.json",
+      "source_sha256": "215074eea38e428a3a002aec8757f574881a1947a074b5d4c04b9355fadd2d58",
+      "published_sha256": "215074eea38e428a3a002aec8757f574881a1947a074b5d4c04b9355fadd2d58",
+      "publication": "original contents"
+    },
+    "balance/audit_matched_imbalanced.json": {
+      "source": "patient_evidence_balance_20261205/audit_matched_imbalanced.json",
+      "source_sha256": "96472b7e9b05e7011392464a114b32d78683a1c73d962bf49cd6cfb28608ceba",
+      "published_sha256": "96472b7e9b05e7011392464a114b32d78683a1c73d962bf49cd6cfb28608ceba",
+      "publication": "original contents"
+    },
+    "balance/ACTUAL_TRAINING_EXAMPLES.txt": {
+      "source": "patient_evidence_balance_20261205/ACTUAL_TRAINING_EXAMPLES.txt",
+      "source_sha256": "58a9ebf32dab481110c254d036e4c9d80aec1151d110feb655341ef5b05d08c8",
+      "published_sha256": "58a9ebf32dab481110c254d036e4c9d80aec1151d110feb655341ef5b05d08c8",
+      "publication": "original contents"
+    },
+    "balance/label_inventory_summary.json": {
+      "source": "patient_evidence_balance_20261205/reviews/label_inventory_summary.json",
+      "source_sha256": "7c7e96c9d0fe2444395301690ae726deedde0c1a983774626345667ee7f48f2b",
+      "published_sha256": "7c7e96c9d0fe2444395301690ae726deedde0c1a983774626345667ee7f48f2b",
+      "publication": "original contents"
+    },
+    "balance/STATE_BALANCE_RESULTS.json": {
+      "source": "patient_evidence_balance_20261205/STATE_BALANCE_RESULTS.json",
+      "source_sha256": "e81e4d61e82e994abab1c12255a27ea6c4b2cb9202d0ef62d007e0c5c6ce9836",
+      "published_sha256": "db35f036a3ce47fa998648739ca579680285ddd30dc4e714807b283fa812c200",
+      "publication": "publication copy (see README)"
+    },
+    "balance/STATE_BALANCE_RESULTS_KO.md": {
+      "source": "patient_evidence_balance_20261205/STATE_BALANCE_RESULTS_KO.md",
+      "source_sha256": "2afe0a89fc0282506529b47a7c7b7ab8a81f9820d428f63b25027cbff51c248c",
+      "published_sha256": "2afe0a89fc0282506529b47a7c7b7ab8a81f9820d428f63b25027cbff51c248c",
+      "publication": "original contents"
+    },
+    "balance/STATE_BALANCE_AMBIGUITIES.json": {
+      "source": "patient_evidence_balance_20261205/STATE_BALANCE_AMBIGUITIES.json",
+      "source_sha256": "9229a66b4c3f3b807802057f838877aa7edcf0a12d037a131f0ce38d7e0c9173",
+      "published_sha256": "9229a66b4c3f3b807802057f838877aa7edcf0a12d037a131f0ce38d7e0c9173",
+      "publication": "original contents"
+    },
+    "reviewed/REVIEWED_COMPARISON_RESULTS.json": {
+      "source": "patient_evidence_20261204/REVIEWED_COMPARISON_RESULTS.json",
+      "source_sha256": "bbc0133106039dac3a6cc94b86f57e75b771b1af0ce58f1a16433c43801a227f",
+      "published_sha256": "bbc0133106039dac3a6cc94b86f57e75b771b1af0ce58f1a16433c43801a227f",
+      "publication": "original contents"
+    },
+    "reviewed/REVIEWED_COMPARISON_RESULTS_KO.md": {
+      "source": "patient_evidence_20261204/REVIEWED_COMPARISON_RESULTS_KO.md",
+      "source_sha256": "80e0b58698451efec260afe4a4f4f2a6128b2e1a85e5b2800ba12db5fa378dd9",
+      "published_sha256": "80e0b58698451efec260afe4a4f4f2a6128b2e1a85e5b2800ba12db5fa378dd9",
+      "publication": "original contents"
+    },
+    "reviewed/audit_differential_reviewed.json": {
+      "source": "patient_evidence_20261204/audit_differential_reviewed.json",
+      "source_sha256": "c94ebbf673e4f3cbfcead91050361e29448c021458ce8a8b0cc08bd1ddd5d42b",
+      "published_sha256": "3ba248ccae895127afae27a61a77dc687a1075bb904e3fcad497053d862f1f5f",
+      "publication": "publication copy (see README)"
+    },
+    "reviewed/audit_grounded_literal.json": {
+      "source": "patient_evidence_20261204/audit_grounded_literal.json",
+      "source_sha256": "14e136a6ec7aea06774dccb303eaa8c0321b814914dcaa0774bdd6451d27326c",
+      "published_sha256": "b35945d4b6074ebbcce2c2d37c17014f41af8bc820814db791e66cbffc9e4f0f",
+      "publication": "publication copy (see README)"
+    },
+    "reviewed/compiled_literal/compile_manifest.json": {
+      "source": "patient_evidence_20261204/compiled_literal/compile_manifest.json",
+      "source_sha256": "17b586b65f8022045ff6680471127fc069bd75b13efb619a1e18bb942bb4f2c5",
+      "published_sha256": "17b586b65f8022045ff6680471127fc069bd75b13efb619a1e18bb942bb4f2c5",
+      "publication": "original contents"
+    },
+    "reviewed/prompt_control/summary.json": {
+      "source": "patient_evidence_20261204/prompt_control/summary.json",
+      "source_sha256": "14e674affeae70b641debc1b2395db5809ff99daac6a314bdac676318635334e",
+      "published_sha256": "d0bf448f21ef941b03e00de107b939520b16cff0d8e65db58d03732b8d4bfe12",
+      "publication": "publication copy (see README)"
+    },
+    "reviewed/prompt_control/prepare_manifest.json": {
+      "source": "patient_evidence_20261204/prompt_control/prepare_manifest.json",
+      "source_sha256": "efc593338ce33fdde654b07d172d1cbceb8072b5ce113fbb0edb880a6c3bace0",
+      "published_sha256": "e69d2e6ca98249425fffd03195437d509138e098775976e5b3ae732f60455ebd",
+      "publication": "publication copy (see README)"
+    },
+    "reviewed/compiled_reviewed/compile_manifest.json": {
+      "source": "patient_evidence_20261204/compiled_reviewed/compile_manifest.json",
+      "source_sha256": "332ef87e86dd0c4302d302f7276981fe68b603ebcc55cca4b29388c7be4860fd",
+      "published_sha256": "332ef87e86dd0c4302d302f7276981fe68b603ebcc55cca4b29388c7be4860fd",
+      "publication": "original contents"
+    },
+    "reviewed/ACTUAL_INPUTS_AND_ANSWERS.txt": {
+      "source": "2026-12-05 paired evaluation review/ACTUAL_INPUTS_AND_ANSWERS.txt",
+      "source_sha256": "2edcf76ca5353f7e8d93a371c2372a9bff954ea86d8147f226a92409afeda421",
+      "published_sha256": "76b06193757259a3936b93fe3f138d7a4bb1effeba50ffe0f1a4e80c952d264d",
+      "publication": "publication copy (see README)"
+    },
+    "reviewed/PARSER_SELF_CORRECTION_AUDIT.jsonl": {
+      "source": "2026-12-05 paired evaluation review/PARSER_SELF_CORRECTION_AUDIT.jsonl",
+      "source_sha256": "dee62adb6c87f538b17cd39cf7d7f7f261a16095e63f68b21ee92df79ee8726b",
+      "published_sha256": "dee62adb6c87f538b17cd39cf7d7f7f261a16095e63f68b21ee92df79ee8726b",
+      "publication": "original contents"
+    },
+    "reviewed/arm_summaries.json": {
+      "source": "2026-12-05 paired evaluation review/RESULTS_AND_QA_PREDICTIONS.json",
+      "source_sha256": "4c4a6507f30e9bfe455b5b6ebb9f6f33c5e02b672c96b63b9ca029de89efbfff",
+      "published_sha256": "c79e1579fa1a04b42f6e1de4a4ac3a580567c0af576cb5c1c0e62db498a6c3d0",
+      "publication": "publication copy (see README)"
+    },
+    "controls/RESULTS_AUDIT.json": {
+      "source": "2026-12-04 audit of patient_evidence_20261203/RESULTS_AUDIT.json",
+      "source_sha256": "12f4067adf781418a8a00c1165a4d08ce01759132e04316bf5512018e934351b",
+      "published_sha256": "6b05c67dfc4dbbb26e0d515bd05576e08db8e7840fca7a84f043e136c10b30b5",
+      "publication": "publication copy (see README)"
+    },
+    "controls/PATIENT_EPOCH_2_AUDIT.json": {
+      "source": "2026-12-04 audit of patient_evidence_20261203/PATIENT_EPOCH_2_AUDIT.json",
+      "source_sha256": "f9b21196099103e50daa8483800003f754ecc393af1ed5a05114a49ac4c6c2b8",
+      "published_sha256": "88f511aa0d2151eaf9e7c33b1b3df765da8c17ccd88f43454dc1a2bda510be69",
+      "publication": "publication copy (see README)"
+    },
+    "controls/ANCHOR_UNKNOWN_TO_PRESENT_CASES.json": {
+      "source": "2026-12-04 audit of patient_evidence_20261203/ANCHOR_UNKNOWN_TO_PRESENT_CASES.json",
+      "source_sha256": "924b558c9302247e607d6fba0ad9df0336e1476ebb4b5fe48fa3eb0d8988bc8a",
+      "published_sha256": "924b558c9302247e607d6fba0ad9df0336e1476ebb4b5fe48fa3eb0d8988bc8a",
+      "publication": "original contents"
+    },
+    "controls/MEDQA_EXAMPLE_574.json": {
+      "source": "2026-12-04 audit of patient_evidence_20261203/MEDQA_EXAMPLE_574.json",
+      "source_sha256": "943cf7bdffa6107316d385cf98c964ecfa6e605dcbe5adb1e898ddae3e2a6dc7",
+      "published_sha256": "943cf7bdffa6107316d385cf98c964ecfa6e605dcbe5adb1e898ddae3e2a6dc7",
+      "publication": "original contents"
+    },
+    "controls/ACTUAL_INPUT_OUTPUT_230.txt": {
+      "source": "2026-12-04 audit of patient_evidence_20261203/ACTUAL_INPUT_OUTPUT_230.txt",
+      "source_sha256": "8c5ba8fa94780dcd8508e0f4bd81c86e47fd1eac4e9ccc4ade57e1701d40015c",
+      "published_sha256": "df599875163465324b5066e9b98fd8c00119d03937163fa3aaa71bbd95c030e7",
+      "publication": "publication copy (see README)"
+    },
+    "controls/RESULTS_AUDIT_KO.md": {
+      "source": "2026-12-04 audit of patient_evidence_20261203/RESULTS_AUDIT_KO.md",
+      "source_sha256": "715f98ccfb51e3d5bfd0f5dc96dac976f38e9072ccafe40b5c3b5d57ab8f3cb1",
+      "published_sha256": "52bff84d6747d686e422d34151c0cbbca3e09f7006ea5537670d6185230ee914",
+      "publication": "publication copy (see README)"
+    },
+    "controls/rejected_4b_pilots_review.json": {
+      "source": "patient_evidence_20261203/rejected_4b_pilots_review.json",
+      "source_sha256": "7c65525f0048f54f3001af384d34f16911988b483f9d7d4e22e443b71fbae8d8",
+      "published_sha256": "7c65525f0048f54f3001af384d34f16911988b483f9d7d4e22e443b71fbae8d8",
+      "publication": "original contents"
+    },
+    "fact/clean_repeat_epoch10_identity.json": {
+      "source": "patient_fact_full_20261130_bundle/patient_fact_full_20261130/inference/clean_repeat_epoch10/shard_0/identity.json",
+      "source_sha256": "805d343be97977916e92d3a2590a9dd61851c68fcd5bd504dad1ba62fe240da1",
+      "published_sha256": "7fda7d8c77901c2894de3575424157a24999ecb76ad92da2af3fdfcb9feaf465",
+      "publication": "publication copy (see README)"
+    },
+    "outputs/fact_clean_repeat_epoch10.jsonl.gz": {
+      "source": [
+        "patient_fact_full_20261130_bundle/patient_fact_full_20261130/inference/clean_repeat_epoch10/shard_0/predictions.jsonl",
+        "patient_fact_full_20261130_bundle/patient_fact_full_20261130/inference/clean_repeat_epoch10/shard_1/predictions.jsonl",
+        "patient_fact_full_20261130_bundle/patient_fact_full_20261130/inference/clean_repeat_epoch10/shard_2/predictions.jsonl",
+        "patient_fact_full_20261130_bundle/patient_fact_full_20261130/inference/clean_repeat_epoch10/shard_3/predictions.jsonl"
+      ],
+      "source_sha256": [
+        "5aa15cdf3425f173af1bc16b65069116c318f4b9cf973de1b95e78ebac2b3365",
+        "a31a7e25980784851a2a6a4def516c34954f8a7e730b881055a8fb0fdbfc12fb",
+        "0b748b361f7ff068b822245d2ba7db2c02471d3e2ce36881d7149b6d1e7f256d",
+        "389b11ab878e1dc02c41a889d4adab5131ab3ec8b569b2bdafc60e9cf1e0126c"
+      ],
+      "published_sha256": "2210d8b448ab7559968f7a0d151e89b031fb1e5097ca153617a1137930c77d9c",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 16976
+    },
+    "fact/joint_epoch10_identity.json": {
+      "source": "patient_fact_full_20261130_bundle/patient_fact_full_20261130/inference/joint_epoch10/shard_0/identity.json",
+      "source_sha256": "008c411b670968e5a31544b614b5f0adc3ea9ed6dfaf47337d60d9aa21ac3f72",
+      "published_sha256": "92524ba369b51b0b37fede6634375e73b029bfa86c3b5856764fa85f1710758f",
+      "publication": "publication copy (see README)"
+    },
+    "outputs/fact_joint_epoch10.jsonl.gz": {
+      "source": [
+        "patient_fact_full_20261130_bundle/patient_fact_full_20261130/inference/joint_epoch10/shard_0/predictions.jsonl",
+        "patient_fact_full_20261130_bundle/patient_fact_full_20261130/inference/joint_epoch10/shard_1/predictions.jsonl",
+        "patient_fact_full_20261130_bundle/patient_fact_full_20261130/inference/joint_epoch10/shard_2/predictions.jsonl",
+        "patient_fact_full_20261130_bundle/patient_fact_full_20261130/inference/joint_epoch10/shard_3/predictions.jsonl"
+      ],
+      "source_sha256": [
+        "f79fcff7e178de7eb53df3da8ebbd56c9bf92f093bf8e4df659324d1dc3be41e",
+        "fcc494efc7af7f5b049af7bdc34c132d4bc2734ee0312235eb3faa900a3fb3b3",
+        "db0a819ee56841f8f305a98b0bd0a3f815c20f4c55f1f469e5c3319a134c481e",
+        "9a23a4cc625218fb7ea890dbe9de2942fe9039902ee8b01d00286cef883acd01"
+      ],
+      "published_sha256": "c5b8898b819d7076e22e8e841ed350361e8e2caef7dbe2c104f04c473489669f",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 16976
+    },
+    "outputs/anchor_patient.jsonl.gz": {
+      "source": "patient_evidence_20261203/arms/clean_repeat/patient277/epoch_0/predictions.jsonl",
+      "source_sha256": "2a9057174c3876d8e3e591230251b03126f774f198c734daaf8ce9c816c0585a",
+      "published_sha256": "68f625704baa736e629f93fe23b26b067f60125c10fbd1bdd1e44d453c348d15",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 16976
+    },
+    "outputs/anchor_medqa_clean.jsonl.gz": {
+      "source": "patient_evidence_20261203/arms/clean_repeat/evaluations/epoch_0/medqa_clean/predictions.jsonl",
+      "source_sha256": "569a3e37a03bf691dfa71c859e8cf1580a47dc5076aa6d34edac530cf81433c2",
+      "published_sha256": "67760395ad42e9f6e2852483a05414b16e170f26aa5d1ceaf7a1337dc8f96ad7",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 1273
+    },
+    "outputs/anchor_medmcqa.jsonl.gz": {
+      "source": "patient_evidence_20261203/arms/clean_repeat/evaluations/epoch_0/medmcqa/predictions.jsonl",
+      "source_sha256": "f0efe19ba70b9ad8f07f98025ffd5fe4e2b273c0cbf69be2a02406e764356c45",
+      "published_sha256": "669d8ee0d6a72d5baa398ee1528d0528ebe6d5b42d5a730dc9272965cca2b3de",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 4183
+    },
+    "outputs/anchor_mmlu_medical.jsonl.gz": {
+      "source": "patient_evidence_20261203/arms/clean_repeat/evaluations/epoch_0/mmlu_medical/predictions.jsonl",
+      "source_sha256": "ef9173f397dc1a77e04a3ac6b834108ee9d5a72c9ca137f66c372809a19a22b4",
+      "published_sha256": "91eaaf3376e8fa932c5a4058fe494f573fe3ceefd6415e23886018437d284b51",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 1089
+    },
+    "outputs/dec03_repeat_patient.jsonl.gz": {
+      "source": "patient_evidence_20261203/arms/clean_repeat/patient277/epoch_2/predictions.jsonl",
+      "source_sha256": "85497b5d34d6c237cf8be1de58a1055db97f34a81b2b777e4cbae6a2c80465b3",
+      "published_sha256": "7787d389ec5d5d585d290e9db6bb50e4321b29e8bd1c1628ca493cb1f7e8318e",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 16976
+    },
+    "outputs/dec03_repeat_medqa_clean.jsonl.gz": {
+      "source": "patient_evidence_20261203/arms/clean_repeat/evaluations/epoch_2/medqa_clean/predictions.jsonl",
+      "source_sha256": "3afac04d35701c0dffdb300a6e4f7f2c62ee925dbf068ed71a1f72aab6415bd9",
+      "published_sha256": "c8e1b3f719748e59dab8e53898e86e7e2892adff76ca2f447bb7c4da0a60451d",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 1273
+    },
+    "outputs/dec03_repeat_medmcqa.jsonl.gz": {
+      "source": "patient_evidence_20261203/arms/clean_repeat/evaluations/epoch_2/medmcqa/predictions.jsonl",
+      "source_sha256": "cbeae23b6e270538c772702a80873b484e7424d295cdaade2a25c0cde0af47c0",
+      "published_sha256": "54e6fc2f12855417bbcfc02789f3e6537749c58d95e74e9af46d9300fac10fa2",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 4183
+    },
+    "outputs/dec03_repeat_mmlu_medical.jsonl.gz": {
+      "source": "patient_evidence_20261203/arms/clean_repeat/evaluations/epoch_2/mmlu_medical/predictions.jsonl",
+      "source_sha256": "8f7ccda2491dfdce4b75719a74688a980594e09c56cf4c6ebd256f82b93b9649",
+      "published_sha256": "5b4e3fc4c396b23ae5bc8a7ca622fe859aa46285f4f3d678c4ec6a907ab784e0",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 1089
+    },
+    "outputs/dec03_gloss_patient.jsonl.gz": {
+      "source": "patient_evidence_20261203/arms/gloss_only/patient277/epoch_2/predictions.jsonl",
+      "source_sha256": "515703b490e1fd04288349870bb0b9c26fd741694b7f6725b5dd169476b129c9",
+      "published_sha256": "7270733c434abf1b328f8b426e6702b37263506829c27b04fe46e83070431bec",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 16976
+    },
+    "outputs/dec03_gloss_medqa_clean.jsonl.gz": {
+      "source": "patient_evidence_20261203/arms/gloss_only/evaluations/epoch_2/medqa_clean/predictions.jsonl",
+      "source_sha256": "5f9cf05eb20d7bf5141156d5beeafa88f76e16af36b2f1efbcd1a660ca88523d",
+      "published_sha256": "94946c04b3b02a25351e1ddcfd408cd255569488292e7a7d470519ebbbb866e8",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 1273
+    },
+    "outputs/dec03_gloss_medmcqa.jsonl.gz": {
+      "source": "patient_evidence_20261203/arms/gloss_only/evaluations/epoch_2/medmcqa/predictions.jsonl",
+      "source_sha256": "4ae809bfd2fd18624e0fcb25040cedcbb47a87a329e94fd327ea09a986a43a10",
+      "published_sha256": "10bb4984f3cbcc8bd6184cd3664bbbae43b28df31f8a8aa02b6a4bb4dac4af49",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 4183
+    },
+    "outputs/dec03_gloss_mmlu_medical.jsonl.gz": {
+      "source": "patient_evidence_20261203/arms/gloss_only/evaluations/epoch_2/mmlu_medical/predictions.jsonl",
+      "source_sha256": "ee07f7c2a20739c57a498cc62efef342abbaeac19fd005e88dce35ee32b0ee35",
+      "published_sha256": "98ff3ce11167df022891031e5beaa733d6809d11a5e10ccfd49a29eab40db0e2",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 1089
+    },
+    "outputs/literal_patient.jsonl.gz": {
+      "source": "patient_evidence_20261204/arms/grounded_literal/patient277/epoch_2/predictions.jsonl",
+      "source_sha256": "369478a330da6f8d5f03a9fbcf8243e9211552aa62f72bbfc9f1f6903251272d",
+      "published_sha256": "0482224c51f217c1a2b9075e397c1797260e356a092f4627b923910be3d5f039",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 16976
+    },
+    "outputs/literal_medqa_clean.jsonl.gz": {
+      "source": "patient_evidence_20261204/arms/grounded_literal/evaluations/epoch_2/medqa_clean/predictions.jsonl",
+      "source_sha256": "9139a4fff4dc34c9522f3c01f7702fb2855568bba69236368917425a4e18cb0e",
+      "published_sha256": "6625948dc83bafed5ddfef4186078f23c689d17cfa182e79144aec0a23e5dc52",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 1273
+    },
+    "outputs/literal_medmcqa.jsonl.gz": {
+      "source": "patient_evidence_20261204/arms/grounded_literal/evaluations/epoch_2/medmcqa/predictions.jsonl",
+      "source_sha256": "98d34e6c739650cf3829bd9638b210868d864b54de39eb6555403bc4ac71be11",
+      "published_sha256": "8ae4645027ebd42bb6098c942df54d13cb642910bbeb6d93fe62cab929196328",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 4183
+    },
+    "outputs/literal_mmlu_medical.jsonl.gz": {
+      "source": "patient_evidence_20261204/arms/grounded_literal/evaluations/epoch_2/mmlu_medical/predictions.jsonl",
+      "source_sha256": "3b849a5ccf050204df72e6058455470f34b7be64bef813a522092b71540e4c27",
+      "published_sha256": "f689465649bcb3cc6c9ea2c430da1285c8d47360b90dc7a5b5e4523755402719",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 1089
+    },
+    "outputs/reviewed_patient.jsonl.gz": {
+      "source": "patient_evidence_20261204/arms/differential_reviewed/patient277/epoch_2/predictions.jsonl",
+      "source_sha256": "dc3e59359b471d38d3ce622a19ba4c967061f0cce4e1f131a5245e946892c374",
+      "published_sha256": "9fe312e829b75fb8b40b1a7541606f8dbd8848246a1e8eb9eed0be90f487d078",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 16976
+    },
+    "outputs/reviewed_medqa_clean.jsonl.gz": {
+      "source": "patient_evidence_20261204/arms/differential_reviewed/evaluations/epoch_2/medqa_clean/predictions.jsonl",
+      "source_sha256": "06b9f510a3713847ab532407a2958f4cec0301abbcde088fb77b23ba79fd913b",
+      "published_sha256": "2bde7e0777147f356a6d00d0d07b8bb4c4e13648ea5d5f1cdd9e7e96c71243dc",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 1273
+    },
+    "outputs/reviewed_medmcqa.jsonl.gz": {
+      "source": "patient_evidence_20261204/arms/differential_reviewed/evaluations/epoch_2/medmcqa/predictions.jsonl",
+      "source_sha256": "7c74bc04c668cce0ac9819b584475ff32e55d500ef98fc493655ae4f8d248294",
+      "published_sha256": "f626290b41ff85a657a78fcd77691835c1b62a68ef918fe736d1074fb9e736d1",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 4183
+    },
+    "outputs/reviewed_mmlu_medical.jsonl.gz": {
+      "source": "patient_evidence_20261204/arms/differential_reviewed/evaluations/epoch_2/mmlu_medical/predictions.jsonl",
+      "source_sha256": "c0ef325297b7fe3665f3fd77bad28c8a6563caf5c195d284932d9ca806571436",
+      "published_sha256": "5325a6e0046314ea924a07026040d42ff8c40cfdbdc6cf42d2dab8cda2e3b681",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 1089
+    },
+    "outputs/matched_repeat_patient.jsonl.gz": {
+      "source": "patient_evidence_20261204/arms/clean_repeat_matched/patient277/epoch_2/predictions.jsonl",
+      "source_sha256": "8ea0da1205a5b0547f0fb442be8a8a071458f3450d925fe57843588719b97d7a",
+      "published_sha256": "e966fc23a987af9c5208719c421186eaa9de02fa7049b6cbb57b04161b3bf40a",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 16976
+    },
+    "outputs/matched_repeat_medqa_clean.jsonl.gz": {
+      "source": "patient_evidence_20261204/arms/clean_repeat_matched/evaluations/epoch_2/medqa_clean/predictions.jsonl",
+      "source_sha256": "af7075e4dc8db8e858e4bcb8f60016ba11ad40e88765de8c28d9a3f706877a50",
+      "published_sha256": "7192e8edbb28f0b50068c81b86031c62516784ae53bcd8bcbdca25d3512c000e",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 1273
+    },
+    "outputs/matched_repeat_medmcqa.jsonl.gz": {
+      "source": "patient_evidence_20261204/arms/clean_repeat_matched/evaluations/epoch_2/medmcqa/predictions.jsonl",
+      "source_sha256": "231373bde8fa407ea62096f208c9570619343f14f19d8a91fe3c6d990a79889a",
+      "published_sha256": "fb7bad37c6ca17b75b0fae644b6cce029360a2f8a683a90293f308c23a901802",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 4183
+    },
+    "outputs/matched_repeat_mmlu_medical.jsonl.gz": {
+      "source": "patient_evidence_20261204/arms/clean_repeat_matched/evaluations/epoch_2/mmlu_medical/predictions.jsonl",
+      "source_sha256": "12ccf30643701c3223aeb1148885a43c84daba76d2902906e97ad4a4cbeeb2d8",
+      "published_sha256": "3bd2d70edda8391494cf5b0a3575fed5542a1c8a0dd3bc576cfa01bbb9c6c13e",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 1089
+    },
+    "outputs/balanced_patient.jsonl.gz": {
+      "source": "patient_evidence_balance_20261205/arms/balanced/patient277/epoch_2/predictions.jsonl",
+      "source_sha256": "f79f0b097fba6020be0ba5ebd7680c0d98d985ab15958261f21d758661d0b58e",
+      "published_sha256": "1ea1db3dd655fbd0d3c9b737d5e19c37007fd1fd6d405c0c376808a240ee9464",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 16976
+    },
+    "outputs/balanced_medqa_clean.jsonl.gz": {
+      "source": "patient_evidence_balance_20261205/arms/balanced/evaluations/epoch_2/medqa_clean/predictions.jsonl",
+      "source_sha256": "e0adb1484d092ffe8575efb5ccdcba3498804517b3bbb904b35606e9e00765d9",
+      "published_sha256": "529dfa3142fb92a50f35531e3246aafe670e3530740e0abdd1a37f55b4944896",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 1273
+    },
+    "outputs/balanced_medmcqa.jsonl.gz": {
+      "source": "patient_evidence_balance_20261205/arms/balanced/evaluations/epoch_2/medmcqa/predictions.jsonl",
+      "source_sha256": "263604beec367a2b18d08689bee7d8cd9aed753a95b791198ec6e9d41bada7bf",
+      "published_sha256": "6386039e1e9f518ac3c11b4f93b628bb4930585dedb2ddbeeb6d3e89f316efb3",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 4183
+    },
+    "outputs/balanced_mmlu_medical.jsonl.gz": {
+      "source": "patient_evidence_balance_20261205/arms/balanced/evaluations/epoch_2/mmlu_medical/predictions.jsonl",
+      "source_sha256": "08c840b02e64d47523b0fcc7fd5e7fe68b7f432dd91a3bb3997636a6e0e0c322",
+      "published_sha256": "81a0b797c2bd7b8bc2f2c280a528fe73e36afc53b1360ae84ade2c1b23a78618",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 1089
+    },
+    "outputs/matched_imbalanced_patient.jsonl.gz": {
+      "source": "patient_evidence_balance_20261205/arms/matched_imbalanced/patient277/epoch_2/predictions.jsonl",
+      "source_sha256": "ae2157121e1feb769b0bb137162105d234b635ccb552dcc480298fe84b60fdee",
+      "published_sha256": "2a4a282ac1d18714e00ea3d4dd3075744027b0e0e6939a17226094bed7a13884",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 16976
+    },
+    "outputs/matched_imbalanced_medqa_clean.jsonl.gz": {
+      "source": "patient_evidence_balance_20261205/arms/matched_imbalanced/evaluations/epoch_2/medqa_clean/predictions.jsonl",
+      "source_sha256": "aca2cae81b4e893de1f31ec05e0d6d598ef13b7454bcaf912111925a81dc20ef",
+      "published_sha256": "05d7ee010cdbdb6a4c9d2e480d63c21ef1509869d5bb3ff5e2c089644b321ef6",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 1273
+    },
+    "outputs/matched_imbalanced_medmcqa.jsonl.gz": {
+      "source": "patient_evidence_balance_20261205/arms/matched_imbalanced/evaluations/epoch_2/medmcqa/predictions.jsonl",
+      "source_sha256": "27e67c628cf4a45963bc1f83895f42e24e0fb1f06f9bc0c50d0b8a01f690d460",
+      "published_sha256": "84d95b226d70ec863c599b90a00a0e1ce3b0c617ef91b542ec2f43baeae21688",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 4183
+    },
+    "outputs/matched_imbalanced_mmlu_medical.jsonl.gz": {
+      "source": "patient_evidence_balance_20261205/arms/matched_imbalanced/evaluations/epoch_2/mmlu_medical/predictions.jsonl",
+      "source_sha256": "4773cd4af2f669fdee53d73bd81171328c7559fc2eefa19b30134148b061787d",
+      "published_sha256": "09bfc0d7cc19967fd5983e15a2f7d7eba6b82054b9b46cb638f38e16afd0c056",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 1089
+    },
+    "outputs/prompt_medqa_clean.jsonl.gz": {
+      "source": "patient_evidence_20261204/prompt_control/evaluations/medqa_clean/predictions.jsonl",
+      "source_sha256": "a4fa7d5bf3231394ee93e905494926453cf1b848be0607ab361bf2b85565c2bf",
+      "published_sha256": "ff3d116bbddcfe7556c980704bb1246de2380bea1648c29f6b5d4d58f95f183d",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 1273
+    },
+    "outputs/prompt_patient277.jsonl.gz": {
+      "source": "patient_evidence_20261204/prompt_control/evaluations/patient277/predictions.jsonl",
+      "source_sha256": "b872871e143701b67f81f8ee252b73f264d1bbf0c00709b6bdd96eedd7a1034d",
+      "published_sha256": "8fbcd129a0968bb7a561656705dbd559179ea43c735b7dfb4a876a8733584de7",
+      "publication": "selected response fields; input text joined by request ID",
+      "rows": 16976
+    }
+  }
+}

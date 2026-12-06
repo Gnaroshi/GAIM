@@ -1,0 +1,96 @@
+{
+  "clean_repeat_epoch10": {
+    "clean": {
+      "n": 33,
+      "status_correct": 19,
+      "no_status": 10,
+      "unclear": 0,
+      "wrong_status": 4,
+      "truncated": 4,
+      "by_gold": {
+        "present": {
+          "present": 9,
+          "not_documented": 2,
+          "no_status": 1
+        },
+        "absent": {
+          "not_documented": 2,
+          "absent": 3
+        },
+        "not_documented": {
+          "not_documented": 7,
+          "no_status": 9
+        }
+      }
+    },
+    "all_cards": {
+      "n": 33,
+      "status_correct": 24,
+      "no_status": 7,
+      "unclear": 0,
+      "wrong_status": 2,
+      "truncated": 3,
+      "by_gold": {
+        "present": {
+          "present": 11,
+          "not_documented": 1
+        },
+        "absent": {
+          "absent": 4,
+          "not_documented": 1
+        },
+        "not_documented": {
+          "no_status": 7,
+          "not_documented": 9
+        }
+      }
+    }
+  },
+  "joint_epoch10": {
+    "clean": {
+      "n": 33,
+      "status_correct": 20,
+      "no_status": 11,
+      "unclear": 0,
+      "wrong_status": 2,
+      "truncated": 7,
+      "by_gold": {
+        "present": {
+          "present": 11,
+          "absent": 1
+        },
+        "absent": {
+          "no_status": 1,
+          "absent": 4
+        },
+        "not_documented": {
+          "not_documented": 5,
+          "no_status": 10,
+          "absent": 1
+        }
+      }
+    },
+    "all_cards": {
+      "n": 33,
+      "status_correct": 20,
+      "no_status": 10,
+      "unclear": 1,
+      "wrong_status": 2,
+      "truncated": 5,
+      "by_gold": {
+        "present": {
+          "present": 12
+        },
+        "absent": {
+          "absent": 5
+        },
+        "not_documented": {
+          "no_status": 10,
+          "not_documented": 3,
+          "absent": 2,
+          "unclear": 1
+        }
+      }
+    }
+  }
+}

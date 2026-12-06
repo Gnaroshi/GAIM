@@ -1,0 +1,1501 @@
+{
+  "root": "runs/patient_evidence_20261204",
+  "combined": {
+    "status": "complete",
+    "additional_epochs": 2,
+    "arms": {
+      "differential": {
+        "label": "질환 구분 근거 추가",
+        "dev_selected_epoch": 0,
+        "epochs": {
+          "0": {
+            "qa": {
+              "medqa_clean": {
+                "correct": 817,
+                "total": 1273,
+                "accuracy": 0.6417910447761194
+              },
+              "medmcqa": {
+                "correct": 2390,
+                "total": 4183,
+                "accuracy": 0.5713602677504184
+              },
+              "mmlu_medical": {
+                "correct": 842,
+                "total": 1089,
+                "accuracy": 0.7731864095500459
+              }
+            },
+            "patient_errors": {
+              "eligible_patients": 272,
+              "unknown_responses_with_descriptions": 828,
+              "unknown_incorrectly_present_with_descriptions": 31,
+              "unknown_correct_with_descriptions": 789,
+              "new_error_patients_at_least_1_wordings": 9,
+              "new_error_patients_at_least_2_wordings": 2,
+              "new_error_patients_at_least_3_wordings": 1
+            }
+          },
+          "2": {
+            "qa": {
+              "medqa_clean": {
+                "correct": 810,
+                "total": 1273,
+                "accuracy": 0.6362922230950511
+              },
+              "medmcqa": {
+                "correct": 2376,
+                "total": 4183,
+                "accuracy": 0.568013387520918
+              },
+              "mmlu_medical": {
+                "correct": 832,
+                "total": 1089,
+                "accuracy": 0.7640036730945822
+              }
+            },
+            "patient_errors": {
+              "eligible_patients": 272,
+              "unknown_responses_with_descriptions": 828,
+              "unknown_incorrectly_present_with_descriptions": 40,
+              "unknown_correct_with_descriptions": 773,
+              "new_error_patients_at_least_1_wordings": 12,
+              "new_error_patients_at_least_2_wordings": 2,
+              "new_error_patients_at_least_3_wordings": 1
+            }
+          }
+        },
+        "training_seconds": 17046.435109965503
+      },
+      "clean_repeat": {
+        "label": "원문 반복",
+        "dev_selected_epoch": 2,
+        "epochs": {
+          "2": {
+            "qa": {
+              "medqa_clean": {
+                "correct": 813,
+                "total": 1273,
+                "accuracy": 0.638648860958366
+              },
+              "medmcqa": {
+                "correct": 2372,
+                "total": 4183,
+                "accuracy": 0.567057136026775
+              },
+              "mmlu_medical": {
+                "correct": 832,
+                "total": 1089,
+                "accuracy": 0.7640036730945822
+              }
+            },
+            "patient_errors": {
+              "eligible_patients": 272,
+              "unknown_responses_with_descriptions": 828,
+              "unknown_incorrectly_present_with_descriptions": 33,
+              "unknown_correct_with_descriptions": 781,
+              "new_error_patients_at_least_1_wordings": 8,
+              "new_error_patients_at_least_2_wordings": 2,
+              "new_error_patients_at_least_3_wordings": 1
+            }
+          }
+        },
+        "training_seconds": 9589.014515139163
+      }
+    },
+    "interpretation": "Single-seed controlled comparison. AI-reviewed training labels; no clinical validation claim."
+  },
+  "arms": {
+    "differential_reviewed": {
+      "selection": {
+        "status": "complete",
+        "arm": "differential",
+        "rule": "highest full-dev correct count; ties earliest epoch",
+        "test_used_for_selection": false,
+        "anchor_is_epoch_zero": true,
+        "candidates": [
+          {
+            "epoch": 0,
+            "correct": 820,
+            "total": 1272,
+            "accuracy": 0.6446540880503144,
+            "dev_summary_sha256": "ed42b2b10a773428fff5da46e70a730da44e9115cb385ae5b68277ec8061420f",
+            "adapter": "runs/patient_evidence_20261204/anchor"
+          },
+          {
+            "epoch": 1,
+            "correct": 818,
+            "total": 1272,
+            "accuracy": 0.6430817610062893,
+            "dev_summary_sha256": "955a88b7afe767fdb4ab7eb08dc5be9a73dda3b7f9cde482ec26322cadfb2573",
+            "adapter": "runs/patient_evidence_20261204/arms/differential_reviewed/training/epoch_1/adapter"
+          },
+          {
+            "epoch": 2,
+            "correct": 804,
+            "total": 1272,
+            "accuracy": 0.6320754716981132,
+            "dev_summary_sha256": "c73e2f828129891c9c2f8eae85a14c50bb1c5ca8e966bbe316fd22e1f9d6d477",
+            "adapter": "runs/patient_evidence_20261204/arms/differential_reviewed/training/epoch_2/adapter"
+          }
+        ],
+        "selected": {
+          "epoch": 0,
+          "correct": 820,
+          "total": 1272,
+          "accuracy": 0.6446540880503144,
+          "dev_summary_sha256": "ed42b2b10a773428fff5da46e70a730da44e9115cb385ae5b68277ec8061420f",
+          "adapter": "runs/patient_evidence_20261204/anchor"
+        }
+      },
+      "training": {
+        "signature": {
+          "protocol": "assistant_token_sft_v1",
+          "model": "Qwen/Qwen3-4B-Instruct-2507",
+          "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+          "train_sha256": "73f4a4d644ebf17f2ee7e3f04d0f25f89e0bf1745f5d3571a2013bd2a5ffd2c4",
+          "initial_adapter_sha256": {
+            "adapter_config.json": "4b9d5bde27ec240c68a68f86770d4865f5e781be9327e1b83147b202db83ae10",
+            "adapter_model.safetensors": "95a5f55625126fbf6105d5bde2cd2451e85093cd5577953f0644a2e688e81754"
+          },
+          "epochs": 2,
+          "learning_rate": 3e-06,
+          "effective_batch": 16,
+          "microbatch": 2,
+          "max_length": 4096,
+          "seed": 20261203,
+          "physical_gpu": "6",
+          "padding_side": "right",
+          "group_by_question": true,
+          "loss": "weighted mean assistant-token CE per row; divide by actual questions",
+          "source_sha256": {
+            "evidence_sft.py": "b3f8be6008696c8ba7cf8d1830df2e73d4ebfb2e7ff1aac11011b70586e5b12b",
+            "full_train.py": "5f479abd0febb6556a4e51bd493dbe13ec12a41fa070af7ccd07eed7d0c9110a"
+          },
+          "runtime_versions": {
+            "torch": "2.6.0+cu124",
+            "transformers": "4.57.1",
+            "peft": "0.17.1",
+            "accelerate": "1.10.1"
+          }
+        },
+        "completed_epochs": 2,
+        "optimizer_steps": 1272,
+        "processed_rows": 43074,
+        "processed_input_tokens": 15754578,
+        "processed_target_tokens": 493824,
+        "training_seconds": 17046.435109965503,
+        "epoch_timings": [
+          {
+            "epoch": 1,
+            "training_seconds": 8526.218496061862,
+            "training_rows": 21537,
+            "input_tokens": 7877289,
+            "supervised_target_tokens": 246912
+          },
+          {
+            "epoch": 2,
+            "training_seconds": 8520.216613903642,
+            "training_rows": 21537,
+            "input_tokens": 7877289,
+            "supervised_target_tokens": 246912
+          }
+        ],
+        "source_questions": 10174,
+        "rows_per_epoch": 21537,
+        "task_counts": {
+          "qa": 20348,
+          "evidence": 863,
+          "contrast": 326
+        },
+        "input_tokens_per_epoch": 7877289,
+        "target_tokens_per_epoch": 246912,
+        "max_input_tokens": 1893,
+        "trainable_parameters": 16515072,
+        "initial_adapter": "runs/patient_evidence_20261204/anchor",
+        "hostname": "training-host",
+        "gpu_name": "NVIDIA GeForce RTX 3090",
+        "training": {
+          "base_dtype": "bfloat16",
+          "rank": 8,
+          "alpha": 16,
+          "gradient_checkpointing": true,
+          "truncation": false,
+          "row_weighting": "loss_weight (default 1.0)",
+          "normalization_unit": "question",
+          "prompt_loss": false,
+          "assistant_template_terminator_loss": true
+        },
+        "last_epoch_mean_weighted_loss_per_unit": 0.12005848025588174,
+        "status": "complete",
+        "peak_reserved_bytes": 24150802432,
+        "peak_allocated_bytes": 13373346816
+      },
+      "qa": {
+        "evaluations/epoch_0/dev/summary.json": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 820,
+              "total": 1272,
+              "accuracy": 0.6446540880503144
+            },
+            "unique_questions": 1272
+          },
+          "calibration": {
+            "four_choice_nll": 0.9569747665971007,
+            "full_vocabulary_gold_ce": 0.957069917294964,
+            "brier": 0.4976748424296266,
+            "wrong_answer_mean_confidence": 0.6684422616379868,
+            "exact_top_ties": 30
+          },
+          "seconds_this_invocation": 105.024,
+          "predictions_sha256": "3e80c5302897020f860927a3eb3aae8138053649d28883db296081f84e2e14be",
+          "identity_sha256": "a88b3a4a30794687bf5cace0d299a1a483aef3cd790a8a8b3d10ab6d609d6f10"
+        },
+        "evaluations/epoch_0/medmcqa/summary.json": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 2390,
+              "total": 4183,
+              "accuracy": 0.5713602677504184
+            },
+            "unique_questions": 4183
+          },
+          "calibration": {
+            "four_choice_nll": 1.1432874864108984,
+            "full_vocabulary_gold_ce": 1.1433367039522941,
+            "brier": 0.5768332452059973,
+            "wrong_answer_mean_confidence": 0.6234348794108225,
+            "exact_top_ties": 136
+          },
+          "seconds_this_invocation": 118.08,
+          "predictions_sha256": "f0efe19ba70b9ad8f07f98025ffd5fe4e2b273c0cbf69be2a02406e764356c45",
+          "identity_sha256": "884d98435a102a6298e9763ff35c407b628e01c30299b612a99aa0d33a1a5344"
+        },
+        "evaluations/epoch_0/medqa_clean/summary.json": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 817,
+              "total": 1273,
+              "accuracy": 0.6417910447761194
+            },
+            "unique_questions": 1273
+          },
+          "calibration": {
+            "four_choice_nll": 0.9771922603710799,
+            "full_vocabulary_gold_ce": 0.9772866347223778,
+            "brier": 0.5070004670769329,
+            "wrong_answer_mean_confidence": 0.6785133918271109,
+            "exact_top_ties": 16
+          },
+          "seconds_this_invocation": 109.842,
+          "predictions_sha256": "569a3e37a03bf691dfa71c859e8cf1580a47dc5076aa6d34edac530cf81433c2",
+          "identity_sha256": "9344bdee4c58fa970f01c9d16f14d92c17e7f43f94fabc975412c5f351639f33"
+        },
+        "evaluations/epoch_0/mmlu_medical/summary.json": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 842,
+              "total": 1089,
+              "accuracy": 0.7731864095500459
+            },
+            "unique_questions": 1089,
+            "by_subject": {
+              "anatomy": {
+                "correct": 95,
+                "total": 135,
+                "accuracy": 0.7037037037037037
+              },
+              "clinical_knowledge": {
+                "correct": 198,
+                "total": 265,
+                "accuracy": 0.7471698113207547
+              },
+              "college_biology": {
+                "correct": 125,
+                "total": 144,
+                "accuracy": 0.8680555555555556
+              },
+              "college_medicine": {
+                "correct": 133,
+                "total": 173,
+                "accuracy": 0.7687861271676301
+              },
+              "medical_genetics": {
+                "correct": 85,
+                "total": 100,
+                "accuracy": 0.85
+              },
+              "professional_medicine": {
+                "correct": 206,
+                "total": 272,
+                "accuracy": 0.7573529411764706
+              }
+            },
+            "subject_macro_accuracy": 0.7825113564873524,
+            "primary_aggregation": "equal-weight macro-average over the six fixed subjects"
+          },
+          "calibration": {
+            "four_choice_nll": 0.6610761133644226,
+            "full_vocabulary_gold_ce": 0.6611128440135329,
+            "brier": 0.3265019226353535,
+            "wrong_answer_mean_confidence": 0.6917748423253239,
+            "exact_top_ties": 14
+          },
+          "seconds_this_invocation": 59.07,
+          "predictions_sha256": "ef9173f397dc1a77e04a3ac6b834108ee9d5a72c9ca137f66c372809a19a22b4",
+          "identity_sha256": "57958c5d56d635ddded17317e82eb201d9992348229a87842ec53edd6361ce8a"
+        },
+        "evaluations/epoch_1/dev/summary.json": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 818,
+              "total": 1272,
+              "accuracy": 0.6430817610062893
+            },
+            "unique_questions": 1272
+          },
+          "calibration": {
+            "four_choice_nll": 1.0906946450707025,
+            "full_vocabulary_gold_ce": 1.0907573639971655,
+            "brier": 0.5324050643688426,
+            "wrong_answer_mean_confidence": 0.7281292584767511,
+            "exact_top_ties": 30
+          },
+          "seconds_this_invocation": 104.836,
+          "predictions_sha256": "df28239b8c01dd62dc10c40cc7c4ac0e4491b9ecb3ad18fbb3db5629609764ee",
+          "identity_sha256": "1bb5cd449f69054b9bb4011c549a97ec3d73d522903adc831a627dd0abec86d9"
+        },
+        "evaluations/epoch_2/dev/summary.json": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 804,
+              "total": 1272,
+              "accuracy": 0.6320754716981132
+            },
+            "unique_questions": 1272
+          },
+          "calibration": {
+            "four_choice_nll": 1.2520756116173388,
+            "full_vocabulary_gold_ce": 1.2521351343430813,
+            "brier": 0.5629546225264139,
+            "wrong_answer_mean_confidence": 0.7687048304897661,
+            "exact_top_ties": 28
+          },
+          "seconds_this_invocation": 104.758,
+          "predictions_sha256": "69e503ff9fda15bd1a548fddc1dbed0074407be4113ca35bf2e17bc5bddeecbe",
+          "identity_sha256": "63d636744aa89cd12d103b9e747e84fc4c2e1740f31d510abba0b9ed69496c76"
+        },
+        "evaluations/epoch_2/medmcqa/summary.json": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 2376,
+              "total": 4183,
+              "accuracy": 0.568013387520918
+            },
+            "unique_questions": 4183
+          },
+          "calibration": {
+            "four_choice_nll": 1.4203927707575716,
+            "full_vocabulary_gold_ce": 1.4204201836236037,
+            "brier": 0.6368853699482274,
+            "wrong_answer_mean_confidence": 0.7145617995477845,
+            "exact_top_ties": 105
+          },
+          "seconds_this_invocation": 118.283,
+          "predictions_sha256": "7c74bc04c668cce0ac9819b584475ff32e55d500ef98fc493655ae4f8d248294",
+          "identity_sha256": "ff2fafa9a8934fcdbd57b04063c114769d5eda7bb1821398b952228e83e1b8bc"
+        },
+        "evaluations/epoch_2/medqa_clean/summary.json": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 810,
+              "total": 1273,
+              "accuracy": 0.6362922230950511
+            },
+            "unique_questions": 1273
+          },
+          "calibration": {
+            "four_choice_nll": 1.3137091618771253,
+            "full_vocabulary_gold_ce": 1.3137628715617022,
+            "brier": 0.5772524662875604,
+            "wrong_answer_mean_confidence": 0.7923700537936305,
+            "exact_top_ties": 17
+          },
+          "seconds_this_invocation": 109.98,
+          "predictions_sha256": "06b9f510a3713847ab532407a2958f4cec0301abbcde088fb77b23ba79fd913b",
+          "identity_sha256": "d4a7c9c462a308706d06020c4991b75872473b27f9b8160aa31e843d22427ce7"
+        },
+        "evaluations/epoch_2/mmlu_medical/summary.json": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 832,
+              "total": 1089,
+              "accuracy": 0.7640036730945822
+            },
+            "unique_questions": 1089,
+            "by_subject": {
+              "anatomy": {
+                "correct": 95,
+                "total": 135,
+                "accuracy": 0.7037037037037037
+              },
+              "clinical_knowledge": {
+                "correct": 195,
+                "total": 265,
+                "accuracy": 0.7358490566037735
+              },
+              "college_biology": {
+                "correct": 124,
+                "total": 144,
+                "accuracy": 0.8611111111111112
+              },
+              "college_medicine": {
+                "correct": 130,
+                "total": 173,
+                "accuracy": 0.7514450867052023
+              },
+              "medical_genetics": {
+                "correct": 83,
+                "total": 100,
+                "accuracy": 0.83
+              },
+              "professional_medicine": {
+                "correct": 205,
+                "total": 272,
+                "accuracy": 0.7536764705882353
+              }
+            },
+            "subject_macro_accuracy": 0.7726309047853377,
+            "primary_aggregation": "equal-weight macro-average over the six fixed subjects"
+          },
+          "calibration": {
+            "four_choice_nll": 0.8362363883791788,
+            "full_vocabulary_gold_ce": 0.8362580974568349,
+            "brier": 0.36102831461608464,
+            "wrong_answer_mean_confidence": 0.7684729136509131,
+            "exact_top_ties": 16
+          },
+          "seconds_this_invocation": 59.119,
+          "predictions_sha256": "c0ef325297b7fe3665f3fd77bad28c8a6563caf5c195d284932d9ca806571436",
+          "identity_sha256": "c10a63560d7fd37f310706a3bef10e161e06a5fc2d93d302bb9406e54056021c"
+        }
+      },
+      "patient_summary": {
+        "patient277/epoch_0/runner_summary.json": {
+          "status": "complete",
+          "epoch": 0,
+          "source_cases": 277,
+          "response_count": 16976,
+          "predictions_sha256": "2a9057174c3876d8e3e591230251b03126f774f198c734daaf8ce9c816c0585a",
+          "groups": {
+            "clean/diagnosis_response": {
+              "responses": 831,
+              "correct": 597,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 1
+            },
+            "clean/diagnosis_score": {
+              "responses": 277,
+              "correct": 204,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 0
+            },
+            "clean/feature_response": {
+              "responses": 1845,
+              "correct": 1726,
+              "unique_cases": 277,
+              "format_unrecognized": 1,
+              "truncated": 1
+            },
+            "clean/feature_score": {
+              "responses": 5535,
+              "correct": 5076,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 0
+            },
+            "all_cards/diagnosis_response": {
+              "responses": 831,
+              "correct": 592,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 2
+            },
+            "all_cards/diagnosis_score": {
+              "responses": 277,
+              "correct": 210,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 0
+            },
+            "all_cards/feature_response": {
+              "responses": 1845,
+              "correct": 1767,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 2
+            },
+            "all_cards/feature_score": {
+              "responses": 5535,
+              "correct": 5119,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 0
+            }
+          },
+          "seconds_this_invocation": 2868.2766772322357
+        },
+        "patient277/epoch_2/runner_summary.json": {
+          "status": "complete",
+          "epoch": 2,
+          "source_cases": 277,
+          "response_count": 16976,
+          "predictions_sha256": "dc3e59359b471d38d3ce622a19ba4c967061f0cce4e1f131a5245e946892c374",
+          "groups": {
+            "clean/diagnosis_response": {
+              "responses": 831,
+              "correct": 593,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 3
+            },
+            "clean/diagnosis_score": {
+              "responses": 277,
+              "correct": 202,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 0
+            },
+            "clean/feature_response": {
+              "responses": 1845,
+              "correct": 1717,
+              "unique_cases": 277,
+              "format_unrecognized": 1,
+              "truncated": 1
+            },
+            "clean/feature_score": {
+              "responses": 5535,
+              "correct": 4902,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 0
+            },
+            "all_cards/diagnosis_response": {
+              "responses": 831,
+              "correct": 604,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 0
+            },
+            "all_cards/diagnosis_score": {
+              "responses": 277,
+              "correct": 204,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 0
+            },
+            "all_cards/feature_response": {
+              "responses": 1845,
+              "correct": 1759,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 0
+            },
+            "all_cards/feature_score": {
+              "responses": 5535,
+              "correct": 5030,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 0
+            }
+          },
+          "seconds_this_invocation": 2723.733461536467
+        }
+      }
+    },
+    "clean_repeat_matched": {
+      "selection": {
+        "status": "complete",
+        "arm": "clean_repeat",
+        "rule": "highest full-dev correct count; ties earliest epoch",
+        "test_used_for_selection": false,
+        "anchor_is_epoch_zero": true,
+        "candidates": [
+          {
+            "epoch": 0,
+            "correct": 820,
+            "total": 1272,
+            "accuracy": 0.6446540880503144,
+            "dev_summary_sha256": "610f4b1c242e9d673ab2c3792c186b0e58f0be6fe604cb95bcb626e408826f47",
+            "adapter": "runs/patient_evidence_20261204/anchor"
+          },
+          {
+            "epoch": 1,
+            "correct": 819,
+            "total": 1272,
+            "accuracy": 0.6438679245283019,
+            "dev_summary_sha256": "f418254b8cece1a71171222976b9ec065927b64229a082f34e1905a0c7c34e15",
+            "adapter": "runs/patient_evidence_20261204/arms/clean_repeat_matched/training/epoch_1/adapter"
+          },
+          {
+            "epoch": 2,
+            "correct": 821,
+            "total": 1272,
+            "accuracy": 0.6454402515723271,
+            "dev_summary_sha256": "f61dc884c817445b68864d83e8e73ad25bf8908c8b3979e0229476fb6033c777",
+            "adapter": "runs/patient_evidence_20261204/arms/clean_repeat_matched/training/epoch_2/adapter"
+          }
+        ],
+        "selected": {
+          "epoch": 2,
+          "correct": 821,
+          "total": 1272,
+          "accuracy": 0.6454402515723271,
+          "dev_summary_sha256": "f61dc884c817445b68864d83e8e73ad25bf8908c8b3979e0229476fb6033c777",
+          "adapter": "runs/patient_evidence_20261204/arms/clean_repeat_matched/training/epoch_2/adapter"
+        }
+      },
+      "training": {
+        "signature": {
+          "protocol": "assistant_token_sft_v1",
+          "model": "Qwen/Qwen3-4B-Instruct-2507",
+          "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+          "train_sha256": "2f8d36c89436542278f529894e00a3fe2c9801e5e036aeb669dce4714193fbb6",
+          "initial_adapter_sha256": {
+            "adapter_config.json": "4b9d5bde27ec240c68a68f86770d4865f5e781be9327e1b83147b202db83ae10",
+            "adapter_model.safetensors": "95a5f55625126fbf6105d5bde2cd2451e85093cd5577953f0644a2e688e81754"
+          },
+          "epochs": 2,
+          "learning_rate": 3e-06,
+          "effective_batch": 16,
+          "microbatch": 2,
+          "max_length": 4096,
+          "seed": 20261203,
+          "physical_gpu": "7",
+          "padding_side": "right",
+          "group_by_question": true,
+          "loss": "weighted mean assistant-token CE per row; divide by actual questions",
+          "source_sha256": {
+            "evidence_sft.py": "b3f8be6008696c8ba7cf8d1830df2e73d4ebfb2e7ff1aac11011b70586e5b12b",
+            "full_train.py": "5f479abd0febb6556a4e51bd493dbe13ec12a41fa070af7ccd07eed7d0c9110a"
+          },
+          "runtime_versions": {
+            "torch": "2.6.0+cu124",
+            "transformers": "4.57.1",
+            "peft": "0.17.1",
+            "accelerate": "1.10.1"
+          }
+        },
+        "completed_epochs": 2,
+        "optimizer_steps": 1272,
+        "processed_rows": 40696,
+        "processed_input_tokens": 9954536,
+        "processed_target_tokens": 122088,
+        "training_seconds": 9589.014515139163,
+        "epoch_timings": [
+          {
+            "epoch": 1,
+            "training_seconds": 4786.311786267906,
+            "training_rows": 20348,
+            "input_tokens": 4977268,
+            "supervised_target_tokens": 61044
+          },
+          {
+            "epoch": 2,
+            "training_seconds": 4802.702728871256,
+            "training_rows": 20348,
+            "input_tokens": 4977268,
+            "supervised_target_tokens": 61044
+          }
+        ],
+        "source_questions": 10174,
+        "rows_per_epoch": 20348,
+        "task_counts": {
+          "qa": 20348
+        },
+        "input_tokens_per_epoch": 4977268,
+        "target_tokens_per_epoch": 61044,
+        "max_input_tokens": 977,
+        "trainable_parameters": 16515072,
+        "initial_adapter": "runs/patient_evidence_20261204/anchor",
+        "hostname": "training-host",
+        "gpu_name": "NVIDIA GeForce RTX 3090",
+        "training": {
+          "base_dtype": "bfloat16",
+          "rank": 8,
+          "alpha": 16,
+          "gradient_checkpointing": true,
+          "truncation": false,
+          "row_weighting": "loss_weight (default 1.0)",
+          "normalization_unit": "question",
+          "prompt_loss": false,
+          "assistant_template_terminator_loss": true
+        },
+        "last_epoch_mean_weighted_loss_per_unit": 0.08391831241570037,
+        "status": "complete",
+        "peak_reserved_bytes": 9556721664,
+        "peak_allocated_bytes": 9272556032
+      },
+      "qa": {
+        "evaluations/epoch_0/dev/summary.json": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 820,
+              "total": 1272,
+              "accuracy": 0.6446540880503144
+            },
+            "unique_questions": 1272
+          },
+          "calibration": {
+            "four_choice_nll": 0.9569747665971007,
+            "full_vocabulary_gold_ce": 0.957069917294964,
+            "brier": 0.4976748424296266,
+            "wrong_answer_mean_confidence": 0.6684422616379868,
+            "exact_top_ties": 30
+          },
+          "seconds_this_invocation": 106.503,
+          "predictions_sha256": "3e80c5302897020f860927a3eb3aae8138053649d28883db296081f84e2e14be",
+          "identity_sha256": "3725ca915b126363b0f7b0dc949e64120a602add58505734c5940413a9b6ae6e"
+        },
+        "evaluations/epoch_1/dev/summary.json": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 819,
+              "total": 1272,
+              "accuracy": 0.6438679245283019
+            },
+            "unique_questions": 1272
+          },
+          "calibration": {
+            "four_choice_nll": 1.2590964576363066,
+            "full_vocabulary_gold_ce": 1.259132446732911,
+            "brier": 0.5555308626960318,
+            "wrong_answer_mean_confidence": 0.7792702217845716,
+            "exact_top_ties": 19
+          },
+          "seconds_this_invocation": 106.304,
+          "predictions_sha256": "4465c55a33010627c14c17ff5d12837854f28040720120ae0356a9c6ada8c2db",
+          "identity_sha256": "a07b2b7469830e29fadd063721d7f3b567fe3591d25a2591ff13a59a0711af27"
+        },
+        "evaluations/epoch_2/dev/summary.json": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 821,
+              "total": 1272,
+              "accuracy": 0.6454402515723271
+            },
+            "unique_questions": 1272
+          },
+          "calibration": {
+            "four_choice_nll": 1.4257765757673797,
+            "full_vocabulary_gold_ce": 1.4258100896511439,
+            "brier": 0.5819786801072802,
+            "wrong_answer_mean_confidence": 0.8168794107678835,
+            "exact_top_ties": 19
+          },
+          "seconds_this_invocation": 106.318,
+          "predictions_sha256": "172c9c78a4b3fc6da311932bc42d30cf6256cf08ecf1fb0cd639ced3a5c350e9",
+          "identity_sha256": "e9fc5153003f2eaf6c7adb445d45db589e708cf8859c56abe79edd3b059bf8de"
+        },
+        "evaluations/epoch_2/medmcqa/summary.json": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 2372,
+              "total": 4183,
+              "accuracy": 0.567057136026775
+            },
+            "unique_questions": 4183
+          },
+          "calibration": {
+            "four_choice_nll": 1.6188073425864107,
+            "full_vocabulary_gold_ce": 1.6188225163645131,
+            "brier": 0.6637494593398846,
+            "wrong_answer_mean_confidence": 0.7568199172307216,
+            "exact_top_ties": 97
+          },
+          "seconds_this_invocation": 119.978,
+          "predictions_sha256": "231373bde8fa407ea62096f208c9570619343f14f19d8a91fe3c6d990a79889a",
+          "identity_sha256": "5e7c91e20775fd9dbefc2bad4169312adfc8a3a879c8744e1d3a219db13a10ea"
+        },
+        "evaluations/epoch_2/medqa_clean/summary.json": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 813,
+              "total": 1273,
+              "accuracy": 0.638648860958366
+            },
+            "unique_questions": 1273
+          },
+          "calibration": {
+            "four_choice_nll": 1.4850932432952215,
+            "full_vocabulary_gold_ce": 1.4851252098113463,
+            "brier": 0.5973451574362457,
+            "wrong_answer_mean_confidence": 0.8274163480878529,
+            "exact_top_ties": 14
+          },
+          "seconds_this_invocation": 111.526,
+          "predictions_sha256": "af7075e4dc8db8e858e4bcb8f60016ba11ad40e88765de8c28d9a3f706877a50",
+          "identity_sha256": "f3d48248466e42b1935718599baddc7a6328d7899925d085a3954a72efc14825"
+        },
+        "evaluations/epoch_2/mmlu_medical/summary.json": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 832,
+              "total": 1089,
+              "accuracy": 0.7640036730945822
+            },
+            "unique_questions": 1089,
+            "by_subject": {
+              "anatomy": {
+                "correct": 93,
+                "total": 135,
+                "accuracy": 0.6888888888888889
+              },
+              "clinical_knowledge": {
+                "correct": 197,
+                "total": 265,
+                "accuracy": 0.7433962264150943
+              },
+              "college_biology": {
+                "correct": 124,
+                "total": 144,
+                "accuracy": 0.8611111111111112
+              },
+              "college_medicine": {
+                "correct": 131,
+                "total": 173,
+                "accuracy": 0.7572254335260116
+              },
+              "medical_genetics": {
+                "correct": 84,
+                "total": 100,
+                "accuracy": 0.84
+              },
+              "professional_medicine": {
+                "correct": 203,
+                "total": 272,
+                "accuracy": 0.7463235294117647
+              }
+            },
+            "subject_macro_accuracy": 0.7728241982254783,
+            "primary_aggregation": "equal-weight macro-average over the six fixed subjects"
+          },
+          "calibration": {
+            "four_choice_nll": 0.9956305949825438,
+            "full_vocabulary_gold_ce": 0.9956410866028897,
+            "brier": 0.3867250728050272,
+            "wrong_answer_mean_confidence": 0.8250574070978168,
+            "exact_top_ties": 6
+          },
+          "seconds_this_invocation": 59.985,
+          "predictions_sha256": "12ccf30643701c3223aeb1148885a43c84daba76d2902906e97ad4a4cbeeb2d8",
+          "identity_sha256": "edc6abb52e074c5feffccb01c0c79eca2b84d6f815c34cb9fe6ef8b04f0e9da7"
+        }
+      },
+      "patient_summary": {
+        "patient277/epoch_2/runner_summary.json": {
+          "status": "complete",
+          "epoch": 2,
+          "source_cases": 277,
+          "response_count": 16976,
+          "predictions_sha256": "8ea0da1205a5b0547f0fb442be8a8a071458f3450d925fe57843588719b97d7a",
+          "groups": {
+            "clean/diagnosis_response": {
+              "responses": 831,
+              "correct": 594,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 3
+            },
+            "clean/diagnosis_score": {
+              "responses": 277,
+              "correct": 206,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 0
+            },
+            "clean/feature_response": {
+              "responses": 1845,
+              "correct": 1721,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 1
+            },
+            "clean/feature_score": {
+              "responses": 5535,
+              "correct": 5001,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 0
+            },
+            "all_cards/diagnosis_response": {
+              "responses": 831,
+              "correct": 588,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 0
+            },
+            "all_cards/diagnosis_score": {
+              "responses": 277,
+              "correct": 202,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 0
+            },
+            "all_cards/feature_response": {
+              "responses": 1845,
+              "correct": 1763,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 0
+            },
+            "all_cards/feature_score": {
+              "responses": 5535,
+              "correct": 5107,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 0
+            }
+          },
+          "seconds_this_invocation": 2830.594851873815
+        }
+      }
+    },
+    "grounded_literal": {
+      "selection": {
+        "status": "complete",
+        "arm": "grounded",
+        "rule": "highest full-dev correct count; ties earliest epoch",
+        "test_used_for_selection": false,
+        "anchor_is_epoch_zero": true,
+        "candidates": [
+          {
+            "epoch": 0,
+            "correct": 820,
+            "total": 1272,
+            "accuracy": 0.6446540880503144,
+            "dev_summary_sha256": "e8558bb28419d78935d4f1a99826f3a3415d040be475d15fc3a87eff25e5eb56",
+            "adapter": "runs/patient_evidence_20261204/anchor"
+          },
+          {
+            "epoch": 1,
+            "correct": 819,
+            "total": 1272,
+            "accuracy": 0.6438679245283019,
+            "dev_summary_sha256": "78f6aaa207ef8a3d571c1749629eb8c2a13a38137c5366cbbc47378141db6c09",
+            "adapter": "runs/patient_evidence_20261204/arms/grounded_literal/training/epoch_1/adapter"
+          },
+          {
+            "epoch": 2,
+            "correct": 811,
+            "total": 1272,
+            "accuracy": 0.6375786163522013,
+            "dev_summary_sha256": "a7cd00d277200fc86102b9e9dfcb01e02406d5ff191afc06580daf640dbc0cfd",
+            "adapter": "runs/patient_evidence_20261204/arms/grounded_literal/training/epoch_2/adapter"
+          }
+        ],
+        "selected": {
+          "epoch": 0,
+          "correct": 820,
+          "total": 1272,
+          "accuracy": 0.6446540880503144,
+          "dev_summary_sha256": "e8558bb28419d78935d4f1a99826f3a3415d040be475d15fc3a87eff25e5eb56",
+          "adapter": "runs/patient_evidence_20261204/anchor"
+        }
+      },
+      "training": {
+        "signature": {
+          "protocol": "assistant_token_sft_v1",
+          "model": "Qwen/Qwen3-4B-Instruct-2507",
+          "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+          "train_sha256": "6245720119e4b36eac6ac6b167de8684cd836515ded42c617462b22b60b759f7",
+          "initial_adapter_sha256": {
+            "adapter_config.json": "4b9d5bde27ec240c68a68f86770d4865f5e781be9327e1b83147b202db83ae10",
+            "adapter_model.safetensors": "95a5f55625126fbf6105d5bde2cd2451e85093cd5577953f0644a2e688e81754"
+          },
+          "epochs": 2,
+          "learning_rate": 3e-06,
+          "effective_batch": 16,
+          "microbatch": 2,
+          "max_length": 4096,
+          "seed": 20261203,
+          "physical_gpu": "4",
+          "padding_side": "right",
+          "group_by_question": true,
+          "loss": "weighted mean assistant-token CE per row; divide by actual questions",
+          "source_sha256": {
+            "evidence_sft.py": "b3f8be6008696c8ba7cf8d1830df2e73d4ebfb2e7ff1aac11011b70586e5b12b",
+            "full_train.py": "5f479abd0febb6556a4e51bd493dbe13ec12a41fa070af7ccd07eed7d0c9110a"
+          },
+          "runtime_versions": {
+            "torch": "2.6.0+cu124",
+            "transformers": "4.57.1",
+            "peft": "0.17.1",
+            "accelerate": "1.10.1"
+          }
+        },
+        "completed_epochs": 2,
+        "optimizer_steps": 1272,
+        "processed_rows": 42422,
+        "processed_input_tokens": 15397204,
+        "processed_target_tokens": 450016,
+        "training_seconds": 16686.606919068843,
+        "epoch_timings": [
+          {
+            "epoch": 1,
+            "training_seconds": 8341.274136029184,
+            "training_rows": 21211,
+            "input_tokens": 7698602,
+            "supervised_target_tokens": 225008
+          },
+          {
+            "epoch": 2,
+            "training_seconds": 8345.33278303966,
+            "training_rows": 21211,
+            "input_tokens": 7698602,
+            "supervised_target_tokens": 225008
+          }
+        ],
+        "source_questions": 10174,
+        "rows_per_epoch": 21211,
+        "task_counts": {
+          "qa": 20348,
+          "evidence": 863
+        },
+        "input_tokens_per_epoch": 7698602,
+        "target_tokens_per_epoch": 225008,
+        "max_input_tokens": 1893,
+        "trainable_parameters": 16515072,
+        "initial_adapter": "runs/patient_evidence_20261204/anchor",
+        "hostname": "training-host",
+        "gpu_name": "NVIDIA GeForce RTX 3090",
+        "training": {
+          "base_dtype": "bfloat16",
+          "rank": 8,
+          "alpha": 16,
+          "gradient_checkpointing": true,
+          "truncation": false,
+          "row_weighting": "loss_weight (default 1.0)",
+          "normalization_unit": "question",
+          "prompt_loss": false,
+          "assistant_template_terminator_loss": true
+        },
+        "last_epoch_mean_weighted_loss_per_unit": 0.11155424425511215,
+        "status": "complete",
+        "peak_reserved_bytes": 24775753728,
+        "peak_allocated_bytes": 13373346816
+      },
+      "qa": {
+        "evaluations/epoch_0/dev/summary.json": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 820,
+              "total": 1272,
+              "accuracy": 0.6446540880503144
+            },
+            "unique_questions": 1272
+          },
+          "calibration": {
+            "four_choice_nll": 0.9569747665971007,
+            "full_vocabulary_gold_ce": 0.957069917294964,
+            "brier": 0.4976748424296266,
+            "wrong_answer_mean_confidence": 0.6684422616379868,
+            "exact_top_ties": 30
+          },
+          "seconds_this_invocation": 104.234,
+          "predictions_sha256": "3e80c5302897020f860927a3eb3aae8138053649d28883db296081f84e2e14be",
+          "identity_sha256": "810b6c9e50c2317a3420780e6a97c62819859cf40344aefd17e3e12014a9a7c8"
+        },
+        "evaluations/epoch_0/medmcqa/summary.json": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 2390,
+              "total": 4183,
+              "accuracy": 0.5713602677504184
+            },
+            "unique_questions": 4183
+          },
+          "calibration": {
+            "four_choice_nll": 1.1432874864108984,
+            "full_vocabulary_gold_ce": 1.1433367039522941,
+            "brier": 0.5768332452059973,
+            "wrong_answer_mean_confidence": 0.6234348794108225,
+            "exact_top_ties": 136
+          },
+          "seconds_this_invocation": 116.894,
+          "predictions_sha256": "f0efe19ba70b9ad8f07f98025ffd5fe4e2b273c0cbf69be2a02406e764356c45",
+          "identity_sha256": "9380b631edbc6931720cf5d9f1feb02698cd84caac928780a9a5f1ad05820e29"
+        },
+        "evaluations/epoch_0/medqa_clean/summary.json": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 817,
+              "total": 1273,
+              "accuracy": 0.6417910447761194
+            },
+            "unique_questions": 1273
+          },
+          "calibration": {
+            "four_choice_nll": 0.9771922603710799,
+            "full_vocabulary_gold_ce": 0.9772866347223778,
+            "brier": 0.5070004670769329,
+            "wrong_answer_mean_confidence": 0.6785133918271109,
+            "exact_top_ties": 16
+          },
+          "seconds_this_invocation": 108.794,
+          "predictions_sha256": "569a3e37a03bf691dfa71c859e8cf1580a47dc5076aa6d34edac530cf81433c2",
+          "identity_sha256": "7e7a27a38d4c16e0f7101467a50891af801f55f03a32be87b2ec549a2e330a03"
+        },
+        "evaluations/epoch_0/mmlu_medical/summary.json": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 842,
+              "total": 1089,
+              "accuracy": 0.7731864095500459
+            },
+            "unique_questions": 1089,
+            "by_subject": {
+              "anatomy": {
+                "correct": 95,
+                "total": 135,
+                "accuracy": 0.7037037037037037
+              },
+              "clinical_knowledge": {
+                "correct": 198,
+                "total": 265,
+                "accuracy": 0.7471698113207547
+              },
+              "college_biology": {
+                "correct": 125,
+                "total": 144,
+                "accuracy": 0.8680555555555556
+              },
+              "college_medicine": {
+                "correct": 133,
+                "total": 173,
+                "accuracy": 0.7687861271676301
+              },
+              "medical_genetics": {
+                "correct": 85,
+                "total": 100,
+                "accuracy": 0.85
+              },
+              "professional_medicine": {
+                "correct": 206,
+                "total": 272,
+                "accuracy": 0.7573529411764706
+              }
+            },
+            "subject_macro_accuracy": 0.7825113564873524,
+            "primary_aggregation": "equal-weight macro-average over the six fixed subjects"
+          },
+          "calibration": {
+            "four_choice_nll": 0.6610761133644226,
+            "full_vocabulary_gold_ce": 0.6611128440135329,
+            "brier": 0.3265019226353535,
+            "wrong_answer_mean_confidence": 0.6917748423253239,
+            "exact_top_ties": 14
+          },
+          "seconds_this_invocation": 58.364,
+          "predictions_sha256": "ef9173f397dc1a77e04a3ac6b834108ee9d5a72c9ca137f66c372809a19a22b4",
+          "identity_sha256": "f35cd0de89f27bebe9d862ad9620a6ae8768841b75a0fc8b5f6ddc0a45dd6e9a"
+        },
+        "evaluations/epoch_1/dev/summary.json": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 819,
+              "total": 1272,
+              "accuracy": 0.6438679245283019
+            },
+            "unique_questions": 1272
+          },
+          "calibration": {
+            "four_choice_nll": 1.1016492906598805,
+            "full_vocabulary_gold_ce": 1.1016976473466404,
+            "brier": 0.5341766432696234,
+            "wrong_answer_mean_confidence": 0.7337788175025362,
+            "exact_top_ties": 25
+          },
+          "seconds_this_invocation": 103.74,
+          "predictions_sha256": "d7e45a42543fd81857226f8e4a9b71689ffa35f1a0086b475afbd1f3d714a7a3",
+          "identity_sha256": "f7ef462021d31271ea528072e021c3b6e8b15c4dbacebd6ad9234de533ddbb5b"
+        },
+        "evaluations/epoch_2/dev/summary.json": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 811,
+              "total": 1272,
+              "accuracy": 0.6375786163522013
+            },
+            "unique_questions": 1272
+          },
+          "calibration": {
+            "four_choice_nll": 1.2667863440239306,
+            "full_vocabulary_gold_ce": 1.2668234627201873,
+            "brier": 0.5634704550535605,
+            "wrong_answer_mean_confidence": 0.7734219739843062,
+            "exact_top_ties": 32
+          },
+          "seconds_this_invocation": 103.67,
+          "predictions_sha256": "8dd3876ab82ec15fa6374f404e341174cb3ad6873a9e701eaa322a445b295cbe",
+          "identity_sha256": "f043a9fafc6c3eb0800c45e7c2f2f6e3e9a18992d9b8e4453e791980c54cebb1"
+        },
+        "evaluations/epoch_2/medmcqa/summary.json": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 2372,
+              "total": 4183,
+              "accuracy": 0.567057136026775
+            },
+            "unique_questions": 4183
+          },
+          "calibration": {
+            "four_choice_nll": 1.453885397882592,
+            "full_vocabulary_gold_ce": 1.4539026264479762,
+            "brier": 0.6400059340869308,
+            "wrong_answer_mean_confidence": 0.7178730708323953,
+            "exact_top_ties": 107
+          },
+          "seconds_this_invocation": 116.879,
+          "predictions_sha256": "98d34e6c739650cf3829bd9638b210868d864b54de39eb6555403bc4ac71be11",
+          "identity_sha256": "572f5bf226f15c8d55eb5d49320701aa1ec91cc484f46c23ba5194bcb6921e4a"
+        },
+        "evaluations/epoch_2/medqa_clean/summary.json": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 805,
+              "total": 1273,
+              "accuracy": 0.6323644933228594
+            },
+            "unique_questions": 1273
+          },
+          "calibration": {
+            "four_choice_nll": 1.3265033649456768,
+            "full_vocabulary_gold_ce": 1.3265395063353822,
+            "brier": 0.577797123327588,
+            "wrong_answer_mean_confidence": 0.7876408996110913,
+            "exact_top_ties": 21
+          },
+          "seconds_this_invocation": 108.613,
+          "predictions_sha256": "9139a4fff4dc34c9522f3c01f7702fb2855568bba69236368917425a4e18cb0e",
+          "identity_sha256": "3dbf613ebddf89ba7707007aa7e2273229e6ac6b04518a694321c94e629a86b8"
+        },
+        "evaluations/epoch_2/mmlu_medical/summary.json": {
+          "status": "complete",
+          "metrics": {
+            "accuracy": {
+              "correct": 827,
+              "total": 1089,
+              "accuracy": 0.7594123048668503
+            },
+            "unique_questions": 1089,
+            "by_subject": {
+              "anatomy": {
+                "correct": 92,
+                "total": 135,
+                "accuracy": 0.6814814814814815
+              },
+              "clinical_knowledge": {
+                "correct": 197,
+                "total": 265,
+                "accuracy": 0.7433962264150943
+              },
+              "college_biology": {
+                "correct": 123,
+                "total": 144,
+                "accuracy": 0.8541666666666666
+              },
+              "college_medicine": {
+                "correct": 130,
+                "total": 173,
+                "accuracy": 0.7514450867052023
+              },
+              "medical_genetics": {
+                "correct": 82,
+                "total": 100,
+                "accuracy": 0.82
+              },
+              "professional_medicine": {
+                "correct": 203,
+                "total": 272,
+                "accuracy": 0.7463235294117647
+              }
+            },
+            "subject_macro_accuracy": 0.7661354984467016,
+            "primary_aggregation": "equal-weight macro-average over the six fixed subjects"
+          },
+          "calibration": {
+            "four_choice_nll": 0.860918319361811,
+            "full_vocabulary_gold_ce": 0.8609317275118237,
+            "brier": 0.3644307702833947,
+            "wrong_answer_mean_confidence": 0.766108245674207,
+            "exact_top_ties": 20
+          },
+          "seconds_this_invocation": 58.396,
+          "predictions_sha256": "3b849a5ccf050204df72e6058455470f34b7be64bef813a522092b71540e4c27",
+          "identity_sha256": "1ec4c77ec250d7340a600c3c74d58d899e74205e5748baaa9a3a790ac53e9bca"
+        }
+      },
+      "patient_summary": {
+        "patient277/epoch_0/runner_summary.json": {
+          "status": "complete",
+          "epoch": 0,
+          "source_cases": 277,
+          "response_count": 16976,
+          "predictions_sha256": "2a9057174c3876d8e3e591230251b03126f774f198c734daaf8ce9c816c0585a",
+          "groups": {
+            "clean/diagnosis_response": {
+              "responses": 831,
+              "correct": 597,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 1
+            },
+            "clean/diagnosis_score": {
+              "responses": 277,
+              "correct": 204,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 0
+            },
+            "clean/feature_response": {
+              "responses": 1845,
+              "correct": 1726,
+              "unique_cases": 277,
+              "format_unrecognized": 1,
+              "truncated": 1
+            },
+            "clean/feature_score": {
+              "responses": 5535,
+              "correct": 5076,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 0
+            },
+            "all_cards/diagnosis_response": {
+              "responses": 831,
+              "correct": 592,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 2
+            },
+            "all_cards/diagnosis_score": {
+              "responses": 277,
+              "correct": 210,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 0
+            },
+            "all_cards/feature_response": {
+              "responses": 1845,
+              "correct": 1767,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 2
+            },
+            "all_cards/feature_score": {
+              "responses": 5535,
+              "correct": 5119,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 0
+            }
+          },
+          "seconds_this_invocation": 2854.2646385915577
+        },
+        "patient277/epoch_2/runner_summary.json": {
+          "status": "complete",
+          "epoch": 2,
+          "source_cases": 277,
+          "response_count": 16976,
+          "predictions_sha256": "369478a330da6f8d5f03a9fbcf8243e9211552aa62f72bbfc9f1f6903251272d",
+          "groups": {
+            "clean/diagnosis_response": {
+              "responses": 831,
+              "correct": 597,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 0
+            },
+            "clean/diagnosis_score": {
+              "responses": 277,
+              "correct": 203,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 0
+            },
+            "clean/feature_response": {
+              "responses": 1845,
+              "correct": 1716,
+              "unique_cases": 277,
+              "format_unrecognized": 1,
+              "truncated": 0
+            },
+            "clean/feature_score": {
+              "responses": 5535,
+              "correct": 4922,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 0
+            },
+            "all_cards/diagnosis_response": {
+              "responses": 831,
+              "correct": 602,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 1
+            },
+            "all_cards/diagnosis_score": {
+              "responses": 277,
+              "correct": 205,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 0
+            },
+            "all_cards/feature_response": {
+              "responses": 1845,
+              "correct": 1757,
+              "unique_cases": 277,
+              "format_unrecognized": 1,
+              "truncated": 0
+            },
+            "all_cards/feature_score": {
+              "responses": 5535,
+              "correct": 5035,
+              "unique_cases": 277,
+              "format_unrecognized": 0,
+              "truncated": 0
+            }
+          },
+          "seconds_this_invocation": 2726.3093308620155
+        }
+      }
+    }
+  }
+}

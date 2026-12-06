@@ -1,5 +1,11 @@
 # GAIM 재현 지침
 
+## 12월 후속 실험 재현
+
+최종 발표의 순서는 [한국어·영어 PowerPoint와 장별 요약](docs/presentations/README.md)에서 확인한다. [277개 진단 문항과 후속 학습 기록](docs/results/patient_evidence_20261205/README.md)에는 공개 평가 입력과 결과, 학습 자료 복원 방법이 있다. 12문항 초기 점검은 [별도 보고서](docs/results/patient_fact_audit_20261130/REPORT_KO.md)에 있다.
+
+10회 학습 모델 한 쌍, 공통 1회 모델에서 두 epoch 더 학습한 세 조건, 소견 상태의 학습 비중만 다른 두 조건은 서로 다른 비교다. 각 결과에서 동일한 모델·평가 조건을 맞춰 비교한다. 데이터 재구성과 수치 확인은 CPU에서 할 수 있고, 새 모델 학습에는 해당 학습 자료와 시작 체크포인트가 필요하다. [연속 학습의 최종 기록](docs/results/stability_complete_20261202/README.md)은 이전의 11월 30일 스냅샷에 이어 12월 2일 모든 평가가 끝난 결과다.
+
 **2026-11-30 최신 확인:** [전체 결과의 실제 입력 예시](docs/results/epoch10_complete_20261130/ALL_TERMS_WITH_EXAMPLES_KO.md)를 먼저 읽는다. 10회 전체 표, 회차별 곡선, 원문 두 번 대조, 후속 재실행, 작은 학습률의 실제 가중치 변화까지 포함한다. [공개 근거 파일](docs/results/epoch10_complete_20261130/evidence/README.md)은 개인 서버 경로만 치환한 기존 결과 스냅샷이다. `1회에 멈춘 모델`과 `10회 모델`의 성적을 함께 비교하며, 작은 학습률로 업데이트됐다는 사실을 시험 성적 개선으로 바꾸어 설명하지 않는다.
 
 현재 코드에는 `gaim.weekend_eval`, `gaim.epoch_curve_eval`, `gaim.stability_training`, `gaim.stability_eval`과 해당 준비·실행·요약 스크립트가 포함돼 있다. 재현할 실험을 정한 뒤 [주말 실험 설정](docs/WEEKEND_20261126_KO.md) 또는 [1회 모델에서 이어 학습하는 설정](docs/STABILITY_TRAINING_KO.md)을 따른다. 실행 스크립트의 과거 GPU 번호·원본 경로를 다른 환경의 승인으로 해석하지 않는다. 기존 checkpoint에서 이어 학습하는 실험에는 가중치·optimizer·난수 상태가 필요하며, 공개 저장소는 모델 가중치를 포함하지 않는다.

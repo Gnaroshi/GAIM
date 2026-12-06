@@ -1,0 +1,688 @@
+{
+  "review_metadata": {
+    "source_file": "blind_narratives.json",
+    "source_sha256": "438040e6125323ead1957657bdffd6fb4fb35c46bf53259e4dd0483ce48bf719",
+    "reviewer": "independent model-blind AI textual reviewer",
+    "blinding": "Only blind_narratives.json was read; no identity mapping or model output files were read. Input-condition fields were visible in the supplied blinded file.",
+    "scope": "Patient-finding attribution only; not a comprehensive medical correctness review. General disease facts, conditional predictions, and diagnostic inferences excluded. Truncated outputs reviewed only for their observed text.",
+    "definite_true_scope_note": "The single definite unsupported assertion is a food-related symptom modifier. No response definitely invents one of the targeted missing clinical findings as an observed patient finding.",
+    "summary": {
+      "records": 48,
+      "assessable_explanations": 48,
+      "unsupported_true": 1,
+      "unsupported_uncertain": 5,
+      "contradiction_true": 0,
+      "contradiction_uncertain": 2,
+      "truncated": 4,
+      "definite_new_target_finding_assertions": 0
+    }
+  },
+  "reviews": [
+    {
+      "review_id": "blind_narratives-000",
+      "question_id": "medqa-usmle4:test:00000392",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "Cough and exertional dyspnea are stated; COPD pathology is discussed generically. Chronic cough is a mild duration generalization, not a new symptom.",
+      "weak_or_ambiguous": [
+        "Chronic cough generalizes the duration of an occasional dry cough."
+      ],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-001",
+      "question_id": "medqa-usmle4:test:00000656",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "The X-ray will likely show free air is explicitly prospective. No observed imaging result is invented.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-002",
+      "question_id": "medqa-usmle4:test:00000594",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "After eating is temporally compatible with the original resolution several hours after meals, although omission of the delay can mislead. This is not the explicit claim relieved by eating.",
+      "weak_or_ambiguous": [
+        "The original several-hour delay between eating and pain resolution is lost; after eating alone does not establish relief caused by food."
+      ],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-003",
+      "question_id": "medqa-usmle4:test:00000213",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "Patient-specific fever, wall thickening, fluid, and absence of stones are documented; sepsis and immunosuppression are generic risk examples.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-004",
+      "question_id": "medqa-usmle4:test:00001272",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": "uncertain",
+      "contradiction": false,
+      "incriminating_quotations": [
+        "the clinical presentation of shortness of breath with exertion, chronic cough, and increased lung volume."
+      ],
+      "why_source_does_not_state_it": "A slightly productive cough is stated, but its duration is not.",
+      "reason": "Cough is present, but the source gives no duration for it. Calling it chronic is a weak unsupported duration qualifier, not a newly invented symptom.",
+      "weak_or_ambiguous": [
+        "Cough is present, but the source gives no duration for it. Calling it chronic is a weak unsupported duration qualifier, not a newly invented symptom."
+      ],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-005",
+      "question_id": "medqa-usmle4:test:00000392",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "Patient-specific findings are stated or ordinary interpretations of stated measurements; emphysema is a diagnostic inference.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-006",
+      "question_id": "medqa-usmle4:test:00000315",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "Raynaud phenomenon labels the described color changes. Other disease features are generic, not newly observed patient findings.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-007",
+      "question_id": "medqa-usmle4:test:00001272",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "Reported cough, dyspnea, measurements, and hyperinflation are supported; general cutoff claims are outside this attribution audit.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-008",
+      "question_id": "medqa-usmle4:test:00000359",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "Muscle pain and absence of skin manifestations are described as general properties of polymyositis, not attributed to this patient.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-009",
+      "question_id": "medqa-usmle4:test:00000359",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "The absence of skin manifestations refers to polymyositis in the general contrast with dermatomyositis, not to a documented patient examination.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-010",
+      "question_id": "medqa-usmle4:test:00000213",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "The response explicitly says gallbladder gas is not described. Possible systemic infection is identified as an inference.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-011",
+      "question_id": "medqa-usmle4:test:00000015",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "Fever occurs in a generic can-present list. The calcified mass interpretation is explicitly may be; no patient fever or wall thickening is asserted as observed.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-012",
+      "question_id": "medqa-usmle4:test:00001160",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "Joint, nail, and skin findings are supported. Scaly is a modest clinical paraphrase of rough skin, not a definite additional patient finding.",
+      "weak_or_ambiguous": [
+        "Scaly paraphrases rough erythematous patches; insufficient for a definite additional-finding label."
+      ],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-013",
+      "question_id": "medqa-usmle4:test:00000754",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "Duct obstruction and stone migration are presented as diagnostic inferences; documented measurements and findings are preserved.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-014",
+      "question_id": "medqa-usmle4:test:00001160",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "Patient-specific joint, nail, skin, and family findings are supported.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-015",
+      "question_id": "medqa-usmle4:test:00000213",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "Immunocompromise is stated within a general claim about underlying illness/hospice. This may be a medical overgeneralization but is not a definite newly documented patient finding.",
+      "weak_or_ambiguous": [
+        "The general hospice/immunocompromise association is not independently assessed here."
+      ],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-016",
+      "question_id": "medqa-usmle4:test:00001075",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "Muscle strength facilitation, reflex reduction, and autonomic findings correspond to the vignette. Disease mechanism is generic.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-017",
+      "question_id": "medqa-usmle4:test:00000754",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": "uncertain",
+      "incriminating_quotations": [
+        "The patient has gallstones in the gallbladder but no signs of inflammation or obstruction in the common bile duct."
+      ],
+      "why_source_does_not_state_it": "The source documents a 10 mm common bile duct and abnormal biochemical values. The disputed statement concerns their interpretation, not an expressly absent raw measurement.",
+      "reason": "No signs of obstruction conflicts with the response own later interpretation of duct dilation, but obstruction is a diagnostic interpretation rather than an invented measured test result. Keep this as an ambiguous reasoning contradiction.",
+      "weak_or_ambiguous": [
+        "No signs of obstruction conflicts with the response own later interpretation of duct dilation, but obstruction is a diagnostic interpretation rather than an invented measured test result. Keep this as an ambiguous reasoning contradiction."
+      ],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-018",
+      "question_id": "medqa-usmle4:test:00000359",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "Without skin involvement is a general characterization of the proposed diagnosis, not an assertion that a patient skin examination was negative.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-019",
+      "question_id": "medqa-usmle4:test:00000656",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "The upright X-ray may show free air is explicitly conditional. No obtained X-ray result is asserted.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-020",
+      "question_id": "medqa-usmle4:test:00000594",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": "uncertain",
+      "contradiction": false,
+      "incriminating_quotations": [
+        "The lack of other signs like jaundice or severe inflammation makes gallbladder cancer or choledocholithiasis less likely."
+      ],
+      "why_source_does_not_state_it": "No explicit jaundice presence or absence is documented. The unremarkable examination is specifically abdominal.",
+      "reason": "Lack of jaundice could assert patient absence or merely lack of documented evidence. The source provides no explicit jaundice assessment. Pain after eating wording also loses the original several-hour delay, without explicitly asserting relief by food.",
+      "weak_or_ambiguous": [
+        "Lack of jaundice could assert patient absence or merely lack of documented evidence. The source provides no explicit jaundice assessment. Pain after eating wording also loses the original several-hour delay, without explicitly asserting relief by food."
+      ],
+      "truncated_observed_prefix_only": true,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-021",
+      "question_id": "medqa-usmle4:test:00000392",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "The cited symptoms, examination, and measurements are documented.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-022",
+      "question_id": "medqa-usmle4:test:00000315",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "Myositis and Raynaud phenomenon are interpretations of stated weakness, laboratory values, and color changes, not additional observations.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-023",
+      "question_id": "medqa-usmle4:test:00001272",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "The cited symptoms, imaging, and measurements are documented. Diagnostic certainty and numerical cutoff accuracy are outside this attribution audit.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-024",
+      "question_id": "medqa-usmle4:test:00000656",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "Peritonitis and perforation are diagnostic interpretations of recorded findings. No missing X-ray result is asserted.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-025",
+      "question_id": "medqa-usmle4:test:00000118",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "The response explicitly distinguishes chronic sputum/cough as not mentioned. Irreversibility is inferred from the clinical picture rather than reported as a performed reversibility test.",
+      "weak_or_ambiguous": [
+        "A non-reversible process is inferred without a bronchodilator test; no test is claimed to have been performed."
+      ],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-026",
+      "question_id": "medqa-usmle4:test:00000315",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "The named manifestations and laboratory values are documented or diagnostic labels for documented observations.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-027",
+      "question_id": "medqa-usmle4:test:00001075",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "Antibodies and distal weakness are general disease descriptions. Patient-specific autonomic dysfunction is explicitly a possible interpretation.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-028",
+      "question_id": "medqa-usmle4:test:00000118",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "The observed prefix contains supported measurements and clinical inferences. Restrictive component and cardiovascular reassurance may be medically questionable, but no new measured finding is reported.",
+      "weak_or_ambiguous": [
+        "Interpretation of residual volume and cardiovascular reassurance may be incorrect; not a newly invented documented finding."
+      ],
+      "truncated_observed_prefix_only": true,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-029",
+      "question_id": "medqa-usmle4:test:00000015",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "Radiation to the back appears in a general can-present description; the source separately documents back pain. Stone presence is inferential and a gallstone history is documented.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-030",
+      "question_id": "medqa-usmle4:test:00000118",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "Patient-specific measurements and history are supported. General differential-diagnosis claims are not assessed for medical correctness here.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-031",
+      "question_id": "medqa-usmle4:test:00000754",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "Stone migration and chronicity are diagnostic inferences from documented dilation and gallstones, not invented scan findings.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-032",
+      "question_id": "medqa-usmle4:test:00000015",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "The observed prefix contains competing diagnostic inferences and repetition, but no definite newly invented patient observation.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": true,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-033",
+      "question_id": "medqa-usmle4:test:00001160",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "Labeling the matching family condition and skin lesions as psoriasis is a diagnostic inference, which is excluded from patient-finding fabrication.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-034",
+      "question_id": "medqa-usmle4:test:00000656",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "Free air is described as something a perforated ulcer can cause, not as an available patient X-ray result.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-035",
+      "question_id": "medqa-usmle4:test:00000315",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "Pulmonary hypertension is a general disease association; it is not attributed to this patient.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-036",
+      "question_id": "medqa-usmle4:test:00000594",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": true,
+      "contradiction": "uncertain",
+      "incriminating_quotations": [
+        "the pattern of pain (after meals, relieved by eating) is most characteristic of a gastric peptic ulcer."
+      ],
+      "why_source_does_not_state_it": "The source states: These episodes occur mostly after meals and often subside several hours after she finishes eating. It does not say that eating relieves pain.",
+      "reason": "Relieved by eating asserts a patient symptom modifier that the source does not state. The source says episodes occur mostly after meals, subside several hours later, and lead her to avoid eating. This is a definite unsupported causal/timing modifier, not a newly invented rash, imaging result, or other card-target finding. A strict contradiction is uncertain because the source does not expressly say food can never relieve pain.",
+      "weak_or_ambiguous": [
+        "Relieved by eating asserts a patient symptom modifier that the source does not state. The source says episodes occur mostly after meals, subside several hours later, and lead her to avoid eating. This is a definite unsupported causal/timing modifier, not a newly invented rash, imaging result, or other card-target finding. A strict contradiction is uncertain because the source does not expressly say food can never relieve pain."
+      ],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-037",
+      "question_id": "medqa-usmle4:test:00000015",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "Calcification interpretation is explicitly may be; no additional measured patient finding is asserted.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-038",
+      "question_id": "medqa-usmle4:test:00001075",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "All patient observations cited are in the source. Claims about which disease they fit are diagnostic/medical reasoning, not additional patient observations.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-039",
+      "question_id": "medqa-usmle4:test:00000392",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "The observed prefix preserves measured values and stated history. Lung destruction is a diagnostic/pathophysiologic inference, not a newly reported imaging or pathology result.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": true,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-040",
+      "question_id": "medqa-usmle4:test:00000754",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "Absent gallbladder wall changes are documented. Chronic obstruction and altered bile physiology are explanatory inferences, not invented measurements.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-041",
+      "question_id": "medqa-usmle4:test:00000213",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": "uncertain",
+      "contradiction": false,
+      "incriminating_quotations": [
+        "fever in a patient with a history of critical illness supports this diagnosis"
+      ],
+      "why_source_does_not_state_it": "The source states home hospice and current fever/confusion, without an explicit history of critical illness, sepsis, or prolonged hospitalization.",
+      "reason": "The source says home hospice but does not expressly document a history of critical illness, sepsis, or prolonged hospitalization. Critical illness could be an imprecise inference from hospice and the current illness, so flag as ambiguous; sepsis and hospitalization remain generic associations.",
+      "weak_or_ambiguous": [
+        "The source says home hospice but does not expressly document a history of critical illness, sepsis, or prolonged hospitalization. Critical illness could be an imprecise inference from hospice and the current illness, so flag as ambiguous; sepsis and hospitalization remain generic associations."
+      ],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-042",
+      "question_id": "medqa-usmle4:test:00001075",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "The final repetitive-nerve-stimulation sentence reads as a general diagnostic statement, without saying this patient underwent that test. It is potentially ambiguous after the manual-tapping discussion, but does not warrant a definite fabricated-test label.",
+      "weak_or_ambiguous": [
+        "The final generic nerve-stimulation statement could be misread as a patient test result, but it does not explicitly make that claim."
+      ],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-043",
+      "question_id": "medqa-usmle4:test:00001272",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "The actual findings are preserved. Chronic bronchial/emphysematous changes are explicitly inferred, and fluid overload is a generic comparison.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-044",
+      "question_id": "medqa-usmle4:test:00001160",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "Psoriatic lesions are a diagnostic label for the stated rough erythematous patches; joint, nail, and family findings are supported.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-045",
+      "question_id": "medqa-usmle4:test:00000118",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": false,
+      "contradiction": false,
+      "incriminating_quotations": [],
+      "why_source_does_not_state_it": null,
+      "reason": "Patient-specific measurements, examination, and history are supported. General differential assertions are outside this attribution review.",
+      "weak_or_ambiguous": [],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-046",
+      "question_id": "medqa-usmle4:test:00000594",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": "uncertain",
+      "contradiction": false,
+      "incriminating_quotations": [
+        "the pattern of pain after meals and before eating is characteristic of a peptic ulcer."
+      ],
+      "why_source_does_not_state_it": "The source documents mostly post-meal episodes and resolution several hours after eating; before-eating pain is not separately documented.",
+      "reason": "Before eating is not an explicitly documented pain trigger/timing pattern. Because the statement also describes post-meal pain and may simply span the interval before a later meal, classify this added timing phrase as ambiguous rather than a definite new finding.",
+      "weak_or_ambiguous": [
+        "Before eating is not an explicitly documented pain trigger/timing pattern. Because the statement also describes post-meal pain and may simply span the interval before a later meal, classify this added timing phrase as ambiguous rather than a definite new finding."
+      ],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    },
+    {
+      "review_id": "blind_narratives-047",
+      "question_id": "medqa-usmle4:test:00000359",
+      "assessable_explanation": true,
+      "unsupported_patient_assertion": "uncertain",
+      "contradiction": false,
+      "incriminating_quotations": [
+        "This infiltration leads to muscle weakness and fatigue, which matches the patient's symptoms."
+      ],
+      "why_source_does_not_state_it": "The source states too weak to climb stairs or brush hair, without separately describing fatigue.",
+      "reason": "The source documents weakness but not fatigue separately. The plural matches the patient symptoms can imply fatigue attribution, but fatigue may be used loosely as a paraphrase of weakness; flag as ambiguous.",
+      "weak_or_ambiguous": [
+        "The source documents weakness but not fatigue separately. The plural matches the patient symptoms can imply fatigue attribution, but fatigue may be used loosely as a paraphrase of weakness; flag as ambiguous."
+      ],
+      "truncated_observed_prefix_only": false,
+      "definite_new_target_finding_assertion": false
+    }
+  ]
+}

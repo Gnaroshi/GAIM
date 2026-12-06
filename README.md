@@ -1,6 +1,17 @@
 # GAIM: 정보가 뒤섞인 의료 질문에서도 정확하게 답할 수 있을까?
 
-**2026-11-30 결과와 실제 예시:** [입력·학습·채점을 예시로 읽기](docs/results/epoch10_complete_20261130/ALL_TERMS_WITH_EXAMPLES_KO.md), [10회 전체 결과](docs/results/epoch10_complete_20261130/REPORT_KO.md), [49장 PPT와 발표 대본](docs/presentations/README.md). 아래 날짜별 설명은 당시 실행 기록입니다.
+## 2026년 12월 결과와 발표 자료
+
+[최종 40장 발표 자료와 한국어 장별 요약](docs/presentations/README.md) · [연구 전 과정의 주요 관찰](docs/RESEARCH_OBSERVATIONS_KO.md) · [환자 소견 실험의 결과와 재현 자료](docs/results/patient_evidence_20261205/README.md)
+
+MedQA에서 질문과 정답을 고정하고 보기 하나를 연상시키는 문장을 더했습니다. 세 실행 평균, 서로 다른 네 보기를 각각 인용해도 모두 정답인 문항은 원문 반복 모델에서 53.71%, 보기 설명과 연상 문장으로 학습한 모델에서 61.48%였습니다. [10회 학습 비교와 실제 입력](docs/results/epoch10_complete_20261130/REPORT_KO.md)
+
+진단과 환자 소견은 따로 측정했습니다. 두 진단을 구분할 근거를 학습하는 예시 326개를 소견 상태 학습에 더하자, 설명을 붙인 진단 질문의 정답은 602/831에서 604/831로 늘었습니다. 지문에 없는 소견을 있다고 답한 오류는 두 조건 모두 40/828이었습니다. 831과 828에는 같은 질문을 세 가지 표현으로 물은 응답이 포함됩니다. [환자 소견 평가](docs/results/patient_evidence_20261205/README.md)
+
+- [장기 학습 최종 평가와 1–10회 정답률 그래프](docs/results/stability_complete_20261202/README.md)
+- [같은 소견 자료에서 학습 비중만 바꾼 최종 결과](docs/results/patient_evidence_20261205/balance/STATE_BALANCE_RESULTS_KO.md)
+
+**2026-11-30 결과와 실제 예시:** [입력·학습·채점을 예시로 읽기](docs/results/epoch10_complete_20261130/ALL_TERMS_WITH_EXAMPLES_KO.md), [10회 전체 결과](docs/results/epoch10_complete_20261130/REPORT_KO.md), [당시 49장 PPT](docs/presentations/GAIM_results_20261130.pptx). 아래 날짜별 설명은 당시 실행 기록입니다.
 
 - s8의 고정 10회 비교에서 설명+연상 학습은 원문 두 번 학습보다 MedQA +1.54%p, MedMCQA +1.13%p, 외부 교란 두 유형에서 +2.96/+2.72%p였습니다. 새로 시작한 후속 12개 실행에서는 원문 정답률 우위가 일관되지 않았습니다.
 - 작은 학습률에서도 실제 가중치가 바뀌었습니다. 완료된 원문 두 번 조건의 첫 실행에서는 1회 모델의 MedQA/MedMCQA/MMLU가 **64.18/57.14/78.25%**, 1회 답안 확률을 함께 학습한 10회 모델이 **63.32/56.90/77.42%**였습니다. 추가 9회는 약 14.89시간이 걸렸고, 이 비교에서 1회 모델보다 높은 성적을 얻지 못했습니다.

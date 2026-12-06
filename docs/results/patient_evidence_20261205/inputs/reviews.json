@@ -1,0 +1,2821 @@
+[
+  {
+    "id": "medqa-usmle4:train:00000123",
+    "candidate_sha256": "cebf9d0b6bfe938fd5433577101d2e29dee49818ae4434c49f588de54d92eb7d",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "correct",
+    "choice": "F1",
+    "corrected_reason": "Pivoting and twisting the knee is a recognized meniscal injury mechanism and is more informative for meniscal tear versus patellofemoral pain than obesity with facial hair. Hirsutism does not distinguish these knee diagnoses; the mechanism alone does not establish the final diagnosis.",
+    "source_urls": [
+      "https://www.orthoinfo.org/bodypart/kneelower-leg/meniscus-tears/"
+    ],
+    "review_note": "Corrects the reverse rationale that linked the same twisting mechanism preferentially to patellofemoral syndrome."
+  },
+  {
+    "id": "medqa-usmle4:train:00000134",
+    "candidate_sha256": "bd5aa00735f8320645562f330fa7fe3fd8eea8cd39d0ba88f94a2053660b4562",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "drop",
+    "review_note": "Both cataracts and a continuous murmur compatible with PDA are characteristic of congenital rubella. Correct the false CMV-heart-murmur rationale, but no supported relative ranking between these two rubella clues is established.",
+    "source_urls": []
+  },
+  {
+    "id": "medqa-usmle4:train:00000180",
+    "candidate_sha256": "08febc4cab811e764f77f12e9332d26780dc75cad0b22aec066ffcf3c921040d",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "keep",
+    "choice": "F1",
+    "corrected_reason": "The popcorn-like lymphocyte-predominant cell morphology favors nodular lymphocyte-predominant Hodgkin lymphoma over classical Hodgkin lymphoma. Fatigue and recurrent fevers can accompany either lymphoma and are less discriminating.",
+    "source_urls": [
+      "https://www.cancer.gov/types/lymphoma/hp/child-hodgkin-treatment-pdq?cid=eb_govdel"
+    ],
+    "review_note": "Histologic clue distinguishes the named subtypes; no diagnostic certainty inferred from fever."
+  },
+  {
+    "id": "medqa-usmle4:train:00000199",
+    "candidate_sha256": "1a4a309f2a701574d645effd98b2d7ef8654ab42c0094e03bbaef95f534ead0c",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Central lines appearing wavy on the Amsler grid localize dysfunction to the macula and favor age-related macular degeneration in this comparison. Bilateral blurred vision is less specific and can accompany several retinal disorders, including hypertensive retinopathy.",
+    "source_urls": [
+      "https://www.nei.nih.gov/sites/default/files/health-pdfs/AMD_Consumer_English_Color.pdf",
+      "https://www.aao.org/eye-health/ask-ophthalmologist-q/do-wavy-lines-always-mean-amd"
+    ],
+    "review_note": "Macular distortion is not uniquely diagnostic of AMD; wording limits the comparison."
+  },
+  {
+    "id": "medqa-usmle4:train:00000215",
+    "candidate_sha256": "8a3a224eb457a90877d83b59792255eb023a4a681542cb3fab2825af7686676b",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "correct",
+    "choice": "F1",
+    "corrected_reason": "A shortened, flexed, adducted and internally rotated leg is characteristic of posterior hip dislocation. Femoral neck fracture more typically produces shortening with external rotation. Severe groin pain can occur with either injury, so the limb posture is more discriminating.",
+    "source_urls": [
+      "https://www.orthoinfo.org/bodypart/hip-thigh/hip-dislocation/",
+      "https://www.merckmanuals.com/professional/injuries-poisoning/fractures/hip-fractures"
+    ],
+    "review_note": "Corrects the false claim that femoral neck fracture typically causes internal rotation."
+  },
+  {
+    "id": "medqa-usmle4:train:00000235",
+    "candidate_sha256": "e7059342bbc0cb983458b88045bb4231f4978379463c8bf6e539af772ecee4f3",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Failure to pass meconium by the second day of life favors Hirschsprung disease over ileocecal intussusception. Bilious vomiting can accompany intestinal obstruction from either cause and is less discriminating than the neonatal stool history.",
+    "source_urls": [
+      "https://www.niddk.nih.gov/health-information/digestive-diseases/hirschsprung-disease/symptoms-causes",
+      "https://www.rch.org.au/clinicalguide/guideline_index/Intussusception/"
+    ],
+    "review_note": "Preserves the two-day neonatal context; does not claim intussusception never affects stool passage."
+  },
+  {
+    "id": "medqa-usmle4:train:00000297",
+    "candidate_sha256": "9bc13bf0403da0a0cd9709288f106ba3edcbb393bd9f757afc706ac49f7a5a5b",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "The perivascular granular yellow-white retinal opacities, together with the retinal hemorrhages documented in the case, favor cytomegalovirus retinitis. Decreasing vision occurs in both cytomegalovirus and toxoplasma retinitis and is less specific. The distinction uses the lesion pattern, not yellow-white color alone.",
+    "source_urls": [
+      "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/cytomegalovirus"
+    ],
+    "review_note": "Removes the misleading contrast that only toxoplasma is necrotizing; CMV also causes necrotizing retinitis."
+  },
+  {
+    "id": "medqa-usmle4:train:00000344",
+    "candidate_sha256": "0ce146f9831da8c7822450b22f32d2ba3691ad3982dca1dc22ba468f11f311f7",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "The acral vesiculopustular lesions accompanying migratory joint symptoms favor disseminated gonococcal infection over Lyme arthritis. Wrist pain alone is less specific. This comparison concerns the pustular lesion pattern, rather than claiming that Lyme disease has no skin manifestations.",
+    "source_urls": [
+      "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm"
+    ],
+    "review_note": "Corrects overbroad teacher assertion about absence of skin lesions in Lyme disease."
+  },
+  {
+    "id": "medqa-usmle4:train:00000360",
+    "candidate_sha256": "e885fa260e58644cb4ccfa6e2d66ae0e5d7daa9a839386358031c67347ce9ced",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "drop",
+    "review_note": "Tachypnea and peripheral cyanosis are nonspecific respiratory-distress signs. The teacher reasons contradict their selected ordering; the selected pair omits the discriminating radiographic pattern and gestational context.",
+    "source_urls": []
+  },
+  {
+    "id": "medqa-usmle4:train:00000408",
+    "candidate_sha256": "192360b56ca2779523682f0342845d5a628d8da95f504f8413274b9c5fa2fe24",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "drop",
+    "review_note": "Generic facial rash and pruritus do not reliably rank rubella versus erythema infectiosum; the selected wording omits the distinguishing rash morphology. Teacher statement assigning perioral sparing to rubella is incorrect.",
+    "source_urls": []
+  },
+  {
+    "id": "medqa-usmle4:train:00000411",
+    "candidate_sha256": "479262678e8a1565c26d57ae835aee5a9e543500643f8597f9160a4d047e3703",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Deficiency of platelet glycoprotein IIb/IIIa supports Glanzmann thrombasthenia; Bernard-Soulier disease involves the glycoprotein Ib-IX-V complex. Mucous membrane bleeding occurs in both platelet disorders, making the receptor finding more discriminating.",
+    "source_urls": [
+      "https://medlineplus.gov/genetics/condition/glanzmann-thrombasthenia/",
+      "https://medlineplus.gov/genetics/condition/bernard-soulier-syndrome/"
+    ],
+    "review_note": "Receptor defect is the discriminating observation."
+  },
+  {
+    "id": "medqa-usmle4:train:00000422",
+    "candidate_sha256": "c9aa962bbc86ba7230fbdac6f0d08bfde1da760f10e5315d38c87a4f1ab7e9ce",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "drop",
+    "review_note": "Delayed recall can be impaired in both delirium and dementia, while preserved orientation alone does not exclude delirium. No reliable ranking without attention/fluctuation assessment is established.",
+    "source_urls": []
+  },
+  {
+    "id": "medqa-usmle4:train:00000540",
+    "candidate_sha256": "ddb14aa1d6f795d7866d2ed60a5f42ead870feaf0d08f79bdfaf45cf93ae58aa",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "drop",
+    "review_note": "Dysplastic megakaryocytes and splenomegaly can occur across myeloproliferative neoplasms. The pair lacks sufficiently specific marrow morphology/fibrosis to justify the teacher ranking.",
+    "source_urls": []
+  },
+  {
+    "id": "medqa-usmle4:train:00000546",
+    "candidate_sha256": "0e9c7ed9c051e00593f8fc0a7c1580e61cca542e2337de8f0858a05df2e8ee71",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "correct",
+    "choice": "F1",
+    "corrected_reason": "Cysts involving the medullary collecting ducts are characteristic of medullary sponge kidney. Recurrent urinary infections are less specific. Acquired cystic kidney disease is associated with chronic kidney disease, while medullary sponge kidney itself is defined by collecting-duct cystic dilation.",
+    "source_urls": [
+      "https://www.niddk.nih.gov/health-information/kidney-disease/medullary-sponge-kidney",
+      "https://www.niddk.nih.gov/health-information/kidney-disease/acquired-cystic-kidney-disease"
+    ],
+    "review_note": "Corrects reverse rationale saying medullary sponge kidney typically lacks cysts."
+  },
+  {
+    "id": "medqa-usmle4:train:00000640",
+    "candidate_sha256": "9d3d3546542a1261d7e9ba36f6bad4cd0fa635df9abee863803615004380d1f4",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Intercellular epidermal edema with widened spaces between keratinocytes describes spongiosis, supporting eczematous dermatitis over lichen planus. Lichen planus has a lichenoid interface pattern. A pruritic rash can occur in both and is less discriminating.",
+    "source_urls": [
+      "https://dermnetnz.org/cme/dermatopathology/inflammatory-skin-diseases"
+    ],
+    "review_note": "Uses the histologic pattern rather than itch severity."
+  },
+  {
+    "id": "medqa-usmle4:train:00000654",
+    "candidate_sha256": "cfddb11eea81395496cdc41c70d606b44df7cb85d954412276b5952c0b5d038c",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "drop",
+    "review_note": "MCV74 requires pediatric age-specific interpretation. The chosen pair and incomplete hematologic pattern do not support a confident lead-poisoning versus aplastic-anemia ranking.",
+    "source_urls": []
+  },
+  {
+    "id": "medqa-usmle4:train:00000661",
+    "candidate_sha256": "578a5917aa4d5626667aac7681f2f07496c3a6b6e35007aba28ac6ae3b2068d1",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "drop",
+    "review_note": "Left great toe is an isolated anatomical phrase. Chronic activity-related pain and crepitus in the full case undermine treating that location as a stand-alone acute-gout discriminator.",
+    "source_urls": []
+  },
+  {
+    "id": "medqa-usmle4:train:00000681",
+    "candidate_sha256": "ad3c10d828aea083e52ac749d7e9adf07a30263ef811427acdaea7e05a717826",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "The prolonged partial thromboplastin time supports a coagulation-factor disorder such as hemophilia over Glanzmann thrombasthenia, a platelet aggregation disorder. Bleeding after dental extraction can occur in either; the coagulation test is more discriminating.",
+    "source_urls": [
+      "https://www.cdc.gov/hemophilia/testing/index.html",
+      "https://medlineplus.gov/genetics/condition/glanzmann-thrombasthenia/"
+    ],
+    "review_note": "Does not use family history as a supplied candidate, although present in full context."
+  },
+  {
+    "id": "medqa-usmle4:train:00000690",
+    "candidate_sha256": "5cb2ba1d08ffe9c3b60d0977bfd348d7e794b322308ab7dcc6567e792ed69374",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "correct",
+    "choice": "F1",
+    "corrected_reason": "Labial fusion documented at birth indicates prenatal virilization and favors congenital adrenal hyperplasia over polycystic ovary syndrome in this pair. Multiple ovarian cysts are less specific and do not by themselves establish polycystic ovary syndrome. This pairwise clue does not establish the complete diagnosis of this complex case.",
+    "source_urls": [
+      "https://medlineplus.gov/genetics/condition/21-hydroxylase-deficiency/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9297175/"
+    ],
+    "review_note": "Preserves birth timing and avoids interpreting cysts as independently diagnostic."
+  },
+  {
+    "id": "medqa-usmle4:train:00000828",
+    "candidate_sha256": "ac348fa274d622434882cb2e854e19d583bfd03f6e4982dcaad4b2f3361ca2a3",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "drop",
+    "review_note": "Both conditions are related forms of squamous carcinoma in situ. The teacher incorrectly treats shared nuclear changes as distinguishing; precise anatomic context would need to be encoded in a revised feature pair.",
+    "source_urls": []
+  },
+  {
+    "id": "medqa-usmle4:train:00000830",
+    "candidate_sha256": "9588ed3485d86c087f38a0d259d7ae1f12e4d558ae85f10f662fd1bad7d8b199",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "drop",
+    "review_note": "A nine-year-old cannot be diagnosed with adult antisocial personality disorder. The compared behavioral fragments do not provide a meaningful symptom-rank training example for this pair.",
+    "source_urls": []
+  },
+  {
+    "id": "medqa-usmle4:train:00000837",
+    "candidate_sha256": "a00429555e73e4ceb63e420d6248bce82cf8e561f3d2fb1ba8c79ce487f8f04c",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "keep",
+    "choice": "F1",
+    "corrected_reason": "Foaming and drooling immediately after birth indicate inability to clear swallowed secretions and favor esophageal atresia over achalasia. Cough can accompany aspiration in several esophageal disorders and is less specific than this neonatal secretion-handling problem.",
+    "source_urls": [
+      "https://www.chop.edu/conditions-diseases/esophageal-atresia-and-tracheoesophageal-fistula-eatef",
+      "https://medlineplus.gov/ency/article/000961.htm"
+    ],
+    "review_note": "Preserves neonatal onset and secretion pooling."
+  },
+  {
+    "id": "medqa-usmle4:train:00000892",
+    "candidate_sha256": "ee34b1fdd934f8af6274222bbeab1f2c2a9c3065f3d6de690d5cb1cb24fda7ba",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "The fixed surveillance belief, interpreted with the documented belief that a magnetic field reads her mind and disorganized thinking, is a psychotic delusion and favors schizophrenia over paranoid personality disorder. Social withdrawal alone is less specific. Suspiciousness without delusions would require a different interpretation.",
+    "source_urls": [
+      "https://www.nimh.nih.gov/health/publications/schizophrenia"
+    ],
+    "review_note": "Retains the full context that makes the surveillance belief delusional, not merely suspicious."
+  },
+  {
+    "id": "medqa-usmle4:train:00000959",
+    "candidate_sha256": "89ce56e4cd12752d8500a6dc700b13b68eba2fe8c5f8d5f95e2841ca34ac8086",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "drop",
+    "review_note": "The available sources do not establish that neck-position modulation reliably distinguishes these two pediatric airway disorders. Do not teach the unsupported claim that vascular-ring symptoms are never position-dependent.",
+    "source_urls": []
+  },
+  {
+    "id": "medqa-usmle4:train:00000973",
+    "candidate_sha256": "ccdba91839fecfb1bf4b95bfc1827dcde60f4a6edefc0f3b36b4aee6975c938a",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "The voices began seven months ago in the documented history. This duration of psychotic symptoms favors schizophrenia over schizophreniform disorder, whose duration is under six months. The four-month sadness history does not separate these diagnoses; hearing voices without its duration would not distinguish them either.",
+    "source_urls": [
+      "https://www.psychiatry.org/patients-families/schizophrenia/what-is-schizophrenia/",
+      "https://www.ncbi.nlm.nih.gov/medgen/11336"
+    ],
+    "review_note": "Corrects the teacher relation and explicitly preserves seven-month hallucination timing from full patient text."
+  },
+  {
+    "id": "medqa-usmle4:train:00001023",
+    "candidate_sha256": "c840cf5c3a781d0896fa6f6e714efe3bbce97906dc9e11836bf8ac80a6fb09d4",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Severe nocturnal leg pain in this child suggests marrow or bone involvement and is more informative for acute lymphoblastic leukemia than generalized fatigue in this comparison with Hodgkin lymphoma. Fatigue occurs with both. The pain alone does not establish leukemia.",
+    "source_urls": [
+      "https://www.cancer.gov/types/leukemia/patient/child-all-treatment-pdq"
+    ],
+    "review_note": "Uses a characteristic presentation, without treating pain as pathognomonic."
+  },
+  {
+    "id": "medqa-usmle4:train:00001035",
+    "candidate_sha256": "33a3e26ffb114ae971d77cf0299cd4900b309420bd34e79466170056b4f15ce8",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "drop",
+    "review_note": "Both postpartum sadness and distractibility may occur with several disorders. The syndrome and persistence matter; postpartum onset alone does not establish a reliable rank against adjustment disorder.",
+    "source_urls": []
+  },
+  {
+    "id": "medqa-usmle4:train:00001091",
+    "candidate_sha256": "8701c9222a31d40b649f1062e12d7be0608bf641da8ff922b99dfd6f30f62ae6",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Greasy yellow scalp scales in this comfortable infant favor seborrheic dermatitis over atopic dermatitis. Erythematous patches on the scalp and forehead can occur in both, so the scale character is more discriminating than redness and location alone.",
+    "source_urls": [
+      "https://dermnetnz.org/topics/seborrhoeic-dermatitis"
+    ],
+    "review_note": "Infantile context and comfortable appearance preserved."
+  },
+  {
+    "id": "medqa-usmle4:train:00001099",
+    "candidate_sha256": "bcadf9b62823c116f3a5ae353daa05f26c29cae2ca40e23a5dcae7090d06237d",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "drop",
+    "review_note": "Central line and Foley catheter are device-presence fragments, not evidence of which device is infected. The actual distinguishing blood-culture timing is outside the selected pair.",
+    "source_urls": []
+  },
+  {
+    "id": "medqa-usmle4:train:00001248",
+    "candidate_sha256": "2f8564c1d5e43220f21e9305da71c6a70c8af871dbe16060ac084a24f3645afd",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "Symptoms beginning while going to bed, interpreted with the brief resolved episode and reproduction on positional testing, favor benign paroxysmal positional vertigo over labyrinthitis. A spinning sensation occurs in either condition. Going to bed alone would not establish a positional trigger.",
+    "source_urls": [
+      "https://www.entnet.org/resource/aao-hnsf-updated-cpg-bppv-press-release-fact-sheet/"
+    ],
+    "review_note": "Corrects overinterpretation of bedtime alone by making full positional-test context explicit."
+  },
+  {
+    "id": "medqa-usmle4:train:00001260",
+    "candidate_sha256": "264af6771c14359a1b98acecf073214dd444dc4ded02fda2ded0fdf5f05c40df",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Catalase-positive gram-positive rods with tumbling motility identify a Listeria pattern and distinguish listeriosis from Legionnaires disease, which is caused by a gram-negative organism. Fever can occur with both infections and provides much less distinction.",
+    "source_urls": [
+      "https://www.fda.gov/media/157717/download",
+      "https://reach.cdc.gov/sites/default/files/job-aids-resources/Listeria_monocytogenes_ID_Chart_Branded_508.pdf"
+    ],
+    "review_note": "Microbiological observation directly separates pathogens."
+  },
+  {
+    "id": "medqa-usmle4:train:00001291",
+    "candidate_sha256": "f8e7615285392c84680675b26291a180768d8c542daef11c1f024e2cc3c12310",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "drop",
+    "review_note": "Both bulbar findings can occur in choreiform syndromes, and the teacher admits uncertain ordering. Preserve uncertainty by excluding the unrankable pair.",
+    "source_urls": []
+  },
+  {
+    "id": "medqa-usmle4:train:00001314",
+    "candidate_sha256": "cdb1efd03c04e149b53abf12a962572b618d6af2d68bf5a745f6e099502fb5bb",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "keep",
+    "choice": "F1",
+    "corrected_reason": "A pulsatile abdominal mass supports an abdominal aortic aneurysm over acute pancreatitis. Abdominal pain occurs with both vascular and pancreatic disease and is less specific. The physical finding is suggestive and still requires diagnostic confirmation.",
+    "source_urls": [
+      "https://www.nhlbi.nih.gov/health/aortic-aneurysm/symptoms"
+    ],
+    "review_note": "Does not equate palpation with confirmed imaging diagnosis."
+  },
+  {
+    "id": "medqa-usmle4:train:00001368",
+    "candidate_sha256": "23da9fd504d0fd9985c2c12ed84fffafa5f905e616e2fc5a808d1770a37aa837",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "drop",
+    "review_note": "Elevated amylase can occur in intestinal ischemia and other acute abdominal diseases. It should not be taught as a specific discriminator favoring perforated ulcer in this case.",
+    "source_urls": []
+  },
+  {
+    "id": "medqa-usmle4:train:00001410",
+    "candidate_sha256": "82fa034e3944f2c589da428b3818730679f5d9442456fe4380f85d9673b7e63c",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "correct",
+    "choice": "F1",
+    "corrected_reason": "The increased pentameric immunoglobulin indicates IgM, which is characteristic of Waldenstrom macroglobulinemia and more informative than reduced visual acuity. Most myelomas secrete other immunoglobulin types, although rare IgM myeloma exists; the finding favors rather than proves Waldenstrom disease.",
+    "source_urls": [
+      "https://iwmf.com/wp-content/uploads/2024/10/waldenstroms-NCCN-2025.pdf",
+      "https://iwmf.com/how-is-wm-diagnosed/"
+    ],
+    "review_note": "Avoids the false absolute claim that IgM excludes all myeloma."
+  },
+  {
+    "id": "medqa-usmle4:train:00001427",
+    "candidate_sha256": "cbfaca3e63710aeb4eba8cecdf72643bf7b3458377fa20fd5927618e22b61ddc",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "drop",
+    "review_note": "Yellow choroidal lesions require specialist morphologic interpretation for ocular tuberculosis versus histoplasmosis. No adequately supported ranking was confirmed for this precise description.",
+    "source_urls": []
+  },
+  {
+    "id": "medqa-usmle4:train:00001470",
+    "candidate_sha256": "432a84021feef4e6a504071797a53f2ac35f8d94b7b890e7d134a0d6053658f4",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "keep",
+    "choice": "F1",
+    "corrected_reason": "Repeated leg crossing, fidgeting and pacing after starting risperidone describe motor restlessness consistent with akathisia. This observed movement pattern is more discriminating against generalized anxiety disorder than the nonspecific statement that the experience is frustrating.",
+    "source_urls": [
+      "https://cpd.mhra.gov.uk/antipsychotics/CON155606_13",
+      "https://www.gov.uk/government/publications/antipsychotic-medicines-licensed-products-uses-and-side-effects/antipsychotic-medicines"
+    ],
+    "review_note": "Preserves medication timing and objective movements rather than general distress."
+  },
+  {
+    "id": "medqa-usmle4:train:00001561",
+    "candidate_sha256": "5d6243fb5d1f8d1065c0a17e512f7937cc1c6d81268d0b9b10c2f798c706b3e9",
+    "reviewer": "root_primary_source_review",
+    "review_scope": "AI review of original patient context and clinical sources; not clinician validation",
+    "decision": "drop",
+    "review_note": "Splenic enlargement may occur in either myeloid leukemia. The key Auer-rod morphology is outside the selected pair; the generated rationales reverse the disease association without a reliable degree-specific comparison.",
+    "source_urls": []
+  },
+  {
+    "id": "medqa-usmle4:train:00001677",
+    "candidate_sha256": "33bec76c8d091da3bef504c7fe937f3e840344ab5cf0f955866af3a6828a8dde",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "The persistent annular plaques, interpreted with their pruritic flexural onset and central clearing, favor serum sickness-like reaction over Stevens-Johnson syndrome. Low-grade fever provides less morphological discrimination. Stevens-Johnson syndrome instead typically has a painful blistering eruption with extensive mucosal disease.",
+    "source_urls": [
+      "https://www.rch.org.au/clinicalguide/guideline_index/Serum_Sickness_and_Serum_Sickness_like_reactions_%28SSLRs%29/"
+    ],
+    "review_note": "Corrected the forward rationale: annular urticarial lesions support serum sickness-like reaction; its rash is not restricted to morbilliform lesions. Both selected observations are documented."
+  },
+  {
+    "id": "medqa-usmle4:train:00001678",
+    "candidate_sha256": "572c9e87820ca0d82160fbcb809b78c17a4a05c9ef7eeea9c5cbf1a9957dd4f1",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "A flattened femoral head provides a structural clue to Legg-Calve-Perthes disease. Slipped capital femoral epiphysis is defined by displacement at the growth plate. Knee pain can be referred from either hip disorder, so knee pain alone contributes less to separating them.",
+    "source_urls": [
+      "https://www.orthoinfo.org/en/diseases--conditions/perthes-disease",
+      "https://www.nice.org.uk/guidance/htg365/resources/open-reduction-of-slipped-capital-femoral-epiphysis-pdf-1809592178801605"
+    ],
+    "review_note": "Retained the radiographic choice but removed the false assertion that SCFE does not present with knee pain. Both source findings are present."
+  },
+  {
+    "id": "medqa-usmle4:train:00001740",
+    "candidate_sha256": "8d4c5c76f1f80bbfb71ecc2628bc505004bd1a7a4bf1da3243d6e2238a8bb26c",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "Fluid-filled genital blisters provide a characteristic vesicular morphology favoring genital herpes over primary syphilis. Painful lesions alone are less reliable because syphilitic lesions can occasionally be painful or atypical. The distinction uses the recorded morphology, without treating pain as an absolute exclusion of syphilis.",
+    "source_urls": [
+      "https://www.cdc.gov/std/treatment-guidelines/herpes.htm",
+      "https://www.cdc.gov/std/treatment-guidelines/syphilis.htm"
+    ],
+    "review_note": "Corrected oversimplification of syphilitic pain and retained the more characteristic vesicular morphology; text explicitly describes blisters despite an unavailable photograph."
+  },
+  {
+    "id": "medqa-usmle4:train:00001769",
+    "candidate_sha256": "ef85e871a5c1824cf2a0a0d6d0844167d50ef0f52765c63779fc2dd84886ba7c",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "correct",
+    "choice": "F1",
+    "corrected_reason": "The neonatal eruption with pustules on an erythematous base and sparing of palms and soles fits erythema toxicum. Congenital syphilis can produce acral and desquamating skin lesions. This recorded morphology and distribution distinguish the alternatives better than the generic fact of a one-day generalized rash.",
+    "source_urls": [
+      "https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/neonatal___infant_skin_care/",
+      "https://ndc.services.cdc.gov/case-definitions/syphilis-congenital/"
+    ],
+    "review_note": "Replaced inaccurate claims that congenital syphilis is characteristically non-erythematous or that annularity defines the distinction. Preserves the actual day-four neonatal context."
+  },
+  {
+    "id": "medqa-usmle4:train:00001806",
+    "candidate_sha256": "ad590884aae9f7822625a590030b896d361292d062d5b93ff6a8fd60ea3fe3c9",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "correct",
+    "choice": "F1",
+    "corrected_reason": "An isolated reduction of one immunoglobulin isotype with the other isotypes preserved favors selective IgA deficiency over common variable immunodeficiency, which generally involves low IgG plus low IgA or IgM. Recurrent diarrhea occurs with antibody deficiencies and provides less discrimination between these alternatives.",
+    "source_urls": [
+      "https://primaryimmune.org/understanding-primary-immunodeficiency/types-of-pi/selective-iga-deficiency?campaign=649545",
+      "https://primaryimmune.org/understanding-primary-immunodeficiency/types-of-pi/common-variable-immune-deficiency-cvid"
+    ],
+    "review_note": "Corrected the reversed disease association in both teacher rationales. The case does not name the deficient isotype; this is a relative comparison of the two named diagnoses, not confirmation of IgA level."
+  },
+  {
+    "id": "medqa-usmle4:train:00001851",
+    "candidate_sha256": "032020de9e5e06c19c05b8ff827b01a68137080a3c36409763bc6824cc722df5",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "drop",
+    "review_note": "Drop: superficial dilated veins can be collateral veins in deep venous obstruction; they are not specific proof of superficial thrombophlebitis. Both teacher rationales falsely exclude this finding from DVT. Pain/swelling versus nonspecific visible veins has no secure ranking here; the compressibility result would be the useful finding but is not one of the supplied candidates.",
+    "source_urls": []
+  },
+  {
+    "id": "medqa-usmle4:train:00001894",
+    "candidate_sha256": "afbde5503c1aff95b0acb06e9601defea43bcd78326c7c0379c7280db684bcb6",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "A pale retina with a red macular center is a characteristic funduscopic pattern of central retinal artery occlusion. The recorded pressure of 18 mm Hg gives no similarly specific retinal diagnosis; acute angle closure usually raises pressure, although pressure can be normal in early or intermittent disease.",
+    "source_urls": [
+      "https://www.aao.org/education/image/new-mediabeacon-item-93",
+      "https://www.aao.org/young-ophthalmologists/yo-info/article/yo-need-to-know-acute-angle-closure"
+    ],
+    "review_note": "Removed the false statement that normal pressure favors acute angle-closure glaucoma. Both findings support a clinical comparison, with the retinal pattern more direct and characteristic."
+  },
+  {
+    "id": "medqa-usmle4:train:00001927",
+    "candidate_sha256": "46dc73988c507de136456166224adc058335aa466a9bda899a107b4ffd3050cd",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "drop",
+    "review_note": "Drop: a dry marrow tap is not a dependable defining discriminator for aplastic crisis versus sequestration crisis; it can reflect technical failure or marrow fibrosis/infiltration. The provided reticulocyte and splenic context do not validate the teacher explanation. Do not turn this uncertain marrow interpretation into a target.",
+    "source_urls": []
+  },
+  {
+    "id": "medqa-usmle4:train:00001943",
+    "candidate_sha256": "081fac426f0db191c8d6968d014b3f1220158965b7ae8368be707fd564a00729",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Left upper quadrant tenderness anatomically favors a splenic rather than hepatic abscess. Fever is a systemic response common to intra-abdominal abscesses and does not localize the involved organ. The comparison uses the documented tenderness without assuming that fever identifies a particular abscess site.",
+    "source_urls": [
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644030_1_image_guided_drainage_of_intra_abdominal_abscess.pdf"
+    ],
+    "review_note": "The ICMR clinical pathway distinguishes splenic left-upper-quadrant pain from hepatic right-upper-quadrant findings. Source context of infection and localized tenderness is preserved."
+  },
+  {
+    "id": "medqa-usmle4:train:00002066",
+    "candidate_sha256": "f25d24a6e4db46d932cd9a3999c83e54cec345e931556b8a8a87210c5fb71158",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "keep",
+    "choice": "F1",
+    "corrected_reason": "ST-segment elevation in leads II, III, and aVF localizes an inferior-wall infarction. Lateral-wall infarction is associated with a different lead distribution, including I and aVL. Chest pain can accompany either location and does not itself localize the infarct.",
+    "source_urls": [
+      "https://ecg.utah.edu/lesson/9"
+    ],
+    "review_note": "Verified lead localization with university ECG teaching material. Both candidate findings are directly documented."
+  },
+  {
+    "id": "medqa-usmle4:train:00002083",
+    "candidate_sha256": "8204401ed9885d944ffafb52af03aa9cd224f37ec9bdce79c8b21669a75aba86",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "keep",
+    "choice": "F1",
+    "corrected_reason": "The nine-month course of abnormal behavior linked in the history to persistent psychotic experiences distinguishes schizophrenia from brief psychotic disorder, whose episode lasts less than one month. Auditory hallucinations can occur in both, so their presence alone provides less temporal discrimination.",
+    "source_urls": [
+      "https://www.merckmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/brief-psychotic-disorder"
+    ],
+    "review_note": "Full context links the quoted nine-month behavior to persistent hallucinations; it is not merely a vague personality description. No final diagnosis is supplied."
+  },
+  {
+    "id": "medqa-usmle4:train:00002099",
+    "candidate_sha256": "f2a3df98f2230d3e5bf13055e2f4c925b9dc3ae8168511282895091a78541147",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "The acute annular erythematous eruption with bullae and epidermal shedding favors Stevens-Johnson syndrome over pemphigus vulgaris in this newly medicated patient. A painful itchy rash is less specific. Pemphigus vulgaris also commonly affects the mouth, so absence of mucosal involvement must not be used to distinguish it.",
+    "source_urls": [
+      "https://www.nhs.uk/conditions/stevens-johnson-syndrome/",
+      "https://www.aad.org/public/diseases/a-z/pemphigus-symptoms"
+    ],
+    "review_note": "Corrected the false claim that pemphigus vulgaris typically lacks mucosal involvement; avoided claiming that palm/sole involvement alone is exclusive to SJS."
+  },
+  {
+    "id": "medqa-usmle4:train:00002100",
+    "candidate_sha256": "b351e68345bc87767131679373d60dd516af9e4a024b5f24b8a94f73a0ff9cc4",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "drop",
+    "review_note": "Drop: a lateral blow in a slide tackle does not specifically identify posterior cruciate injury and commonly raises collateral-ligament injury concerns. The supplied mechanism lacks the direction/position needed for a reliable ACL-versus-PCL ranking. Swelling is also nonspecific.",
+    "source_urls": []
+  },
+  {
+    "id": "medqa-usmle4:train:00002170",
+    "candidate_sha256": "35ddffae885e1d5a78b310be5842111f2750a5f538850d539210fb235fee5b93",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "Increased basophils in the recorded granulocytic leukocytosis favor chronic myeloid leukemia over acute promyelocytic leukemia. Intermittent fever is a nonspecific constitutional symptom and can accompany either leukemia. Basophilia is a supportive hematologic pattern, while definitive classification requires the appropriate molecular studies.",
+    "source_urls": [
+      "https://www.annalsofoncology.org/article/S0923-7534%2819%2942147-9/fulltext"
+    ],
+    "review_note": "Removed the reverse rationale saying fever supports neither diagnosis and avoided absolute exclusion of basophilia in other myeloid neoplasms."
+  },
+  {
+    "id": "medqa-usmle4:train:00002334",
+    "candidate_sha256": "71d1f5d4912ed1f16b1409d54954bd51d40eb2cdc36ccfaa95bc0c153f78a696",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Avoiding the subway, crowded pharmacy and elevator because escape or help may be difficult identifies the agoraphobic component. Short panic attacks occur in panic disorder both with and without agoraphobia. The avoidance pattern, interpreted with its stated reason, separates the two named alternatives.",
+    "source_urls": [
+      "https://www.nhs.uk/mental-health/conditions/agoraphobia/"
+    ],
+    "review_note": "Candidate phrase alone says avoidance; full patient context supplies feared difficulty escaping or obtaining help, which is essential to the comparison."
+  },
+  {
+    "id": "medqa-usmle4:train:00002364",
+    "candidate_sha256": "cfea04e4a17d8808a10d582547a9176d1f6d3d86ec6b85ee15ddf7a042606b74",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "correct",
+    "choice": "F1",
+    "corrected_reason": "Laxity under varus stress points toward lateral collateral ligament injury; medial collateral ligament injury is assessed with valgus stress. Pain during weight bearing can follow either ligament injury and is less anatomically specific. The stress-test direction therefore provides the stronger distinction.",
+    "source_urls": [
+      "https://now.aapmr.org/medial-and-lateral-collateral-ligament-injuries/"
+    ],
+    "review_note": "Corrected a clear reversal in both teacher rationales: varus laxity supports lateral, not medial, collateral injury. Did not infer an isolated injury from unspecified knee flexion."
+  },
+  {
+    "id": "medqa-usmle4:train:00002393",
+    "candidate_sha256": "98edb61ca0bc5f4db85af1484bf74a9e587a90f0a1068f5477861cddf4f211a6",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "drop",
+    "review_note": "Drop: cephalocaudal rash distribution alone overlaps the named infections, while the full record contains strawberry tongue and circumoral pallor supporting a different interpretation from the teacher explanation. The chosen rash phrase omits texture and other decisive signs; no reliable comparative weight is established.",
+    "source_urls": []
+  },
+  {
+    "id": "medqa-usmle4:train:00002398",
+    "candidate_sha256": "d620fb42408aa5c6aea5c9c68af8e20f46dbe8e8f3c65350c203721bb039e12d",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "drop",
+    "review_note": "Drop: both candidates largely repeat the same screaming episode, with the second adding crying and kicking. Inability to awaken/console and absent recall are more useful distinctions from nightmares but are not the selected candidate contrast. Relative weight between these overlapping descriptions is uncertain.",
+    "source_urls": []
+  },
+  {
+    "id": "medqa-usmle4:train:00002418",
+    "candidate_sha256": "8481c83c2e3631e9a56c4eda03c9656b33e8d28120f5ce6221fd1308bef74d11",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "correct",
+    "choice": "F1",
+    "corrected_reason": "The shooting and tingling pain is explicitly perceived in the removed lower leg and began after amputation, favoring phantom limb pain. Diabetes is a risk factor for neuropathy but does not explain pain referred to a missing limb by itself. Pain quality alone is insufficient; the documented location and timing matter.",
+    "source_urls": [
+      "https://www.nhs.uk/tests-and-treatments/amputation/"
+    ],
+    "review_note": "Retained full supporting sentence with the post-amputation timing and removed the false generalization that diabetic neuropathic pain cannot be episodic."
+  },
+  {
+    "id": "medqa-usmle4:train:00002431",
+    "candidate_sha256": "051f90272db86d0bb7a85d285d90d280211754ebf5fddaaab038f1e4952452e9",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "drop",
+    "review_note": "Drop: unspecified hilar lymphadenopathy can occur in sarcoidosis and lymphoma; the candidate does not establish the bilateral symmetric pattern often useful in sarcoidosis. The prior rash is also unspecified and resolved. The relative ranking is not securely supported by these two findings.",
+    "source_urls": []
+  },
+  {
+    "id": "medqa-usmle4:train:00002448",
+    "candidate_sha256": "8f9a18e13cd8218ab586028dcbb40b56b4ebed9f9d8c02aef2eb10bdf70bdc76",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "drop",
+    "review_note": "Drop: the teacher claim that spastic paresis favors ependymoma because meningioma rarely causes it is unreliable. A parasagittal meningioma can cause contralateral leg weakness and seizures. Both selected findings can reflect intracranial mass location/effect; the unavailable MRI would be important.",
+    "source_urls": []
+  },
+  {
+    "id": "medqa-usmle4:train:00002544",
+    "candidate_sha256": "06ea4ab8a0d65389e30ed9522a64afbc421f31b6ae2ebdfeae7fb6abaf4dcefc",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Ulceration with narrowing in the right colon provides a structural and distributional clue favoring Crohn disease over ulcerative colitis. Intermittent lower abdominal cramps occur with either disease and provide less discrimination. This pattern supports a distinction without making right-colon narrowing an exclusive diagnostic sign.",
+    "source_urls": [
+      "https://academic.oup.com/ecco-jcc/article/11/1/3/2456546",
+      "https://www.merckmanuals.com/professional/gastrointestinal-disorders/inflammatory-bowel-disease-ibd/overview-of-inflammatory-bowel-disease?media=print"
+    ],
+    "review_note": "Confirmed Crohn association with segmental/right-sided colonic disease and strictures. Preserved qualifiers because ulcerative colitis can also develop colonic narrowing."
+  },
+  {
+    "id": "medqa-usmle4:train:00002606",
+    "candidate_sha256": "29a79a4c643c19ff86bd73056fa73f624e4b95ea06acde4d6eedde05f9b13672",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "drop",
+    "review_note": "Drop: counting rituals and motor tics point to different symptom dimensions, can coexist, and do not establish which has greater discriminatory weight. Tourette syndrome also requires vocal tic history and duration not supplied here. Do not label an unsupported ranking or assume equal diagnostic likelihoods.",
+    "source_urls": []
+  },
+  {
+    "id": "medqa-usmle4:train:00002692",
+    "candidate_sha256": "8fec136a9a1ee25b5a6df7a94a62da21d67c1fc24df04336de7484ebc6bda8e9",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "Sleeping about two hours nightly while remaining markedly active and speaking rapidly supports a manic pattern in bipolar I disorder more than unspecified unusual behavior. Reduced sleep alone can occur in acute psychosis, so the distinction depends on the accompanying sustained activation documented in this case.",
+    "source_urls": [
+      "https://www.nimh.nih.gov/news/media/2023/facebook-live-bipolar-disorder-in-adults",
+      "https://www.merckmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/brief-psychotic-disorder"
+    ],
+    "review_note": "Corrected the reverse rationale favoring brief psychosis. Avoids equating any insomnia with decreased need for sleep; full-case activation is included."
+  },
+  {
+    "id": "medqa-usmle4:train:00002698",
+    "candidate_sha256": "a61b4b24bf19d229d82217bcb08769bcf09d2e8fd525f2a6b6749668a614cd5c",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "drop",
+    "review_note": "Drop: the teacher incorrectly treats objective proximal weakness as typical of polymyalgia rheumatica. Normal CK and ESR plus weakness after months of therapy make the full context especially important. These features cannot be safely ranked between the proposed pair without forcing an unsuitable comparison.",
+    "source_urls": []
+  },
+  {
+    "id": "medqa-usmle4:train:00002704",
+    "candidate_sha256": "009a9f9a2896a5dfabd8d2517694d3b0cfca1cd4b9626cd20cca39e2514ac21c",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "drop",
+    "review_note": "Drop: chest pain and dysphagia can occur with multiple mediastinal processes; neither quoted phrase provides a reliable SVC-syndrome-versus-mediastinitis ranking. The teacher rationales also contradict their own selected labels. Myasthenia gravis context raises another mediastinal process, not a justification for forcing this pair.",
+    "source_urls": []
+  },
+  {
+    "id": "medqa-usmle4:train:00002712",
+    "candidate_sha256": "55aa4a70ead878b92048e87ead497963bc080865cc0b1a21fc2ea9f76c5bbc73",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "drop",
+    "review_note": "Drop: both AML and marrow-involving Burkitt lymphoma can produce cytopenias, bleeding signs and fever. The supplied petechiae/purpura versus fever comparison lacks evidence sufficient to rank their relative discrimination, and the smear image is unavailable.",
+    "source_urls": []
+  },
+  {
+    "id": "medqa-usmle4:train:00002717",
+    "candidate_sha256": "ec88128314d8f8a21a1c81669bb5f069aeb469b7051cc92f1da9568963ae5b64",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "keep",
+    "choice": "F1",
+    "corrected_reason": "Feeling outside her own body and observing herself directly describes depersonalization, whereas chronic fatigue is nonspecific. Brief psychotic disorder is defined by psychotic symptoms such as delusions or hallucinations. The recorded self-detachment is therefore the more relevant distinguishing phenomenon, while a final diagnosis still requires assessment of reality testing.",
+    "source_urls": [
+      "https://www.nhs.uk/mental-health/conditions/dissociative-disorders/",
+      "https://www.merckmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/brief-psychotic-disorder"
+    ],
+    "review_note": "Does not invent preserved reality testing, which was not directly documented. Comparison concerns characteristic phenomenon rather than confirmation of the final diagnosis."
+  },
+  {
+    "id": "medqa-usmle4:train:00002720",
+    "candidate_sha256": "e7587764c7bd397a0f4b36dab47c8ffa048acd3c1aef5ab227c36de26ec7c4d9",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "keep",
+    "choice": "F1",
+    "corrected_reason": "Rose-colored spots on the trunk are a recognized feature of typhoid fever. A low blood pressure indicates severe circulatory compromise and can occur in severe dengue or other serious infections, so it is less etiologically specific. The rash morphology is the more characteristic clue between these alternatives.",
+    "source_urls": [
+      "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/typhoid-and-paratyphoid-fever.html",
+      "https://www.cdc.gov/dengue/hcp/clinical-signs/"
+    ],
+    "review_note": "Retained qualitative rash-versus-severity comparison. Does not use the malformed gas values or imply rose spots are required for typhoid."
+  },
+  {
+    "id": "medqa-usmle4:train:00002761",
+    "candidate_sha256": "ede0729faab0b088e80d335003257aa8ccad7ff1cf7fadd4b0ef86783380078f",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "drop",
+    "review_note": "Drop: mastitis as well as inflammatory breast cancer can produce erythema, edema and axillary lymphadenopathy. The rationale claiming mastitis lacks edematous plaques is unreliable. Patient age, chronic mass and lack of lactation would matter, but are not the two findings being ranked.",
+    "source_urls": []
+  },
+  {
+    "id": "medqa-usmle4:train:00002808",
+    "candidate_sha256": "60a7bf8c139f0384c64fc9ed4768b2a3bb92654c83a478109048741fee3ce135",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Oral contraceptive exposure in a woman without documented chronic viral hepatitis is a recognized clue toward hepatocellular adenoma. Hepatomegaly can accompany different liver lesions, including hepatocellular carcinoma, and is less discriminating. The exposure raises relative suspicion rather than proving the lesion type.",
+    "source_urls": [
+      "https://gi.org/guideline/diagnosis-and-management-of-focal-liver-lesions/"
+    ],
+    "review_note": "ACG explicitly contrasts oral contraceptive exposure suggesting adenoma with chronic liver disease raising suspicion for HCC. No diagnosis is claimed from exposure alone."
+  },
+  {
+    "id": "medqa-usmle4:train:00002860",
+    "candidate_sha256": "6321e9f59bbe21434c3d2492430df222d3a21a8033fed45c0c58cd09e20f828d",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "drop",
+    "review_note": "Drop: actual progressive dysphagia already distinguishes structural/motility disease from a globus sensation, which classically lacks true swallowing difficulty. The candidates overlap because the supporting quote for trouble swallowing also includes progression. No clean ranking of these two correlated descriptions is justified.",
+    "source_urls": []
+  },
+  {
+    "id": "medqa-usmle4:train:00002923",
+    "candidate_sha256": "21cf08ff40411eaa5ddf1d66dfbc9898a8be2b85940cb0c643900372a5af360e",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "drop",
+    "review_note": "Drop: infectious ileocolitis can also cause right-lower-quadrant pain, and the record describes recurrent symptoms and bloody diarrhea rather than a clean acute appendicitis comparison. The relative weight of localized pain versus diffuse tenderness is not securely supported in this context.",
+    "source_urls": []
+  },
+  {
+    "id": "medqa-usmle4:train:00002974",
+    "candidate_sha256": "6376cb592bfb3921637c3895208b03d3e21edaf62070edc52b77bb08c9537404",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "A healing scratch in the drainage area of the enlarged nodes, together with recorded cat exposure, provides an inoculation clue for Bartonella henselae infection. Lymphadenopathy alone occurs in both cat-scratch disease and staphylococcal adenitis. The scratch-context combination therefore adds more distinguishing information.",
+    "source_urls": [
+      "https://www.cdc.gov/bartonella/about/about-cat-scratch-disease.html"
+    ],
+    "review_note": "Kept the contextual inference without asserting that the child definitively reported a cat causing this particular scratch. Both observed findings are documented."
+  },
+  {
+    "id": "medqa-usmle4:train:00003072",
+    "candidate_sha256": "0cb10cb1c4d1be053f68da86899cef2b2acce8886bc59808100444e6b624ea04",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Bilateral crackles suggest pulmonary edema, which supports acute mitral regurgitation from papillary muscle rupture in this post-infarction setting. Free-wall rupture more typically causes pericardial bleeding and tamponade. Shortness of breath alone is less specific than the pulmonary congestion findings.",
+    "source_urls": [
+      "https://www.ahajournals.org/doi/pdf/10.1161/circ.110.9.e82?fulltext=acute+ST+elevation+myocardial+infarction+updated&hits=10&resourcetype=HWCIT",
+      "https://www.ahajournals.org/doi/pdf/10.1161/CIR.0000000000000985?download=true"
+    ],
+    "review_note": "Clinical guideline comparison supports pulmonary edema versus tamponade pattern. The full case also documents a new holosystolic murmur, but the target comparison stays on the supplied findings."
+  },
+  {
+    "id": "medqa-usmle4:train:00003107",
+    "candidate_sha256": "086fe74a2285713f5c80e6345b72a02b1559d817f926e6bb4ef28200befb0507",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "drop",
+    "review_note": "Drop: early satiety and right-upper-quadrant discomfort can both arise from mass effect of benign liver lesions. No validated relative discriminatory ranking between adenoma and hemangioma is established by these symptoms. The missing histology should not be replaced with the teacher guess.",
+    "source_urls": []
+  },
+  {
+    "id": "medqa-usmle4:train:00003138",
+    "candidate_sha256": "614a4375e9723b08015ac17cf3f3b4a32b8263195ead4dfbf20979fcc2597bad",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "drop",
+    "review_note": "Drop: CDC and clinical references document fever, tonsillar exudates and palatal petechiae in streptococcal pharyngitis as well as mononucleosis. The teacher treats the exudate/petechiae combination as a clean discriminator. Shared occurrence does not establish equal likelihood ratios, so neither forced ranking nor TIE is assigned.",
+    "source_urls": [
+      "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html",
+      "https://www.merckmanuals.com/professional/infectious-diseases/herpesviruses/infectious-mononucleosis"
+    ]
+  },
+  {
+    "id": "medqa-usmle4:train:00003248",
+    "candidate_sha256": "b76fb570e9260c37c3dc185542b68119c8b976fa962724a6e0db8453c5c75acd",
+    "reviewer": "contrast_training_impl",
+    "reviewed_full_context": true,
+    "review_basis": "AI review of full patient text and named pair; authoritative clinical references; not clinician validation",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "Diffuse tonsillar exudate indicates prominent exudative pharyngitis, favoring Epstein-Barr infectious mononucleosis over typical cytomegalovirus mononucleosis. A sore throat alone is less distinctive. Cytomegalovirus can cause a mononucleosis syndrome, but severe pharyngitis is usually less prominent.",
+    "source_urls": [
+      "https://www.merckmanuals.com/professional/infectious-diseases/herpesviruses/infectious-mononucleosis",
+      "https://www.merckmanuals.com/professional/infectious-diseases/herpesviruses/cytomegalovirus-cmv-infection"
+    ],
+    "review_note": "Corrected the reverse rationale that both findings offer no distinction. Preserved the probabilistic distinction and did not say CMV can never cause pharyngitis."
+  },
+  {
+    "id": "medqa-usmle4:train:00003263",
+    "candidate_sha256": "48f8be94428ad928a9dc4d421dbf02854d84eeac4c9476d220a922deff24d071",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Serum calcium concentration of 12.5 mg/dL is more informative than worsening cough: hypercalcemia is a recognized paraneoplastic manifestation of squamous cell lung carcinoma, whereas cough occurs in both lung carcinoma and pneumonia.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/8839542/"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained ranking; hypercalcemia supports the second diagnosis."
+  },
+  {
+    "id": "medqa-usmle4:train:00003267",
+    "candidate_sha256": "92d170040a2e8801c8cb72f545c931a54cfc0219865be8a0b0e7fbbeeab9d3f6",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "An outpouching of tissue excised from the ileum, with all bowel-wall layers described in the case, favors Meckel's diverticulum over Crohn's disease. Inflammation alone is shared by inflammatory bowel disease and an inflamed diverticulum.",
+    "source_urls": [
+      "https://www.medlineplus.gov/ency/article/000234.htm"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained anatomical distinction; preserved specimen context."
+  },
+  {
+    "id": "medqa-usmle4:train:00003285",
+    "candidate_sha256": "559a20715d5401fea226a38c1d0db1e05b1173aca74fbb568eede3989b703033",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Three-per-second spike and wave discharge during a staring spell is characteristic of absence seizures and is more discriminating than staring out of the window. Benign focal epilepsies have focal electroclinical patterns rather than the typical generalized absence pattern.",
+    "source_urls": [
+      "https://www.epilepsydiagnosis.org/syndrome/cae-eeg.html",
+      "https://www.epilepsydiagnosis.org/syndrome/ects-overview"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained EEG-based ranking; the unusually long spells do not negate the observed ictal EEG."
+  },
+  {
+    "id": "medqa-usmle4:train:00003332",
+    "candidate_sha256": "19da05bac6974283ebd3489d3aa4683d0d61821c26a241ecaabfb9e85f2851e8",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "Reexperiencing the funeral in his mind does not establish a qualifying traumatic event or PTSD intrusion. Significant stress is also nonspecific. The selected statements do not support a reliable ranking between generalized anxiety disorder and PTSD.",
+    "source_urls": [
+      "https://www.ptsd.va.gov/professional/treat/essentials/dsm5_ptsd.asp?type=virtual"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Teacher incorrectly equated recalling a funeral with trauma-related reexperiencing; circumstances of death and intrusive quality are unspecified."
+  },
+  {
+    "id": "medqa-usmle4:train:00003401",
+    "candidate_sha256": "63d60ba08ba79f7ded7b54bdcb103b6160d4757466c5626bbf0477442ebc2f06",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Nightmares that he is having another heart attack are more discriminating than feelings of depression because they replay the recent life-threatening cardiac event. Trauma-related nightmares support PTSD, while depressed mood may accompany either PTSD or major depression.",
+    "source_urls": [
+      "https://www.ptsd.va.gov/professional/treat/essentials/dsm5_ptsd.asp?type=virtual"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained trauma-content distinction without treating depression as absent in PTSD."
+  },
+  {
+    "id": "medqa-usmle4:train:00003411",
+    "candidate_sha256": "b0ed368d68d9b1457c57f9bbf478f9314cc8e4bbdcf4030a403d1bf8376aef15",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "Urine osmolality of 650 mOsmol/kg after water restriction demonstrates retained concentrating ability and favors primary polydipsia over nephrogenic diabetes insipidus. Increased urination occurs in both. The teacher's interpretation of concentrated urine as supporting nephrogenic diabetes insipidus was reversed.",
+    "source_urls": [
+      "https://ncbi.nlm.nih.gov/sites/books/NBK537591/?report=classic"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Corrected disease direction; kept selected finding and its post-restriction timing."
+  },
+  {
+    "id": "medqa-usmle4:train:00003421",
+    "candidate_sha256": "dff24918670d1fd744ce194970fc667de095e1929ab4d9818b844c6bf1df9433",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "Improved staffing at the hospital and a more manageable workload accompanied marked symptom improvement, linking symptoms to resolution of the work stressor and favoring adjustment disorder. Feeling burned out is a nonspecific description that does not itself distinguish adjustment disorder from generalized anxiety disorder.",
+    "source_urls": [
+      "https://medlineplus.gov/ency/article/000932.htm"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Reversed ranking: the observed stressor-response course is more informative than the burnout label."
+  },
+  {
+    "id": "medqa-usmle4:train:00003472",
+    "candidate_sha256": "9ed3479c1a0b00fbfe46a4fd49d5c9866823a530b048ae75a2f71eca750b5c9b",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "Feeling sad and continuing to attend a book club and plan a family reunion do not reliably separate adjustment disorder from persistent depressive disorder. Continued social activity is not a defining feature favoring dysthymia; the duration and relationship to a stressor are more relevant.",
+    "source_urls": [
+      "https://medlineplus.gov/ency/article/000932.htm",
+      "https://medlineplus.gov/ency/article/000918.htm"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Rejected unsupported claim that preserved engagement specifically favors dysthymia."
+  },
+  {
+    "id": "medqa-usmle4:train:00003479",
+    "candidate_sha256": "418e57c2a913a477af24bd1d255811e3c3c935b676609b86452d792eb2003938",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "Insisting that work must be done in a particular way and that only she can do it correctly reflects rigid perfectionism and reluctance to delegate, favoring obsessive-compulsive personality disorder. Difficulty keeping up with the workload is nonspecific. Obsessive-compulsive disorder instead requires obsessions and/or compulsions, with variable insight.",
+    "source_urls": [
+      "https://psychiatryonline.org/doi/10.1176/appi.focus.20220058"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained ranking but corrected oversimplification of OCD as merely repetitive behavior; ego-syntonic wording is atypical but poor insight can occur."
+  },
+  {
+    "id": "medqa-usmle4:train:00003590",
+    "candidate_sha256": "34b71832fdb48c955695b68b9a23c363e38c1d98f4d1d48035d210e9787e58f4",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "Chest pain radiating to the back can occur with either aortic dissection or esophageal perforation. Vomiting occurred after the pain began, so it cannot be recast as the precipitating retching of spontaneous rupture. These selected symptoms do not support the teacher's confident comparative ranking.",
+    "source_urls": [
+      "https://www.medlineplus.gov/ency/article/000231.htm"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Preserved symptom sequence and rejected the false claim that perforation typically cannot radiate to the back."
+  },
+  {
+    "id": "medqa-usmle4:train:00003600",
+    "candidate_sha256": "27126193ee8e767d831cd87a74d823e0920cf6a86d2b75fe14943127d83aa141",
+    "decision": "keep",
+    "choice": "F1",
+    "corrected_reason": "Pain and a clicking sound elicited between the third and fourth toes are characteristic of an intermetatarsal plantar nerve neuroma and distinguish it from plantar fascia disease. Normal strength and reflexes do not meaningfully separate these localized foot disorders.",
+    "source_urls": [
+      "https://www.orthoinfo.org/bodypart/foot-ankle/mortons-neuroma"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained specific examination finding."
+  },
+  {
+    "id": "medqa-usmle4:train:00003729",
+    "candidate_sha256": "2d2c0cd6a541947c198fd73db21e9225a676307fc15aaf42bac9fca00b1c4320",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "Linearly distributed bumps after inoculation are the characteristic lymphocutaneous pattern of sporotrichosis and are more informative than a thorn scratch alone. The thorn scratch also supports sporotrichosis exposure; it is not equally characteristic of blastomycosis.",
+    "source_urls": [
+      "https://www.cdc.gov/sporotrichosis/hcp/clinical-overview/",
+      "https://www.cdc.gov/mmwr/preview/mmwrhtml/00001173.htm"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained ranking, corrected reversed teacher reason calling thorn injury nonspecific to both diagnoses."
+  },
+  {
+    "id": "medqa-usmle4:train:00003757",
+    "candidate_sha256": "6c9fb3fa39c2de9bb986487e351f9e06bc570b4f5894711b17fcf32a466feff7",
+    "decision": "correct",
+    "choice": "F1",
+    "corrected_reason": "An inflamed cervix with motion tenderness and purulent discharge contains a key finding favoring pelvic inflammatory disease: cervical motion tenderness. Discharge and cervical inflammation alone can accompany cervicitis, but motion tenderness suggests upper genital tract involvement. Lower-quadrant abdominal tenderness is less specific.",
+    "source_urls": [
+      "https://www.cdc.gov/std/treatment-guidelines/pid.htm"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Corrected disease direction by preserving cervical motion tenderness within the compound finding."
+  },
+  {
+    "id": "medqa-usmle4:train:00003773",
+    "candidate_sha256": "f017ada548da90bea17fbad74ec2266469b2ed3bb853e9a76149bed186461aa7",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "Anterior knee pain and pain worsened by prolonged sitting and climbing stairs both support patellofemoral pain syndrome. Anterior location is not a shared hallmark of iliotibial band syndrome, which classically causes lateral pain. The sources do not establish a reliable ordering between these two informative findings.",
+    "source_urls": [
+      "https://www.orthoinfo.org/bodypart/kneelower-leg/patellofemoral-pain-syndrome/"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Rejected false shared-feature premise; did not assign an unsupported tie between two discriminating findings."
+  },
+  {
+    "id": "medqa-usmle4:train:00003832",
+    "candidate_sha256": "1d7bc554f544e6e834d6389aea1c1fd68f4ec13c5804edbe5775639eb65fb36e",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Significant expectoration better favors chronic bronchitis than an unspecified five-year cough. Persistent productive cough is central to chronic bronchitis, whereas cough duration alone does not separate it from asthma. Sputum can occur in asthma, so expectoration is supportive rather than diagnostic.",
+    "source_urls": [
+      "https://www.nhlbi.nih.gov/health/bronchitis?rf=72632"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained ranking with qualified association."
+  },
+  {
+    "id": "medqa-usmle4:train:00003900",
+    "candidate_sha256": "cc2ef5db40e8fcfe2008d913982682c8617a0571e4530965c992cf288c5a2048",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Air in the gallbladder and biliary tree is more informative than vague right-sided cramping pain. In this case it accompanies small-bowel obstruction and an ectopic gallstone, forming the characteristic radiographic pattern of gallstone ileus rather than uncomplicated cholecystitis.",
+    "source_urls": [
+      "https://www.facs.org/for-medical-professionals/news-publications/journals/case-reviews/issues/v3n8/jacobucci-gallstone-ileus/"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Preserved the radiographic context; pneumobilia alone is not treated as diagnostic."
+  },
+  {
+    "id": "medqa-usmle4:train:00003942",
+    "candidate_sha256": "0600bdb44b3d3ddaebbb4945b3e66a25c4bca476971763a5a42d99839f0f2e30",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "Prolonged vacuum-assisted delivery is associated with both cephalohematoma and subgaleal hemorrhage. Normal vital signs at two hours do not exclude an evolving subgaleal bleed. The decisive suture-line boundary is outside the selected comparison, so a reliable ranking of the selected findings is not established.",
+    "source_urls": [
+      "https://www.cahs.health.wa.gov.au/~/media/HSPs/CAHS/Documents/Health-Professionals/Neonatology-guidelines/Subgaleal-Haemorrhage-Detection-and-Management-in-the-Newborn.pdf?thn=0"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Teacher reasons disagree about vacuum delivery and wrongly minimize its strong association with subgaleal hemorrhage."
+  },
+  {
+    "id": "medqa-usmle4:train:00004023",
+    "candidate_sha256": "ad88003817a7d76c05250633ba5318ca97ae41f72e873e54f942f10e3b64bd10",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "Dysfunctional sperm better distinguishes Kartagener syndrome because impaired ciliary and sperm-flagellar function can cause male infertility. Frequent sinus and lung infections can occur in both primary ciliary dyskinesia and Chédiak-Higashi syndrome, an immunodeficiency associated with recurrent infections.",
+    "source_urls": [
+      "https://medlineplus.gov/genetics/condition/primary-ciliary-dyskinesia/",
+      "https://medlineplus.gov/genetics/condition/chediak-higashi-syndrome/"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Reversed ranking and corrected teacher's claim that Chédiak-Higashi does not typically cause recurrent infections."
+  },
+  {
+    "id": "medqa-usmle4:train:00004030",
+    "candidate_sha256": "56caff8a38f7e35013893021158914605ef204149388d462251533840b76886e",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "A history of right-leg deep vein thrombosis specifically increases the risk of recurrent venous thromboembolism and favors pulmonary thromboembolism over myocardial infarction. Shortness of breath is shared by both diagnoses. The prior thrombosis is historical, not evidence of a current leg clot.",
+    "source_urls": [
+      "https://www.heart.org/en/health-topics/venous-thromboembolism/what-is-vte"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained ranking and historical timing."
+  },
+  {
+    "id": "medqa-usmle4:train:00004054",
+    "candidate_sha256": "4c0d84338a8ade8e72463214a0dff913fd84b6bcaa0119e8ba9c602eefc22cd8",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "Vomiting after feeds and difficulty feeding can both occur in necrotizing enterocolitis as well as gastric-outlet obstruction. The text does not call the vomiting projectile or nonbilious. Adding those features to rank the vomiting for pyloric stenosis would misrepresent this premature newborn's record.",
+    "source_urls": [
+      "https://www.aap.org/en/patient-care/necrotizing-enterocolitis-nec/"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Rejected unrecorded projectile-vomiting inference and uncertain symptom ranking."
+  },
+  {
+    "id": "medqa-usmle4:train:00004058",
+    "candidate_sha256": "63735c8f346c5f4806dc12db6d5f9786976d58cc59cc84421684c8dbf5b3c92c",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "An erythematous rash is more informative than intermittent fever because enterovirus infection can produce a rash together with viral meningitis. Fever is expected in either enterovirus or mumps meningitis; rash is not a typical defining manifestation of mumps.",
+    "source_urls": [
+      "https://www.cdc.gov/non-polio-enterovirus/signs-symptoms/index.html",
+      "https://www.cdc.gov/mumps/signs-symptoms/"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained supportive, nonexclusive association."
+  },
+  {
+    "id": "medqa-usmle4:train:00004120",
+    "candidate_sha256": "b28e643efa5b6214f3b684e4d193f0ce1475a966f075b6dad6b48955cb987b61",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Crying when his mother leaves the room directly demonstrates separation-linked distress and favors separation anxiety disorder. Crampy abdominal pain can accompany either anxiety or irritable bowel syndrome and is less discriminating.",
+    "source_urls": [
+      "https://dictionary.apa.org/separation-anxiety-disorder"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained behavioral context and attachment-figure relationship."
+  },
+  {
+    "id": "medqa-usmle4:train:00004140",
+    "candidate_sha256": "c6dd624947d85e53350a49374a171155e4f4aa5e57e8129b7c05d236342fb314",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "Being at 14 weeks' gestation when hypertension is documented distinguishes chronic hypertension from gestational hypertension, which begins at or after 20 weeks. The elevated blood-pressure readings establish hypertension but their magnitude alone does not distinguish its pregnancy category.",
+    "source_urls": [
+      "https://www.cdc.gov/high-blood-pressure/about/high-blood-pressure-during-pregnancy.html?CDC_AAref_Val=https%3A%2F%2Fwww.cdc.gov%2Fbloodpressure%2Fpregnancy.htm"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Reversed ranking and corrected teacher's claim that gestational hypertension occurs at 14 weeks."
+  },
+  {
+    "id": "medqa-usmle4:train:00004295",
+    "candidate_sha256": "a0f604265834e623e970146fe55755ad542e3a722479b40dffd182c4dd70128e",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "Retrosternal pain radiating to the back and nausea with vomiting may both support esophageal rupture, but the record does not establish vomiting before pain or provide the CT image. A reliable relative ranking of these selected symptom groups against pulmonary embolism is not established.",
+    "source_urls": [
+      "https://www.medlineplus.gov/ency/article/000231.htm"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Did not infer symptom sequence or unavailable imaging."
+  },
+  {
+    "id": "medqa-usmle4:train:00004316",
+    "candidate_sha256": "a107094dcbcee4685d166cb71a7bcd82e5ad2e1a638e5ec6539a7980580603d9",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "Skin lesions over the body, described elsewhere in the case as verrucous patches accompanying pulmonary illness, favor disseminated blastomycosis more than productive cough alone. Mucormycosis can also involve skin, often with rapid necrosis; cutaneous involvement must not be described as absent from that disease.",
+    "source_urls": [
+      "https://www.cdc.gov/blastomycosis/hcp/clinical-overview/index.html",
+      "https://www.cdc.gov/mucormycosis/hcp/clinical-overview/"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained ranking using documented lesion morphology; corrected erroneous exclusion of cutaneous mucormycosis."
+  },
+  {
+    "id": "medqa-usmle4:train:00004402",
+    "candidate_sha256": "2b90530364d90c5045915970f2c64028d58bc81c1056fefd8d02c1c1ce8217e5",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Correction of the coagulation abnormality with factor VIII supports factor VIII deficiency, hemophilia A, whereas hemophilia B involves factor IX deficiency. Bleeding from very minor trauma can occur with either disorder and is less discriminating.",
+    "source_urls": [
+      "https://www.cdc.gov/hemophilia/testing/"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained factor-specific distinction."
+  },
+  {
+    "id": "medqa-usmle4:train:00004487",
+    "candidate_sha256": "bb9fea17c6b15605e5c90d06a68716a878d5db8fd38350cf8e9ec48fcd8d3bc2",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "Bilateral red eyes and preauricular adenopathy both support a conjunctival viral syndrome such as adenovirus. Red eyes are not a typical shared manifestation of rotavirus infection. The teacher's claimed superiority of adenopathy over red eyes is not established for this comparison.",
+    "source_urls": [
+      "https://www.cdc.gov/adenovirus/about/?CDC_AAref_Val=https%3A%2F%2Fwww.cdc.gov%2Fadenovirus%2Fsymptoms.html"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Rejected false shared-feature premise and uncertain relative weighting."
+  },
+  {
+    "id": "medqa-usmle4:train:00004575",
+    "candidate_sha256": "63809d49adbed27eadd5b5dfbaa64e9345b268bb5b2d3bbad20c402c9e4a5960",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "A platelet count of 90,000/mm3 can occur in antiphospholipid syndrome as well as disseminated intravascular coagulation. Bloody vaginal discharge with clots is also nonspecific in an ongoing pregnancy loss. These selected findings alone do not justify ranking thrombocytopenia as specifically favoring disseminated intravascular coagulation.",
+    "source_urls": [
+      "https://ard.bmj.com/content/annrheumdis/early/2023/08/28/ard-2023-224609.full.pdf"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Kept the patient's miscarriage separate from the sister's history; rejected unsupported relative association."
+  },
+  {
+    "id": "medqa-usmle4:train:00004624",
+    "candidate_sha256": "23536a9c380c5da681a9d1414ef473bb6d2d3b501e3ff1d6899e55b9ffe4835e",
+    "decision": "correct",
+    "choice": "F1",
+    "corrected_reason": "Refusing to leave an abusive relationship, in the documented context of feeling unable to work or manage life independently, is more informative for dependent personality disorder than bruises. Bruises show injury, not the psychiatric mechanism. Remaining with an abusive partner by itself does not establish a personality disorder.",
+    "source_urls": [
+      "https://medlineplus.gov/ency/article/000941.htm"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Corrected disease direction; interpretation relies on broader dependency context and avoids diagnosing from abuse alone."
+  },
+  {
+    "id": "medqa-usmle4:train:00004681",
+    "candidate_sha256": "408a24e6ed5f1466c133e00b40127959d46064d3747a3126a1f656d57f2a1187",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Episodes every morning while getting dressed are more informative than syncope alone because the case links this routine to shaving and wearing a tie, potential mechanical carotid-sinus triggers. This pattern favors carotid hypersensitivity over anxiety, although the patient's young age is atypical.",
+    "source_urls": [
+      "https://www.safetyandquality.gov.au/sites/default/files/migrated/Guidelines-HOSP1.pdf"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained ranking with documented routine and age limitation; no proven carotid test is invented."
+  },
+  {
+    "id": "medqa-usmle4:train:00004702",
+    "candidate_sha256": "baba40789be5494f3c830b242e6f65bd0e4d09ccbb511bf1285f991a4769f506",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "Chronic knee pain worse in the evening must not be equated with an abrupt nocturnal gout flare. Pain and brief stiffness involving fingers and knees are also nonspecific for gout versus pseudogout. The selected findings do not support the proposed ranking.",
+    "source_urls": [
+      "https://www.moh.gov.my/moh/resources/Penerbitan/CPG/Rheumatology/e-CPG_Management_of_Gout_%28Second_Edition%29.pdf"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Rejected temporal distortion of chronic mechanical-pattern pain into acute gout attacks."
+  },
+  {
+    "id": "medqa-usmle4:train:00004711",
+    "candidate_sha256": "53521c401c54e54af9b2143cbae4c3c7a28c513fec2ebc636a78fd488eea15ec",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "Multiple fractures at different healing stages warrant evaluation for abuse but may also reflect bone fragility. The caregiver's statement that injuries occurred while playing does not establish mechanism or intentional injury. Without the unavailable examination image or more discriminating findings, this ranking is uncertain.",
+    "source_urls": [
+      "https://publications.aap.org/pediatrics/article/155/2/e2024070074/200638/Evaluating-Young-Children-With-Fractures-for-Child"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Preserved caregiver attribution; did not treat a reported mechanism as verified or infer unseen image findings."
+  },
+  {
+    "id": "medqa-usmle4:train:00004744",
+    "candidate_sha256": "eeaa1bc2c54a4e935507354ed7d212b8f7a8c5596c8b053519dcd477efe7dd29",
+    "decision": "correct",
+    "choice": "TIE",
+    "corrected_reason": "Glucose of 30 mg/dL can occur with both medium-chain acyl-CoA dehydrogenase deficiency and classic galactosemia. Three wet diapers over 24 hours is a nonspecific hydration observation. Neither selected finding by itself distinguishes this pair; hypoketosis and exposure history would be separate evidence.",
+    "source_urls": [
+      "https://www.ncbi.nlm.nih.gov/sites/books/NBK1424/",
+      "https://www.ncbi.nlm.nih.gov/books/NBK26372/table/gsd3.T.selected_metabolic_disorders_pres/?report=objectonly"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Replaced unsupported galactosemia-specific hypoglycemia claim with shared-feature tie."
+  },
+  {
+    "id": "medqa-usmle4:train:00004812",
+    "candidate_sha256": "682e6f0c0c0fc2c9c7d0f8e14a7ced1bd8c6b2edc81ee3b1e4b223de99251787",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "An unstable gait can accompany vascular dementia, but this patient also has peripheral neuropathy and recent falls; bruises do not establish a vascular cause. Behavioral change is nonspecific. These selected findings do not establish a reliable comparative ranking between vascular and Alzheimer dementia.",
+    "source_urls": [
+      "https://www.nhs.uk/conditions/vascular-dementia/"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Rejected causal attribution of gait and bruises without accounting for documented confounding neuropathy."
+  },
+  {
+    "id": "medqa-usmle4:train:00004813",
+    "candidate_sha256": "aa43d496bf40ab50364634703446904f6425f93c2984ac6e029245c29c9b7d7c",
+    "decision": "keep",
+    "choice": "F1",
+    "corrected_reason": "Elevated aldosterone with low renin supports primary hyperaldosteronism. Renal artery narrowing usually stimulates renin through reduced renal perfusion. Potassium of 3.7 mEq/L is normal and does not distinguish the pair; normal potassium does not exclude primary hyperaldosteronism.",
+    "source_urls": [
+      "https://doi.org/10.1210/clinem/dgaf284"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained biochemical distinction without requiring hypokalemia."
+  },
+  {
+    "id": "medqa-usmle4:train:00004816",
+    "candidate_sha256": "1e902b532249302c939adbe512b66a0db065cfa57b33f920878988208b72cbc3",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "A solitary, well-defined ring-enhancing lesion, documented in the corpus callosum, favors primary cerebral lymphoma over the usually multiple lesions of cerebral toxoplasmosis. Lymphocytic pleocytosis is less specific. Solitary toxoplasmosis lesions can occur, so the imaging feature supports rather than proves lymphoma.",
+    "source_urls": [
+      "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/toxoplasmosis"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained ranking with nonabsolute imaging association."
+  },
+  {
+    "id": "medqa-usmle4:train:00004831",
+    "candidate_sha256": "a12b834c64f7f47392f1628d7950f3936fb7ca53d2ee8ef24c2edaee76619451",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "A homogeneous, well-circumscribed mass favors meningioma over the typically infiltrative, heterogeneous appearance of glioblastoma. Slight hyperdensity on noncontrast CT alone is less discriminating. The full imaging description, including compression rather than described infiltration, supports the ranking.",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11878982/"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained morphological distinction."
+  },
+  {
+    "id": "medqa-usmle4:train:00004857",
+    "candidate_sha256": "1c1667860de113b28b775ce2e02e00ca61bfd8872d21bbbda02478ed521142df",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Parallel bundles of cells with eosinophilic corkscrew-like processes describe the Rosenthal-fiber pattern supporting pilocytic astrocytoma. Dizziness, nausea, and clumsiness can accompany either posterior-fossa tumor and are less discriminating than the tissue morphology.",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9713532/"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained histologic distinction without interpreting an unseen image."
+  },
+  {
+    "id": "medqa-usmle4:train:00004875",
+    "candidate_sha256": "638c73f5712eae9529fea378ab374e6b99fb9adfcddcccb7c8a5a01eb23b28e6",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "AST 1050 U/L and ALT 2050 U/L demonstrate marked hepatocellular injury and favor acetaminophen toxicity over tricyclic antidepressant toxicity. Right-upper-quadrant pain is a less specific symptom of hepatic injury; it should not be described as a typical shared manifestation of tricyclic overdose.",
+    "source_urls": [
+      "https://www.ncbi.nlm.nih.gov/sites/books/NBK548162/?report=reader"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained ranking but corrected unsupported claim that right-upper-quadrant pain characteristically occurs in both."
+  },
+  {
+    "id": "medqa-usmle4:train:00004908",
+    "candidate_sha256": "981b419efbc6fff1aa8cde9c0c1b8f20e17d9ee05d638191273e3d65040499f4",
+    "decision": "correct",
+    "choice": "TIE",
+    "corrected_reason": "Insulin of 280 μU/mL can be elevated with either insulinoma or administered insulin; it does not establish endogenous secretion. Lightheadedness and weakness can arise from hypoglycemia in either condition. C-peptide and drug-screen results provide separate discrimination but are not the selected findings.",
+    "source_urls": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK355894/"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Corrected false statement that exogenous insulin cannot elevate measured insulin; both selected findings are shared."
+  },
+  {
+    "id": "medqa-usmle4:train:00004915",
+    "candidate_sha256": "63f31affd93217060b5414e61814d0164584bb39af270c534d3a84d3aff55434",
+    "decision": "keep",
+    "choice": "F1",
+    "corrected_reason": "Unilateral purulent discharge mixed with blood is a characteristic clue to a retained nasal foreign body in a child. Worsening pain can occur with either a foreign body or bacterial sinusitis and is less discriminating.",
+    "source_urls": [
+      "https://www.childrens.health.qld.gov.au/for-health-professionals/queensland-paediatric-emergency-care-qpec/queensland-paediatric-clinical-guidelines/foreign-body-nose"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained specific discharge pattern."
+  },
+  {
+    "id": "medqa-usmle4:train:00004950",
+    "candidate_sha256": "50266ba126f2fca66cd0b1f7e58a5d72f11400b5ce8faf0ed198865891c6f057",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Transmural inflammation and fibrinoid necrosis of small and medium arteries support polyarteritis nodosa more than thromboangiitis obliterans. Lower-extremity numbness can arise from vascular or peripheral nerve injury in either disorder and is less discriminating than the biopsy.",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12326507/"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained histopathologic distinction; remote teenage smoking is not recast as current exposure."
+  },
+  {
+    "id": "medqa-usmle4:train:00004977",
+    "candidate_sha256": "62ad41c64dc59977c8c284ac80a76c35c26ac0f05bf07420af6debac491b289f",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Multinucleated owl-eye cells in a hypocellular background support lymphocyte-depleted classical Hodgkin lymphoma rather than diffuse large B-cell lymphoma. Severe fatigue can occur with either lymphoma and is much less informative than the tissue morphology.",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4689754/"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Interpreted abbreviated diagnosis label as lymphocyte-depleted classical Hodgkin lymphoma."
+  },
+  {
+    "id": "medqa-usmle4:train:00005085",
+    "candidate_sha256": "602c5e1db342b7fd85e12c6ac19bdb6e7fb3e6dc6f5e17894aa811670228de1e",
+    "decision": "keep",
+    "choice": "F1",
+    "corrected_reason": "Sudden nausea and visual shiny lights immediately preceding the focal facial movements support a focal seizure aura progressing to bilateral tonic-clonic activity. A fever and sore throat one week earlier, already resolved, do not distinguish focal from generalized seizure onset.",
+    "source_urls": [
+      "https://epilepsydiagnosis.org/seizure/autonomic-overview"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Preserved the resolved timing of the earlier illness and sequence of focal-to-bilateral symptoms."
+  },
+  {
+    "id": "medqa-usmle4:train:00005098",
+    "candidate_sha256": "5595fa218ca5fbdb28d0b8ddd1d9e5c8f9214b8219caf8793913419f5eb69c2f",
+    "decision": "correct",
+    "choice": "TIE",
+    "corrected_reason": "Bilateral milky nipple discharge can occur in pregnancy and in hypothyroidism through hyperprolactinemia. Fatigue is also shared. Neither selected finding reliably distinguishes normal pregnancy from autoimmune thyroid destruction; the documented sluggish reflexes would be separate evidence.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/401537/"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Corrected false exclusion of hypothyroidism as a cause of galactorrhea; shared-feature tie."
+  },
+  {
+    "id": "medqa-usmle4:train:00005128",
+    "candidate_sha256": "eda99d8c99101d8eeded0a8f983a904607eb26d5773f3d855c98e74c537942b1",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Well-demarcated borders of the documented pedunculated endometrial mass favor an endometrial polyp more than intermenstrual bleeding, which can occur with both polyps and carcinoma. The appearance is supportive, not definitive, because malignancy can occur within a polyp and histology is required.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/33756339/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13136127/"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained morphology-based ranking without treating a benign-looking lesion as definitively nonmalignant."
+  },
+  {
+    "id": "medqa-usmle4:train:00005259",
+    "candidate_sha256": "60fedd3af867e7fe148258a742d57e2962d1908cf119001c7c002537c732928a",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Hard, verrucous, edematous anal folds, with the documented indurated ulcer, are more concerning for anal neoplasia than a simple fissure. Pain during defecation occurs with both and is less specific. Biopsy is necessary; the lesion appearance alone does not confirm cancer.",
+    "source_urls": [
+      "https://www.fascrs.org/Web/Patients/Diseases-and-Conditions/A-Z/Anal-Fissure-Expanded-Information.aspx",
+      "https://fascrs.org/Web/Web/Patients/Diseases-and-Conditions/A-Z/Anal-Cancer-Expanded-Version.aspx"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained local lesion morphology as more informative than shared pain."
+  },
+  {
+    "id": "medqa-usmle4:train:00005333",
+    "candidate_sha256": "1892e7c1e05802bfd3c35640b9c51b6199354c992aa9794dbbcb7326c1ab8c47",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Mucin-filled epithelial cells lining alveolar basement membranes indicate lepidic adenocarcinoma morphology and favor the adenocarcinoma-in-situ option over small-cell carcinoma. Clear mucoid sputum is less specific. A small biopsy alone cannot establish absence of invasion throughout the lesion.",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4513953/"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained histologic ranking with the limitation that in-situ status requires adequate assessment of invasion."
+  },
+  {
+    "id": "medqa-usmle4:train:00005377",
+    "candidate_sha256": "8e7cf8ec06912ac22c4048eff7f21d357b44f451e5c36bd4a614a1131bddd1dc",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "Disorganized hyaline cartilage with myxoid regions and clefts of ciliated respiratory epithelium is characteristic pulmonary hamartoma morphology. A well-circumscribed calcified nodule is less specific. The described tissue pattern favors hamartoma, not mature teratoma.",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7189424/"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Corrected reversed disease direction while retaining the more informative histologic finding."
+  },
+  {
+    "id": "medqa-usmle4:train:00005416",
+    "candidate_sha256": "9bd7d2c51f24932572b0a70bc020ee7be430be73697c6102b767ada618ecb36a",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "Decreased sensation in the lower extremities suggests peripheral neuropathy, a recognized consequence of water-soluble vitamin deficiency and a better discriminator from anabolic steroid use than dry, cracked skin. The skin finding also fits nutritional deficiency; steroid exposure is not a typical explanation for this sensory deficit.",
+    "source_urls": [
+      "https://www.ncbi.nlm.nih.gov/sites/books/NBK470579/?report=reader"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Reversed ranking and corrected contradictory teacher reasons about neuropathy and vitamin deficiency."
+  },
+  {
+    "id": "medqa-usmle4:train:00005501",
+    "candidate_sha256": "f4506b33c018a1fb81e71334ab0ba144b3380aafe350b3187a88092669eb88b4",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "A blanchable rash on the chest and trunk is compatible with rose spots of enteric fever and is more discriminating than fever alone. Fever occurs in both enteric fever and leptospirosis. The teacher incorrectly described this rash pattern as preferentially supporting leptospirosis.",
+    "source_urls": [
+      "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/typhoid-and-paratyphoid-fever.html",
+      "https://applications.emro.who.int/docs/WHOEMCSR620E-eng.pdf"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Corrected disease direction without claiming rose spots are exclusive to enteric fever."
+  },
+  {
+    "id": "medqa-usmle4:train:00005544",
+    "candidate_sha256": "9f9cef461eb18c0006cd41a7a1995e2b15b657edc2a9f759234f3efc51d030ed",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "Anemia and asymmetric abdominal distension may occur with either a large renal tumor or abdominal lymphoma. Hemoglobin of 10 g/dL does not establish a Wilms-specific pattern, and the unseen biopsy image cannot supply missing discrimination. The proposed relative ranking is unsupported.",
+    "source_urls": [
+      "https://cancer.ca/en/cancer-information/cancer-types/wilms-tumour/signs-and-symptoms",
+      "https://www.cancer.gov/types/lymphoma/hp/child-nhl-treatment-pdq"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Rejected unsupported claim that this degree of anemia favors Wilms over Burkitt lymphoma."
+  },
+  {
+    "id": "medqa-usmle4:train:00005578",
+    "candidate_sha256": "0ba8034d4f8bebd97ddf69e82fbc25c4313ddedd321c49da03b24e10273c5e3d",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Diffuse marrow macrophages with eosinophilic cytoplasm, further described in the case as wrinkled tissue paper, favor Gaucher disease over viral hepatitis. Pallor is a nonspecific consequence of anemia and is less discriminating than the characteristic macrophage appearance.",
+    "source_urls": [
+      "https://imagebank.hematology.org/image/63050/gaucherdisease"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained morphology-based ranking using the documented continuation of the marrow description."
+  },
+  {
+    "id": "medqa-usmle4:train:00005584",
+    "candidate_sha256": "e02cad246efe52489d4447a25f85b3894568fe43942f889ef5a0efdf0cbda283",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "Periods every 10 to 40 days shortly after menarche can reflect immature ovulatory cycles and do not establish polycystic ovarian syndrome. Intense and severe symptoms lacks a defined premenstrual mood pattern. These selected statements do not support a reliable comparison with premenstrual dysphoric disorder.",
+    "source_urls": [
+      "https://www.health.qld.gov.au/__data/assets/pdf_file/0035/1474757/g-paed-menstruation.pdf"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Rejected vague symptom-to-diagnosis assignment and preserved the six-month post-menarche context."
+  },
+  {
+    "id": "medqa-usmle4:train:00005627",
+    "candidate_sha256": "2d6c0dbc93e0f4efcef4e2f87c368e5f1b90f87a798aa3c4b21bb7fd7252ea4a",
+    "decision": "correct",
+    "choice": "F1",
+    "corrected_reason": "Eating laundry detergent is pica, which is associated with iron deficiency and does not by itself establish psychosis. Stopping prescribed ferrous sulfate is a risk-related medication history, not evidence of psychotic symptoms. The pica behavior more directly supports the iron-deficiency option in this context.",
+    "source_urls": [
+      "https://www.hematology.org/Resources/Patients/Anemia/Iron-Deficiency"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Corrected disease direction; stopping iron is not treated as proof of established anemia."
+  },
+  {
+    "id": "medqa-usmle4:train:00005645",
+    "candidate_sha256": "2d51ba5a674d6d8c87972e0c91aadfb118ad10a31efe474e40b48a2f3ae6233c",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "Right-upper-quadrant tenderness can occur with either cholecystitis or hepatic malignancy, and blood coating the stool does not specifically distinguish them. The selected findings do not justify a confident ranking toward cholecystitis; hepatomegaly and other context must not be ignored.",
+    "source_urls": [
+      "https://www.cdc.gov/liver-cancer/about/"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Rejected unsupported rank; did not reinterpret yellow skin with normal bilirubin as jaundice."
+  },
+  {
+    "id": "medqa-usmle4:train:00005646",
+    "candidate_sha256": "dac3ecc2263b09c24fed78d01141a4c573c823c53f21d4747e816342bd04d286",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Immature cells containing pink, elongated needle-shaped cytoplasmic inclusions describe Auer rods and favor acute myelogenous leukemia over acute lymphoblastic leukemia. Hemoglobin of 8.0 g/dL reflects anemia, which can occur with either leukemia and is less discriminating.",
+    "source_urls": [
+      "https://www.cancer.gov/types/leukemia/hp/adult-aml-treatment-pdq"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained myeloid morphology distinction."
+  },
+  {
+    "id": "medqa-usmle4:train:00005656",
+    "candidate_sha256": "d0d001a61b5748d8c8660482cdb44c90b5cb05084bb6c34b78f82e8dc2e88571",
+    "decision": "correct",
+    "choice": "TIE",
+    "corrected_reason": "Sadness, difficulty concentrating, and difficulty sleeping occur in both major depressive disorder and persistent depressive disorder. Six weeks of the reported symptom cluster does not erase the separately documented four-year depressed mood. Neither selected symptom group reliably distinguishes the pair.",
+    "source_urls": [
+      "https://medlineplus.gov/ency/article/000918.htm"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Corrected claim that persistent depressive disorder generally lacks sleep disturbance; preserved chronic history."
+  },
+  {
+    "id": "medqa-usmle4:train:00005680",
+    "candidate_sha256": "5eced533b2e7209a9110d9022343e2c8d0dadc0e03dc574e54b8ed0f95b0e93c",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Bite cells and Heinz bodies indicate oxidative red-cell damage and favor G6PD deficiency over autoimmune hemolytic anemia. Jaundice can occur in both. A normal G6PD result during an acute hemolytic episode can be misleading and does not negate this morphologic pattern.",
+    "source_urls": [
+      "https://onlinelibrary.wiley.com/doi/10.1111/bjh.16366"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained oxidative morphology distinction while addressing the normal enzyme assay in context."
+  },
+  {
+    "id": "medqa-usmle4:train:00005689",
+    "candidate_sha256": "c13316c05b426ce34d387ab1ecc8fb61a8897f17ea948fc9b3ac63cf7c0cb848",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "Midfoot collapse and distal sensory loss are compatible with neuropathic arthropathy. Diabetes strongly supports a diabetic cause in this case, but neither selected finding alone establishes a reliable ranking against syphilitic neuropathic arthropathy. The teacher reasons also reverse which disease the deformity favors.",
+    "source_urls": [
+      "https://www.orthoinfo.org/bodypart/foot-ankle/diabetic-charcot-foot"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Dropped uncertain relative weighting; did not classify contradictory disease directions as an established tie."
+  },
+  {
+    "id": "medqa-usmle4:train:00005716",
+    "candidate_sha256": "d151907ba95f22a5987b0860a6049ffb8960fac2ebf6dc993a73974eeef46360",
+    "decision": "keep",
+    "choice": "F1",
+    "corrected_reason": "Inability to recall her name, address, and personal history, with preserved short-term memory in the case, favors dissociative amnesia with fugue. Prior treated depressive episodes are less specific. The distinctive autobiographical memory loss is more informative than a general psychiatric history.",
+    "source_urls": [
+      "https://www.nhs.uk/mental-health/conditions/dissociative-disorders/",
+      "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/wernicke-korsakoff-syndrome?search-term=wernicke"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained autobiographical-memory distinction; did not infer absence of all organic causes from a normal basic exam."
+  },
+  {
+    "id": "medqa-usmle4:train:00005751",
+    "candidate_sha256": "dcee355019f20d4430686b16d82abe9cd3fe947513b9afff293f67b05a685bf1",
+    "decision": "keep",
+    "choice": "F1",
+    "corrected_reason": "Nightmares reliving the shooting directly represent trauma-related reexperiencing and favor PTSD. Difficulty sleeping and concentrating are nonspecific and can accompany either PTSD or schizophrenia. The six-week symptom duration and documented gunshot trauma support the interpretation.",
+    "source_urls": [
+      "https://www.ptsd.va.gov/professional/treat/essentials/dsm5_ptsd.asp?type=virtual"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained trauma-linked distinction with duration preserved."
+  },
+  {
+    "id": "medqa-usmle4:train:00005770",
+    "candidate_sha256": "a7bea200fd073c2349e7f5a8ac6c6e4499abe723c944bc5bc351bbedb450c3df",
+    "decision": "correct",
+    "choice": "TIE",
+    "corrected_reason": "Sudden difficulty breathing occurs in both tension and non-tension spontaneous pneumothorax. Being afebrile also does not distinguish them. Hemodynamic compromise, not these selected findings, is central to identifying tension physiology; a spontaneous pneumothorax can itself develop tension.",
+    "source_urls": [
+      "https://www.brit-thoracic.org.uk/document-library/guidelines/pleural-disease-2010/pleural-disease-guideline-2010/"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Corrected unsupported claim that sudden dyspnea specifically favors non-tension spontaneous pneumothorax."
+  },
+  {
+    "id": "medqa-usmle4:train:00005774",
+    "candidate_sha256": "bbdf372bf4590090505a716e3ca8254fd666fb4cc8869a461f6f39042ef2e57a",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Vesicles and flaccid bullae with thin crusts provide a lesion pattern supporting bullous impetigo more than a generic pruritic rash. The localized chest eruption and normal oral mucosa in the case further fit impetigo better than the usual painful mucocutaneous eruption of Stevens-Johnson syndrome.",
+    "source_urls": [
+      "https://dermnetnz.org/topics/impetigo"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained morphology-based ranking; did not infer a medication trigger."
+  },
+  {
+    "id": "medqa-usmle4:train:00005839",
+    "candidate_sha256": "96eab6eade5703ee439edd61bfd922345b5ee33154ef5fabbd5b2832965599a7",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Patchy, irregular pulmonary infiltrates after blunt chest trauma favor pulmonary contusion, whereas pneumothorax is identified by pleural air and lung collapse. Coarse breath sounds are less specific than the documented parenchymal imaging abnormality.",
+    "source_urls": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK553870/?report=printable"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained imaging distinction in post-trauma context."
+  },
+  {
+    "id": "medqa-usmle4:train:00005873",
+    "candidate_sha256": "8c53cf4a423468c6b09b0373457fb7d22d0ce1f928a1fe4233e8a7680e66e4fe",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "Requesting morphine and lorazepam does not establish deliberate symptom fabrication or reliably distinguish malingering from structural back disease. Severe back pain is also nonspecific. The documented fever, leukocytosis, and intravenous drug-use history require an organic explanation to be considered rather than dismissed as drug-seeking.",
+    "source_urls": [
+      "https://www.idsociety.org/practice-guideline/vertebral-osteomyelitis/"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Rejected unsupported malingering inference and preserved documented objective red flags."
+  },
+  {
+    "id": "medqa-usmle4:train:00005952",
+    "candidate_sha256": "ae61c23b1b276474084da324497279ef255b132c77dc704ecba31d20cf28df3d",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "An ulcerated vulvar nodule is concerning for malignancy but does not establish origin in the Bartholin gland; the required location is not specified. Severe vulvar itching is nonspecific, and Paget disease can become invasive or ulcerated. The selected findings do not reliably rank the named pair.",
+    "source_urls": [
+      "https://www.bgcs.org.uk/wp-content/uploads/2023/12/BGCS-Vulval-Cancer-Guidelines-Update-2023.pdf",
+      "https://www.international-journal-of-gynecological-cancer.com/article/S1048-891X%2824%2900771-0/fulltext"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Rejected anatomic overreach and categorical claim that Paget disease cannot ulcerate."
+  },
+  {
+    "id": "medqa-usmle4:train:00006023",
+    "candidate_sha256": "25ad9a7261b5c229cdcec6c673161d7b0b6ced42ee31b6610d5ef3887787980f",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Similar swelling episodes after minor procedures favor hereditary angioedema because mechanical trauma can precipitate attacks. Lip edema occurs in both hereditary angioedema and allergic reactions. The documented low C1 esterase inhibitor further supports the recurrent procedural-trigger pattern.",
+    "source_urls": [
+      "https://onlinelibrary.wiley.com/doi/10.1111/all.15214"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained trigger-pattern distinction; low inhibitor is supporting context, not a substituted selected finding."
+  },
+  {
+    "id": "medqa-usmle4:train:00006063",
+    "candidate_sha256": "3f54d211b6e45f155b091be40210f1adc4535f4928c39f5fdab92a27bb8ac4d3",
+    "decision": "correct",
+    "choice": "F1",
+    "corrected_reason": "A holosystolic murmur with a thrill along the left sternal border favors a ventricular septal defect. Tetralogy of Fallot usually produces a systolic ejection murmur from right-ventricular outflow obstruction. Shortness of breath is less discriminating because it can occur with either condition.",
+    "source_urls": [
+      "https://www.msdmanuals.com/professional/pediatrics/congenital-cardiovascular-anomalies/ventricular-septal-defect-vsd?ruleredirectid=743",
+      "https://www.texaschildrens.org/sites/default/files/uploads/documents/heart/Tetralogy%20of%20Fallot.pdf"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Corrected disease direction: the teacher incorrectly attributed the classic VSD murmur to tetralogy of Fallot."
+  },
+  {
+    "id": "medqa-usmle4:train:00006079",
+    "candidate_sha256": "0b3175708e706dde93ec1299680ca9829164002ef9947433ef2b25fca30656b6",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "Being unable to provide a urine sample is informative here because the same sentence documents near-fainting during the attempt, reinforcing a repeated voiding-related trigger and favoring situational syncope. Loss of consciousness alone is shared with postural hypotension. Inability to urinate by itself would not distinguish the pair.",
+    "source_urls": [
+      "https://www.nice.org.uk/guidance/CG109/chapter/recommendations"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Qualified ranking by preserving full sentence context; did not equate urinary retention alone with situational syncope."
+  },
+  {
+    "id": "medqa-usmle4:train:00006145",
+    "candidate_sha256": "0b93b36ea949a82057e23b58e336931b4c89d8e4ebae350115d131f2f2f07ff8",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "Stimulus-provoked diffuse muscle jerking describes myoclonus, not the chorea characteristic of Huntington's disease. Worsening mental status is nonspecific. The teacher's reinterpretation of the movement creates an unsupported distinction between Alzheimer and Huntington disease.",
+    "source_urls": [
+      "https://www.ninds.nih.gov/health-information/disorders/myoclonus"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Rejected movement-phenotype substitution; did not infer a missing genetic history."
+  },
+  {
+    "id": "medqa-usmle4:train:00006160",
+    "candidate_sha256": "65ae3480890f0a81814aa5e9c01fcc795ccd8f2c23931357f2936997bd353f22",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "CSF leukocytes of 38/mm3 with lymphocytic predominance favor an inflammatory poliovirus infection more than uncomplicated Guillain-Barre syndrome, whose typical CSF pattern is elevated protein without marked pleocytosis. Lower-limb weakness occurs in both. Mild pleocytosis can occur in Guillain-Barre syndrome, so this is supportive, not exclusionary.",
+    "source_urls": [
+      "https://www.cdc.gov/polio/php/laboratories/index.html",
+      "https://onlinelibrary.wiley.com/doi/10.1111/ene.16073"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained typical CSF-pattern distinction with nonabsolute wording."
+  },
+  {
+    "id": "medqa-usmle4:train:00006166",
+    "candidate_sha256": "af028436ad0c5a461c74c32c507860e1afc9f6b3514c8168f3937b5f69d05515",
+    "decision": "correct",
+    "choice": "F1",
+    "corrected_reason": "An erythematous maculopapular and pustular eruption on the trunk and extremities that spares palms and soles in an otherwise well four-day-old infant favors erythema toxicum. A generalized rash alone is less informative. Erythema toxicum does have an erythematous base, contrary to the teacher's claim.",
+    "source_urls": [
+      "https://utahderm.med.utah.edu/diagnoses/erythema-toxicum/",
+      "https://www.std.uw.edu/congenital-syphilis"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Corrected disease direction and rash morphology."
+  },
+  {
+    "id": "medqa-usmle4:train:00006186",
+    "candidate_sha256": "7dd251844f1edff21792121b2c9da7fda884b87d6af079ac8417517c957798e7",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "Diffuse erythema, edema, and thickened skin identify an inflammatory breast-cancer presentation more specifically than painful ulceration. However, inflammatory breast cancer is commonly an invasive ductal carcinoma, so the named diagnoses overlap rather than forming a clean differential pair.",
+    "source_urls": [
+      "https://www.cancer.gov/types/breast/breast-cancer-types/inflammatory"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Dropped overlapping diagnostic categories instead of teaching that inflammatory cancer excludes infiltrating ductal histology."
+  },
+  {
+    "id": "medqa-usmle4:train:00006312",
+    "candidate_sha256": "f564273d7a68acc6b024c1b7662b18e58c55b716c1bb7bab267cac7cc241a098",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "Oral erosions favor pemphigus vulgaris because mucosal disease is common, whereas staphylococcal scalded skin syndrome usually spares mucous membranes. Flaccid blisters can occur in both and are less discriminating. The teacher incorrectly treated blistering as specific to either disorder.",
+    "source_urls": [
+      "https://www.niams.nih.gov/health-topics/pemphigus?viewClass=Print&viewType=Print",
+      "https://www.bad.org.uk/pils/staphylococcal-scalded-skin-syndrome"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Reversed ranking and corrected both teacher explanations about blisters and mucosal involvement."
+  },
+  {
+    "id": "medqa-usmle4:train:00006342",
+    "candidate_sha256": "f54fef85ff46d0233bc803755721c458ff739e26888d37d13b741f77ee5a8b50",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Scattered lesions involving the colon and terminal ileum favor the discontinuous distribution of Crohn's disease. Rectal inflammation can occur in either disorder. Ulcerative colitis generally has continuous colonic inflammation; terminal-ileal involvement alone is not absolute because backwash ileitis can occur.",
+    "source_urls": [
+      "https://doi.org/10.1136/GUTJNL-2019-318484"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained distribution-based ranking without falsely asserting that ulcerative colitis always spares the ileum."
+  },
+  {
+    "id": "medqa-usmle4:train:00006369",
+    "candidate_sha256": "6743222e83df368e88b921bca9a3562ca141998893a98403448f92e18d0a69f1",
+    "decision": "keep",
+    "choice": "F1",
+    "corrected_reason": "A late diastolic murmur heard at the apex in the left lateral position favors mitral stenosis, whereas aortic stenosis produces a systolic ejection murmur. Excessive fatigue with walking can occur with either valve lesion and is less discriminating.",
+    "source_urls": [
+      "https://professional.heart.org/-/media/PHD-Files/Education/Heart-Valve-Auscultation-Guide.pdf?sc_lang=en"
+    ],
+    "reviewer": "contrast_medical_review_b",
+    "review_note": "AI source review, not clinician validation. Retained timing and location of the murmur."
+  },
+  {
+    "id": "medqa-usmle4:train:00006395",
+    "candidate_sha256": "a5b0e69fa05fe09762fafdc9ac6a8ef35ae151b7c368fb09664c84ccae77ac3d",
+    "decision": "correct",
+    "choice": "TIE",
+    "corrected_reason": "Jaundice of the skin and sclerae and dark urine with light stools are both manifestations of cholestasis. Both biliary cysts and biliary atresia can obstruct bile flow; these selected findings do not distinguish the two causes.",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7010886/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Corrected unsupported specificity for biliary atresia."
+  },
+  {
+    "id": "medqa-usmle4:train:00006560",
+    "candidate_sha256": "ef0a680c6bd1e6a651628b8d269ef034f9fef94a997f47711cde58d4f4fbd999",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "Heinz bodies indicate oxidatively damaged hemoglobin and favor glucose-6-phosphate dehydrogenase deficiency over hereditary spherocytosis. Hypochromic anemia is not a characteristic discriminator between these hemolytic disorders.",
+    "source_urls": [
+      "https://www.ncbi.nlm.nih.gov/sites/books/NBK551622/?report=printable",
+      "https://www.ncbi.nlm.nih.gov/sites/books/NBK190102/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Kept ranking; corrected the implication that hypochromia is typical of both."
+  },
+  {
+    "id": "medqa-usmle4:train:00006575",
+    "candidate_sha256": "8d154d148fbd04686a5f91c76da95f71b28b33d9479c28047128face2d76b0d1",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "Eight months since the last menstrual period does not establish menopause, which requires twelve months of amenorrhea. Intermittent constipation can occur with ovarian cancer but is nonspecific. Their relative discriminatory value cannot be ranked confidently from these selected findings.",
+    "source_urls": [
+      "https://www.nia.nih.gov/health/menopause/what-menopause?page=1",
+      "https://www.cancer.gov/types/ovarian/hp/ovarian-epithelial-treatment-pdq"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Teacher overstates amenorrhea; relative ranking unsupported."
+  },
+  {
+    "id": "medqa-usmle4:train:00006601",
+    "candidate_sha256": "9551ec63ca47ed6d4099495c2e8679273f71a8ba2a20d071034c7254520c3329",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Blaming herself for the death of her child is a trauma-related negative cognition included in PTSD criteria and not among the defining acute stress disorder symptoms. Difficulty sleeping occurs in both disorders. The four-month post-trauma context is also consistent with PTSD.",
+    "source_urls": [
+      "https://www.ptsd.va.gov/professional/treat/essentials/acute_stress_disorder.asp?trk=article-ssr-frontend-pulse_little-text-block"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Source supports this symptom-criterion distinction."
+  },
+  {
+    "id": "medqa-usmle4:train:00006616",
+    "candidate_sha256": "ea8cf5465092a786681c27fdb949277b3eb91e9a11de06623543f3677bb2ae9d",
+    "decision": "correct",
+    "choice": "F1",
+    "corrected_reason": "Sudden and severe scrotal pain favors testicular torsion over the usually more gradual presentation of epididymitis. A swollen, erythematous, tender scrotum can occur in either condition and is less discriminating.",
+    "source_urls": [
+      "https://www.rch.org.au/clinicalguide/guideline_index/Acute_scrotal_pain_or_swelling/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Removed erroneous specificity of inflammatory scrotal appearance for epididymitis."
+  },
+  {
+    "id": "medqa-usmle4:train:00006631",
+    "candidate_sha256": "e451137e33ebc684c225c1f9b7f0817468dfcec4ad7c90d92d39c263e91afabd",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Several lytic lesions in the femoral diaphysis favor an aggressive process such as Ewing sarcoma over the small, localized nidus of an osteoid osteoma. Pain in the right leg is shared and much less specific.",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11914306/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Supported radiographic distinction."
+  },
+  {
+    "id": "medqa-usmle4:train:00006685",
+    "candidate_sha256": "6fd3487dafbccc90b7555b413537733a391af520828224d9c31578ac0bae8540",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Symptoms beginning two days after tonsillectomy favor postoperative bacterial parotitis over mumps because surgery-associated reduced intake and salivary stasis are recognized bacterial-parotitis risks. Swelling around the chin and neck alone can occur with either infection.",
+    "source_urls": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK560735/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Surgery is contextual risk; actual dehydration is not inferred."
+  },
+  {
+    "id": "medqa-usmle4:train:00006697",
+    "candidate_sha256": "e1d390b35e62711ae5cfadb99b84123627cb02b600ce7c0498174c8c411bf7c9",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "Confluent erythematous patches with tiny vesicles and scaling can reflect acute eczema; vesicles alone do not establish eczema herpeticum. A painful itchy rash is also insufficiently specific. Characteristic monomorphic or punched-out herpetic morphology is not documented, so relative ranking is uncertain.",
+    "source_urls": [
+      "https://dermnetnz.org/topics/eczema-herpeticum",
+      "https://dermnetnz.org/topics/eczema-pathology"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Rejected unsupported identification of eczematous vesicles as herpes."
+  },
+  {
+    "id": "medqa-usmle4:train:00006798",
+    "candidate_sha256": "a3aa6613af12792a9839a7f887758a3f92c9b8d57d77aae8e02699db6acfbc3a",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "A diffuse maculopapular rash in this medication-exposed patient favors drug-associated acute tubulointerstitial nephritis over acute glomerulonephritis. Lower back pain is nonspecific and contributes less to distinguishing those diagnoses.",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9050542/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Rash is supportive in context, not independently diagnostic."
+  },
+  {
+    "id": "medqa-usmle4:train:00006823",
+    "candidate_sha256": "d341dfb0081ae8b8516c9f472c38d65c74524e6400616420eab52aae9de9e58a",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "A lytic lesion in the humeral head does not identify an apical Pancoast tumor, and chronic smoking is a risk factor for multiple lung cancers. Pancoast describes tumor location and can overlap with histologic categories; neither selected finding supports a reliable ordering against small-cell carcinoma.",
+    "source_urls": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK13752/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Teacher confused distant humeral disease with superior-sulcus anatomy."
+  },
+  {
+    "id": "medqa-usmle4:train:00006861",
+    "candidate_sha256": "0a6d29b4dff05a55b60c2337fa505174df3cc5515c391a00d89547fb007bac59",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "Tenderness at the anteromedial tibial plateau is not equivalent to medial meniscal joint-line tenderness and can arise from nearby pes anserine structures. A symmetric knee is nondiscriminating. Given the precise location and negative meniscal maneuvers, a confident medial-versus-lateral meniscus ranking is unsupported.",
+    "source_urls": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK532941/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Preserved the actual anatomical location."
+  },
+  {
+    "id": "medqa-usmle4:train:00006893",
+    "candidate_sha256": "53a473dd3e7ed9818995759baba20e6f120b6d3711471be1bdcfe7c2e27b28d5",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "An exposed bladder plate can occur in both bladder exstrophy and cloacal exstrophy. Inguinal hernia does not reliably separate them. The important distinction is associated bowel and anorectal anatomy, so the selected pair lacks a confidently supported ordering.",
+    "source_urls": [
+      "https://www.chop.edu/conditions-diseases/cloacal-exstrophy",
+      "https://www.chop.edu/centers-programs/bladder-exstrophy-program/what-expect-during-care-bladder-exstrophy"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Corrected the claim that exposed bladder tissue excludes cloacal exstrophy."
+  },
+  {
+    "id": "medqa-usmle4:train:00006942",
+    "candidate_sha256": "66656eeb41180829ffc4bfa34abdebe652c1c4c673bbf1581a6a6f263a47aa23",
+    "decision": "correct",
+    "choice": "F1",
+    "corrected_reason": "Uncontrollable grimacing and lip smacking are characteristic orofacial movements of tardive dyskinesia. Oculogyric crisis instead involves sustained involuntary eye deviation. Schizophrenia treated with clozapine provides medication context but is much less specific than the observed movement pattern.",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9249122/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Removed misleading equivalence of clozapine as a common cause of both."
+  },
+  {
+    "id": "medqa-usmle4:train:00006978",
+    "candidate_sha256": "2d3ddff1700034f1dbdbe7f4fc008c58c2aef1d87ed201fb985631f3c5c03a54",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "Bilateral optic disc pallor localizes the abnormality to the optic nerves and, alongside the documented marked cupping, is more informative for open-angle glaucoma than difficulty reading. Difficulty reading is nonspecific. Pallor alone is not diagnostic of glaucoma and can indicate other optic neuropathies.",
+    "source_urls": [
+      "https://www.aao.org/education/image/optic-disc-evaluation"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Qualified pallor while preserving documented cupping context."
+  },
+  {
+    "id": "medqa-usmle4:train:00007067",
+    "candidate_sha256": "355452e43d063fe6164cdcd3d1d35e8c67e4dc2df5645cb4d6aecd655673c10a",
+    "decision": "correct",
+    "choice": "F1",
+    "corrected_reason": "Difficulty looking up suggests dorsal midbrain dysfunction, a characteristic consequence of a pineal-region tumor. A remote history of bacterial meningitis in infancy does not specifically distinguish pinealoma from craniopharyngioma.",
+    "source_urls": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK554342/?report=classic"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Corrected fourth-ventricle attribution to dorsal midbrain involvement."
+  },
+  {
+    "id": "medqa-usmle4:train:00007073",
+    "candidate_sha256": "1ebe9027c54f896522357b7ea4f4343cd6ce46be1b6626906f9241bb29832e1a",
+    "decision": "correct",
+    "choice": "TIE",
+    "corrected_reason": "Splenomegaly and a total leukocyte count of 30,000/mm3 can both occur in chronic myeloid leukemia and proliferative chronic myelomonocytic leukemia. Neither selected finding identifies the lineage or defining molecular abnormality, so neither reliably distinguishes this pair.",
+    "source_urls": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK65882.1/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Corrected false specificity of this leukocyte count for CML."
+  },
+  {
+    "id": "medqa-usmle4:train:00007086",
+    "candidate_sha256": "b32f58420c153db9d0baef9fed6befb4b71b21bda123ec57854f3e2471be15d2",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "Elevated HbA2 on hemoglobin electrophoresis favors beta-thalassemia over hemoglobin Barts disease, which results from deficient alpha-chain production. Mild fatigue and weakness are nonspecific. The reported HbA2 value should not be treated as a universally diagnostic cutoff by itself.",
+    "source_urls": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK531481/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Avoided claiming mild adult symptoms are typical of hemoglobin Barts disease."
+  },
+  {
+    "id": "medqa-usmle4:train:00007117",
+    "candidate_sha256": "948f562ec97ee017d1dffc7dcbfe6dedc1c8d561f8d656b8634df35b2b08a6a9",
+    "decision": "correct",
+    "choice": "F1",
+    "corrected_reason": "A high-pitched decrescendo murmur immediately after S2 along the left sternal border characterizes aortic regurgitation; mitral regurgitation ordinarily produces a systolic murmur. An S3 gallop reflects ventricular volume loading or dysfunction and may accompany either regurgitant lesion.",
+    "source_urls": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK557428/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Corrected unsupported specificity of S3 for mitral regurgitation."
+  },
+  {
+    "id": "medqa-usmle4:train:00007196",
+    "candidate_sha256": "8d376475a05c1ee0a6ad2519179fcffe60d56156c0180815221b9bca3a65e6ea",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "A complex pancreatic fluid collection with irregular walls and septations is more concerning for a complicated or infected collection than a simple pseudocyst, especially with the documented fever and leukocytosis. Epigastric tenderness occurs with both. Imaging complexity supports further evaluation but does not by itself prove infection.",
+    "source_urls": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK560555/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Retained rank with limits on imaging specificity."
+  },
+  {
+    "id": "medqa-usmle4:train:00007209",
+    "candidate_sha256": "d07d2905ce0fb140de3eaa72a5778aaa472c69a11540109c66aa28b4a94945fb",
+    "decision": "keep",
+    "choice": "F1",
+    "corrected_reason": "Intermittent low-grade fever supports a systemic inflammatory disorder such as rheumatoid arthritis more than uncomplicated osteoarthritis. Hypertension and type 2 diabetes mellitus do not specifically distinguish these two joint diseases.",
+    "source_urls": [
+      "https://www.niams.nih.gov/health-topics/rheumatoid-arthritis"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Supported systemic-versus-degenerative distinction."
+  },
+  {
+    "id": "medqa-usmle4:train:00007218",
+    "candidate_sha256": "98f74b3f55f3a68f43150ca66cbebcf25bca11880a15b260b68a5b8e0ff86a6b",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Antibodies against neutrophil myeloperoxidase support an ANCA-associated disorder such as eosinophilic granulomatosis with polyangiitis in this eosinophilic asthma context. Wheezing occurs in both that disease and allergic bronchopulmonary aspergillosis and is less discriminating.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/32584187/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Anti-MPO is supportive, not sufficient or obligatory."
+  },
+  {
+    "id": "medqa-usmle4:train:00007233",
+    "candidate_sha256": "44389f913244f45dcbcab530019cb7986a69d528287d54b6708eb4548ca42171",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "Dark green discharge from the vulva in a newborn without an anal opening suggests meconium passing through a rectovestibular or rectovaginal fistula associated with imperforate anus. Distended abdomen can occur with either anorectal obstruction or meconium ileus.",
+    "source_urls": [
+      "https://www.niddk.nih.gov/health-information/digestive-diseases/anatomic-problems-lower-gi-tract/anorectal-malformations"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Reversed favored diagnosis to anorectal malformation."
+  },
+  {
+    "id": "medqa-usmle4:train:00007305",
+    "candidate_sha256": "40551466933b1f64ed49446832e2f96998dc4a43e960f708f636d938afebfd28",
+    "decision": "keep",
+    "choice": "F1",
+    "corrected_reason": "A painful, warm, soft eyelid lump favors an acute hordeolum over the usually painless, more chronic chalazion. Swelling of the upper eyelid is common to both and is less useful for separating them.",
+    "source_urls": [
+      "https://aao.org/eye-health/diseases/chalazion-stye-treatment"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Supported relative distinction; not an absolute pain rule."
+  },
+  {
+    "id": "medqa-usmle4:train:00007312",
+    "candidate_sha256": "1291b5ec1fb9debd6c612c71f999e481b4c53068380d27b9d52e76104b3275bd",
+    "decision": "drop",
+    "choice": "TIE",
+    "corrected_reason": "Abdominal pain and severe anemia can occur in both sickle cell disease and hemolytic uremic syndrome. The low hemoglobin alone does not establish microangiopathic hemolysis. Schistocytes, thrombocytopenia, and renal injury would be more informative, but are not the selected findings.",
+    "source_urls": [
+      "https://www.ncbi.nlm.nih.gov/sites/books/NBK556038/?report=printable"
+    ],
+    "reviewer": "contrast_medical_review_c; root final unit check",
+    "review_note": "Root final review: selected hemoglobin is written as 7 mg/dL in the original data, an implausible unit/value combination. Exclude this auxiliary comparison rather than silently interpret it as 7 g/dL. Original QA remains unchanged.",
+    "previous_review": {
+      "id": "medqa-usmle4:train:00007312",
+      "candidate_sha256": "1291b5ec1fb9debd6c612c71f999e481b4c53068380d27b9d52e76104b3275bd",
+      "decision": "correct",
+      "choice": "TIE",
+      "corrected_reason": "Abdominal pain and severe anemia can occur in both sickle cell disease and hemolytic uremic syndrome. The low hemoglobin alone does not establish microangiopathic hemolysis. Schistocytes, thrombocytopenia, and renal injury would be more informative, but are not the selected findings.",
+      "source_urls": [
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK556038/?report=printable"
+      ],
+      "reviewer": "contrast_medical_review_c",
+      "review_note": "AI source review; not clinician validated. Removed contamination of hemoglobin-only finding with unselected schistocytes."
+    }
+  },
+  {
+    "id": "medqa-usmle4:train:00007384",
+    "candidate_sha256": "5263d358a2e009b24451f07497b76f019d1b7b1b7992fa7193f077d5a9eeb370",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "A beta-hCG concentration of 96,000 mIU/mL can fall within the normal seven-week pregnancy range and overlaps between partial and complete moles. An enlarged uterus without a stated size-for-dates comparison is also insufficient. These findings cannot be ranked confidently without the missing ultrasound morphology.",
+    "source_urls": [
+      "https://www.medlineplus.gov/ency/article/003510.htm",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3279094/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Nonpregnant reference range was incorrectly used to imply abnormal gestational hCG."
+  },
+  {
+    "id": "medqa-usmle4:train:00007419",
+    "candidate_sha256": "87d6debc67b26761df2245d606a2c1f995772cf325b53bbfa1acc70c77f37bd7",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "Repeated depressive phases over three years with no symptom-free interval longer than one month support the chronicity required for persistent depressive disorder. Difficulty sleeping occurs in both persistent depressive disorder and major depressive disorder. A major depressive episode can also coexist with persistent depressive disorder.",
+    "source_urls": [
+      "https://www.ncbi.nlm.nih.gov/sites/books/NBK519712/table/ch3.t6/?report=objectonly"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Restored three-year chronology and corrected favored diagnosis."
+  },
+  {
+    "id": "medqa-usmle4:train:00007637",
+    "candidate_sha256": "402ccf9112b69c1ee3ed7174e7bd9be905897c38a8bdf3dc6821b15f306557eb",
+    "decision": "correct",
+    "choice": "F1",
+    "corrected_reason": "Protrusion of the posterior vaginal wall during Valsalva indicates pelvic organ prolapse and is compatible with enterocele. Atrophic vaginitis does not explain a prolapsing posterior wall. Vaginal discharge is nonspecific and provides less useful differentiation.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/11004366/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Removed unjustified specificity of discharge for atrophic vaginitis."
+  },
+  {
+    "id": "medqa-usmle4:train:00007663",
+    "candidate_sha256": "da726a75545437ee2ae39a92a3039899958c0ee385d823c52c0f9ddbbaaca346",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "A mass anteromedial to the sternocleidomastoid is in the characteristic region of a second branchial cleft cyst. First-cleft anomalies more often involve the external auditory canal, parotid region, or mandibular angle. A painless neck mass alone can occur with either anomaly.",
+    "source_urls": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK499914/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Corrected vague lateral-versus-medial first-cleft anatomy."
+  },
+  {
+    "id": "medqa-usmle4:train:00007702",
+    "candidate_sha256": "b30e257739d58882214b08336d037379935fa13280a673d7d05bbb913214c8c4",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "Exophthalmos indicates orbital venous congestion and supports cavernous sinus thrombosis over uncomplicated periorbital, or preseptal, cellulitis. Blurry vision is less anatomically specific. Periorbital cellulitis should not be conflated with orbital cellulitis, which can also cause proptosis and visual impairment.",
+    "source_urls": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK448177/?report=reader",
+      "https://www.ncbi.nlm.nih.gov/sites/books/NBK507901/?report=classic"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Corrected false denial of exophthalmos in cavernous sinus thrombosis."
+  },
+  {
+    "id": "medqa-usmle4:train:00007804",
+    "candidate_sha256": "f855f33138eefda96db26ae366e5a8f1f832a6d6cb820cdf27b72901490f2d8f",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "Blood pressure of 160/90 mmHg favors 17-alpha-hydroxylase deficiency because excess mineralocorticoid precursors cause sodium retention, hypertension, and often hypokalemia. Isolated 5-alpha-reductase deficiency does not produce this mineralocorticoid pattern. Weakness and headaches are less specific.",
+    "source_urls": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK278965/?report=reader"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Corrected salt-wasting to sodium retention."
+  },
+  {
+    "id": "medqa-usmle4:train:00007813",
+    "candidate_sha256": "35952c223f8845440c0c819ad654f3266a74d7ae10a87eaa707922325ab66cf3",
+    "decision": "correct",
+    "choice": "TIE",
+    "corrected_reason": "Right hip pain and increased joint fluid can occur in both transient synovitis and early Legg-Calve-Perthes disease. An ultrasound effusion identifies joint inflammation but does not establish its cause. These selected findings do not reliably distinguish the two diagnoses.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/28246857/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Corrected false specificity of effusion for transient synovitis."
+  },
+  {
+    "id": "medqa-usmle4:train:00007898",
+    "candidate_sha256": "25908d9d857e6e6b01a9abf399513322ac16767bf8abfc2790e4ca846cda47f0",
+    "decision": "correct",
+    "choice": "TIE",
+    "corrected_reason": "Irregular menses and facial hair can occur in both Cushing syndrome and polycystic ovarian syndrome. They reflect overlapping reproductive and androgen-related manifestations and do not reliably separate this pair.",
+    "source_urls": [
+      "https://www.niddk.nih.gov/health-information/endocrine-diseases/cushings-syndrome"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Removed contradictory selective associations."
+  },
+  {
+    "id": "medqa-usmle4:train:00007946",
+    "candidate_sha256": "6ac6cc0b322dc3ca067469805d7d9f7dcbbd5138098b365d818f6f503ca6494b",
+    "decision": "correct",
+    "choice": "TIE",
+    "corrected_reason": "Vaginal bleeding can occur in both threatened and complete abortion, and the cervical os may be closed in either. A closed os does not establish an ongoing viable pregnancy; ultrasound evidence of viability or complete passage is needed to separate them.",
+    "source_urls": [
+      "https://ncbi.nlm.nih.gov/books/NBK560521/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Corrected closed-os specificity for threatened abortion."
+  },
+  {
+    "id": "medqa-usmle4:train:00007982",
+    "candidate_sha256": "930cefb2f0e2306d57dabb5e707ae8782c6874f89f393e872352cd00b4a6c520",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "Respiratory distress and pale extremities are nonspecific observations. Prematurity and immediate postnatal onset favor respiratory distress syndrome in the overall case, but those are not the two selected findings. A defensible relative ranking of respiratory distress versus pallor is not established.",
+    "source_urls": [
+      "https://www.nhlbi.nih.gov/health/respiratory-distress-syndrome",
+      "https://www.chop.edu/conditions-diseases/tracheomalacia"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Dropped uncertain ordering rather than equating a symptom with a named syndrome."
+  },
+  {
+    "id": "medqa-usmle4:train:00008022",
+    "candidate_sha256": "d88b4ed96bb6973a35528037b3b824b78b9be43d977ef525867b194eed370dae",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Small, 2-5 mm droplike erythematous papules with fine scale favor guttate psoriasis over the larger plaques of plaque psoriasis. The description of disfiguring skin lesions is nonspecific and could apply to either form.",
+    "source_urls": [
+      "https://www.aad.org/public/diseases/psoriasis/what/symptoms"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Supported morphologic distinction."
+  },
+  {
+    "id": "medqa-usmle4:train:00008030",
+    "candidate_sha256": "ec5421d23692a62c39a75f09242ad0c43ffdbfcf21f420fc3b21849bebd0563d",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "A fundus at the umbilicus indicates a uterus larger than expected for the reported gestation but can have several causes. Beta-hCG of 81,324 mIU/mL overlaps normal pregnancy and does not reliably distinguish multiple gestation from molar pregnancy. The relative ranking is unsupported without diagnostic imaging.",
+    "source_urls": [
+      "https://www.medlineplus.gov/ency/article/003510.htm",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3279094/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Corrected claim that hCG necessarily exceeds singleton pregnancy values."
+  },
+  {
+    "id": "medqa-usmle4:train:00008038",
+    "candidate_sha256": "6d75701a430790bd07360d08ec6440f6b66a820d4e73fe883df516904ec18037",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "Dry, scaly skin and a pulse of 44/min both support hypothyroidism more than hypertrophic obstructive cardiomyopathy. Bradycardia is not a characteristic discriminator favoring hypertrophic cardiomyopathy. The two thyroid-compatible findings cannot be confidently ranked against each other.",
+    "source_urls": [
+      "https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism?trk=article-ssr-frontend-pulse_little-text-block"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Both discriminate in the same direction; uncertain relative weight means drop, not tie."
+  },
+  {
+    "id": "medqa-usmle4:train:00008073",
+    "candidate_sha256": "59356055d118de18ac562f2b52e1097584f154ccc702a049f82e48950cbb41a6",
+    "decision": "correct",
+    "choice": "F1",
+    "corrected_reason": "A cervical length of 22 mm at twenty weeks is an objective short-cervix finding supporting cervical insufficiency risk rather than placental insufficiency. Prior births before 37 weeks identify preterm-birth risk but have multiple possible causes and are less specific.",
+    "source_urls": [
+      "https://publications.smfm.org/publications/560-society-for-maternal-fetal-medicine-consult-series-70/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Removed false specificity of previous preterm birth for placental insufficiency."
+  },
+  {
+    "id": "medqa-usmle4:train:00008092",
+    "candidate_sha256": "d332e3f82533d7029dcddfeb51879d3095bbbba7e7fd04aef4f37096d9f1e059",
+    "decision": "keep",
+    "choice": "F1",
+    "corrected_reason": "Progressive unilateral hearing loss in a patient with NF2 strongly supports vestibular schwannoma over hemangioblastoma. Air conduction exceeding bone conduction on Rinne testing can occur in normal hearing or sensorineural hearing loss and alone does not identify the tumor.",
+    "source_urls": [
+      "https://www.ninds.nih.gov/sites/default/files/2025-05/neurofibromatosis.pdf#page=10"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Retained ranking with correct interpretation of Rinne testing."
+  },
+  {
+    "id": "medqa-usmle4:train:00008106",
+    "candidate_sha256": "36b5adf7bb0083eb6512215eb0c8d7c4987f3a9acf88109982ea840d2c45f260",
+    "decision": "correct",
+    "choice": "F1",
+    "corrected_reason": "Free fluid in Morrison’s pouch after blunt trauma is evidence concerning for internal bleeding and argues against no signs of internal trauma. Minor external bruises and scrapes cannot exclude internal injury. The fluid does not by itself identify the spleen as the bleeding source.",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC2887168/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Corrected overlocalization of FAST fluid to the spleen."
+  },
+  {
+    "id": "medqa-usmle4:train:00008121",
+    "candidate_sha256": "0a770890dafdf09c2d63f412a9b69e10ee99bb492350e801210dc67dd598d943",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Granular mesangial IgA immune-complex deposits favor IgA nephropathy, also called Berger’s disease, over post-streptococcal glomerulonephritis. Gross hematuria occurs in both and is much less specific than the biopsy immunofluorescence pattern.",
+    "source_urls": [
+      "https://www.niddk.nih.gov/health-information/kidney-disease/iga-nephropathy"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Supported histopathologic distinction."
+  },
+  {
+    "id": "medqa-usmle4:train:00008137",
+    "candidate_sha256": "783245b588687060e2cda564d10375980f5c4061ed7a55beab132b71e5b01577",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "Poor cardiac squeeze describes impaired systolic contraction and is more directly compatible with myocardial injury than with isolated tamponade physiology. Shortness of breath is shared. The documented pericardial fluid and right ventricular collapse support tamponade separately; poor squeeze should not be mistaken for a defining tamponade sign.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/7379373/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7539677/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Corrected diagnostic direction; overall case diagnosis is a separate question."
+  },
+  {
+    "id": "medqa-usmle4:train:00008159",
+    "candidate_sha256": "8f8789de50ce9de421e59e0a616b941de094871cd7a8b10229c281d319fc7dc9",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "A tender, erythematous epigastric impact site after striking handlebars is a more specific clue to pancreatic trauma than abdominal pain alone. Pancreatic injury may initially be missed and present later. The selected abdominal-pain excerpt describes the initial visit and should not be silently replaced by the later worsening pain.",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6907251/",
+      "https://www.ncbi.nlm.nih.gov/sites/books/NBK459365/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Changed rank and corrected temporal substitution."
+  },
+  {
+    "id": "medqa-usmle4:train:00008163",
+    "candidate_sha256": "ff3f334932cb72c6a9a211f47b97d6f3b10b8be573efa170eb00039cd1c83d52",
+    "decision": "keep",
+    "choice": "F1",
+    "corrected_reason": "Early inappropriate and disinhibited behavior with relatively preserved memory favors behavioral-variant frontotemporal dementia, historically associated with Pick’s disease, over typical Alzheimer dementia. Difficulty using familiar objects can occur in multiple dementias and is less specific.",
+    "source_urls": [
+      "https://order.nia.nih.gov/sites/default/files/2024-05/frontotemporal-disorders.pdf#page=5"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Preserved early behavioral context; did not infer pathology."
+  },
+  {
+    "id": "medqa-usmle4:train:00008217",
+    "candidate_sha256": "7e1f4e9acd442d24890d0f216ddb3b3e3bb9f8257e89fd5b532069f0a7901081",
+    "decision": "correct",
+    "choice": "TIE",
+    "corrected_reason": "Argumentative behavior and reluctance to answer a physician are nonspecific in children and do not distinguish adjustment disorder from sexual abuse. Abuse can be associated with anger and aggressive behavior as well as withdrawal; neither selected behavior establishes or excludes abuse.",
+    "source_urls": [
+      "https://publications.aap.org/pediatrics/article-abstract/139/4/e20170100/38343"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Corrected unsupported behavioral stereotypes."
+  },
+  {
+    "id": "medqa-usmle4:train:00008223",
+    "candidate_sha256": "cb37b681d26dfab31ddd88abecb6c0fcbf367ed03742cc4bf18c761293494982",
+    "decision": "keep",
+    "choice": "F1",
+    "corrected_reason": "Torturing a cat to death is serious cruelty to animals, a characteristic conduct-disorder behavior. Losing his temper and arguing with teachers can occur in oppositional defiant disorder and other conditions and is less specific for conduct disorder.",
+    "source_urls": [
+      "https://www.aacap.org/AACAP/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Conduct-Disorder-033.aspx"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Supported rights-violation distinction."
+  },
+  {
+    "id": "medqa-usmle4:train:00008292",
+    "candidate_sha256": "9d67d36a0291fbc1a1e49adb446d8bafa71a671198e69dcabeee795112950670",
+    "decision": "correct",
+    "choice": "F1",
+    "corrected_reason": "Credit-card fraud directly indicates deceit for personal gain, a characteristic antisocial-personality feature that is not explained by impulsive explosive anger alone. Having five jobs in eight months is less specific, although persistent occupational irresponsibility can also support antisocial personality disorder.",
+    "source_urls": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK590043/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Corrected claim that employment instability is irrelevant to antisocial personality."
+  },
+  {
+    "id": "medqa-usmle4:train:00008345",
+    "candidate_sha256": "4517981c32a00a4bb24ab96f410cef9441e284e7a6747e18dcdf8523dcf7e58b",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Normal glomeruli on light microscopy are characteristic of minimal change disease, also called lipoid nephrosis, and favor it over membranous nephropathy. Bilateral pitting edema reflects nephrotic syndrome and can occur with either disorder.",
+    "source_urls": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK560639/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Supported pathology-versus-shared-syndrome distinction."
+  },
+  {
+    "id": "medqa-usmle4:train:00008379",
+    "candidate_sha256": "911bae73ef1d41e631904ab4f1cfc75e3efb1ad3b44802d8c6395586f79d97ae",
+    "decision": "correct",
+    "choice": "TIE",
+    "corrected_reason": "Warmth, swelling, and redness can occur in both cellulitis and complex regional pain syndrome. An otherwise normal routine neurologic examination also does not exclude either, particularly complex regional pain syndrome without a major nerve lesion. These selected findings do not reliably separate the conditions.",
+    "source_urls": [
+      "https://www.ninds.nih.gov/sites/default/files/2025-05/complex-regional-pain-syndrome.pdf#page=6",
+      "https://www.cdc.gov/group-a-strep/about/cellulitis.html"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Corrected false denial of inflammatory-looking skin changes in CRPS."
+  },
+  {
+    "id": "medqa-usmle4:train:00008425",
+    "candidate_sha256": "4b21ca78e6032d91a44520c8a885c2d5aa7c5c1c82b9173969b6f6b32c94e266",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "A thyroid nodule is more suggestive of a toxic adenoma than the usual diffuse process of Graves disease. Palpitations are a common consequence of hyperthyroidism from either cause. A nodule alone is not definitive because nodules can coexist with Graves disease.",
+    "source_urls": [
+      "https://www.thyroid.org/toxic-nodule-multinodular-goiter/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Retained rank without falsely excluding nodules in Graves disease."
+  },
+  {
+    "id": "medqa-usmle4:train:00008447",
+    "candidate_sha256": "40c999d14e8cd5d599b50556639ee61254785d1fdfedcaedd5f23829758752fd",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "An S3 gallop raises concern for cardiac involvement, a recognized complication of eosinophilic granulomatosis with polyangiitis that uncomplicated extrinsic asthma does not explain. Widespread wheezing is common to both diagnoses.",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12327957/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Documented ventricular dysfunction corroborates the selected S3 finding."
+  },
+  {
+    "id": "medqa-usmle4:train:00008487",
+    "candidate_sha256": "1da4aa8631e3a5376956462e24b58878872c54db6c3b88628310c6e1681c9f14",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "Being alert and oriented favors alcoholic hallucinosis over delirium tremens, which includes delirium and impaired cognition. Hearing threatening voices can occur in alcohol-related hallucinosis or withdrawal delirium and is less discriminating than a preserved sensorium.",
+    "source_urls": [
+      "https://www.ncbi.nlm.nih.gov/sites/books/NBK459134/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Reversed rank and corrected orientation and hallucination claims."
+  },
+  {
+    "id": "medqa-usmle4:train:00008505",
+    "candidate_sha256": "8ff4d9c1a096825e50b5ae43cf2c439548866a328ff6d847fba837bfce220bc3",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "Recurrent bacterial infections occur in both disorders. Chediak-Higashi syndrome has characteristic giant neutrophil granules, but large cytoplasmic vacuoles containing microbes are not an equivalent, sufficiently specific description. The documented cytology should not be silently converted into the canonical finding to justify the ranking.",
+    "source_urls": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK5188/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Dropped nonstandard morphology rather than inventing diagnostic granules."
+  },
+  {
+    "id": "medqa-usmle4:train:00008510",
+    "candidate_sha256": "1c262b9b0ee95913bf3293b9aae95e20b4d3f7dbcd97fc8be70e4ce9ec849c16",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "Thick-walled spores with tubercles and accompanying microconidia describe the mold-phase morphology of Histoplasma capsulatum and favor histoplasmosis over blastomycosis. Chronic cough can occur in both infections.",
+    "source_urls": [
+      "https://stacks.cdc.gov/view/cdc/210988/cdc_210988_DS1.pdf#page=17"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Corrected organism assignment from Blastomyces to Histoplasma."
+  },
+  {
+    "id": "medqa-usmle4:train:00008601",
+    "candidate_sha256": "badaa49f2703773d9fc949f3a5f3358f0ac31398e67708fe1387554521efda1d",
+    "decision": "keep",
+    "choice": "F1",
+    "corrected_reason": "Mechanical ventilation for three weeks, with substantial oxygen exposure, is an important risk context for bronchopulmonary dysplasia. Respiratory distress and wheezing alone are nonspecific. The prolonged postnatal course is more consistent with developing chronic lung injury than an isolated birth-time meconium aspiration event.",
+    "source_urls": [
+      "https://www.nhlbi.nih.gov/health/bronchopulmonary-dysplasia"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Supported exposure and temporal distinction."
+  },
+  {
+    "id": "medqa-usmle4:train:00008607",
+    "candidate_sha256": "9b55cf2012bee1fbc696a132b1f782a5c88886810c95609b3ead4cf9e4f51c29",
+    "decision": "correct",
+    "choice": "F1",
+    "corrected_reason": "A vaginal chancre is the characteristic primary lesion of primary syphilis, whereas gummatous syphilis is a late destructive manifestation. Inguinal adenopathy is less specific; it may accompany the primary genital infection and should not be presented as a typical defining feature of gummatous disease.",
+    "source_urls": [
+      "https://www.cdc.gov/std/treatment-guidelines/syphilis.htm"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Corrected misleading equivalence of regional adenopathy across stages."
+  },
+  {
+    "id": "medqa-usmle4:train:00008649",
+    "candidate_sha256": "78fce0759bfbdb6bdd62a7e8fce18907ec68979967fe0cf13253d8dde7212cf7",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Gray-green nipple discharge favors duct ectasia over an intraductal papilloma, which more often produces clear or bloody discharge. Nipple discharge without its character is shared and less useful for separating these conditions.",
+    "source_urls": [
+      "https://www.cancer.gov/types/breast/breast-changes/understanding-breast-changes.pdf?wcmmode=disabled#page=16"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Supported documented color distinction."
+  },
+  {
+    "id": "medqa-usmle4:train:00008692",
+    "candidate_sha256": "5bbefd51a24157407eabd8fc3cdd5001212920192601d2556c2215fec879c99b",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "A solitary cystic lesion in the right hepatic lobe is more compatible with a liver abscess than secondary syphilis. Right upper abdominal pain alone has many causes and is less discriminating. The lesion still requires organism-specific evaluation to establish amebic infection.",
+    "source_urls": [
+      "https://wwwnc.cdc.gov/eid/article/14/7/08-0017_article"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Retained distinction without treating imaging as organism proof."
+  },
+  {
+    "id": "medqa-usmle4:train:00008748",
+    "candidate_sha256": "f504d17ca57fbdfca1ebec0a643ec2ce5b88ab877de1638553f709a7be93f66b",
+    "decision": "correct",
+    "choice": "F1",
+    "corrected_reason": "Coughing up blood suggests pulmonary capillary involvement and favors microscopic polyangiitis over polyarteritis nodosa, which usually spares the lungs. Dark-colored urine is less specific because its appearance alone does not establish glomerulonephritis or the mechanism of renal injury.",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7120293/",
+      "https://www.ncbi.nlm.nih.gov/books/NBK534271/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Removed implication that glomerular hematuria is equally typical of PAN."
+  },
+  {
+    "id": "medqa-usmle4:train:00008777",
+    "candidate_sha256": "fc09004a8ff706b864cfc0c9f08cab70b6b9d3f9145325a53813648f074f4ca4",
+    "decision": "keep",
+    "choice": "F1",
+    "corrected_reason": "A murmur best heard at the second left intercostal space and radiating toward the left clavicle, in the documented continuous-murmur context, favors patent ductus arteriosus. A respiratory rate of 64/min can accompany heart failure from either lesion and does not localize the defect.",
+    "source_urls": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK430758/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Location and radiation interpreted within actual murmur context."
+  },
+  {
+    "id": "medqa-usmle4:train:00008850",
+    "candidate_sha256": "532058ca72f793ba4d29992667d852a1b39bd802a35b4bccdcf3997a1ef1d8d3",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Right upper-quadrant tenderness localizes the process to the hepatobiliary region and favors acalculous cholecystitis over small bowel obstruction. Abdominal pain alone is shared. The recent major trauma, surgery, and parenteral nutrition strengthen this interpretation.",
+    "source_urls": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK459182/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Supported anatomic localization in postoperative context."
+  },
+  {
+    "id": "medqa-usmle4:train:00008912",
+    "candidate_sha256": "9d548a62b15ebb88c69f96581b0d400546f2eaa55cce20522b0ea6343a482612",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "Bilateral blurred optic-disc margins suggest raised intracranial pressure but do not establish idiopathic intracranial hypertension. The headache occurred suddenly over four hours, which must not be discarded when considering hemorrhage. Both findings are informative in different ways, and a defensible ranking is uncertain.",
+    "source_urls": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK538295/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6755569/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Preserved sudden headache onset; did not equate all papilledema with IIH."
+  },
+  {
+    "id": "medqa-usmle4:train:00008933",
+    "candidate_sha256": "a8cd1ff19c8edd02e7363cb160c80fb8caa2562bc74558956f0e033022cbfc1a",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Tenderness between the named thumb-extensor and abductor tendons localizes to the anatomical snuffbox and favors scaphoid fracture over a distal-radius Colles fracture. Wrist pain and swelling are common after either injury and are less specific.",
+    "source_urls": [
+      "https://ncbi.nlm.nih.gov/books/NBK536907/?report=reader"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Supported anatomic localization; not diagnostic confirmation."
+  },
+  {
+    "id": "medqa-usmle4:train:00009051",
+    "candidate_sha256": "6a0c84c41a4383ab3f079468496e2c3c3a27d9ca4e5fb9756052a1487dda14d5",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "Touch-triggered severe facial pain and an electric quality are both characteristic features of trigeminal neuralgia and both distinguish it from cluster headache. Electric pain is not merely a shared nonspecific feature. Their relative diagnostic weight is not established here.",
+    "source_urls": [
+      "https://ichd-3.org/13-painful-cranial-neuropathies-and-other-facial-pains/13-1-trigeminal-neuralgia/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Both discriminate in one direction; uncertain ordering means drop, not tie."
+  },
+  {
+    "id": "medqa-usmle4:train:00009069",
+    "candidate_sha256": "dcc4f16e5dcc43d61f2585025fe3c92421fd336f958de078cf55564b8aeef8b2",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "Pain in the mouth and gums, corresponding to the documented painful oral ulcers, favors Crohn disease over Whipple disease. Oral ulceration is a recognized Crohn manifestation. Crampy abdominal pain can occur in either intestinal disorder and is less specific.",
+    "source_urls": [
+      "https://www.niddk.nih.gov/health-information/digestive-diseases/crohns-disease/definition-facts?nsh_cam=Nourish_Web_PerformanceMax"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Corrected the favored diagnosis from Whipple disease to Crohn disease."
+  },
+  {
+    "id": "medqa-usmle4:train:00009225",
+    "candidate_sha256": "5933346014f98a22470a883f754251e6988e2211fa7bb2ecbe72f911cdae2eb6",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "Masses in the neck and groin and splenomegaly can occur in both Hodgkin and follicular lymphoma. Generalized lymphadenopathy may suggest an indolent disseminated lymphoma, but its usefulness relative to splenomegaly cannot be established confidently from these selected excerpts.",
+    "source_urls": [
+      "https://seer.cancer.gov/seertools/hemelymph/51f6cf57e3e27c3994bd532a/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Did not import separate t(14;18) result into either finding."
+  },
+  {
+    "id": "medqa-usmle4:train:00009262",
+    "candidate_sha256": "e338b6c442594b535c40e755009147e2fbafd57e66a3c42a9486aadb27ba8ff8",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Symptoms occurring only in front of large groups, with normal social functioning at small gatherings, support the performance-only form of social anxiety. Fear of public speaking by itself can occur in both performance-only and broader social anxiety.",
+    "source_urls": [
+      "https://www.nimh.nih.gov/health/publications/social-anxiety-disorder-more-than-just-shyness"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Preserved restriction to performance settings and normal other functioning."
+  },
+  {
+    "id": "medqa-usmle4:train:00009406",
+    "candidate_sha256": "d1af79a6e9126ec19edc90ebbdbf2e2d01f713214db54e89a345ab3cd1e28c7f",
+    "decision": "correct",
+    "choice": "TIE",
+    "corrected_reason": "An increased reticulocyte production index can occur in both hereditary spherocytosis and immune hemolysis. Microcytic, hypochromic anemia is not a specific discriminator between them. The selected pair does not establish immune versus hereditary hemolysis; the separate antiglobulin test would be more informative.",
+    "source_urls": [
+      "https://www.ncbi.nlm.nih.gov/sites/books/NBK190102/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Corrected false assertion that hereditary spherocytosis lacks reticulocytosis."
+  },
+  {
+    "id": "medqa-usmle4:train:00009416",
+    "candidate_sha256": "a70aa500b8284cba28932597b15a1070526f12046ec8ff5c2c254b8d4ababf45",
+    "decision": "correct",
+    "choice": "TIE",
+    "corrected_reason": "Elevated unconjugated bilirubin and persistence into the second week can occur with both Crigler-Najjar types. Persistence alone does not separate these lifelong conjugation defects. Severity and response to phenobarbital are more useful distinctions; phototherapy is also used in type I.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/10603107/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Corrected unsupported specificity of persistence or phototherapy response."
+  },
+  {
+    "id": "medqa-usmle4:train:00009468",
+    "candidate_sha256": "7a6c69e6713bab21cae5d911cad726b49893cf88402dba873269199c011f0931",
+    "decision": "correct",
+    "choice": "F1",
+    "corrected_reason": "The destructive iliac lesion with an aggressive periosteal reaction is more suggestive of an aggressive bone sarcoma than typical myeloma lesions, which usually lack a periosteal reaction. Mild sensorineural hearing loss is not a useful discriminator. The radiograph alone does not establish chondrosarcoma.",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5686259/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10996954/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Qualified specificity without inferring unseen histology."
+  },
+  {
+    "id": "medqa-usmle4:train:00009596",
+    "candidate_sha256": "61f48f3bb5977c3f4255509d12e5a4ba70be7b932b3da1679219b9388d2a110d",
+    "decision": "correct",
+    "choice": "F2",
+    "corrected_reason": "Twenty-two weeks of gestation favors the conventional clinical terminology of fetal demise or stillbirth rather than early pregnancy loss labeled missed abortion. Reduced fetal movement indicates concern for fetal death but does not define the gestational category.",
+    "source_urls": [
+      "https://www.cdc.gov/nchs/hus/sources-definitions/fetal-death.htm",
+      "https://ncbi.nlm.nih.gov/books/NBK560521/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Changed rank; terminology varies, and fetal death can be defined broadly."
+  },
+  {
+    "id": "medqa-usmle4:train:00009649",
+    "candidate_sha256": "b706094e511980f6c8316d162db7a82a98a11eeddbbe79a3485e31802e973c4d",
+    "decision": "drop",
+    "choice": null,
+    "corrected_reason": "The reported bizarre beliefs and apparent hallucinations have lasted two months, which is incompatible with brief psychotic disorder’s duration of less than one month. They do not establish psychotic depression without a depressive episode. A normal neurologic examination does not resolve this pair, so the proposed ranking is unsupported.",
+    "source_urls": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK539912/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Preserved two-month chronology; no depressive episode was inferred."
+  },
+  {
+    "id": "medqa-usmle4:train:00009703",
+    "candidate_sha256": "a3b2df0b274cffbec4ddf67cf70acd1903731084e326edc5a91bc808b36499b9",
+    "decision": "correct",
+    "choice": "TIE",
+    "corrected_reason": "Intermittent fever and a leukocyte count of 63,000/mm3 can occur in both acute lymphoblastic and acute myeloid leukemia. Neither selected finding identifies the blast lineage. Immunophenotyping is required for that distinction and must not be silently added to the leukocyte-count finding.",
+    "source_urls": [
+      "https://www.cancer.gov/types/leukemia/hp/adult-all-treatment-pdq",
+      "https://www.cancer.gov/types/leukemia/hp/adult-aml-treatment-pdq"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Corrected assertion that acute myelomonocytic leukemia lacks marked leukocytosis."
+  },
+  {
+    "id": "medqa-usmle4:train:00009710",
+    "candidate_sha256": "43c4902b7503025410f4900b8d984c6f913356793ce43731fc90400b1d84745b",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Sudden substernal chest pain and dysphagia after forceful vomiting favor esophageal rupture over an uncomplicated Mallory-Weiss mucosal tear. Bloody vomitus can accompany either and is less discriminating. The documented subcutaneous emphysema further corroborates rupture.",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6544956/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Kept selected symptoms distinct from corroborating emphysema."
+  },
+  {
+    "id": "medqa-usmle4:train:00009717",
+    "candidate_sha256": "5739bfa64e3e2086ffe3d2bf6b82958f5c7dcdd8006a9dbbe74429bf9674d352",
+    "decision": "keep",
+    "choice": "F2",
+    "corrected_reason": "Small white patches within the esophageal lumen favor esophageal candidiasis, particularly in the documented AIDS context, over medication-induced esophagitis. Dry mouth is nonspecific. Endoscopic appearance is supportive, while biopsy or other testing establishes the cause.",
+    "source_urls": [
+      "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/candidiasis"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Did not infer oral thrush, which was absent on examination."
+  },
+  {
+    "id": "medqa-usmle4:train:00009747",
+    "candidate_sha256": "7ab22e62d181e727f22983c98b257e56d1b03337c686f4dbcfaa3eb0012ce19f",
+    "decision": "correct",
+    "choice": "TIE",
+    "corrected_reason": "Progressive headaches and bilateral optic-disc swelling can both result from raised intracranial pressure due to hydrocephalus in Chiari II malformation or medulloblastoma. Neither selected manifestation identifies the underlying cause.",
+    "source_urls": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK557498/?report=classic",
+      "https://www.ncbi.nlm.nih.gov/books/NBK538295/"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Corrected opposing teacher directions for shared pressure manifestations."
+  },
+  {
+    "id": "medqa-usmle4:train:00009954",
+    "candidate_sha256": "593d87d9807c4f7e11b3932876c9540f469f0e9d677624194dc4b4b6c16875a6",
+    "decision": "keep",
+    "choice": "F1",
+    "corrected_reason": "Destruction of classroom property is a rights-violating behavior characteristic of conduct disorder and is more informative than trouble focusing. Oppositional defiant disorder centers on defiance, irritability, and argumentativeness without the serious destructive conduct that defines conduct disorder.",
+    "source_urls": [
+      "https://www.aacap.org/AACAP/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Conduct-Disorder-033.aspx"
+    ],
+    "reviewer": "contrast_medical_review_c",
+    "review_note": "AI source review; not clinician validated. Supported distinction; attention difficulty alone is nonspecific."
+  }
+]

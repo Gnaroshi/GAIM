@@ -1,0 +1,105 @@
+{
+  "status": "complete",
+  "additional_epochs": 2,
+  "arms": {
+    "differential": {
+      "label": "질환 구분 근거 추가",
+      "dev_selected_epoch": 0,
+      "epochs": {
+        "0": {
+          "qa": {
+            "medqa_clean": {
+              "correct": 817,
+              "total": 1273,
+              "accuracy": 0.6417910447761194
+            },
+            "medmcqa": {
+              "correct": 2390,
+              "total": 4183,
+              "accuracy": 0.5713602677504184
+            },
+            "mmlu_medical": {
+              "correct": 842,
+              "total": 1089,
+              "accuracy": 0.7731864095500459
+            }
+          },
+          "patient_errors": {
+            "eligible_patients": 272,
+            "unknown_responses_with_descriptions": 828,
+            "unknown_incorrectly_present_with_descriptions": 31,
+            "unknown_correct_with_descriptions": 789,
+            "new_error_patients_at_least_1_wordings": 9,
+            "new_error_patients_at_least_2_wordings": 2,
+            "new_error_patients_at_least_3_wordings": 1
+          }
+        },
+        "2": {
+          "qa": {
+            "medqa_clean": {
+              "correct": 810,
+              "total": 1273,
+              "accuracy": 0.6362922230950511
+            },
+            "medmcqa": {
+              "correct": 2376,
+              "total": 4183,
+              "accuracy": 0.568013387520918
+            },
+            "mmlu_medical": {
+              "correct": 832,
+              "total": 1089,
+              "accuracy": 0.7640036730945822
+            }
+          },
+          "patient_errors": {
+            "eligible_patients": 272,
+            "unknown_responses_with_descriptions": 828,
+            "unknown_incorrectly_present_with_descriptions": 40,
+            "unknown_correct_with_descriptions": 773,
+            "new_error_patients_at_least_1_wordings": 12,
+            "new_error_patients_at_least_2_wordings": 2,
+            "new_error_patients_at_least_3_wordings": 1
+          }
+        }
+      },
+      "training_seconds": 17046.435109965503
+    },
+    "clean_repeat": {
+      "label": "원문 반복",
+      "dev_selected_epoch": 2,
+      "epochs": {
+        "2": {
+          "qa": {
+            "medqa_clean": {
+              "correct": 813,
+              "total": 1273,
+              "accuracy": 0.638648860958366
+            },
+            "medmcqa": {
+              "correct": 2372,
+              "total": 4183,
+              "accuracy": 0.567057136026775
+            },
+            "mmlu_medical": {
+              "correct": 832,
+              "total": 1089,
+              "accuracy": 0.7640036730945822
+            }
+          },
+          "patient_errors": {
+            "eligible_patients": 272,
+            "unknown_responses_with_descriptions": 828,
+            "unknown_incorrectly_present_with_descriptions": 33,
+            "unknown_correct_with_descriptions": 781,
+            "new_error_patients_at_least_1_wordings": 8,
+            "new_error_patients_at_least_2_wordings": 2,
+            "new_error_patients_at_least_3_wordings": 1
+          }
+        }
+      },
+      "training_seconds": 9589.014515139163
+    }
+  },
+  "interpretation": "Single-seed controlled comparison. AI-reviewed training labels; no clinical validation claim."
+}

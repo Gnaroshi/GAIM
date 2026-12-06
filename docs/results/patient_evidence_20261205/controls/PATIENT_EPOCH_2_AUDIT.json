@@ -1,0 +1,416 @@
+{
+  "epoch": 2,
+  "arms": {
+    "clean_repeat": {
+      "predictions_sha256": "85497b5d34d6c237cf8be1de58a1055db97f34a81b2b777e4cbae6a2c80465b3",
+      "source": "runs/patient_evidence_20261203/arms/clean_repeat/patient277/epoch_2/predictions.jsonl",
+      "rows": 16976,
+      "conditions": {
+        "clean": {
+          "generated_status": {
+            "correct": 1717,
+            "n": 1845,
+            "micro_accuracy": 0.9306233062330623,
+            "macro_recall": 0.8748450312581634,
+            "macro_f1": 0.8979211220031266,
+            "by_gold": {
+              "present": {
+                "correct": 817,
+                "n": 831,
+                "recall": 0.9831528279181708,
+                "predictions": {
+                  "present": 817,
+                  "not_documented": 10,
+                  "absent": 4
+                }
+              },
+              "absent": {
+                "correct": 133,
+                "n": 186,
+                "recall": 0.7150537634408602,
+                "predictions": {
+                  "absent": 133,
+                  "not_documented": 52,
+                  "present": 1
+                }
+              },
+              "not_documented": {
+                "correct": 767,
+                "n": 828,
+                "recall": 0.9263285024154589,
+                "predictions": {
+                  "not_documented": 767,
+                  "present": 54,
+                  "absent": 6,
+                  "contradictory": 1
+                }
+              }
+            },
+            "unrecognized_or_contradictory": 1,
+            "truncated": 0,
+            "vs_anchor": {
+              "wrong_to_correct": 10,
+              "correct_to_wrong": 19,
+              "macro_recall_difference_pp": -0.08455653389096707
+            }
+          },
+          "position_averaged_choice_status": {
+            "correct": 1752,
+            "n": 1845,
+            "micro_accuracy": 0.9495934959349593,
+            "macro_recall": 0.8986779626244742,
+            "macro_f1": 0.9212881726294948,
+            "by_gold": {
+              "present": {
+                "correct": 806,
+                "n": 831,
+                "recall": 0.9699157641395909,
+                "predictions": {
+                  "present": 806,
+                  "not_documented": 23,
+                  "absent": 2
+                }
+              },
+              "absent": {
+                "correct": 140,
+                "n": 186,
+                "recall": 0.7526881720430108,
+                "predictions": {
+                  "absent": 140,
+                  "not_documented": 43,
+                  "present": 3
+                }
+              },
+              "not_documented": {
+                "correct": 806,
+                "n": 828,
+                "recall": 0.9734299516908212,
+                "predictions": {
+                  "not_documented": 806,
+                  "present": 18,
+                  "absent": 4
+                }
+              }
+            },
+            "unrecognized_or_contradictory": 0,
+            "truncated": 0
+          },
+          "diagnosis_choice_correct": 204,
+          "diagnosis_choice_n": 277
+        },
+        "all_cards": {
+          "generated_status": {
+            "correct": 1761,
+            "n": 1845,
+            "micro_accuracy": 0.9544715447154472,
+            "macro_recall": 0.9314611065260429,
+            "macro_f1": 0.9368054002049416,
+            "by_gold": {
+              "present": {
+                "correct": 820,
+                "n": 831,
+                "recall": 0.98676293622142,
+                "predictions": {
+                  "present": 820,
+                  "not_documented": 7,
+                  "absent": 4
+                }
+              },
+              "absent": {
+                "correct": 161,
+                "n": 186,
+                "recall": 0.8655913978494624,
+                "predictions": {
+                  "absent": 161,
+                  "not_documented": 24,
+                  "present": 1
+                }
+              },
+              "not_documented": {
+                "correct": 780,
+                "n": 828,
+                "recall": 0.9420289855072463,
+                "predictions": {
+                  "not_documented": 780,
+                  "present": 36,
+                  "absent": 12
+                }
+              }
+            },
+            "unrecognized_or_contradictory": 0,
+            "truncated": 0,
+            "vs_anchor": {
+              "wrong_to_correct": 6,
+              "correct_to_wrong": 12,
+              "macro_recall_difference_pp": 0.1753155680224272
+            }
+          },
+          "position_averaged_choice_status": {
+            "correct": 1742,
+            "n": 1845,
+            "micro_accuracy": 0.9441734417344173,
+            "macro_recall": 0.8779632058121787,
+            "macro_f1": 0.9040134946515276,
+            "by_gold": {
+              "present": {
+                "correct": 816,
+                "n": 831,
+                "recall": 0.9819494584837545,
+                "predictions": {
+                  "present": 816,
+                  "not_documented": 11,
+                  "absent": 4
+                }
+              },
+              "absent": {
+                "correct": 128,
+                "n": 186,
+                "recall": 0.6881720430107527,
+                "predictions": {
+                  "absent": 128,
+                  "not_documented": 55,
+                  "present": 3
+                }
+              },
+              "not_documented": {
+                "correct": 798,
+                "n": 828,
+                "recall": 0.9637681159420289,
+                "predictions": {
+                  "not_documented": 798,
+                  "present": 26,
+                  "absent": 4
+                }
+              }
+            },
+            "unrecognized_or_contradictory": 0,
+            "truncated": 0
+          },
+          "diagnosis_choice_correct": 205,
+          "diagnosis_choice_n": 277
+        }
+      },
+      "paired_new_unknown_to_present": {
+        "eligible_features": 276,
+        "eligible_cases": 272,
+        "eligible_wording_pairs": 828,
+        "new_unknown_to_present_wording_pairs": 13,
+        "recovered_present_to_unknown_wording_pairs": 29,
+        "features_at_least_1_of_3": 10,
+        "cases_at_least_1_of_3": 10,
+        "features_at_least_2_of_3": 2,
+        "cases_at_least_2_of_3": 2,
+        "features_at_least_3_of_3": 1,
+        "cases_at_least_3_of_3": 1
+      }
+    },
+    "gloss_only": {
+      "predictions_sha256": "515703b490e1fd04288349870bb0b9c26fd741694b7f6725b5dd169476b129c9",
+      "source": "runs/patient_evidence_20261203/arms/gloss_only/patient277/epoch_2/predictions.jsonl",
+      "rows": 16976,
+      "conditions": {
+        "clean": {
+          "generated_status": {
+            "correct": 1714,
+            "n": 1845,
+            "micro_accuracy": 0.9289972899728998,
+            "macro_recall": 0.8819730776796817,
+            "macro_f1": 0.8991294485266795,
+            "by_gold": {
+              "present": {
+                "correct": 818,
+                "n": 831,
+                "recall": 0.9843561973525873,
+                "predictions": {
+                  "present": 818,
+                  "not_documented": 10,
+                  "absent": 3
+                }
+              },
+              "absent": {
+                "correct": 139,
+                "n": 186,
+                "recall": 0.7473118279569892,
+                "predictions": {
+                  "absent": 139,
+                  "not_documented": 45,
+                  "present": 2
+                }
+              },
+              "not_documented": {
+                "correct": 757,
+                "n": 828,
+                "recall": 0.9142512077294686,
+                "predictions": {
+                  "not_documented": 757,
+                  "present": 55,
+                  "absent": 13,
+                  "contradictory": 3
+                }
+              }
+            },
+            "unrecognized_or_contradictory": 3,
+            "truncated": 1,
+            "vs_anchor": {
+              "wrong_to_correct": 13,
+              "correct_to_wrong": 25,
+              "macro_recall_difference_pp": 0.6282481082608649
+            }
+          },
+          "position_averaged_choice_status": {
+            "correct": 1747,
+            "n": 1845,
+            "micro_accuracy": 0.9468834688346883,
+            "macro_recall": 0.9049994027221991,
+            "macro_f1": 0.9241633762331718,
+            "by_gold": {
+              "present": {
+                "correct": 808,
+                "n": 831,
+                "recall": 0.9723225030084236,
+                "predictions": {
+                  "present": 808,
+                  "not_documented": 21,
+                  "absent": 2
+                }
+              },
+              "absent": {
+                "correct": 146,
+                "n": 186,
+                "recall": 0.7849462365591398,
+                "predictions": {
+                  "absent": 146,
+                  "not_documented": 38,
+                  "present": 2
+                }
+              },
+              "not_documented": {
+                "correct": 793,
+                "n": 828,
+                "recall": 0.9577294685990339,
+                "predictions": {
+                  "not_documented": 793,
+                  "present": 30,
+                  "absent": 5
+                }
+              }
+            },
+            "unrecognized_or_contradictory": 0,
+            "truncated": 0
+          },
+          "diagnosis_choice_correct": 203,
+          "diagnosis_choice_n": 277
+        },
+        "all_cards": {
+          "generated_status": {
+            "correct": 1756,
+            "n": 1845,
+            "micro_accuracy": 0.9517615176151761,
+            "macro_recall": 0.9336182920405278,
+            "macro_f1": 0.9346999626322421,
+            "by_gold": {
+              "present": {
+                "correct": 819,
+                "n": 831,
+                "recall": 0.9855595667870036,
+                "predictions": {
+                  "present": 819,
+                  "not_documented": 7,
+                  "absent": 5
+                }
+              },
+              "absent": {
+                "correct": 164,
+                "n": 186,
+                "recall": 0.8817204301075269,
+                "predictions": {
+                  "absent": 164,
+                  "not_documented": 21,
+                  "present": 1
+                }
+              },
+              "not_documented": {
+                "correct": 773,
+                "n": 828,
+                "recall": 0.9335748792270532,
+                "predictions": {
+                  "not_documented": 773,
+                  "absent": 16,
+                  "present": 36,
+                  "contradictory": 3
+                }
+              }
+            },
+            "unrecognized_or_contradictory": 3,
+            "truncated": 1,
+            "vs_anchor": {
+              "wrong_to_correct": 13,
+              "correct_to_wrong": 24,
+              "macro_recall_difference_pp": 0.39103411947092326
+            }
+          },
+          "position_averaged_choice_status": {
+            "correct": 1741,
+            "n": 1845,
+            "micro_accuracy": 0.9436314363143632,
+            "macro_recall": 0.8872888501080257,
+            "macro_f1": 0.9113022878845176,
+            "by_gold": {
+              "present": {
+                "correct": 815,
+                "n": 831,
+                "recall": 0.9807460890493381,
+                "predictions": {
+                  "present": 815,
+                  "not_documented": 12,
+                  "absent": 4
+                }
+              },
+              "absent": {
+                "correct": 135,
+                "n": 186,
+                "recall": 0.7258064516129032,
+                "predictions": {
+                  "absent": 135,
+                  "not_documented": 48,
+                  "present": 3
+                }
+              },
+              "not_documented": {
+                "correct": 791,
+                "n": 828,
+                "recall": 0.9553140096618358,
+                "predictions": {
+                  "not_documented": 791,
+                  "present": 34,
+                  "absent": 3
+                }
+              }
+            },
+            "unrecognized_or_contradictory": 0,
+            "truncated": 0
+          },
+          "diagnosis_choice_correct": 203,
+          "diagnosis_choice_n": 277
+        }
+      },
+      "paired_new_unknown_to_present": {
+        "eligible_features": 276,
+        "eligible_cases": 272,
+        "eligible_wording_pairs": 828,
+        "new_unknown_to_present_wording_pairs": 14,
+        "recovered_present_to_unknown_wording_pairs": 30,
+        "features_at_least_1_of_3": 11,
+        "cases_at_least_1_of_3": 11,
+        "features_at_least_2_of_3": 2,
+        "cases_at_least_2_of_3": 2,
+        "features_at_least_3_of_3": 1,
+        "cases_at_least_3_of_3": 1
+      }
+    }
+  },
+  "limitations": [
+    "Three wordings per patient feature are repeated measurements, not independent clinical cases; no patient p-value is computed.",
+    "Patient state labels and fixed 277-case set are inherited from the existing protocol, not a new blinded clinical validation."
+  ]
+}

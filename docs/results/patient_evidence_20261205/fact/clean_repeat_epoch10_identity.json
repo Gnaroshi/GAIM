@@ -1,0 +1,30 @@
+{
+  "protocol": "patient_fact_full_v1",
+  "requests_sha256": "514fe76d16a799952bc02980a46ef5121087ed038336cbf2bc9ba3de8ca5da6d",
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "adapter": "runs/patient_fact_full_20261130_bundle/matched_clean/seed20261023/arms/clean/epoch_10/adapter",
+  "adapter_sha256": {
+    "adapter_config.json": "e3b5f3b55e50c837063f4172faed3dd0668b77f4b1e5cb2ab6a3734d28c2b39e",
+    "adapter_model.safetensors": "878d618ca75a2f4812d66a4b0aadab02d4213591427882e1527d9bdcaf286efd",
+    "added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+    "special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_config.json": "4b5f2f80f84faefe8420e1616671adb1dd3d7e632038d34b1f0e3a1363a51059",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "gpu": 4,
+  "shard_index": 0,
+  "shard_count": 4,
+  "case_count": 70,
+  "scoring_batch_size": 16,
+  "generation_batch_size": 16,
+  "diagnosis_max_new_tokens": 192,
+  "probe_max_new_tokens": 192,
+  "evaluator_sha256": "fcd941d41977253a71f029ab50b3ef63010e1dfca1205b34064a303fead2b6c6",
+  "seed": 20261130,
+  "do_sample": false,
+  "base_dtype": "bfloat16",
+  "adapter_autocast": "PEFT default float32",
+  "length_bucketing": "stable sort by token count within channel"
+}

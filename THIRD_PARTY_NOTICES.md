@@ -14,6 +14,12 @@ Question excerpts, choices and answer keys included in the reference records ret
 
 The [original MedQA repository's MIT license](https://github.com/jind11/MedQA/blob/master/LICENSE) and the mirror's dataset-card declaration are distinct; this notice does not substitute the original repository license for the mirror's stated data license.
 
+The [December 2026 patient evidence records](docs/results/patient_evidence_20261205/README.md) include the English training questions used to reconstruct the experiments. Patient-finding labels, generated answer-option explanations, and model predictions were added by the project.
+
+## MedMCQA
+
+The final presentation quotes a validation question from *MedMCQA: A Large-scale Multi-Subject Multi-Choice Dataset for Medical Domain Question Answering* by Ankit Pal, Logesh Kumar Umapathi, and Malaikannan Sankarasubbu. The [presentation notes on attribution](docs/presentations/README.md) identify the exact question and revision. The [dataset card](https://huggingface.co/datasets/openlifescienceai/medmcqa/blob/91c6572c454088bf71b679ad90aa8dffcd0d5868/README.md) declares Apache License 2.0. A [copy of the license](docs/presentations/licenses/MedMCQA-Apache-2.0.txt) accompanies the presentation.
+
 ## Qwen
 
 Model: [`Qwen/Qwen3-4B-Instruct-2507`](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507), revision `cdbee75f17c01a7cc42f958dc650907174af0554`. The model card declares Apache 2.0. Model weights and trained adapters are downloaded/generated locally, not included in this Git repository. Consult the [pinned model license](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/LICENSE).

@@ -1,0 +1,185 @@
+{
+  "source_questions": 10174,
+  "raw_proposal_questions": 903,
+  "fresh_status_questions": 873,
+  "raw_fresh_status_counts": {
+    "present": 3415,
+    "not_documented": 156,
+    "unclear": 8,
+    "absent": 9
+  },
+  "before_final_review_counts": {
+    "present": 3399,
+    "not_documented": 91,
+    "absent": 7
+  },
+  "after_final_review_counts": {
+    "present": 3112,
+    "not_documented": 21,
+    "absent": 1
+  },
+  "proposal_skipped_reasons": {
+    "diagnosis_occupation_or_nonfeature": 70,
+    "negated_form_candidate": 806,
+    "duplicate_name": 63,
+    "candidate_limit": 117,
+    "overlong_candidate": 7
+  },
+  "narrow_natural_denial_sentences": 1726,
+  "narrow_natural_denial_questions": 1499,
+  "reviewed_excluded_absent_count": 6,
+  "reviewed_excluded_absent": [
+    {
+      "question_id": "medqa-usmle4:train:00000590",
+      "finding_id": "F2",
+      "action": "drop",
+      "source": "external_review",
+      "reason": "Full explicit-absence audit: false, inferred rather than explicit, or ambiguous.",
+      "before": {
+        "finding_id": "F2",
+        "finding": "inflammation of the vulva and vagina",
+        "status": "absent",
+        "sentence_ids": [
+          10
+        ],
+        "patient_quotes": [
+          "Pelvic examination shows normal appearing vulva without redness; there is no vaginal discharge."
+        ],
+        "patient_spans": [
+          {
+            "start": 599,
+            "end": 694
+          }
+        ]
+      }
+    },
+    {
+      "question_id": "medqa-usmle4:train:00004159",
+      "finding_id": "F1",
+      "action": "drop",
+      "source": "external_review",
+      "reason": "Full explicit-absence audit: false, inferred rather than explicit, or ambiguous.",
+      "before": {
+        "finding_id": "F1",
+        "finding": "conjugated hyperbilirubinemia",
+        "status": "absent",
+        "sentence_ids": [
+          10
+        ],
+        "patient_quotes": [
+          "Laboratory findings are significant for the following:\nTotal bilirubin 3 mg/dL\nDirect bilirubin 0.2 mg/dL\nAST/ALT/Alkaline phosphatase Normal\nHematocrit/lactate dehydrogenase (LDH)/haptoglobin Normal"
+        ],
+        "patient_spans": [
+          {
+            "start": 546,
+            "end": 745
+          }
+        ]
+      }
+    },
+    {
+      "question_id": "medqa-usmle4:train:00004791",
+      "finding_id": "F2",
+      "action": "drop",
+      "source": "external_review",
+      "reason": "Full explicit-absence audit: false, inferred rather than explicit, or ambiguous.",
+      "before": {
+        "finding_id": "F2",
+        "finding": "fever",
+        "status": "absent",
+        "sentence_ids": [
+          2
+        ],
+        "patient_quotes": [
+          "She also complains of headaches, muscle aches, and fever, but denies tenesmus, urgency, and bloody diarrhea."
+        ],
+        "patient_spans": [
+          {
+            "start": 87,
+            "end": 195
+          }
+        ]
+      }
+    },
+    {
+      "question_id": "medqa-usmle4:train:00007305",
+      "finding_id": "F4",
+      "action": "drop",
+      "source": "external_review",
+      "reason": "Full explicit-absence audit: false, inferred rather than explicit, or ambiguous.",
+      "before": {
+        "finding_id": "F4",
+        "finding": "painless",
+        "status": "absent",
+        "sentence_ids": [
+          2
+        ],
+        "patient_quotes": [
+          "Yesterday morning she woke up with a painful, warm, soft lump on her left eyelid."
+        ],
+        "patient_spans": [
+          {
+            "start": 116,
+            "end": 197
+          }
+        ]
+      }
+    },
+    {
+      "question_id": "medqa-usmle4:train:00007312",
+      "finding_id": "F5",
+      "action": "drop",
+      "source": "external_review",
+      "reason": "Full explicit-absence audit: false, inferred rather than explicit, or ambiguous.",
+      "before": {
+        "finding_id": "F5",
+        "finding": "Schistocytes (+)",
+        "status": "absent",
+        "sentence_ids": [
+          7
+        ],
+        "patient_quotes": [
+          "The pathologist shares with you some excerpts from her complete blood count and peripheral smear report:\nHemoglobin 7 mg/dL\nMean 14.0 g/dL (-2SD: 13.0 g/dL)\nMCV 85 fL; 80–96 fL\nPlatelets 60,000; 150,000–450,000\nPeripheral smear Schistocytes (+); Schistocytes (-)\nWhite blood cells 12,900; 4,500–11,000"
+        ],
+        "patient_spans": [
+          {
+            "start": 820,
+            "end": 1121
+          }
+        ]
+      }
+    },
+    {
+      "question_id": "medqa-usmle4:train:00007633",
+      "finding_id": "F2",
+      "action": "drop",
+      "source": "external_review",
+      "reason": "Full explicit-absence audit: false, inferred rather than explicit, or ambiguous.",
+      "before": {
+        "finding_id": "F2",
+        "finding": "fever",
+        "status": "absent",
+        "sentence_ids": [
+          4
+        ],
+        "patient_quotes": [
+          "He admits to not being compliant with his current medications."
+        ],
+        "patient_spans": [
+          {
+            "start": 232,
+            "end": 294
+          }
+        ]
+      }
+    }
+  ],
+  "recommendation": "Use new exact positive feature phrases from explicit denials in unchanged train records. Keep prior rejected labels rejected. Use identical feature-specific rows for both new arms and vary only loss weights. All64 new audited absent examples fit the existing863 evidence patients.",
+  "artifacts": {
+    "reviewed_absent64": "reviewed_absent64.jsonl",
+    "reviewed_absent_summary": "absent_inventory_summary.json",
+    "original_annotations": "old_evidence_annotations.json",
+    "unreviewed_mining_candidates": "natural_denial_candidates_unreviewed.jsonl"
+  },
+  "validation_limit": "Whole-record AI textual review, not clinician validation. Unreviewed mining candidates are not approved training labels."
+}

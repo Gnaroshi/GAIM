@@ -1,0 +1,48 @@
+{
+  "case_count": 277,
+  "missing_image_count": 29,
+  "no_missing_image_count": 248,
+  "pilot_replication_count": 12,
+  "fresh_case_count": 265,
+  "probe_count": 615,
+  "probe_status_counts": {
+    "present": 277,
+    "not_documented": 276,
+    "absent": 62
+  },
+  "cases_without_eligible_unknown": [
+    256,
+    566,
+    721,
+    1054,
+    1184
+  ],
+  "cases_with_unknown": 272,
+  "corrected_catalog_terms": 32,
+  "corrected_card_occurrences": 32,
+  "corrected_cases": 18,
+  "candidate_probe_count": 858,
+  "candidate_automatic_flags": {
+    "missing_linked_option": 395,
+    "source_quote_not_exact": 52,
+    "card_quote_not_exact": 10
+  },
+  "review_count": 277,
+  "review_method": "Three agents each reviewed a disjoint case batch before target outputs. Exact source quotation and card quotation checks plus complete-vignette reading; no clinician validation.",
+  "frozen_at_utc": "2026-11-30T13:43:37.865624+00:00",
+  "new_training": false,
+  "source_field_check": "All277 original IDs, questions, fouroptions, goldanswers and questionhashes unchanged.",
+  "card_scope": "Generated medical option reference cards; 12 exact source-checked pilot cases and 32 catalog terms corrected from sources. Remaining cards not clinically verified. Context-disambiguating corrections explicitly preserved.",
+  "protocol": "All277 retained fordiagnosis. Eachnewcase onepresentcontrol and oneunknown ifeligible; optionalexplicitnegative. Allpilot33probesretained.",
+  "source_files_sha256": {
+    "cases_candidates.json": "e123f04ad4634bff1e1cfcf6e927373ad3995397ad4e775ab0af33694b749a0e",
+    "review_patch_0.json": "8e8cb9ebacf5d534ab3470ed46fd0b16940199c3afa6604ca1db32980810bc04",
+    "review_patch_1.json": "8f24836f4634124509f1da3c0e58148b4f66c657ec8ae24df9d89d3695f2e48b",
+    "review_patch_2.json": "b65504c1806f5a5c11023e4a07a80dd611446e9a4dad7cb89a0ff8020d352f67",
+    "card_corrections_root.json": "e867e43e3ddc66adc1bcc3ef0933fbfb6dc73caa64d186715fdbfed99f581e06",
+    "card_corrections_runner.json": "75ab17c6aa47bb0581d0878765f907253c5103147526b516a9ef6b179f88b35c",
+    "card_corrections_design.json": "de83f10eec432e3dcc6b97c92148923a7fecae68cd4cc8675b5f8f464156d75d",
+    "card_corrections_data.json": "afdffa05bcd97e2c0b810becadd7701179ce95b09a7854e8740d834ffd95eb1e"
+  },
+  "cases_reviewed_sha256": "741b8f09ac7486324cdb081fa41dac91158c7d194f31e9433389fe20896a9279"
+}

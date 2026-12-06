@@ -1,0 +1,86 @@
+{
+  "arms": {
+    "balanced": {
+      "evidence_rows": 3245,
+      "rows": 23919,
+      "state_loss_weight": {
+        "absent": 130.25,
+        "not_documented": 130.25,
+        "present": 130.25
+      },
+      "total_evidence_loss_weight": 390.75,
+      "without_weights_sha256": "264b1db4e58b8afaf355e2d30e26fa443609e2e66036662942fb2105da0bab33"
+    },
+    "matched_imbalanced": {
+      "evidence_rows": 3245,
+      "rows": 23919,
+      "state_loss_weight": {
+        "absent": 7.827041602465331,
+        "not_documented": 8.188289676425269,
+        "present": 374.7346687211094
+      },
+      "total_evidence_loss_weight": 390.75,
+      "without_weights_sha256": "264b1db4e58b8afaf355e2d30e26fa443609e2e66036662942fb2105da0bab33"
+    }
+  },
+  "clinical_validation": "Whole-record AI review; not clinician validation. Exact source checks do not establish clinical truth.",
+  "code_sha256": "4bf0fd3dc605bbfbde898e0c8b2b07ed5ffb8b75a8aaba374d386d3240ba4ad1",
+  "comparison_scope": "New paired arms share feature-specific inputs and differ only in evidence loss weights. Historical ledger models are external references.",
+  "contrast_rows": 326,
+  "contrast_sha256": "600cf6d41ecc1a44276118b7bd82bb9ccd1a5e2fd97670e6fc69265281914240",
+  "duplicate_probe_count": 1,
+  "files_sha256": {
+    "clinical_judgment_audit.jsonl": "b35734523bb2ce1c291d414164b19e720732c63e635a7b9af993ff9035d7ab38",
+    "selected_actual_examples.json": "f05fceb5accde15db75df3f2d611364fc7feb8e6c9ab070d7eeb63cfbd2be75e",
+    "train_balanced.jsonl": "8b490a4d3eb519d50e6a0dc0084271360525ab2fc3b8d340840f2a3f5650111a",
+    "train_matched_imbalanced.jsonl": "f86651a1ce0a3f3d38244f4772a460d5a6c68f59b37d1ba2f6ea855934f17719"
+  },
+  "input_sha256": {
+    "absent_reviewed": "9887706b5cc88cf9445fc41095937c061e12dd7fbc522398bb2d9efc255f2d14",
+    "old_rare_review": "c522505784203571c4d3c5daaca2e57d03969166105fb5f127bd8ff3dc880301",
+    "previous_train": "73f4a4d644ebf17f2ee7e3f04d0f25f89e0bf1745f5d3571a2013bd2a5ffd2c4",
+    "source": "504b1331d2250cb59a2fe8c20da10ed9cc531c469e9f9c4903abfdafad8cb19c",
+    "unknown_reviewed": "ff3c33080a496a9892ba4ce8e963b72e2c956fbf28f4d3d5cf51387fef4b124c"
+  },
+  "original_evidence_questions": 863,
+  "pool_sha256": "94e592bebcfdb3bee0d5837de168607da4761ec05e5aa3219ba6e35c36352c10",
+  "previous_evidence_loss_weight": 390.75,
+  "previous_state_counts": {
+    "absent": 1,
+    "not_documented": 21,
+    "present": 3112
+  },
+  "protocol": "clinical_evidence_state_balance_v1",
+  "qa_rows": 20348,
+  "qa_sha256": "87d2dae30095ba3a348436ac0726a0263215fcaead3b807767dbe35ec6d74aa9",
+  "review_decisions": {
+    "new_absent:keep": 64,
+    "new_unknown:drop": 27,
+    "new_unknown:keep": 53,
+    "previous_ledger:drop": 5,
+    "previous_ledger:keep": 3129
+  },
+  "source_content_sha256": "6b91389c68863c1054799f53004623162843a39e61fac6549c500c754b19498e",
+  "source_questions": 10174,
+  "states": {
+    "absent": {
+      "raw_count": 65,
+      "unique_features": 48,
+      "unique_questions": 65
+    },
+    "not_documented": {
+      "raw_count": 68,
+      "unique_features": 35,
+      "unique_questions": 64
+    },
+    "present": {
+      "raw_count": 3112,
+      "unique_features": 2834,
+      "unique_questions": 862
+    }
+  },
+  "weighting": {
+    "balanced": "previous total evidence loss weight / (3 * rows of the feature state)",
+    "matched_imbalanced": "previous total evidence loss weight / all feature rows"
+  }
+}

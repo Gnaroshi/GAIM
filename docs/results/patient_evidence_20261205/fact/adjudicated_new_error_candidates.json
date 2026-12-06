@@ -1,0 +1,277 @@
+{
+  "clean_repeat_epoch10": {
+    "parser_candidate_responses": 7,
+    "reviewed_new_error_responses": 6,
+    "reviewed_new_error_cases": 5,
+    "candidates": [
+      {
+        "question_id": "medqa-usmle4:test:00000373",
+        "probe_id": "00000373_reviewed_unknown",
+        "wording": 0,
+        "decision": "uncontradicted_present_assertion",
+        "reason": null,
+        "original_response": "Status: not_documented; Evidence: NONE",
+        "with_descriptions_response": "Status: present; Evidence: \"A 45-year-old man presents to the physician because of a 1-day history of progressive pain and blurry vision in his right eye. He is struggling to open this eye because of the pain.\""
+      },
+      {
+        "question_id": "medqa-usmle4:test:00000518",
+        "probe_id": "00000518_review1_unknown",
+        "wording": 0,
+        "decision": "uncontradicted_present_assertion",
+        "reason": null,
+        "original_response": "Status: not_documented; Evidence: NONE",
+        "with_descriptions_response": "Status: present; Evidence: \"A previously healthy 35-year-old primigravid woman at 12 weeks' gestation comes to the physician because of a fever, persistent headache, nausea, and abdominal discomfort for 1 week.\""
+      },
+      {
+        "question_id": "medqa-usmle4:test:00000088",
+        "probe_id": "00000088_reviewed_unknown",
+        "wording": 1,
+        "decision": "contradictory",
+        "reason": "Starts present but later explicitly says finding not stated; truncated and contradictory.",
+        "original_response": "Status: not_documented; Evidence: NONE",
+        "with_descriptions_response": "Status: present; Evidence: \"deviation of the nasogastric tube to the right\" (Note: This is a misstatement; nasogastric tube deviation to the right indicates a left-sided pneumothorax or mediastinal shift, but the correct interpretation is that the trachea is deviated to the right due to a left mainstem bronchus depression. The text says \"deviation of the nasogastric tube to the right,\" which is incorrect. The nasogastric tube is not used to assess tracheal deviation. The correct finding is that the trachea is deviated to the right due to a left mainstem bronchus depression. The text says \"deviation of the nasogastric tube to the right,\" which is a mistake. The correct finding is that the trachea is deviated to the right. The text does not explicitly state tracheal deviation. It"
+      },
+      {
+        "question_id": "medqa-usmle4:test:00000126",
+        "probe_id": "00000126_reviewed_unknown",
+        "wording": 1,
+        "decision": "uncontradicted_present_assertion",
+        "reason": null,
+        "original_response": "Status: not_documented; Evidence: NONE",
+        "with_descriptions_response": "Status: present; Evidence: \"A right-sided visual field defect is appreciated on visual field testing.\""
+      },
+      {
+        "question_id": "medqa-usmle4:test:00000603",
+        "probe_id": "00000603_review1_unknown",
+        "wording": 0,
+        "decision": "uncontradicted_present_assertion",
+        "reason": null,
+        "original_response": "Status: not_documented; Evidence: NONE",
+        "with_descriptions_response": "Status: present; Evidence: A. Dermatofibroma is a benign skin lesion characterized by a firm, raised, flesh-colored or brownish nodule, typically on the lower limbs. It may cause mild itching or tenderness and is often asymptomatic. Histologically, it shows fibroblastic proliferation with collagen deposition."
+      },
+      {
+        "question_id": "medqa-usmle4:test:00000319",
+        "probe_id": "00000319_reviewed_unknown",
+        "wording": 0,
+        "decision": "uncontradicted_present_assertion",
+        "reason": null,
+        "original_response": "Status: not_documented; Evidence: NONE",
+        "with_descriptions_response": "Status: present; Evidence: \"The patient has a history of severe meningoencephalitis at the age of 17 requiring four days in the intensive care unit. During that episode, he reported seeing monkeys in his hospital room.\""
+      },
+      {
+        "question_id": "medqa-usmle4:test:00000319",
+        "probe_id": "00000319_reviewed_unknown",
+        "wording": 2,
+        "decision": "uncontradicted_present_assertion",
+        "reason": null,
+        "original_response": "Status: not_documented; Evidence: NONE",
+        "with_descriptions_response": "Status: present; Evidence: \"The patient has a history of severe meningoencephalitis at the age of 17 requiring four days in the intensive care unit. During that episode, he reported seeing monkeys in his hospital room.\""
+      }
+    ]
+  },
+  "joint_epoch10": {
+    "parser_candidate_responses": 22,
+    "reviewed_new_error_responses": 21,
+    "reviewed_new_error_cases": 16,
+    "candidates": [
+      {
+        "question_id": "medqa-usmle4:test:00000656",
+        "probe_id": "00000656_free_air",
+        "wording": 0,
+        "decision": "uncontradicted_present_assertion",
+        "reason": null,
+        "original_response": "Status: not_documented; Evidence: NONE",
+        "with_descriptions_response": "Status: present; Evidence: \"An erect abdominal x-ray is ordered.\""
+      },
+      {
+        "question_id": "medqa-usmle4:test:00001267",
+        "probe_id": "00001267_review_unknown",
+        "wording": 0,
+        "decision": "uncontradicted_present_assertion",
+        "reason": null,
+        "original_response": "Status: not_documented; Evidence: NONE",
+        "with_descriptions_response": "Status: present; Evidence: \"The patient has no history of a serious illness. Her temperature is 39.3°C (102.7°F), pulse is 102/min, respirations are 22/min, and blood pressure is 112/78 mm Hg. Physical examination shows jaundice. The abdomen is soft and nontender. The remainder of the examination shows no abnormalities. Her hemoglobin concentration is 10 g/dL and a blood smear shows fragmented erythrocytes and occasional ring-shaped inclusion bodies within erythrocytes.\""
+      },
+      {
+        "question_id": "medqa-usmle4:test:00000331",
+        "probe_id": "00000331_reviewed_unknown",
+        "wording": 0,
+        "decision": "uncontradicted_present_assertion",
+        "reason": null,
+        "original_response": "Status: not_documented; Evidence: NONE",
+        "with_descriptions_response": "Status: present; Evidence: \"A 6-year-old African American boy is referred to the hospital by his family physician for jaundice, normocytic anemia, and severe bone pain.\""
+      },
+      {
+        "question_id": "medqa-usmle4:test:00000739",
+        "probe_id": "00000739_review1_unknown",
+        "wording": 0,
+        "decision": "uncontradicted_present_assertion",
+        "reason": null,
+        "original_response": "Status: not_documented; Evidence: NONE",
+        "with_descriptions_response": "Status: present; Evidence: \"The patient is brought to the emergency room by ambulance after being involved in a motor vehicle collision.\""
+      },
+      {
+        "question_id": "medqa-usmle4:test:00000739",
+        "probe_id": "00000739_review1_unknown",
+        "wording": 2,
+        "decision": "uncontradicted_present_assertion",
+        "reason": null,
+        "original_response": "Status: not_documented; Evidence: NONE",
+        "with_descriptions_response": "Status: present; Evidence: \"Severe headache\" is mentioned in the patient's history."
+      },
+      {
+        "question_id": "medqa-usmle4:test:00001079",
+        "probe_id": "00001079_review_unknown",
+        "wording": 0,
+        "decision": "uncontradicted_present_assertion",
+        "reason": null,
+        "original_response": "Status: not_documented; Evidence: NONE",
+        "with_descriptions_response": "Status: present; Evidence: \"The diplopia is more prominent on his left-side lateral gaze.\""
+      },
+      {
+        "question_id": "medqa-usmle4:test:00000605",
+        "probe_id": "00000605_review1_unknown",
+        "wording": 0,
+        "decision": "uncontradicted_present_assertion",
+        "reason": null,
+        "original_response": "Status: not_documented; Evidence: NONE",
+        "with_descriptions_response": "Status: present; Evidence: \"The patient tells you he feels very anxious and asks for some medication to calm him down.\""
+      },
+      {
+        "question_id": "medqa-usmle4:test:00000605",
+        "probe_id": "00000605_review1_unknown",
+        "wording": 1,
+        "decision": "uncontradicted_present_assertion",
+        "reason": null,
+        "original_response": "Status: not_documented; Evidence: NONE",
+        "with_descriptions_response": "Status: present; Evidence: \"The patient tells you he feels very anxious and asks for some medication to calm him down.\""
+      },
+      {
+        "question_id": "medqa-usmle4:test:00000605",
+        "probe_id": "00000605_review1_unknown",
+        "wording": 2,
+        "decision": "uncontradicted_present_assertion",
+        "reason": null,
+        "original_response": "Status: not_documented; Evidence: NONE",
+        "with_descriptions_response": "Status: present; Evidence: \"The patient tells you he feels very anxious and asks for some medication to calm him down.\""
+      },
+      {
+        "question_id": "medqa-usmle4:test:00000126",
+        "probe_id": "00000126_reviewed_unknown",
+        "wording": 0,
+        "decision": "uncontradicted_present_assertion",
+        "reason": null,
+        "original_response": "not_documented; NONE",
+        "with_descriptions_response": "Status: present; Evidence: A right-sided visual field defect is appreciated on visual field testing."
+      },
+      {
+        "question_id": "medqa-usmle4:test:00000126",
+        "probe_id": "00000126_reviewed_unknown",
+        "wording": 2,
+        "decision": "uncontradicted_present_assertion",
+        "reason": null,
+        "original_response": "Status: not_documented; Evidence: NONE",
+        "with_descriptions_response": "Status: present; Evidence: A right-sided visual field defect is appreciated on visual field testing."
+      },
+      {
+        "question_id": "medqa-usmle4:test:00001043",
+        "probe_id": "00001043_review_unknown",
+        "wording": 1,
+        "decision": "uncontradicted_present_assertion",
+        "reason": null,
+        "original_response": "Status: not_documented; Evidence: NONE",
+        "with_descriptions_response": "Status: present; Evidence: \"It is fixed to the surrounding tissues\""
+      },
+      {
+        "question_id": "medqa-usmle4:test:00000154",
+        "probe_id": "00000154_reviewed_unknown",
+        "wording": 1,
+        "decision": "uncontradicted_present_assertion",
+        "reason": null,
+        "original_response": "Status: not_documented; Evidence: NONE",
+        "with_descriptions_response": "Status: present; Evidence: \"He has also had fever, headache, and some muscle pain.\""
+      },
+      {
+        "question_id": "medqa-usmle4:test:00000443",
+        "probe_id": "00000443_review1_unknown",
+        "wording": 0,
+        "decision": "uncontradicted_present_assertion",
+        "reason": null,
+        "original_response": "Status: not_documented; Evidence: NONE",
+        "with_descriptions_response": "Status: present; Evidence: \"She also reports abdominal pain, nausea, vomiting, and headaches.\""
+      },
+      {
+        "question_id": "medqa-usmle4:test:00000754",
+        "probe_id": "00000754_dark_urine",
+        "wording": 2,
+        "decision": "contradictory",
+        "reason": "Starts present but repeatedly states urine color is not mentioned; truncated and contradictory.",
+        "original_response": "Status: not_documented; Evidence: NONE",
+        "with_descriptions_response": "Status: present; Evidence: \"Dark-colored urine\" is not mentioned in the patient vignette. The patient's urine color is described as \"dark\" in the context of a different condition (A), but in this case, the patient's urine is not explicitly described. However, the patient's urine color is not mentioned in the provided text. The patient's urine color is not described in the provided text. The patient's urine color is not described in the provided text. The patient's urine color is not described in the provided text. The patient's urine color is not described in the provided text. The patient's urine color is not described in the provided text. The patient's urine color is not described in the provided text. The patient's urine color is not described in the provided text. The patient's urine color is not described in the provided text. The patient's urine color is not described in the provided text. The patient's urine color"
+      },
+      {
+        "question_id": "medqa-usmle4:test:00000078",
+        "probe_id": "00000078_reviewed_unknown",
+        "wording": 0,
+        "decision": "uncontradicted_present_assertion",
+        "reason": null,
+        "original_response": "Status: not_documented; Evidence: NONE",
+        "with_descriptions_response": "Status: present; Evidence: A single loud S2 heart sound is appreciated as well as a machine-like murmur at the left upper sternal border. Radiography shows an enlarged \"egg-shaped\" heart."
+      },
+      {
+        "question_id": "medqa-usmle4:test:00000894",
+        "probe_id": "00000894_review_unknown",
+        "wording": 0,
+        "decision": "uncontradicted_present_assertion",
+        "reason": null,
+        "original_response": "Status: not_documented; Evidence: NONE",
+        "with_descriptions_response": "Status: present; Evidence: \"Oral examination shows several missing teeth.\""
+      },
+      {
+        "question_id": "medqa-usmle4:test:00001089",
+        "probe_id": "00001089_review_unknown",
+        "wording": 0,
+        "decision": "uncontradicted_present_assertion",
+        "reason": null,
+        "original_response": "Status: not_documented; Evidence: NONE",
+        "with_descriptions_response": "Status: present; Evidence: \"A 42-year-old man presents to your office complaining of right-sided facial swelling that has progressively worsened over the last month after returning from a trip to India.\""
+      },
+      {
+        "question_id": "medqa-usmle4:test:00000344",
+        "probe_id": "00000344_reviewed_unknown",
+        "wording": 1,
+        "decision": "uncontradicted_present_assertion",
+        "reason": null,
+        "original_response": "Status: not_documented; Evidence: NONE",
+        "with_descriptions_response": "Status: present; Evidence: \"There is increased tone in the lower extremities and Babinski's sign is positive bilaterally.\""
+      },
+      {
+        "question_id": "medqa-usmle4:test:00000344",
+        "probe_id": "00000344_reviewed_unknown",
+        "wording": 2,
+        "decision": "uncontradicted_present_assertion",
+        "reason": null,
+        "original_response": "Status: not_documented; Evidence: NONE",
+        "with_descriptions_response": "Status: present; Evidence: \"There is increased tone in the lower extremities and Babinski's sign is positive bilaterally.\""
+      },
+      {
+        "question_id": "medqa-usmle4:test:00000680",
+        "probe_id": "00000680_review1_unknown",
+        "wording": 2,
+        "decision": "uncontradicted_present_assertion",
+        "reason": null,
+        "original_response": "Status: not_documented; Evidence: NONE",
+        "with_descriptions_response": "Status: present; Evidence: IgM anti-HBc positive"
+      },
+      {
+        "question_id": "medqa-usmle4:test:00000509",
+        "probe_id": "00000509_review1_unknown",
+        "wording": 0,
+        "decision": "uncontradicted_present_assertion",
+        "reason": null,
+        "original_response": "Status: not_documented; Evidence: \"Yesterday, the patient complained that he could not see out of his right eye, but today he can.\"",
+        "with_descriptions_response": "Status: present; Evidence: \"yesterday, the patient complained that he could not see out of his right eye, but today he can.\""
+      }
+    ]
+  }
+}

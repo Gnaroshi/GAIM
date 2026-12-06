@@ -1,0 +1,178 @@
+[
+  {
+    "question_id": "medqa-usmle4:train:00000298",
+    "finding": "well-defined, encapsulated growth pattern",
+    "status": "not_documented",
+    "decision": "drop",
+    "review_reason": "Referenced image is unavailable; source text alone cannot safely establish this finding as unknown.",
+    "reviewer": "root_rare_state_source_review"
+  },
+  {
+    "question_id": "medqa-usmle4:train:00000332",
+    "finding": "excessive, uncontrolled thirst and fluid intake",
+    "status": "not_documented",
+    "decision": "keep",
+    "review_reason": "Whole written case reviewed; the specific finding is not reported, explicitly denied, or established by the supplied observations.",
+    "reviewer": "root_rare_state_source_review"
+  },
+  {
+    "question_id": "medqa-usmle4:train:00000582",
+    "finding": "confabulation",
+    "status": "not_documented",
+    "decision": "keep",
+    "review_reason": "Whole written case reviewed; the specific finding is not reported, explicitly denied, or established by the supplied observations.",
+    "reviewer": "root_rare_state_source_review"
+  },
+  {
+    "question_id": "medqa-usmle4:train:00000640",
+    "finding": "dark, velvety skin pigmentation",
+    "status": "not_documented",
+    "decision": "keep",
+    "review_reason": "Whole written case reviewed; the specific finding is not reported, explicitly denied, or established by the supplied observations.",
+    "reviewer": "root_rare_state_source_review"
+  },
+  {
+    "question_id": "medqa-usmle4:train:00000640",
+    "finding": "erythematous, scaly plaques",
+    "status": "not_documented",
+    "decision": "keep",
+    "review_reason": "Whole written case reviewed; the specific finding is not reported, explicitly denied, or established by the supplied observations.",
+    "reviewer": "root_rare_state_source_review"
+  },
+  {
+    "question_id": "medqa-usmle4:train:00002066",
+    "finding": "ECG changes in leads I, aVL, and lateral precordial leads",
+    "status": "not_documented",
+    "decision": "keep",
+    "review_reason": "Whole written case reviewed; the specific finding is not reported, explicitly denied, or established by the supplied observations.",
+    "reviewer": "root_rare_state_source_review"
+  },
+  {
+    "question_id": "medqa-usmle4:train:00002441",
+    "finding": "rough, flesh-colored, dome-shaped papule with a central dimple",
+    "status": "not_documented",
+    "decision": "drop",
+    "review_reason": "Referenced image is unavailable; source text alone cannot safely establish this finding as unknown.",
+    "reviewer": "root_rare_state_source_review"
+  },
+  {
+    "question_id": "medqa-usmle4:train:00002441",
+    "finding": "small, flesh-colored, dome-shaped papules with a central dimple",
+    "status": "not_documented",
+    "decision": "drop",
+    "review_reason": "Referenced image is unavailable; source text alone cannot safely establish this finding as unknown.",
+    "reviewer": "root_rare_state_source_review"
+  },
+  {
+    "question_id": "medqa-usmle4:train:00003014",
+    "finding": "palpable purpura",
+    "status": "not_documented",
+    "decision": "keep",
+    "review_reason": "Whole written case reviewed; the specific finding is not reported, explicitly denied, or established by the supplied observations.",
+    "reviewer": "root_rare_state_source_review"
+  },
+  {
+    "question_id": "medqa-usmle4:train:00003267",
+    "finding": "gastric or pancreatic tissue in the diverticulum",
+    "status": "not_documented",
+    "decision": "keep",
+    "review_reason": "Whole written case reviewed; the specific finding is not reported, explicitly denied, or established by the supplied observations.",
+    "reviewer": "root_rare_state_source_review"
+  },
+  {
+    "question_id": "medqa-usmle4:train:00004853",
+    "finding": "cauliflower-like growths",
+    "status": "not_documented",
+    "decision": "keep",
+    "review_reason": "Whole written case reviewed; the specific finding is not reported, explicitly denied, or established by the supplied observations.",
+    "reviewer": "root_rare_state_source_review"
+  },
+  {
+    "question_id": "medqa-usmle4:train:00004853",
+    "finding": "history of trauma",
+    "status": "absent",
+    "decision": "keep",
+    "review_reason": "Exact denial concerns the patient and prior trauma; no conflicting later statement.",
+    "reviewer": "root_rare_state_source_review"
+  },
+  {
+    "question_id": "medqa-usmle4:train:00004853",
+    "finding": "fluid-filled sac",
+    "status": "not_documented",
+    "decision": "keep",
+    "review_reason": "Whole written case reviewed; the specific finding is not reported, explicitly denied, or established by the supplied observations.",
+    "reviewer": "root_rare_state_source_review"
+  },
+  {
+    "question_id": "medqa-usmle4:train:00006486",
+    "finding": "mucosal neuromas",
+    "status": "not_documented",
+    "decision": "keep",
+    "review_reason": "Whole written case reviewed; the specific finding is not reported, explicitly denied, or established by the supplied observations.",
+    "reviewer": "root_rare_state_source_review"
+  },
+  {
+    "question_id": "medqa-usmle4:train:00006655",
+    "finding": "pigmented lesions on the lips and oral mucosa",
+    "status": "not_documented",
+    "decision": "keep",
+    "review_reason": "Whole written case reviewed; the specific finding is not reported, explicitly denied, or established by the supplied observations.",
+    "reviewer": "root_rare_state_source_review"
+  },
+  {
+    "question_id": "medqa-usmle4:train:00006942",
+    "finding": "involuntary upward deviation of the eyes",
+    "status": "not_documented",
+    "decision": "keep",
+    "review_reason": "Whole written case reviewed; the specific finding is not reported, explicitly denied, or established by the supplied observations.",
+    "reviewer": "root_rare_state_source_review"
+  },
+  {
+    "question_id": "medqa-usmle4:train:00007233",
+    "finding": "vomiting",
+    "status": "not_documented",
+    "decision": "keep",
+    "review_reason": "Whole written case reviewed; the specific finding is not reported, explicitly denied, or established by the supplied observations.",
+    "reviewer": "root_rare_state_source_review"
+  },
+  {
+    "question_id": "medqa-usmle4:train:00008610",
+    "finding": "fluid-filled cyst",
+    "status": "not_documented",
+    "decision": "keep",
+    "review_reason": "Whole written case reviewed; the specific finding is not reported, explicitly denied, or established by the supplied observations.",
+    "reviewer": "root_rare_state_source_review"
+  },
+  {
+    "question_id": "medqa-usmle4:train:00009312",
+    "finding": "high fever",
+    "status": "not_documented",
+    "decision": "keep",
+    "review_reason": "Whole written case reviewed; the specific finding is not reported, explicitly denied, or established by the supplied observations.",
+    "reviewer": "root_rare_state_source_review"
+  },
+  {
+    "question_id": "medqa-usmle4:train:00009886",
+    "finding": "angry, irritable mood, argumentative behavior, and defiance",
+    "status": "not_documented",
+    "decision": "keep",
+    "review_reason": "Whole written case reviewed; the specific finding is not reported, explicitly denied, or established by the supplied observations.",
+    "reviewer": "root_rare_state_source_review"
+  },
+  {
+    "question_id": "medqa-usmle4:train:00010122",
+    "finding": "itchy wheals",
+    "status": "not_documented",
+    "decision": "drop",
+    "review_reason": "Referenced image is unavailable; source text alone cannot safely establish this finding as unknown.",
+    "reviewer": "root_rare_state_source_review"
+  },
+  {
+    "question_id": "medqa-usmle4:train:00010122",
+    "finding": "strawberry tongue",
+    "status": "not_documented",
+    "decision": "drop",
+    "review_reason": "Referenced image is unavailable; source text alone cannot safely establish this finding as unknown.",
+    "reviewer": "root_rare_state_source_review"
+  }
+]
